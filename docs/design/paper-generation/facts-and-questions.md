@@ -77,6 +77,10 @@ the end, so the score stays honest.
 
 ## Scoring rules
 
+- Effect answers keep nuance (decided 7 Dec): gold holds direction (higher/lower/equal, delta) and significance
+  (true/false, or none when no test). Each part scores half; with no test, direction scores in full. "Slightly higher
+  but not significant" gets full marks.
+
 - Main score is exact match (number, verdict, entity, set, abstain flag); a multi-paper answer counts only if all
   needed papers are cited. The Haiku judge is a side column.
 - Answer, citation and refusal are scored apart; report right-among-answered next to right-among-all.
