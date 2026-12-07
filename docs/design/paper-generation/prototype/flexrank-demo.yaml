@@ -1,0 +1,52 @@
+# End-to-end example for the thesis design (7 Dec 2026): one effect question and one "not reported" question
+# about an invented reranker. Run: paperbuilder build flexrank-demo.yaml --config config.yaml
+
+dataset: flexrank-demo
+seed: 11
+
+schema:
+  base: systems
+  kinds:
+    approach:  {fields: {family: text}}
+    collection: {fields: {queries: {type: count, range: [40, 7000]}}}
+    condition: {fields: {candidates: {type: count, range: [10, 1000]}}}
+    measure:   {fields: {unit: text, better: [lower, higher]}}
+  result:
+    about: [approach, collection, condition]
+    measure: measure
+
+entities:
+  approach:
+    - {name: FlexRank, family: cross-encoder reranker}
+    - {name: BM25, family: lexical retrieval}
+  collection:
+    - {name: MS MARCO passage dev, queries: 6980}
+    - {name: Robust04, queries: 249}
+  measure:
+    - {name: nDCG@10, unit: score, better: higher, range: [0.30, 0.80]}
+    - {name: MRR@10, unit: score, better: higher, range: [0.15, 0.45]}
+
+defaults:
+  papers_per_question: 4
+  background_share: 0.3
+  difficulty: {explicit: 0.5, paraphrased: 0.25, distributed: 0.25}
+  distractors_per_question: 1
+  years: [2021, 2025]
+  pages: 6
+
+questions:
+  - id: q1
+    text: "Does FlexRank reranking improve nDCG@10 over BM25 on MS MARCO passage dev?"
+    about: {approach: FlexRank, collection: MS MARCO passage dev, measure: nDCG@10}
+    answer:
+      op: compare
+      against: {approach: BM25}
+      studies: {improves: 3, no_effect: 1, worsens: 0}
+      pooled_change: {value: 28, unit: "%"}
+    evidence_level: true
+
+  - id: q2
+    text: "What nDCG@10 did FlexRank reach on Robust04?"
+    about: {approach: FlexRank, collection: Robust04, measure: nDCG@10}
+    answer: {op: absent}
+    papers_per_question: 2

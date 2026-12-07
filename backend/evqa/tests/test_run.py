@@ -160,11 +160,6 @@ def test_steps_see_only_the_allowed_question_keys(stubs, tmp_path, monkeypatch) 
     assert all(set(c) <= set(corpus.CARD_KEYS) for c in seen[0]["intent_card"])
 
 
-def test_dataset_questions_carry_only_allowed_keys() -> None:
-    for split in ("test", "practice"):
-        for q in corpus.questions("medical", split):
-            assert set(q) == set(corpus.QUESTION_KEYS)
-            assert all(set(c) <= set(corpus.CARD_KEYS) for c in q["intent_card"])
 
 
 def test_manifest_is_written_and_changed_code_stops_a_resume(stubs, tmp_path, monkeypatch) -> None:

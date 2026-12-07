@@ -16,10 +16,18 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
+from contextlib import contextmanager
 from pathlib import Path
 
 from evqa.paths import SEED, domain_dir
+
+# Dec 2026: the scorer's text reader and judge are Claude Haiku through evqa.claude_gateway (no Qwen default).
+SCORER_MODEL = "claude:claude-haiku-5-5"
+CLAUDE_GATEWAY_URL = "http://127.0.0.1:4199/v1"
+SCORER_HELP = ("L3-text reader / judge: claude:<model> (Claude gateway at $CLAUDE_GATEWAY_URL, default "
+               f"{CLAUDE_GATEWAY_URL}) or qwen:<LiteLLM model> (default {SCORER_MODEL})")
 
 
 def _blueprints() -> list[str]:
@@ -199,8 +207,8 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--config", type=Path, required=True)
     r.add_argument("--no-eval", action="store_true", help="skip scoring the run folder")
     r.add_argument("--text", action="store_true", help="also score the answer text (L3-text, LLM; see eval --text)")
-    r.add_argument("--text-model", default=None, help="L3-text reader, a LiteLLM model (default orch-model)")
-    r.add_argument("--judge-model", default=None, help="L3-text patient-group judge (default sub-model-1)")
+    r.add_argument("--text-model", default=SCORER_MODEL, help=SCORER_HELP)
+    r.add_argument("--judge-model", default=SCORER_MODEL, help=SCORER_HELP)
     r.set_defaults(fn=pipeline_run)
     e = sub.add_parser("eval", help="score a run folder (writes eval.json)")
     e.add_argument("run_dir", type=Path)
@@ -211,8 +219,8 @@ def main(argv: list[str] | None = None) -> int:
     e.add_argument("--text", action="store_true",
                    help="also score the answer text, the same way for evqa and baseline runs (L3-text, "
                         "thesis_scorer.text; LLM reader + blind judge, cached)")
-    e.add_argument("--text-model", default=None, help="L3-text reader, a LiteLLM model (default orch-model)")
-    e.add_argument("--judge-model", default=None, help="L3-text patient-group judge (default sub-model-1)")
+    e.add_argument("--text-model", default=SCORER_MODEL, help=SCORER_HELP)
+    e.add_argument("--judge-model", default=SCORER_MODEL, help=SCORER_HELP)
     e.set_defaults(fn=eval_run)
     ge = sub.add_parser("gold-export", help="write the scorer's gold file of a domain and split (thesis-scorer input)")
     ge.add_argument("domain")
@@ -301,21 +309,44 @@ def eval_run(a: argparse.Namespace) -> int:
         got = scoring.judge_population(a.run_dir)
         print(json.dumps({k: v for k, v in got.items() if k != "details"}, indent=2))
     if getattr(a, "text", False):
-        reader = scorer_model(a.text_model) if getattr(a, "text_model", None) else scoring.READER
-        judge = scorer_model(a.judge_model) if getattr(a, "judge_model", None) else scoring.JUDGE
-        got = scoring.score_text(a.run_dir, reader=reader, judge_model=judge)
+        specs = [getattr(a, "text_model", None) or SCORER_MODEL, getattr(a, "judge_model", None) or SCORER_MODEL]
+        reader, judge = (scorer_model(m) for m in specs)
+        with scorer_endpoint(specs):
+            got = scoring.score_text(a.run_dir, reader=reader, judge_model=judge)
         print(json.dumps({k: v for k, v in got["totals"].items() if k != "per_type"}, indent=2))
     return 0
 
 
 def scorer_model(spec: str) -> str:
-    """The LiteLLM model name the scorer calls: 'orch-model' or 'qwen:orch-model' -> 'orch-model';
-    'claude:claude-haiku-5-5' -> 'claude-haiku-5-5' (served by evqa.claude_gateway at LITELLM_BASE_URL)."""
+    """The model name the scorer calls: 'orch-model' or 'qwen:orch-model' -> 'orch-model';
+    'claude:claude-haiku-5-5' -> 'claude-haiku-5-5' (served by evqa.claude_gateway, see scorer_endpoint)."""
     backend, _, model = spec.partition(":")
     if model and backend not in ("qwen", "claude"):
         raise SystemExit(f"model {spec!r}: the scorer calls LiteLLM models only (e.g. orch-model, or "
                          "claude:claude-haiku-5-5 through evqa.claude_gateway)")
     return model or backend
+
+
+@contextmanager
+def scorer_endpoint(specs: list[str]):
+    """While scoring, point LITELLM_BASE_URL (read by thesis_scorer.llm when it makes its client) at the Claude
+    gateway when the reader and judge are Claude models; restored afterwards. A Claude and a Qwen model in one
+    scoring run would share that one URL, so the mix is refused."""
+    claude = [s.startswith("claude") for s in specs]
+    if any(claude) and not all(claude):
+        raise SystemExit(f"reader and judge must both be claude:... or both Qwen models, got {specs}")
+    if not all(claude):
+        yield
+        return
+    old = os.environ.get("LITELLM_BASE_URL")
+    os.environ["LITELLM_BASE_URL"] = os.environ.get("CLAUDE_GATEWAY_URL") or CLAUDE_GATEWAY_URL
+    try:
+        yield
+    finally:
+        if old is None:
+            os.environ.pop("LITELLM_BASE_URL", None)
+        else:
+            os.environ["LITELLM_BASE_URL"] = old
 
 
 def gold_export(a: argparse.Namespace) -> int:

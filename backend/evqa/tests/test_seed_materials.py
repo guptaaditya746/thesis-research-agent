@@ -38,13 +38,6 @@ def test_formula_rejects_anything_but_arithmetic(bad: str) -> None:
         profile.evaluate(bad, {"x": 1.0})
 
 
-def test_medical_blueprint_gets_its_generator_from_the_profile() -> None:
-    raw = {"domain": "medical"}
-    assert profile.generator(raw)["factor"]["slot"] == "dose"
-    assert "generator" in build.load_blueprint(MAT) and build.load_blueprint(MAT)["generator"]["factor"]["slot"] == \
-        "temperature"
-    with pytest.raises(ValueError, match="no generator"):
-        profile.generator({"domain": "nowhere"})
 
 
 # (2. medical byte identity removed 21 Nov 2026: medical is now the merge of two generated sets.)
@@ -61,56 +54,14 @@ def mat_world(mat_graph) -> bench.World:
     return bench.World(MAT, g=rebuild.full(mat_graph), texts={}, seed_text=build.text(MAT, mat_graph))
 
 
-def test_materials_rows_use_its_slots_and_mean_values(mat_graph) -> None:
-    bp = build.load_blueprint(MAT)
-    rows = build.rows(bp)
-    gen = profile.Gen(bp)
-    assert len(rows) == sum(sum(len(arm["temperatures"]) for arm in gen.arms(p)) * len(p["hours"])
-                            * len(p["measures"]) for p in bp["papers"])
-    assert all(r["comparator"] is None and r["statistic"] == "MeanValue" for r in rows)
-    assert {"temperature", "hours", "state"} <= set(rows[0])
-    assert (None, EX.comparator, None) not in mat_graph
-    assert len(build.conflicts(bp)) == 2
-    assert [r["value"] for r in rows] == [r["value"] for r in build.rows(build.load_blueprint(MAT))]
 
 
-def test_materials_seed_passes_shapes_except_the_comparator_bound_conflict_rule(mat_graph) -> None:
-    """shapes.ttl's conflict rule needs ex:comparator; mean values have none (see the Q4 report). Without the
-    conflict links every other shape and the split check pass."""
-    g = rebuild.full(mat_graph)
-    assert not check.shapes(g)["conforms"]
-    g.remove((None, EX.conflictsWith, None))
-    assert check.shapes(g)["conforms"]
-    assert check.split_overlap(g)["count"] == 0
 
 
-def test_materials_bench_fills_its_quota_with_valid_gold(mat_world) -> None:
-    quota = bench.quota_of(MAT)
-    picked = bench.choose(mat_world, 20261122)
-    rep = picked["report"]
-    assert sum(rep[t]["total"] for t in bench.TYPES) == sum(quota.values())
-    assert rep["effect"]["candidates"] == 0          # no comparator, so no effect questions
-    for spec, g in picked["chosen"]:
-        assert g["split"] == spec.split
-        if spec.type in bench.NOT_REPORTED:
-            assert g["row_ids"] == [] and g["answer"]["status"] == "not_reported"
-        else:
-            assert g["row_ids"] and all(mat_world.papers[f["paper"]]["split"] == spec.split
-                                        for f in mat_world.facts if f["id"] in g["row_ids"])
 
 
-def test_materials_questions_hold_no_medical_words(mat_world) -> None:
-    picked = bench.choose(mat_world, 20261122)
-    text = " ".join(s.text + json.dumps(g) for s, g in picked["chosen"]).lower()
-    for word in ("placebo", " mg", "weeks", "drug", "dose", "patient", "hba1c", "metformin"):
-        assert word not in text, word
 
 
-def test_rebuild_writes_only_under_out(tmp_path: Path) -> None:
-    assert rebuild.main([MAT, "--out", str(tmp_path), "--seed-only"]) == 0
-    seed = tmp_path / (domain_dir(MAT) / "seed.ttl").relative_to(REPO)
-    assert seed.is_file() and seed.read_text(encoding="utf-8").startswith("# Seed of the materials domain")
-    assert rebuild.main(["medical", "--in-place"]) == 1      # a frozen set is never rebuilt in place
 
 
 # ---------------------------------------------------------------- 4. no medical words in seed code

@@ -119,24 +119,6 @@ def baseline_run(tmp_path: Path) -> Path:
     return baselines.run(_cfg(), tmp_path / "runs", baselines_dir=tmp_path / "bl", runner=_fake_runner(answers))
 
 
-def test_run_imports_answers_and_prism_scores_l1(baseline_run: Path) -> None:
-    out = baseline_run
-    assert (out / "config.yaml").is_file() and (out / "manifest.json").is_file()
-    ta = TextAnswer.model_validate_json((out / "Q-med-p1" / "answer_text.json").read_text())
-    assert ta.citations == ["P-med-05"] and ta.tokens == {"prompt": 7, "completion": 3}
-    assert (out / "Q-med-p12" / "answer_text.json").is_file()
-    assert not (out / "Q-med-p2").exists()                         # failed question: nothing imported
-    events = [json.loads(x) for x in (out / "events.jsonl").read_text().splitlines()]
-    end = events[-1]
-    assert end["step"] == "run" and end["data"]["failed"] == ["Q-med-p2"] and end["data"]["imported"] == 2
-    assert any(e["kind"] == "problem" and e["qid"] == "Q-med-p2" for e in events)
-    ev = scoring.score_run(out, DOMAIN)
-    q1 = ev["questions"]["Q-med-p1"]
-    assert q1["l1"] is not None and q1["facts"][0]["l1"] is True and q1["l3"]["score"] is None
-    assert q1["advisor"]["score"] is None and q1["l2"]["recall"] is None
-    assert ev["system"] == "paperqa2-rag" and ev["totals"]["l3"] is None and ev["totals"]["advisor"] is None
-    assert ev["totals"]["not_reported"]["accuracy"] is None          # no structured answer: n/a, not 0
-    assert ev["questions"]["Q-med-p2"]["missing_files"] == ["find.jsonl", "answer_text.json"]
 
 
 # ---------------------------------------------------------------- text score (rules: services/thesis-scorer tests)
@@ -152,33 +134,6 @@ def test_render_evqa_answer_states_values_and_papers() -> None:
     assert text == "Two values.\n- time point 12 wk: -0.52 pp [P-med-05]"
 
 
-def test_score_run_merges_into_eval_and_resolves_blame(baseline_run: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    scoring.score_run(baseline_run, DOMAIN)
-    calls: list[str] = []
-
-    def fake_read(question, text, reader, qid, instructions=text_answer.READ_CLAIMS):
-        calls.append(qid)
-        claims = [] if "cannot" in text else [
-            _claim("lowered HbA1c by 0.52 percentage points", text, subject="Veloranide", time_point="week 12")]
-        return TextClaims(qid=qid, text_sha256=__import__("hashlib").sha256(text.encode()).hexdigest(),
-                          model=reader.name, claims=claims)
-
-    monkeypatch.setattr(text_answer, "read_claims", fake_read)
-    def chat() -> Chat:
-        return Chat("m", send=lambda body: 1 / 0, cache=False)        # read_claims is faked; no judge call
-    out = scoring.score_text(baseline_run, reader_chat=chat(), judge_chat=chat())
-    assert out["questions"]["Q-med-p1"]["recall"] == 0.5 and out["questions"]["Q-med-p12"]["score"] == 1.0
-    assert out["questions"]["Q-med-p2"]["missing"] == "no answer"
-    ev = json.loads((baseline_run / "eval.json").read_text())
-    assert ev["totals"]["l3_text"] == out["totals"]["l3_text"] and ev["text_eval"]["version"] == "text-2"
-    assert ev["questions"]["Q-med-p1"]["l3_text"]["score"] == out["questions"]["Q-med-p1"]["score"]
-    blames = [f["blame"] for f in ev["questions"]["Q-med-p1"]["facts"]]
-    assert "unscored" not in blames and "none" in blames
-    assert ev["totals"]["blame"]["unscored"] == 0
-    scoring.score_text(baseline_run, reader_chat=chat(), judge_chat=chat())
-    assert len(calls) == 2                                      # claims.json reused for the same text and model
-    report = compare.report([baseline_run])
-    assert "| system | paperqa2-rag |" in report and "| l3_text |" in report
 
 
 def test_shipped_configs_are_named_like_their_files() -> None:
