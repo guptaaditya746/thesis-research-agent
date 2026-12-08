@@ -65,6 +65,16 @@ def test_by_must_fit_the_question_type() -> None:
     assert by_problem("best", "", ["A"], False, dims)                      # one subject: the candidates are a column
 
 
+def test_a_trend_follows_an_amount_the_question_names() -> None:
+    dims = [Dimension(key="harvest_year", question="?", why="w", type="ordered"),
+            Dimension(key="storage_days", question="?", why="w", type="ordered", quote="after 30 storage days")]
+    q = "Do the studies agree on Corvan's grain yield on clay soil?"
+    assert by_problem("trend", "harvest_year", ["Corvan"], False, dims, q, new="harvest_year")   # made up, not asked
+    assert by_problem("trend", "harvest_year", ["Corvan"], False, dims, "How does yield change by harvest year?",
+                      new="harvest_year") == ""
+    assert by_problem("trend", "storage_days", ["Corvan"], False, dims, q) == ""   # read from the question earlier
+
+
 # ---------------------------------------------------------------- cells
 PAPER = ("| System | CoralQA (top 200) |\n|:---|---:|\n| OrbitRank (fine-tuned) | 0.412 |\n"
          "All runs re-rank the top 200 candidates. Prior work used 700 candidates.")
@@ -230,3 +240,24 @@ def test_a_cell_value_may_be_re_punctuated_but_gets_no_new_words() -> None:
     got, _ = cells.check_cells([CellDraft(column="collection", value="novice participants",
                                           quote="| Delta (group novice) | 3 |")], COLS[:1], idx)
     assert got[0].value == "not stated"
+
+
+def test_prune_drops_open_columns_that_tell_the_rows_nothing() -> None:
+    from evqa.extract.paper_columns import prune
+    dims = [Dimension(key="soil", question="?", why="w", fixed_value="clay", quote="on clay soil"),
+            Dimension(key="season_note", question="?", why="w"),        # never stated: dropped
+            Dimension(key="plot_size", question="?", why="w"),          # same value in every row: dropped
+            Dimension(key="irrigation", question="?", why="w"),         # differs between rows: kept
+            Dimension(key="seed_rate", question="?", why="w")]          # stated once, not stated once: kept
+    spec = Spec(qid="x", question="?", type="lookup", subjects=[Name(label="Corvan")], measure=Name(label="yield"),
+                dimensions=dims,
+                columns=[d.key for d in dims[1:]])
+    rows = [_row("P1", "Corvan", "4.1", {"soil": "clay", "season_note": "not stated", "plot_size": "10",
+                                         "irrigation": "irrigated", "seed_rate": "200"}),
+            _row("P2", "Corvan", "3.2", {"soil": "not stated", "season_note": "not stated", "plot_size": "10",
+                                         "irrigation": "rain-fed", "seed_rate": "not stated"})]
+    spec2, rows2, gone = prune(spec, rows)
+    assert gone == ["season_note", "plot_size"] and spec2.columns == ["irrigation", "seed_rate"]
+    assert [s.dimension for s in rows2[0].setting_set.settings] == ["soil", "irrigation", "seed_rate"]
+    assert [s.dimension for s in rows[0].setting_set.settings][1] == "season_note"     # the input rows are untouched
+    assert prune(spec, rows[:1])[2] == ["season_note"]                      # one row: a stated value is kept

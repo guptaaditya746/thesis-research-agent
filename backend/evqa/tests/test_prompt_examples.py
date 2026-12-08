@@ -37,7 +37,7 @@ REPO = PKG.parents[1]
 WEBIS_QUESTIONS = REPO / "data" / "dataset" / "webis" / "questions"
 GUARD_QUESTIONS = PKG / "guard" / "medical" / "dataset" / "medical" / "questions"
 PROMPT_MODULES = ["spec/prompts.py", "find/prompts.py", "extract/prompt.py", "extract/paper_columns.py",
-                  "extract/links.py"]
+                  "extract/links.py", "directed/prompts.py"]
 
 JACCARD = 0.5
 CONTAIN = 0.8

@@ -163,3 +163,12 @@ def test_a_best_question_without_candidates_falls_back_to_lookup():
 def test_no_accepted_type_falls_back_to_lookup():
     s = run("How much does qelvorin change pain score?")
     assert s.type == "lookup" and sum("Say what kind of answer" in c for c in calls) >= 2   # repeats are cached
+
+
+def test_a_which_question_over_named_options_is_not_effect() -> None:
+    q = "After one term, which raises reading scores more, Pathway Reading or phonics drills?"
+    assert build.asks_which(q) and not build.asks_which("Is Pathway Reading's score higher than phonics drills'?")
+    assert build.type_problem("effect", ["Pathway Reading", "phonics drills"], "reading score", q)
+    assert build.type_problem("best", ["Pathway Reading", "phonics drills"], "reading score", q) == ""
+    assert build.type_problem("effect", ["Pathway Reading", "phonics drills"], "reading score",
+                              "Does Pathway Reading raise scores more than phonics drills, which are older?") == ""

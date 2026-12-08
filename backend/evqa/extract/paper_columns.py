@@ -21,7 +21,7 @@ import dspy
 from pydantic import BaseModel
 
 from evqa import corpus
-from evqa.contracts import Columns, Dimension, FindHit, RunConfig, Spec
+from evqa.contracts import Columns, Dimension, FindHit, Row, RunConfig, Spec
 from evqa.extract import anchor
 from evqa.llm import service_failed
 
@@ -154,3 +154,33 @@ def with_columns(spec: Spec, cols: Columns | None) -> Spec:
         return spec
     keys = [d.key for d in cols.columns if not d.fixed_value and d.kind == "setting"]
     return spec.model_copy(update={"dimensions": list(cols.columns), "columns": keys})
+
+
+def prune(spec: Spec, rows: list[Row]) -> tuple[Spec, list[Row], list[str]]:
+    """Drop the open setting columns that tell the rows nothing (code, after Extract): no kept row states a value,
+    or 2+ kept rows all state the same value. Fixed columns (the question's own conditions), result columns and the
+    spec's `by` column always stay. Returns (spec, rows, dropped keys); the rows are copies without those cells."""
+    from evqa.answer import canon
+    from evqa.extract.cells import refresh
+    kept = [r for r in rows if not r.dropped and r.setting_set is not None]
+    gone = []
+    for d in spec.dimensions:
+        if d.kind != "setting" or d.fixed_value or d.key == spec.by:
+            continue
+        vals = [s.value for r in kept for s in r.setting_set.settings if s.dimension == d.key]
+        stated = [canon.value(d.type, v) for v in vals if v and v != canon.NOT_STATED]
+        if not stated or (len(kept) >= 2 and len(stated) == len(kept) and len(set(stated)) == 1):
+            gone.append(d.key)
+    if not gone:
+        return spec, rows, []
+    dims = [d for d in spec.dimensions if d.key not in gone]
+    spec = spec.model_copy(update={"dimensions": dims, "columns": [k for k in spec.columns if k not in gone]})
+    out = []
+    for r in rows:
+        r = r.model_copy(deep=True)
+        if r.setting_set is not None:
+            r.setting_set = r.setting_set.model_copy(
+                update={"settings": [s for s in r.setting_set.settings if s.dimension not in gone]})
+            refresh(r, dims)
+        out.append(r)
+    return spec, out, gone

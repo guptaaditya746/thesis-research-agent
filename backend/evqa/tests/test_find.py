@@ -144,6 +144,12 @@ def test_passages_have_exact_offsets_and_tables_keep_their_caption():
     assert "DX-77" in P.abstract(ps)
 
 
+def test_a_bold_caption_stays_with_its_table():
+    paper = "## Results\n\n**Table 2.** Yield at harvest (plot size 50 m2).\n\n| Crop | Yield |\n|:---|---:|\n| Wheat | 4.1 |\n"
+    tables = [p for p in P.divide(paper) if p.kind == "table"]
+    assert len(tables) == 1 and tables[0].text.startswith("**Table 2.**") and "plot size 50 m2" in tables[0].text
+
+
 def test_passages_are_ranked_by_how_many_search_words_they_hold():
     ps = {pid: P.divide(t) for pid, t in CORPUS.items()}
     top = rank_passages(ps, ["Otherdrug"], 5)

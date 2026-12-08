@@ -5,7 +5,8 @@
 
 Per question the steps spec, find, columns, extract, link, answer run in order; each writes its file (contracts.py docstring;
 columns writes columns.json: the Spec's columns plus the open ones read from the found papers, extract/paper_columns.py;
-Extract also writes settings.jsonl, its setting-reading audit; link writes links.jsonl, extract/links.py) and logs a start and an end
+Extract also writes settings.jsonl, its setting-reading audit; after Extract, paper_columns.prune drops the open columns
+no row fills or all rows fill alike (an "info" Event; rows.jsonl keeps every cell); link writes links.jsonl, extract/links.py) and logs a start and an end
 Event (seconds, output count, LLM requests / real calls / cache hits) to events.jsonl. A step whose output file
 exists is skipped, so a rerun resumes; after a step that ran, the later steps run again. A failing step logs a "problem" Event and stops that question only.
 Questions run in a pool of question_workers(cfg): the call cap of the config's backends (llm.cap_for: 3, or
@@ -246,6 +247,10 @@ def run_question(q: dict[str, Any], cfg: RunConfig, qdir: Path, events: Events,
                    lambda p: read_jsonl(p, Row), redo)
         if audit:   # every candidate setting set and failed check (extract ran this time)
             _write_atomic(qdir / "settings.jsonl", "".join(json.dumps(a, ensure_ascii=False) + "\n" for a in audit))
+        from evqa.extract.paper_columns import prune
+        spec, rows, gone = prune(spec, rows)     # open columns no row fills, or all rows fill alike (code)
+        if gone:
+            events.log("columns", "info", qid, pruned=gone)
         links = _do("link", qid, qdir / "links.jsonl", events,
                     lambda: _step("extract.links")(spec, rows, cfg) if rows else [],
                     lambda p: read_jsonl(p, Link), redo)

@@ -186,7 +186,7 @@ def _direction(text: str, start: int, end: int, prev_end: int) -> int:
 
 def _numbers(text: str) -> list[tuple[int, int, Decimal, int, bool]]:
     """(start, end, value, decimals, explicit sign) of every stand-alone number. Skips digits inside words or ids
-    ('HbA1c', 'BRN-233', 'P-med-01')."""
+    ('HbA1c', 'BRN-233', 'P-med-01') and cut-offs in measure names ('MRR@10', 'P@5')."""
     out = []
     for m in NUMBER.finditer(text):
         s, sign = m.start(), m.group("sign")
@@ -195,7 +195,7 @@ def _numbers(text: str) -> list[tuple[int, int, Decimal, int, bool]]:
                 continue      # hyphen in an id: 'BRN-233', 'P-med-01'
             s, sign = s + 1, None   # '0.6-0.9': the dash joins a range
         prev = text[s - 1] if s else " "
-        if prev.isalnum() or prev in "._" or (prev == "," and s >= 2 and text[s - 2].isdigit()):
+        if prev.isalnum() or prev in "._@" or (prev == "," and s >= 2 and text[s - 2].isdigit()):
             continue
         if not sign and prev in MINUS and s >= 2 and text[s - 2].isalpha():
             continue

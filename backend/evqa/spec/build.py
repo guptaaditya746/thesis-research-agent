@@ -131,7 +131,17 @@ def settle(subjects: list[str], measure: str | None, dims: list[Dimension]) -> t
 
 
 # ---------------------------------------------------------------- 3. type
-def type_problem(qtype: str, subjects: list[str], measure: str | None) -> str:
+LEAD_IN = r"(?:at|after|before|in|on|for|among|between|across|over|within|under|with|by|during|from|of)\b[^,?]{0,60},\s*"
+WH_PICK = re.compile(rf"^(?:{LEAD_IN})?(?:which|whose|who)\b", re.I)   # "At 12 weeks, which lowers ..."
+
+
+def asks_which(question: str) -> bool:
+    """True when the question's main clause opens with which / whose / who (after at most one short lead-in phrase
+    that opens with a preposition and ends in a comma): it asks for a pick among options, not a yes/no about one difference."""
+    return bool(WH_PICK.match(question.strip()))
+
+
+def type_problem(qtype: str, subjects: list[str], measure: str | None, question: str = "") -> str:
     """'' when the type fits the question's parts, else the failed check in plain words."""
     if qtype not in P.QUESTION_TYPES:
         return f"type {qtype!r} is not one of {', '.join(P.QUESTION_TYPES)}"
@@ -139,6 +149,9 @@ def type_problem(qtype: str, subjects: list[str], measure: str | None) -> str:
         return f"a {qtype} question needs a measure, and the question names none; only a list question has none"
     if qtype in ("best", "effect") and not subjects:
         return f"a {qtype} question compares named subjects or settings of a subject, and the question names none"
+    if qtype == "effect" and len(subjects) >= 2 and asks_which(question):
+        return ("the question asks which of the named options wins (it opens with which / whose / who), so it wants "
+                "a winner, not a yes/no about one difference")
     return ""
 
 
@@ -148,7 +161,7 @@ def question_type(question: str, subjects: list[str], measure: str | None) -> st
     for _ in range(ATTEMPTS):
         out = _predict(P.ClassifyQuestion, question=question, feedback=feedback)
         qtype = str(out.type or "").strip().strip('"').lower()
-        why = type_problem(qtype, subjects, measure)
+        why = type_problem(qtype, subjects, measure, question)
         if not why:
             return qtype
         log.warning("spec: type %r rejected: %s", qtype, why)

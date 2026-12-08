@@ -144,3 +144,8 @@ def test_units_file_has_qudt_iris_and_factors() -> None:
     assert u[MG]["multiplier"] == "0.000001" and u[KG]["multiplier"] == "1.0"
     assert u[PP]["dimension"] != u[PERCENT]["dimension"]
     assert norm.factor(G, MG) == Decimal(1000)
+
+
+def test_a_cut_off_in_a_measure_name_is_not_a_value() -> None:
+    got = norm.find_values("Corvan scores higher than Brenna in F1@5 by 0.140.")
+    assert [str(v.value.value) for v in got] == ["0.140"]

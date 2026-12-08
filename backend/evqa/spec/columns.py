@@ -90,8 +90,26 @@ def select(question: str, subjects: list[str], measure: str, lm: dspy.BaseLM) ->
     return accepted
 
 
-def by_problem(qtype: str, by: str, subjects: list[str], has_comparator: bool, dims: list[Dimension]) -> str:
-    """'' when `by` fits the type, else the failed check in plain words."""
+_SUFFIXES = ("ing", "ed", "es", "s")
+
+
+def _stem(w: str) -> str:
+    for suf in _SUFFIXES:
+        if w.endswith(suf) and len(w) - len(suf) >= 3:
+            return w[: -len(suf)]
+    return w
+
+
+def named_in(key: str, question: str) -> bool:
+    """True when a word of a column key ("candidate_depth") appears, by its stem, as a word of the question."""
+    words = [_stem(w) for w in re.findall(r"[a-z]+", question.lower())]
+    return any(_stem(k) in words for k in key.split("_") if len(k) >= 3)
+
+
+def by_problem(qtype: str, by: str, subjects: list[str], has_comparator: bool, dims: list[Dimension],
+               question: str = "", new: str = "") -> str:
+    """'' when `by` fits the type, else the failed check in plain words. `new` is the key of a column PickBy made up
+    in this reply (not one ReadColumns read from the question)."""
     keys = {d.key: d for d in dims if d.kind == "setting"}
     if by and by not in keys:
         return f"by {by!r} is not one of the setting columns {sorted(keys)}"
@@ -100,6 +118,9 @@ def by_problem(qtype: str, by: str, subjects: list[str], has_comparator: bool, d
             return "a trend answer needs a column to order by; give one of the columns or a new ordered column"
         if keys[by].type == "name":
             return f"column {by!r} is a name column; a trend is ordered by an amount (type ordered)"
+        if by == new and question and not named_in(by, question):
+            return (f"column {by!r} is not named in the question; a trend follows an amount the question names "
+                    "(\"as Z grows\", \"over time\")")
     if qtype == "best" and not by and len(subjects) < 2:
         return "the question lists fewer than two subjects, so the candidates must be the values of a column"
     if qtype == "effect" and not by and len(subjects) < 2 and not has_comparator:
@@ -138,7 +159,8 @@ def pick_by(question: str, qtype: str, subjects: list[str], has_comparator: bool
             candidate_dims.append(Dimension(key=new_key, question=str(out.new_question or f"Which {new_key}?").strip(),
                                    why=f"the {qtype} answer is organised by it", type=new_type))
             by = new_key
-        why = by_problem(qtype, by, subjects, has_comparator, candidate_dims)
+        why = by_problem(qtype, by, subjects, has_comparator, candidate_dims, question,
+                         new_key if by == new_key else "")
         if not why:
             if by and qtype in ("trend", "best", "effect"):
                 candidate_dims = [d.model_copy(update={"fixed_value": "", "quote": ""}) if d.key == by else d for d in candidate_dims]

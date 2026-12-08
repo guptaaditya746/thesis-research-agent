@@ -1,7 +1,7 @@
 """Split one paper.md into passages with exact character offsets.
 
 A passage is a paragraph (a block between blank lines) or a Markdown table together with its caption (the
-"Table N: ..." paragraph just above it). Headings are not passages; each passage remembers the nearest heading
+"Table N: ..." paragraph just above it, also written in bold or italics: "**Table 2.** ..."). Headings are not passages; each passage remembers the nearest heading
 above it as `section`. `text == paper[start:end]` always holds (checked in tests and again in `check`)."""
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ import re
 from evqa.contracts import Passage
 
 _BLOCK = re.compile(r"[^\n]+(?:\n[^\n]+)*")       # lines up to the next blank line
-_CAPTION = re.compile(r"^\s*Table\s+\w+[.:]", re.I)
+_CAPTION = re.compile(r"^\s*(?:\*\*|__|\*|_)?Table\s+\w+[.:]", re.I)   # also bold/italic "**Table 2.**"
 
 
 def _is_table(block: str) -> bool:
