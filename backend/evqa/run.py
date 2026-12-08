@@ -3,7 +3,8 @@
     from evqa.run import run
     run(RunConfig.load(Path("configs/evqa/slice1-qwen.yaml")))      # CLI: evqa run --config X.yaml
 
-Per question the steps spec, find, extract, link, answer run in order; each writes its file (contracts.py docstring;
+Per question the steps spec, find, columns, extract, link, answer run in order; each writes its file (contracts.py docstring;
+columns writes columns.json: the Spec's columns plus the open ones read from the found papers, extract/paper_columns.py;
 Extract also writes settings.jsonl, its setting-reading audit; link writes links.jsonl, extract/links.py) and logs a start and an end
 Event (seconds, output count, LLM requests / real calls / cache hits) to events.jsonl. A step whose output file
 exists is skipped, so a rerun resumes; after a step that ran, the later steps run again. A failing step logs a "problem" Event and stops that question only.
@@ -41,7 +42,7 @@ import yaml
 from pydantic import BaseModel
 
 from evqa import corpus, datahash, lm
-from evqa.contracts import Answer, Event, FindHit, Link, Row, RunConfig, Spec, read_jsonl
+from evqa.contracts import Answer, Columns, Event, FindHit, Link, Row, RunConfig, Spec, read_jsonl
 from evqa.llm import cap_for, service_failed
 from evqa.paths import REPO
 
@@ -233,6 +234,12 @@ def run_question(q: dict[str, Any], cfg: RunConfig, qdir: Path, events: Events,
         else:
             hits = _do("find", qid, qdir / "find.jsonl", events,
                        lambda: _step("find")(spec, cfg.domain, cfg), lambda p: read_jsonl(p, FindHit), redo)
+        from evqa.extract.paper_columns import with_columns
+        cols = _do("columns", qid, qdir / "columns.json", events,
+                   lambda: _step("extract.paper_columns")(spec, hits, cfg.domain, cfg) if hits else
+                   Columns(qid=qid, columns=list(spec.dimensions)),
+                   lambda p: Columns.model_validate_json(p.read_text(encoding="utf-8")), redo)
+        spec = with_columns(spec, cols)      # every later step works on all columns of the question
         audit: list[dict] = []
         rows = _do("extract", qid, qdir / "rows.jsonl", events,
                    lambda: _step("extract")(spec, hits, cfg.domain, cfg, audit=audit) if hits else [],

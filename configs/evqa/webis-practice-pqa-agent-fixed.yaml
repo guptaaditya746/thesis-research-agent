@@ -1,0 +1,15 @@
+# Baseline: PaperQA2 agent tools in fixed order, Webis practice split, Claude Haiku 5.5 through evqa.claude_gateway
+# (LITELLM_BASE_URL=http://127.0.0.1:4199/v1).
+name: webis-practice-pqa-agent-fixed
+domain: webis
+split: practice
+questions: []
+llm:
+  backend: claude
+  model: claude-haiku-5-5
+  think: false
+system: paperqa2-agent
+baseline:
+  settings:
+    embedding: sparse
+    agent_type: fake

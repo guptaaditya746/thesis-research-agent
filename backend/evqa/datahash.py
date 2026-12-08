@@ -1,11 +1,12 @@
 """Data fingerprint of a run: sha256 over the files a run reads and the files its score is made against.
 
-    data_hashes("medical", "test") -> {"data_hash": ..., "papers": ..., "questions": ..., "gold": ...}
+    data_hashes("webis", "practice") -> {"data_hash": ..., "papers": ..., "questions": ..., "gold": ...}
 
 Groups (each a sha256 over relative path + bytes of its files, in sorted path order):
   papers     data/dataset/<domain>/*/paper.md                       (corpus.papers)
   questions  data/dataset/<domain>/questions/<split>.jsonl          (corpus.questions)
-  gold       data/seed/<domain>/: seed.ttl, blueprint.yaml, names.json, gold/*.json, l0/*.json (what evqa/scoring.py puts in the gold file)
+  gold       data/seed/<domain>/: gold.json (the frozen scorer gold file evqa/scoring.py reads), gold.jsonl and
+             facts.jsonl (the Webis export's gold and fact table, scored by thesis-scorer)
 data_hash is one sha256 over all those files together, in sorted path order. A missing file is left out.
 run.py stores them in manifest.json (and refuses a resume when papers or questions changed); evqa/scoring.py puts
 them into the gold file and so into eval.json under "data", so a score names the data it was made on.
@@ -18,14 +19,13 @@ from pathlib import Path
 from evqa import paths
 
 GROUPS = ("papers", "questions", "gold")
-GOLD_FILES = ("seed.ttl", "blueprint.yaml", "names.json")
-GOLD_GLOBS = ("gold/*.json", "l0/*.json")
+GOLD_FILES = ("gold.json", "gold.jsonl", "facts.jsonl")
 
 
 def group_files(domain: str, split: str) -> dict[str, list[Path]]:
     """The files of each group (module doc), existing ones only, sorted by path."""
     data, seed = paths.DATASET / domain, paths.SEED / domain
-    gold = [seed / n for n in GOLD_FILES] + [p for g in GOLD_GLOBS for p in seed.glob(g)]
+    gold = [seed / n for n in GOLD_FILES]
     questions = data / "questions" / f"{split}.jsonl"
     return {"papers": sorted(data.glob("*/paper.md")),
             "questions": [questions] if questions.is_file() else [],

@@ -20,7 +20,7 @@ def spec_names(spec: Spec) -> set[str]:
 
 def spec_slots(spec: Spec) -> dict[str, str]:
     """Point id -> the spec's value: a value the question fixes, else the open point's choice."""
-    return {**{p.id: p.choice for p in spec.open_points}, **spec.fixed}
+    return {**{p.id: p.choice for p in spec.open_points}, **{d.key: d.fixed_value for d in spec.fixed_dims()}}
 
 
 def advisor_score(spec: Spec, needed: dict[str, Any]) -> dict[str, Any]:

@@ -95,13 +95,13 @@ def test_components_split_on_a_known_difference():
 
 def test_answer_uses_question_links_and_shows_cant_tell():
     rows = [row("P1", A, "-1.0"), row("P2", B, "-2.0"), row("P3", C, "-3.0")]
-    s = spec([FIXED]).model_copy(update={"fixed": {"population": "adults with asthma"}})
+    s = spec([FIXED])
     lk = [Link(a=QUESTION, b=A.id, verdict="same"), Link(a=QUESTION, b=B.id, verdict="unknown", note="vague"),
           Link(a=QUESTION, b=C.id, verdict="different")]
     ans = answer.run(s, rows, lk)
     assert [a.value for a in ans.table] == ["-1.0"]
     assert [(c.paper, c.reason) for c in ans.cant_tell] == [("P2", "vague")]   # shown, not used, not dropped
-    assert "Can't tell" in ans.sentence
+    assert "P2" in ans.sentence and "-2.0" not in [a.value for a in ans.table]   # named in the sentence, not used
 
 
 def test_answer_groups_linked_sets_under_one_label():

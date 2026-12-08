@@ -13,8 +13,7 @@ def test_openapi_prints_the_schema(capsys: pytest.CaptureFixture[str], tmp_path:
     assert main(["openapi"]) == 0
     schema = json.loads(capsys.readouterr().out)
     paths = set(schema["paths"])
-    assert {"/api/health", "/api/evqa/dataset", "/api/evqa/runs", "/api/evqa/questions/{domain}",
-            "/api/evqa/papers/{domain}"} <= paths
+    assert {"/api/health", "/api/evqa/runs", "/api/evqa/runs/{run_id}", "/api/evqa/ask/questions/{domain}"} <= paths
     assert not any(p.startswith("/api/ev/") for p in paths)
     assert main(["openapi", "-o", str(tmp_path / "openapi.json")]) == 0
     assert json.loads((tmp_path / "openapi.json").read_text(encoding="utf-8")) == schema

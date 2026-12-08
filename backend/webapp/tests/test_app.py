@@ -16,7 +16,8 @@ def client(dist: Path) -> TestClient:
 def test_health_guard_and_routers(tmp_path: Path) -> None:
     c = client(tmp_path / "none")
     assert c.get("/api/health").json()["ok"] is True
-    assert "medical" in c.get("/api/evqa/dataset").json()
+    assert c.get("/api/evqa/runs").status_code == 200
+    assert "/api/evqa/papers/{domain}/{paper}" in c.get("/openapi.json").json()["paths"]
     assert c.get("/api/health", headers={"Host": "evil.example"}).status_code == 400
 
 

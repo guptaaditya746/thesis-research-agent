@@ -4,14 +4,16 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-from repo_paths import DATA, REPO
+from repo_paths import DATA as _REPO_DATA, REPO
+
+# EVQA_DATA: another data folder (seed + dataset) for a run, e.g. the frozen guard fixture under backend/evqa/guard/
+# (docs/design/evqa-protocol.md, rule 5 and "Cleanup (8 Dec)"). Unset: the data submodule.
+DATA = Path(os.environ["EVQA_DATA"]).resolve() if os.environ.get("EVQA_DATA") else _REPO_DATA
 
 BACKEND_EVQA = Path(__file__).resolve().parent
-SEED = DATA / "seed"                 # the truth: schema, vocab subsets, one folder per domain
-SCHEMA = SEED / "schema"
-VOCAB = SEED / "vocab"               # frozen vocab subsets (checked in)
+SEED = DATA / "seed"                 # the truth: one folder per domain (fact table, gold)
 DATASET = DATA / "dataset"           # what the QA system may read: paper.md files (S3)
-CACHE = Path(os.environ.get("EVQA_CACHE", DATA / "cache"))   # big downloads, never committed
+CACHE = Path(os.environ.get("EVQA_CACHE", _REPO_DATA / "cache"))   # big downloads, never committed
 LLM_LOG = Path(os.environ.get("EVQA_LLM_LOG", REPO / "runs" / "llm-calls.jsonl"))
 
 
@@ -19,11 +21,6 @@ def domain_dir(domain: str) -> Path:
     if not domain.isidentifier():
         raise ValueError(f"bad domain name {domain!r}")
     return SEED / domain
-
-
-def brief_dir(domain: str, paper: str) -> Path:
-    """The writing brief of one paper (seed values + row ids) and its writer log: truth, so under data/seed."""
-    return domain_dir(domain) / "papers" / paper
 
 
 def paper_file(domain: str, paper: str) -> Path:

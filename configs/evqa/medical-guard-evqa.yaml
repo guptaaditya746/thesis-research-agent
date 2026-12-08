@@ -1,0 +1,14 @@
+# Medical guard (docs/design/evqa-protocol.md rule 5 and "Cleanup (8 Dec)"): evqa on 8 old medical practice questions,
+# to catch changes that only help the Webis papers. Frozen fixture in the repo, never rebuilt: backend/evqa/guard/medical
+# (dataset/medical: the 40 paper.md files and the 8 questions; seed/medical/gold.json: the scorer's gold file).
+# Run from backend/:
+#   EVQA_DATA=evqa/guard/medical uv run evqa run --config ../configs/evqa/medical-guard-evqa.yaml
+name: medical-guard-evqa
+domain: medical
+mode: benchmark
+split: practice
+questions: [Q-med-p1, Q-med-p2, Q-med-p6, Q-med-p9, Q-med-p11, Q-med-p14, Q-med-p17, Q-med-p19]
+llm:
+  backend: claude
+  model: claude-haiku-5-5
+  think: false

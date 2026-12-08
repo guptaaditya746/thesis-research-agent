@@ -34,8 +34,8 @@ services/paper-factory --writes papers + facts--> data (thesis-benchmark)
 | [`baselines/`](baselines/README.md) | thesis-baselines | other answering systems (PaperQA2, long context) to compare with evqa |
 | [`frontend/`](frontend/README.md) | thesis-workbench | the Workbench (Vite/React); build `dist/` before `webapp serve` |
 | [`llm-setup/`](llm-setup/README.md) | thesis-llm-setup | vLLM + LiteLLM on Slurm; admin-approved, read-only |
-| `configs/evqa/` | | run configs (`bench4/` = the four-domain benchmark) |
-| `ops/`, `scripts/` | | `injob.sh` (run inside the GPU job), `bench4.sh` (four-domain build), `local-venv.sh`, tunnels |
+| `configs/evqa/` | | run configs (`webis-practice-*` = the Webis benchmark, `medical-guard-evqa` = the frozen guard) |
+| `ops/`, `scripts/` | | `injob.sh` (run inside the GPU job), `local-venv.sh`, tunnels |
 | `thesis-writing/` | | thesis chapter drafts and evidence audits |
 | `docs/` | | `architecture.md`, `prompt-writing.md`, `history.md`, `design/` (current), `archive/` (old notes and results; never edited) |
 
@@ -52,18 +52,17 @@ uv run webapp serve --port 8080               # Workbench at http://127.0.0.1:80
 
 Without `source ops/local-venv.sh`, `uv run` uses `.venv` on the network disk: same results, about 2x slower tests.
 
-Run on the GPU job (Qwen gateway): `srun --jobid <job> --overlap ops/injob.sh uv run evqa run --config configs/evqa/bench-qwen.yaml`.
+Run the Webis practice split: `uv run evqa run --config configs/evqa/webis-practice-evqa.yaml --no-eval`, then score it with thesis-scorer.
 
 Baselines (own uv env in `baselines/`), on the GPU job like any run:
 
 ```bash
 (cd baselines && uv sync --locked)
-uv run evqa run --config configs/evqa/practice-pqa-rag.yaml --text     # also -pqa-agent, -pqa-agent-fixed, -long-context
-uv run evqa eval runs/evqa/practice-qwen-<hash> --text                 # the same answer-text score for evqa
-uv run evqa compare runs/evqa/practice-qwen-<hash> runs/evqa/practice-pqa-rag-<hash>
+uv run evqa run --config configs/evqa/webis-practice-pqa-agent-fixed.yaml --no-eval   # also -long-context
+uv run evqa compare runs/evqa/webis-practice-evqa-<hash> runs/evqa/webis-practice-pqa-agent-fixed-<hash>
 ```
 
-Four-domain benchmark (paper-factory -> data -> questions): `ops/bench4.sh`, notes in `docs/design/four-domain-benchmark.md`.
+Old domains (medicine, law, materials, LLM) were removed on 8 Dec 2026; a small frozen medical guard stays: `docs/design/evqa-protocol.md`, "Cleanup (8 Dec)".
 
 - Safety: no auth; binds 127.0.0.1, loopback Host names only (`backend/webapp/guard.py`); the API is read-only.
 - Secrets live in `.env` files (never committed), e.g. `llm-setup/.env` (gateway key); `ops/injob.sh` loads it.

@@ -16,12 +16,12 @@ import pytest
 
 REPO = Path(__file__).resolve().parents[2]
 BIN = Path(sys.executable).parent
-DOMAIN = "bench_law"
-pytestmark = pytest.mark.skipif(not (REPO / "data" / "seed" / DOMAIN).is_dir(), reason="real data not checked out")
+GUARD = REPO / "backend" / "evqa" / "guard" / "medical"     # the frozen guard fixture (it has a gold file)
+pytestmark = pytest.mark.skipif(not (REPO / "data" / "dataset").is_dir(), reason="real data not checked out")
 
 
-def run(args: list[str], cwd: Path) -> subprocess.CompletedProcess:
-    env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+def run(args: list[str], cwd: Path, **extra: str) -> subprocess.CompletedProcess:
+    env = {**{k: v for k, v in os.environ.items() if k not in ("PYTHONPATH", "EVQA_DATA")}, **extra}
     return subprocess.run(args, cwd=cwd, env=env, capture_output=True, text=True, timeout=300)
 
 
@@ -34,9 +34,10 @@ def test_repo_paths_is_the_backend_one(tmp_path: Path):
     assert Path(data).resolve() == (REPO / "data").resolve()
 
 
-def test_evqa_gold_export_reads_real_data(tmp_path: Path):
+def test_evqa_gold_export_reads_the_guard_fixture(tmp_path: Path):
     out = tmp_path / "gold.json"
-    p = run([str(BIN / "evqa"), "gold-export", DOMAIN, "--out", str(out)], tmp_path)
+    p = run([str(BIN / "evqa"), "gold-export", "medical", "--split", "practice", "--out", str(out)], tmp_path,
+            EVQA_DATA=str(GUARD))
     assert p.returncode == 0, p.stderr[-2000:]
     assert json.loads(out.read_text(encoding="utf-8"))["questions"]
 

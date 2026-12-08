@@ -17,7 +17,7 @@ def _is_table(block: str) -> bool:
     return any(line.lstrip().startswith("|") for line in block.splitlines())
 
 
-def split(paper: str) -> list[Passage]:
+def divide(paper: str) -> list[Passage]:
     """Passages of `paper` in reading order."""
     blocks = [(m.start(), m.end(), m.group()) for m in _BLOCK.finditer(paper)]
     out: list[Passage] = []

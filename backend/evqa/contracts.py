@@ -5,12 +5,13 @@ Run folder (runs/evqa/<run_id>/):
   events.jsonl           Event, one per step start/end/LLM call summary/problem
   <qid>/spec.json        Spec           (Spec step; never sees papers or seed)
   <qid>/find.jsonl       FindHit        (one per paper kept, with the marked passages)
+  <qid>/columns.json     Columns        (the question's columns plus the open columns read from the found papers)
   <qid>/rows.jsonl       Row            (Extract: one per value, quote-checked)
-  <qid>/settings.jsonl   audit of Extract's setting reading (attempts, failed checks)
+  <qid>/settings.jsonl   audit of Extract's cell checks and cell verifier (per paper)
   <qid>/links.jsonl      Link           (Link: setting sets judged same/different/unknown, generator + verifier)
   <qid>/answer.json      Answer         (Answer: code only)
   <qid>/answer_text.json TextAnswer     (baseline runs only: the system's own answer text, evqa/baselines)
-  <qid>/claims.json      TextClaims     (`evqa eval --text`: the values the answer text states, thesis_scorer.text)
+  <qid>/claims.json      thesis_scorer.schema.TextClaims (`evqa eval --text`: the values the answer text states)
   baseline/              the baseline system's own files (questions it was given, raw answers, run_info.json)
 Pipeline steps read ONLY: data/dataset/<domain>/questions/*.jsonl (question + intent card) and
 data/dataset/<domain>/*/paper.md. Never data/seed (seed wall test).
@@ -52,7 +53,7 @@ class _DropEmpty(BaseModel):
 # The config models refuse unknown keys (extra="forbid"): a typo in a config file (`search_term: false`) stops the
 # load instead of being dropped while the run quietly uses the default. Refusing keys does not change run_id.
 _STRICT = ConfigDict(extra="forbid")
-STEP_NAMES = ("spec", "spec_check", "find", "extract", "link", "judge")   # every name the code passes to llm_for
+STEP_NAMES = ("spec", "spec_check", "find", "columns", "extract", "link")   # every name the code passes to llm_for
 
 
 class StepLLM(BaseModel):
@@ -92,7 +93,7 @@ class BaselineConfig(BaseModel):
 class RunConfig(BaseModel):
     model_config = _STRICT
     name: str = "slice1"
-    domain: str = "medical"
+    domain: str = "webis"
     mode: Literal["benchmark", "presentation"] = "benchmark"
     split: Literal["practice", "test"] = "test"
     questions: list[str] = Field(default_factory=list)   # empty = every question of the split
@@ -144,13 +145,35 @@ class RunConfig(BaseModel):
         return cls.model_validate(yaml.safe_load(path.read_text(encoding="utf-8")) or {})
 
 
-# ---------------------------------------------------------------- domain-free settings
-class Dimension(BaseModel):
+# ---------------------------------------------------------------- domain-free settings (the question's columns)
+ColumnType = Literal["name", "number", "ordered"]   # name: a category; number: a single amount; ordered: an amount
+                                                    # the values can be sorted by (docs/design/evqa-protocol.md)
+
+
+class Dimension(_DropEmpty):
+    """One column of the question's table. The key is the model's own words (snake_case), never a key from a list in
+    code. fixed_value set: the question fixes it (quote copied from the question); empty: an open column, every value
+    is shown. kind "result": a property of the reported result the question asks about (e.g. a test outcome); it is
+    shown, never used to match or group rows."""
     key: str
     question: str
     why: str
     fixed_value: str = ""
     quote: str = ""
+    type: ColumnType = "name"
+    kind: Literal["setting", "result"] = "setting"
+    source: Literal["question", "paper"] = "question"   # paper: read from a found paper's headers/captions/setup
+    paper: str = ""                                     # source paper: the paper the quote is from
+
+    _drop_when_empty = ("paper",)
+
+
+class Columns(BaseModel):
+    """columns.json: every column of one question: the Spec's (from the question) and the open ones found in the
+    papers (source paper), with the papers' reading audit."""
+    qid: str
+    columns: list[Dimension] = Field(default_factory=list)
+    audit: list[dict[str, Any]] = Field(default_factory=list)
 
 
 class Setting(BaseModel):
@@ -200,7 +223,7 @@ class Name(BaseModel):
 
 
 class OpenPoint(BaseModel):
-    id: str                            # time_point | patient_group | dose | measure_variant | ...
+    id: str                            # a column key, measure_variant or other_names
     question: str                      # what the advisor asked (or would ask)
     choice: str                        # "all" or a fixed value
     source: Literal["user", "card", "default"] = "card"
@@ -210,22 +233,28 @@ class Spec(_DropEmpty):
     qid: str
     question: str
     type: QuestionType                 # from the question text only (spec/build.py ClassifyQuestion)
-    subjects: list[Name]               # the thing(s) asked about; best: the candidates; effect: [A, B] when B is a
-                                       # drug (A first); list: may be [] ("which studies report fasting glucose?")
-    comparator: Name | None = None     # a control the question names (placebo); effect: B when B is a control
+    subjects: list[Name]               # the thing(s) asked about; best: the candidates (when `by` is ""); effect:
+                                       # [A, B] when two things are compared (A first); list: may be []
+    comparator: Name | None = None     # lookup/best: a reference the reported values are measured against
     measure: Name                      # list: label "" when the question names no measure
-    fixed: dict[str, str] = {}         # slots the question itself fixes (e.g. dose "20 mg", time "24 weeks")
     open_points: list[OpenPoint] = []
-    columns: list[str] = []            # table columns the answer will have (one per "all" open point)
-    dimensions: list[Dimension] = Field(default_factory=list)
+    columns: list[str] = []            # open setting columns the answer table shows (keys of `dimensions`)
+    dimensions: list[Dimension] = Field(default_factory=list)   # the question's columns (fixed and open)
     higher_is_better: bool | None = None
-    best_by: Literal["subject", "dose"] | None = None   # best only: what the candidates are (the subjects, or the doses of one subject)
-    trend_by: Literal["time_point", "dose"] | None = None   # trend only: the variable the values are ordered by
+    by: str = ""                       # best: "" = the subjects are the candidates, else the column whose values are;
+                                       # trend: the ordered column the values are sorted by; effect: "" = two
+                                       # subjects, else the column whose two values are compared for one subject
     dialogue: list[dict[str, str]] = []   # advisor questions and the answers it got (<= 3)
     locked: bool = True
     sha256: str = ""                   # of the spec without this field
 
-    _drop_when_empty = ("trend_by", "dimensions")
+    _drop_when_empty = ("by", "dimensions")
+
+    def fixed_dims(self) -> list[Dimension]:
+        return [d for d in self.dimensions if d.fixed_value and d.kind == "setting"]
+
+    def dim(self, key: str) -> Dimension | None:
+        return next((d for d in self.dimensions if d.key == key), None)
 
     def seal(self) -> Spec:
         body = self.model_dump(mode="json")
@@ -243,7 +272,7 @@ class Passage(BaseModel):
     columns: list[str] = []            # spec columns this passage can fill (LLM marking)
     # optional, Find details for the UI (added by Find, 21 Nov)
     role: Literal["value", "context"] = "value"   # value: states values of the measure; context: states a column's
-                                                  # value (e.g. the patient group) for the paper's values
+                                                  # value (e.g. the population) for the paper's values
     subjects: list[str] = []           # spec subject labels whose values the passage holds (LLM marking)
     section: str = ""                  # nearest Markdown heading above the passage
     quote: str = ""                    # the marker's short quote; code checked it is inside `text`
@@ -273,13 +302,11 @@ class Row(BaseModel):
     subject: str
     comparator: str | None = None
     measure: str
-    patient_group: str | None = None   # Extract: the harmonised label (one wording per set of patients in the question)
-    settings: str | None = None
-    setting_set: SettingSet | None = None
-    patient_group_raw: str | None = None   # optional: the patient group as the extraction model wrote it
-    dose: str | None = None
-    time_point: str | None = None
-    statistic: str = "mean difference vs comparator"
+    settings: str | None = None        # id of the row's cells (setting_set); rows of one paper with the same cells share it
+    setting_set: SettingSet | None = None   # the row's cells: one Setting per column, each with its own quote
+    relative_to: str | None = None     # the number is given only as a difference to this subject's value ("0.14 below
+                                       # X"); code works the value out from X's row with the same cells (std, note)
+    statistic: str = "value"
     std: StdValue | None = None        # None when norm.py could not read it ("can't compare")
     raw: str                           # the paper's own wording of the value
     quote: str                         # verbatim sentence or table row
@@ -294,7 +321,7 @@ class Row(BaseModel):
 
 # ---------------------------------------------------------------- answer
 class AnswerRow(BaseModel):
-    cells: dict[str, str]              # column -> value, e.g. {"time point": "24 wk", "patient group": "..."}
+    cells: dict[str, str]              # column -> value, e.g. {"cutoff": "@10", "group": "..."}
     value: str                         # standard form, e.g. "-0.78"
     unit: str
     rows: list[int] = []               # indexes into rows.jsonl
@@ -312,16 +339,18 @@ class BestGroup(BaseModel):
 
 class EffectEntry(BaseModel):
     """effect: one difference A - B (in `unit`), for one study/group."""
-    basis: Literal["head_to_head", "same_comparator", "vs_comparator"]
+    basis: Literal["head_to_head", "same_comparator", "vs_comparator", "same_settings", "by_column"]
                                        # head_to_head: one row of A vs B (or B vs A, sign flipped);
                                        # same_comparator: A vs C and B vs C in the same group, each its best value;
-                                       # vs_comparator: B is a control (placebo): the row of A vs it as reported
-    group: dict[str, str] = {}         # the settings this difference holds for (time point, patient group, comparator
-                                       # C, paper; the dose of A for a single row)
+                                       # vs_comparator: the row of A against the comparator, as reported;
+                                       # same_settings: a row of A and a row of B with the same cells;
+                                       # by_column: two rows of A that differ only in the column Spec.by
+    group: dict[str, str] = {}         # the settings this difference holds for (open cells, comparator C, paper)
     a: str
     b: str
-    a_value: str | None = None         # same_comparator only: A vs C and B vs C
+    a_value: str | None = None         # same_comparator / same_settings / by_column: the two values
     b_value: str | None = None
+    result: dict[str, str] = {}        # result columns (e.g. a test outcome) the two rows state, column -> value
     difference: str                    # A - B
     unit: str
     step: str                          # rounding step of the printed values; |difference| <= step: no clear difference
@@ -333,7 +362,7 @@ class EffectEntry(BaseModel):
 class TrendSeries(BaseModel):
     """trend: one ordered series of values for one group (the other open columns)."""
     group: dict[str, str] = {}
-    axis: str                          # the column the points are ordered by (time_point | dose)
+    axis: str                          # the column the points are ordered by (Spec.by)
     points: list[dict[str, Any]] = []  # in order: {at, value, unit, papers, rows}
     direction: Literal["decreasing", "increasing", "flat", "mixed", "one point", "unclear"]
     note: str = ""                     # unclear: papers give different values at one point (see Answer.conflicts)
@@ -344,12 +373,12 @@ class PaperEntry(BaseModel):
     paper: str
     rows: list[int] = []
     quotes: list[str] = []
-    design: dict[str, list[str]] = {}  # what the rows say about the study: subject, dose, time point, patient group,
-                                       # measure (distinct values, canonical time and dose)
+    design: dict[str, list[str]] = {}  # what the rows say about the study: subject, measure and each open column
+                                       # (distinct values)
 
 
 class Conflict(BaseModel):
-    """Two or more papers give values for the same fact (subject, comparator, dose, time point, patient group) that
+    """Two or more papers give values for the same fact (subject, comparator, every open setting column) that
     differ by more than the rounding step. Any type; every value stays in the answer."""
     cells: dict[str, str]
     spread: str                        # max - min, in `unit`
@@ -378,10 +407,11 @@ class Answer(_DropEmpty):
     effects: list[EffectEntry] = []    # effect
     trend: list[TrendSeries] = []      # trend
     papers: list[PaperEntry] = []      # list
+    items: list[str] = []              # list: the subjects with a fitting row (when the question names no subject)
     conflicts: list[Conflict] = []     # any type
     cant_tell: list[CantTell] = []     # rows whose fit could not be decided by accepted links (shown, not used)
 
-    _drop_when_empty = ("effects", "trend", "papers", "conflicts", "cant_tell")
+    _drop_when_empty = ("effects", "trend", "papers", "items", "conflicts", "cant_tell")
 
 
 # ---------------------------------------------------------------- baseline answers and text claims
@@ -395,29 +425,6 @@ class TextAnswer(BaseModel):
     tokens: dict[str, int] = {}        # {"prompt", "completion"}
     seconds: float = 0.0
     error: str | None = None
-
-
-class TextClaim(BaseModel):
-    """One value an answer text states (thesis_scorer.text). Every text field is copied from the answer; "" when
-    the answer does not say it."""
-    value_text: str                    # the value as written, with its unit and direction words ("fell by 0.8 %")
-    subject: str = ""                  # drug (or other subject) the value is for
-    comparator: str = ""
-    measure: str = ""
-    time_point: str = ""
-    dose: str = ""
-    patient_group: str = ""
-    paper: str = ""                    # paper id the answer gives for it
-    quote: str = ""                    # the sentence or line of the answer that states it (verbatim)
-
-
-class TextClaims(BaseModel):
-    """claims.json: the claims kept (code checks passed) and the ones dropped, with why."""
-    qid: str
-    text_sha256: str                   # of the answer text the claims were read from
-    model: str                         # the model that read them
-    claims: list[TextClaim] = []
-    dropped: list[dict[str, Any]] = [] # {"claim": TextClaim, "why": str}
 
 
 # ---------------------------------------------------------------- events

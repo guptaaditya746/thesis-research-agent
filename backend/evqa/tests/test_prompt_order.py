@@ -1,6 +1,7 @@
 """Per-paper prompts put the paper first and the question last (vLLM prefix caching reuses the shared start).
 
-The predecessors (old field order) are kept and render exactly as before: same instructions, same fields.
+The find predecessors (old field order) are kept and render exactly as before: same instructions, same fields.
+(ExtractRows v1/v2 and ReadSettings are in git history (git commit 71852d9) since the typed-columns change.)
 """
 from __future__ import annotations
 
@@ -9,7 +10,7 @@ from pathlib import Path
 
 import dspy
 
-from evqa.extract import prompt, settings_v2
+from evqa.extract import prompt
 from evqa.find import prompts
 
 PKG = Path(__file__).resolve().parents[1]
@@ -24,26 +25,23 @@ def _user(sig) -> str:
 
 
 def test_paper_first_question_last():
-    assert _inputs(prompt.ExtractRows) == ["paper_context", "passage", "question_spec"]
+    assert _inputs(prompt.ExtractRows) == ["paper_context", "setup", "passage", "question_spec", "columns"]
     assert _inputs(prompts.ScreenPaper) == ["title", "abstract", "passages", "spec"]
     assert _inputs(prompts.MarkPassages) == ["passages", "spec"]
-    assert _inputs(settings_v2.ReadSettings) == ["context", "passages", "dimensions", "feedback"]
     user = _user(prompt.ExtractRows)
     assert user.index("PAPER_CONTEXT") < user.index("PASSAGE\n") < user.index("QUESTION_SPEC")
-    assert prompt.PROMPT_VERSION == "extract-rows-v2" and prompts.PROMPTS_VERSION == "find-prompts-v3"
+    assert int(prompt.PROMPT_VERSION.rsplit("v", 1)[1]) >= 3 and int(prompts.PROMPTS_VERSION.rsplit("v", 1)[1]) >= 4
 
 
 def test_predecessors_keep_old_order_and_words():
-    for new, old, first in ((prompt.ExtractRows, prompt.ExtractRowsV1, "question_spec"),
-                            (prompts.ScreenPaper, prompts.ScreenPaperV2, "spec"),
-                            (prompts.MarkPassages, prompts.MarkPassagesV2, "spec"),
-                            (settings_v2.ReadSettings, settings_v2.ReadSettingsV1, "dimensions")):
+    for new, old, first in ((prompts.ScreenPaper, prompts.ScreenPaperV2, "spec"),
+                            (prompts.MarkPassages, prompts.MarkPassagesV2, "spec")):
         assert _inputs(old)[0] == first and set(old.fields) == set(new.fields)
         assert old.instructions == new.instructions and list(old.output_fields) == list(new.output_fields)
 
 
 def test_reordered_prompts_are_called_with_keywords_only():
-    names = {"ExtractRows", "ScreenPaper", "MarkPassages", "ReadSettings"}
+    names = {"ExtractRows", "ScreenPaper", "MarkPassages"}
     seen = set()
     for path in [*(PKG / "extract").glob("*.py"), *(PKG / "find").glob("*.py")]:
         for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):

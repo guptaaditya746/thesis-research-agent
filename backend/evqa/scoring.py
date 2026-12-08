@@ -1,20 +1,21 @@
-"""evqa and the scorer service (services/thesis-scorer, package thesis_scorer): evqa writes the scorer's two input
-files and turns its report into the run's eval.json. All scoring rules live in the scorer; this module only reads
-evqa's seed and run folders.
+"""evqa and the scorer service (services/thesis-scorer, package thesis_scorer): evqa writes the scorer's answers
+records and turns its report into the run's eval.json. All scoring rules live in the scorer; this module only reads
+a frozen gold file and the run folders.
 
-    gold_file(domain, split, qids=None) -> dict      the scorer's gold file, from data/seed (`evqa gold-export`)
+    gold_file(domain, split, qids=None) -> dict      the scorer's gold file (`evqa gold-export`)
     run_records(run_dir, cfg, qids)     -> [dict]    the scorer's answers records, one per question of a run folder
     score_run(run_dir, domain, only, write)          -> eval.json (`evqa eval`); eval_text.json is merged when present
     score_text(run_dir, reader, judge)               -> eval_text.json + <qid>/claims.json (`evqa eval --text`)
-    judge_run(run_dir), judge_population(run_dir)    -> eval.json "label_judge", population_judge.json
 
+Gold: <data>/seed/<domain>/gold.json, a scorer GoldFile frozen once and never rebuilt here (today only the guard
+fixture under backend/evqa/guard/, run with EVQA_DATA; docs/design/evqa-protocol.md "Cleanup (8 Dec)").
+The Webis benchmark is scored by thesis-scorer itself (thesis_scorer.webis), not through this module.
 Run folder -> record: an evqa run gives `structured` = {spec.json, rows.jsonl, answer.json} and its answer as text
 (render(): every value with its settings, unit and papers); a baseline run (evqa/baselines) gives answer_text.json
 and no `structured`. Both give find.jsonl as `find` (passage offsets only). A missing file is null; a file that is
 there but does not read is null too (spec, answer) or empty (find, rows).
-The gold file holds the seed facts with their L0 spans (data/seed/<domain>/l0), the gold questions with the question
-text the systems were asked, the item names, the corpus paper ids, the unit table (evqa/units.json) and the data
-hashes (datahash.py). Reading the seed here is allowed: the pipeline steps may not import this module (seed wall).
+The data hashes (datahash.py) are recomputed when the gold file is read. Reading gold here is allowed: the pipeline
+steps may not import this module (seed wall).
 """
 from __future__ import annotations
 
@@ -24,86 +25,37 @@ from pathlib import Path
 from typing import Any
 
 from pydantic import ValidationError
-from thesis_scorer import api, judge, text, values
+from thesis_scorer import api, text, values
 from thesis_scorer.gold import Gold
 from thesis_scorer.llm import Chat
 from thesis_scorer.schema import GoldFile, Record
 from thesis_scorer.structured import answer_rows_used, shows_value
 
 from evqa import datahash, norm
-from evqa.contracts import Answer, FindHit, Row, RunConfig, Spec, StepLLM, TextAnswer, read_jsonl
-from evqa.paths import DATASET, domain_dir
+from evqa.contracts import Answer, FindHit, Row, RunConfig, Spec, TextAnswer, read_jsonl
+from evqa.paths import domain_dir
 
 READER = text.READER
 JUDGE = text.JUDGE
-values.use_units(norm.units())   # scorer helpers called from evqa (qgraph) read numbers with evqa's unit table
+GOLD_FILE = "gold.json"
+values.use_units(norm.units())   # the scorer reads numbers with evqa's unit table, as before
 
 
-# ---------------------------------------------------------------- gold side (data/seed)
+# ---------------------------------------------------------------- gold side (frozen gold file)
 @lru_cache(maxsize=4)
-def seed_facts(domain: str) -> dict[str, dict[str, Any]]:
-    """Seed fact id -> fact (paper, subject, measure, measure_alt, context, dose, week, value, unit, ...)."""
-    from evqa.seed import brief
-    return {f["id"]: f for p in brief.paper_facts(domain).values() for f in p["facts"]}
+def frozen(domain: str) -> dict[str, Any]:
+    """The domain's frozen scorer gold file; {} when it has none."""
+    path = domain_dir(domain) / GOLD_FILE
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
 
 
-def contexts(domain: str) -> tuple[str, ...]:
-    return tuple(sorted({f["context"] for f in seed_facts(domain).values()}))
-
-
-@lru_cache(maxsize=4)
 def gold(domain: str) -> dict[str, dict[str, Any]]:
-    folder = domain_dir(domain) / "gold"
-    return {p.stem: json.loads(p.read_text(encoding="utf-8"))
-            for p in sorted(folder.glob("*.json")) if p.name != "manifest.json"}
+    """qid -> gold question of the frozen gold file."""
+    return {str(q["qid"]): q for q in frozen(domain).get("questions", [])}
 
 
-@lru_cache(maxsize=32)
-def l0_facts(domain: str, paper: str) -> dict[str, dict[str, Any]]:
-    """Fact id -> the fact's L0 record (spans, status, in_planned_place) from data/seed/<domain>/l0/<paper>.json."""
-    path = domain_dir(domain) / "l0" / f"{paper}.json"
-    if not path.is_file():
-        return {}
-    return {f["id"]: f for f in json.loads(path.read_text(encoding="utf-8")).get("facts", [])}
-
-
-def l0_spans(domain: str, paper: str) -> dict[str, tuple[tuple[int, int], ...]]:
-    return {fid: tuple((s["start"], s["end"]) for s in f.get("spans", [])) for fid, f in l0_facts(domain, paper).items()}
-
-
-def blueprint_label(domain: str, key: str) -> str:
-    """The seed label of a blueprint key (context or measure key, drug key); 'label:<text>' gives <text>."""
-    from evqa.seed import questions as seed_questions
-    if str(key).startswith("label:"):
-        return str(key)[len("label:"):]
-    bp = seed_questions._blueprint(domain)
-    for section in ("contexts", "measures", "items"):
-        item = (bp.get(section) or {}).get(key)
-        if isinstance(item, dict) and item.get("label"):
-            return seed_questions.names(domain).get(key, item["label"]) if section == "items" else item["label"]
-        if isinstance(item, str):
-            return item
-    return str(key)
-
-
-def measure_names(domain: str, key: str) -> dict[str, Any]:
-    """A fact-like {measure, measure_alt} for a gold measure slot (for the advisor when the question has no facts)."""
-    from evqa.seed import questions as seed_questions
-    item = (seed_questions._blueprint(domain).get("measures") or {}).get(key)
-    if isinstance(item, dict):
-        return {"measure": item.get("label", key), "measure_alt": list(item.get("alt", []))}
-    return {"measure": blueprint_label(domain, key), "measure_alt": []}
-
-
-def asked(domain: str) -> dict[str, str]:
-    """qid -> the question text the systems get, from every split's questions file."""
-    out: dict[str, str] = {}
-    for path in sorted((DATASET / domain / "questions").glob("*.jsonl")):
-        for line in path.read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                rec = json.loads(line)
-                out.setdefault(str(rec["qid"]), str(rec["question"]))
-    return out
+def has_gold(domain: str, qid: str) -> bool:
+    return qid in gold(domain)
 
 
 def split_qids(domain: str, split: str) -> list[str]:
@@ -112,50 +64,13 @@ def split_qids(domain: str, split: str) -> list[str]:
 
 def gold_file(domain: str, split: str, qids: list[str] | None = None) -> dict[str, Any]:
     """The scorer's gold file (thesis_scorer.schema.GoldFile) for `qids` (default: the split's gold questions)."""
+    base = frozen(domain)
+    if not base:
+        raise SystemExit(f"{domain_dir(domain) / GOLD_FILE} is missing: no frozen gold for {domain!r} "
+                         "(the Webis benchmark is scored with thesis-scorer)")
     golds = gold(domain)
     qids = split_qids(domain, split) if qids is None else [q for q in qids if q in golds]
-    texts = asked(domain)
-    papers = sorted(p.parent.name for p in (DATASET / domain).glob("*/paper.md"))
-    if is_pf(domain):
-        return pf_gold_file(domain, split, qids, golds, texts, papers)
-    facts = {}
-    for fid, f in seed_facts(domain).items():
-        l0 = l0_facts(domain, f["paper"]).get(fid, {})
-        spans = l0.get("spans", [])
-        facts[fid] = {**f, "l0_spans": [[s["start"], s["end"]] for s in spans],
-                      "l0_ambiguous": bool(spans) and all(s.get("ambiguous") for s in spans)}
-    questions = []
-    for q in qids:
-        g = golds[q]
-        slots = g.get("slots") or {}
-        labels: dict[str, Any] = {}
-        if slots.get("context") is not None:
-            labels["context"] = blueprint_label(domain, str(slots["context"]))
-        if slots.get("measure"):
-            labels["measure"] = measure_names(domain, slots["measure"])
-        questions.append({**g, "question": texts.get(q, ""), "labels": labels})
-    from evqa.seed import questions as seed_questions
-    out = {"domain": domain, "split": split, "units": norm.units(), "names": seed_questions.names(domain),
-           "papers": papers, "facts": facts, "questions": questions, "data": datahash.data_hashes(domain, split)}
-    return GoldFile.model_validate(out).model_dump(mode="json")
-
-
-def is_pf(domain: str) -> bool:
-    """A paperfactory domain (evqa/seed/pfbench.py gold from shared fact rows, no evqa seed graph)."""
-    from evqa.seed import pfview
-    return pfview.is_pf(domain)
-
-
-def pf_gold_file(domain: str, split: str, qids: list[str], golds: dict[str, dict[str, Any]],
-                 texts: dict[str, str], papers: list[str]) -> dict[str, Any]:
-    """The gold file of a paperfactory domain: kind "paperfactory", no facts, the entities of
-    data/seed/<d>/entities.json; the pfbench gold questions as written (rows with "papers", entities)."""
-    path = domain_dir(domain) / "entities.json"
-    ents = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
-    out = {"domain": domain, "kind": "paperfactory", "split": split, "units": norm.units(), "papers": papers,
-           "entities": {k: {"kind": e["kind"], "label": e["label"], "alt": list(e.get("alt") or [])}
-                        for k, e in ents.items()},
-           "questions": [{**golds[q], "question": texts.get(q, "")} for q in qids],
+    out = {**base, "split": split, "questions": [golds[q] for q in qids],
            "data": datahash.data_hashes(domain, split)}
     return GoldFile.model_validate(out).model_dump(mode="json")
 
@@ -245,7 +160,7 @@ def question_record(qdir: Path, qid: str, cfg: RunConfig) -> dict[str, Any]:
     return rec
 
 
-def run_config(run_dir: Path, domain: str = "medical") -> RunConfig:
+def run_config(run_dir: Path, domain: str) -> RunConfig:
     path = Path(run_dir) / "config.yaml"
     return RunConfig.load(path) if path.is_file() else RunConfig(domain=domain)
 
@@ -270,7 +185,7 @@ def _inputs(run_dir: Path, domain: str, only: list[str] | None = None
 
 
 # ---------------------------------------------------------------- scores
-def score_run(run_dir: Path, domain: str = "medical", only: list[str] | None = None,
+def score_run(run_dir: Path, domain: str, only: list[str] | None = None,
               write: bool = True) -> dict[str, Any]:
     """eval.json of a run folder: the scorer's report with run_id, config_name and closed_book in front; the saved
     eval_text.json (score_text) is merged in. write=False leaves a saved eval.json untouched."""
@@ -279,9 +194,8 @@ def score_run(run_dir: Path, domain: str = "medical", only: list[str] | None = N
     text_path = run_dir / "eval_text.json"
     saved = json.loads(text_path.read_text(encoding="utf-8")) if text_path.is_file() else None
     report = api.score(g, recs, qids, text_report=saved)
-    head = {"run_id": run_dir.name, "domain": report.pop("domain")}
-    if not g.is_pf:          # a paperfactory run has the text score only (cli: `evqa eval --text`)
-        head.update(config_name=cfg.name, closed_book=cfg.closed_book)
+    head = {"run_id": run_dir.name, "domain": report.pop("domain"), "config_name": cfg.name,
+            "closed_book": cfg.closed_book}
     out = {**head, **report}
     if write:
         (run_dir / "eval.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
@@ -293,45 +207,10 @@ def score_text(run_dir: Path, reader: str = READER, judge_model: str = JUDGE, re
     """L3-text of a run (thesis_scorer.text): eval_text.json and <qid>/claims.json, then eval.json re-made with it.
     Tests pass reader_chat / judge_chat (fake senders)."""
     run_dir = Path(run_dir)
-    cfg, qids, g, recs = _inputs(run_dir, "medical")
+    cfg, qids, g, recs = _inputs(run_dir, run_config(run_dir, "").domain)
     out = text.score(g, recs, qids, reader_chat or Chat(reader), judge_chat or Chat(judge_model), claims_dir=run_dir,
                      system=cfg.system or "evqa")
     out = {"version": out.pop("version"), "run_id": run_dir.name, **out}
     (run_dir / "eval_text.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     score_run(run_dir, cfg.domain)
-    return out
-
-
-def _judge_chat(cfg: RunConfig) -> Chat:
-    """The run's judge step as a scorer model (the scorer calls models through LiteLLM only)."""
-    step: StepLLM = cfg.llm_for("judge")
-    if step.backend != "qwen":
-        raise SystemExit(f"judge step backend {step.backend!r}: the scorer calls LiteLLM models only (qwen)")
-    return Chat(step.model, think=step.think)
-
-
-def judge_run(run_dir: Path, chat: Chat | None = None) -> dict[str, Any]:
-    """Blind label judge (thesis_scorer.judge.label_judge) into eval.json "label_judge"."""
-    run_dir = Path(run_dir)
-    cfg, qids, g, recs = _inputs(run_dir, "medical")
-    eval_path = run_dir / "eval.json"
-    ev = json.loads(eval_path.read_text(encoding="utf-8")) if eval_path.is_file() else score_run(run_dir)
-    out = judge.label_judge(g, recs, chat or _judge_chat(cfg), [q for q in ev.get("questions", {})])
-    ev["label_judge"] = out
-    eval_path.write_text(json.dumps(ev, indent=2) + "\n", encoding="utf-8")
-    return out
-
-
-def judge_population(run_dir: Path, chat: Chat | None = None, write: bool = True) -> dict[str, Any]:
-    """Settle unverified populations (thesis_scorer.judge.population_judge) -> population_judge.json; eval.json is
-    not changed."""
-    run_dir = Path(run_dir)
-    cfg, qids, g, recs = _inputs(run_dir, "medical")
-    ev = score_run(run_dir, domain=cfg.domain, write=False)
-    got = judge.population_judge(g, recs, ev, chat or _judge_chat(cfg))
-    ex = cfg.llm_for("extract")
-    out = {"run_id": ev["run_id"], "scorer": ev["scorer"], "judge_model": got.pop("judge_model"),
-           "extract_model": f"{ex.backend}:{ex.model}", **got}
-    if write:
-        (run_dir / "population_judge.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     return out

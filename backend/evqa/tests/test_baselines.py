@@ -1,5 +1,5 @@
-"""Baseline runs (evqa/baselines) and their answer-text score (evqa/scoring.py -> thesis_scorer.text). No model, no subprocess: the
-baseline system is a fake runner that writes the thesis-baselines output files; the claim reader is faked."""
+"""Baseline runs (evqa/baselines): configs, the command, imported find hits, and the answer text evqa/scoring.py renders.
+No model, no subprocess."""
 from __future__ import annotations
 
 import json
@@ -10,19 +10,19 @@ import pytest
 import yaml
 from pydantic import ValidationError
 
+from repo_paths import REPO
 from thesis_scorer import text as text_answer
-from thesis_scorer.llm import Chat
-from thesis_scorer.schema import TextClaim, TextClaims
 
-from evqa import baselines, compare, corpus, scoring
-from evqa.contracts import Answer, AnswerRow, RunConfig, TextAnswer
+from evqa import baselines, scoring
+from evqa.contracts import Answer, AnswerRow, RunConfig
 
-DOMAIN = "medical"
+DOMAIN = "webis"
+CONFIGS = REPO / "configs" / "evqa"
 
 
 def _cfg(**kw) -> RunConfig:
     base = {"name": "practice-pqa-test", "domain": DOMAIN, "split": "practice", "system": "paperqa2-rag",
-            "questions": ["Q-med-p1", "Q-med-p12", "Q-med-p2"]}
+            "questions": ["p01", "p02", "p03"]}
     return RunConfig.model_validate({**base, **kw})
 
 
@@ -31,7 +31,7 @@ def test_evqa_config_dump_has_no_baseline_keys() -> None:
     """system/baseline are left out while None, so every existing run id stays the same."""
     dumped = RunConfig().model_dump(mode="json", exclude_none=True)
     assert "system" not in dumped and "baseline" not in dumped
-    assert RunConfig.load(Path("configs/evqa/practice-qwen.yaml")).run_id() == "practice-qwen-9ac6c1fd8f"
+    assert RunConfig.load(CONFIGS / "webis-practice-evqa.yaml").run_id() == "webis-practice-evqa-07edd6b43d"
 
 
 def test_baseline_config_refuses_evqa_step_settings() -> None:
@@ -47,12 +47,12 @@ def test_baseline_config_refuses_evqa_step_settings() -> None:
         RunConfig.model_validate({"baseline": {"settings": {}}})        # settings without a baseline system
 
 
-@pytest.mark.parametrize("path", sorted(Path("configs/evqa").glob("*-pqa-*.yaml"))
-                         + sorted(Path("configs/evqa").glob("*-long-context.yaml")))
+@pytest.mark.parametrize("path", sorted(CONFIGS.glob("*-pqa-*.yaml")) + sorted(CONFIGS.glob("*-long-context.yaml")),
+                         ids=lambda p: p.stem)
 def test_baseline_configs_load(path: Path) -> None:
     cfg = RunConfig.load(path)
     assert cfg.is_baseline() and cfg.name == path.stem
-    assert cfg.split == ("practice" if cfg.name.startswith("practice-") else "test")
+    assert cfg.split == ("practice" if "practice" in cfg.name.split("-") else "test")
 
 
 def test_command_passes_run_model_and_settings(tmp_path: Path) -> None:
@@ -80,64 +80,19 @@ def test_locate_and_find_hits() -> None:
     assert [(p.start, p.end) for p in hits[0].passages] == [(5, 16), (-1, -1)]
 
 
-def _gold_chunk(qid: str) -> tuple[str, str]:
-    """A chunk of the paper holding the first gold fact's L0 span (what a good retriever returns)."""
-    g = scoring.gold(DOMAIN)[qid]
-    f = scoring.seed_facts(DOMAIN)[g["row_ids"][0]]
-    s, e = scoring.l0_spans(DOMAIN, f["paper"])[f["id"]][0]
-    text = corpus.papers(DOMAIN)[f["paper"]]
-    return f["paper"], text[max(0, s - 40):e + 40]
-
-
-def _fake_runner(answers: dict[str, dict]):
-    def runner(cmd, cwd, stdout, stderr, check, env=None):
-        out = Path(cmd[cmd.index("--out") + 1])
-        qs = [json.loads(x) for x in (out / "questions.jsonl").read_text().splitlines()]
-        assert {q["qid"] for q in qs} == set(answers)
-        for q in qs:   # the system sees only qid, question, intent card answers (no type, no gold)
-            assert set(q) == {"qid", "question", "intent_card"}
-            rec = {"qid": q["qid"], "system": "paperqa2-rag", "question_sent": q["question"], "answer": "",
-                   "cannot_answer": False, "citations": [], "contexts": [], "tokens": {"prompt": 7, "completion": 3},
-                   "cost": 0.0, "seconds": 2.0, "error": None, **answers[q["qid"]]}
-            (out / "answers").mkdir(parents=True, exist_ok=True)
-            (out / "answers" / f"{q['qid']}.json").write_text(json.dumps(rec))
-        return SimpleNamespace(returncode=0)
-    return runner
-
-
-@pytest.fixture()
-def baseline_run(tmp_path: Path) -> Path:
-    (tmp_path / "bl" / "thesis_baselines").mkdir(parents=True)
-    paper, chunk = _gold_chunk("Q-med-p1")
-    answers = {
-        "Q-med-p1": {"answer": "Veloranide 50 mg lowered HbA1c by 0.52 percentage points at week 12 and by 0.54 "
-                               f"percentage points at week 24 versus placebo ({paper}).", "citations": [paper],
-                     "contexts": [{"paper": paper, "text": chunk, "summary": "", "score": 9}]},
-        "Q-med-p12": {"answer": "I cannot answer.", "cannot_answer": True},
-        "Q-med-p2": {"answer": "", "error": "TimeoutError: agent timed out"},
-    }
-    return baselines.run(_cfg(), tmp_path / "runs", baselines_dir=tmp_path / "bl", runner=_fake_runner(answers))
-
-
-
-
 # ---------------------------------------------------------------- text score (rules: services/thesis-scorer tests)
-def _claim(value: str, quote: str, **kw) -> TextClaim:
-    return TextClaim(value_text=value, quote=quote, **kw)
-
-
 def test_render_evqa_answer_states_values_and_papers() -> None:
-    rows = [SimpleNamespace(paper="P-med-05")]
+    rows = [SimpleNamespace(paper="P-05")]
     ans = Answer(qid="Q", type="lookup", sentence="Two values.",
                  table=[AnswerRow(cells={"time point": "12 wk"}, value="-0.52", unit=text_answer.PP, rows=[0])])
     text = scoring.render(ans, rows)   # type: ignore[arg-type]
-    assert text == "Two values.\n- time point 12 wk: -0.52 pp [P-med-05]"
+    assert text == "Two values.\n- time point 12 wk: -0.52 pp [P-05]"
 
 
 
 
 def test_shipped_configs_are_named_like_their_files() -> None:
-    for p in Path("configs/evqa").glob("*.yaml"):
+    for p in CONFIGS.glob("*.yaml"):
         data = yaml.safe_load(p.read_text())
         if data.get("system"):
             assert data["name"] == p.stem, p

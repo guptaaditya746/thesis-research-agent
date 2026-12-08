@@ -10,7 +10,7 @@ import yaml
 
 from evqa import corpus, lm
 from evqa import run as runner
-from evqa.contracts import Answer, FindHit, Name, Passage, Row, RunConfig, Spec, read_jsonl
+from evqa.contracts import Answer, Columns, FindHit, Name, Passage, Row, RunConfig, Spec, read_jsonl
 
 QUESTIONS = [{"qid": f"Q{i}", "type": "lookup", "question": f"question {i}", "intent_card": []} for i in range(1, 5)]
 
@@ -33,7 +33,7 @@ def stubs(tmp_path, monkeypatch):
     monkeypatch.setattr(lm, "CACHE_FILE", tmp_path / "cache.jsonl")
     monkeypatch.setattr(lm, "_caches", {})
     monkeypatch.setattr(corpus, "questions", lambda domain, split: QUESTIONS)
-    called: dict[str, list[str]] = {"spec": [], "find": [], "extract": [], "link": [], "answer": []}
+    called: dict[str, list[str]] = {"spec": [], "find": [], "columns": [], "extract": [], "link": [], "answer": []}
     fail: set[str] = set()
 
     def spec(q, cfg):
@@ -48,6 +48,10 @@ def stubs(tmp_path, monkeypatch):
             raise RuntimeError("find broke")
         return [FindHit(paper="P1", passages=[Passage(start=0, end=3, text="abc")])]
 
+    def columns(spec, hits, domain, cfg):
+        called["columns"].append(spec.qid)
+        return Columns(qid=spec.qid, columns=list(spec.dimensions))
+
     def extract(spec, hits, domain, cfg, audit=None):
         called["extract"].append(spec.qid)
         return [Row(paper="P1", subject="d", measure="m", raw="-1", quote="abc")]
@@ -60,7 +64,8 @@ def stubs(tmp_path, monkeypatch):
         called["answer"].append(spec.qid)
         return Answer(qid=spec.qid, type="lookup", not_reported=not rows)
 
-    steps = {"spec": spec, "find": find, "extract": extract, "extract.links": link, "answer": answer}
+    steps = {"spec": spec, "find": find, "extract.paper_columns": columns, "extract": extract,
+             "extract.links": link, "answer": answer}
     monkeypatch.setattr(runner, "_step", lambda name: steps[name])
     return called, fail
 
@@ -78,6 +83,7 @@ def test_run_writes_every_file_and_event(stubs, tmp_path) -> None:
     for qid in ("Q1", "Q3"):
         assert Spec.model_validate_json((out / qid / "spec.json").read_text()).qid == qid
         assert len(read_jsonl(out / qid / "find.jsonl", FindHit)) == 1
+        assert Columns.model_validate_json((out / qid / "columns.json").read_text()).qid == qid
         assert len(read_jsonl(out / qid / "rows.jsonl", Row)) == 1
         assert Answer.model_validate_json((out / qid / "answer.json").read_text()).not_reported is False
     assert not (out / "Q2").exists() and sorted(called["answer"]) == ["Q1", "Q3"]
@@ -162,6 +168,17 @@ def test_steps_see_only_the_allowed_question_keys(stubs, tmp_path, monkeypatch) 
 
 
 
+def test_export_questions_file_is_read_per_split_and_stripped(tmp_path, monkeypatch) -> None:
+    """A paper-factory export has one questions.jsonl (key "id", every split); only qid and question get through."""
+    d = tmp_path / "webis"
+    d.mkdir()
+    rows = [{"id": "p01", "split": "practice", "type": "absent", "question": "q1", "papers": ["P1"], "facts": []},
+            {"id": "l01", "split": "locked", "type": "lookup", "question": "q2", "papers": [], "facts": []}]
+    (d / "questions.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
+    monkeypatch.setattr(corpus, "DATASET", tmp_path)
+    assert corpus.questions("webis", "practice") == [{"qid": "p01", "question": "q1", "intent_card": []}]
+
+
 def test_manifest_is_written_and_changed_code_stops_a_resume(stubs, tmp_path, monkeypatch) -> None:
     cfg = RunConfig(name="t", questions=["Q1"])
     out = runner.run(cfg, root=tmp_path / "runs")
@@ -241,31 +258,30 @@ def data_dirs(tmp_path, monkeypatch):
     """A tiny dataset + seed folder for datahash (paths.DATASET / paths.SEED point at it)."""
     from evqa import paths
     ds, seed = tmp_path / "data" / "dataset", tmp_path / "data" / "seed"
-    (ds / "medical" / "P1").mkdir(parents=True)
-    (ds / "medical" / "P1" / "paper.md").write_text("paper one")
-    (ds / "medical" / "questions").mkdir()
-    (ds / "medical" / "questions" / "test.jsonl").write_text("{}\n")
-    (ds / "medical" / "questions" / "practice.jsonl").write_text("{}\n")
-    (seed / "medical" / "gold").mkdir(parents=True)
-    (seed / "medical" / "gold" / "Q1.json").write_text("{}")
-    (seed / "medical" / "papers").mkdir()
-    (seed / "medical" / "papers" / "writer_log.jsonl").write_text("x")
+    (ds / "webis" / "P1").mkdir(parents=True)
+    (ds / "webis" / "P1" / "paper.md").write_text("paper one")
+    (ds / "webis" / "questions").mkdir()
+    (ds / "webis" / "questions" / "test.jsonl").write_text("{}\n")
+    (ds / "webis" / "questions" / "practice.jsonl").write_text("{}\n")
+    (seed / "webis" / "papers").mkdir(parents=True)
+    (seed / "webis" / "gold.jsonl").write_text("{}\n")
+    (seed / "webis" / "papers" / "writer_log.jsonl").write_text("x")
     monkeypatch.setattr(paths, "DATASET", ds)
     monkeypatch.setattr(paths, "SEED", seed)
     monkeypatch.setattr(paths, "DATA", tmp_path / "data")
-    return ds / "medical", seed / "medical"
+    return ds / "webis", seed / "webis"
 
 
 def test_data_hashes_name_the_group_that_changed(data_dirs) -> None:
     from evqa import datahash
     ds, seed = data_dirs
-    first = datahash.data_hashes("medical", "test")
+    first = datahash.data_hashes("webis", "test")
     assert set(first) == {"data_hash", "papers", "questions", "gold"}
     (ds / "questions" / "practice.jsonl").write_text("other split\n")      # not read by a test-split run
     (seed / "papers" / "writer_log.jsonl").write_text("y")                  # not read by eval
-    assert datahash.data_hashes("medical", "test") == first
-    (seed / "gold" / "Q1.json").write_text('{"a": 1}')
-    second = datahash.data_hashes("medical", "test")
+    assert datahash.data_hashes("webis", "test") == first
+    (seed / "gold.jsonl").write_text('{"a": 1}\n')
+    second = datahash.data_hashes("webis", "test")
     assert second["gold"] != first["gold"] and second["data_hash"] != first["data_hash"]
     assert (second["papers"], second["questions"]) == (first["papers"], first["questions"])
 
@@ -276,7 +292,7 @@ def test_changed_papers_or_questions_stop_a_resume(stubs, data_dirs, tmp_path, m
     cfg = RunConfig(name="t", questions=["Q1"])
     out = runner.run(cfg, root=tmp_path / "runs")
     first = json.loads((out / "manifest.json").read_text())
-    (seed / "gold" / "Q1.json").write_text('{"a": 1}')                     # gold only: logged, not refused
+    (seed / "gold.jsonl").write_text('{"a": 1}\n')                     # gold only: logged, not refused
     runner.run(cfg, root=tmp_path / "runs")
     assert any(e["data"].get("message") == "data changed" and e["data"]["changed"] == ["gold"] for e in events(out))
     (ds / "P1" / "paper.md").write_text("paper one, edited")

@@ -1,8 +1,8 @@
 """The FastAPI backend: `webapp.app:create_app()`.
 
-The Workbench API under /api/evqa (read-only GETs over data/seed, data/dataset and runs/evqa: webapp/evqa_api.py,
-evqa_questions_api.py, evqa_papers_api.py, evqa_runs_api.py), the optional review queue (evqa_review_api.py: its
-POST saves a human label under data/reviews) and `/api/health`. The built frontend (frontend/dist)
+The Workbench API under /api/evqa (read-only GETs over runs/evqa: webapp/evqa_runs_api.py; the dataset's paper.md
+files: webapp/evqa_papers_api.py), the Ask pane's jobs (evqa_ask_api.py: one evqa run of one question at a
+time, writing a run folder under runs/evqa) and `/api/health`. The built frontend (frontend/dist)
 is served at / with every other path falling back to index.html (client-side routes), when that directory exists.
 
 No authentication: it binds to 127.0.0.1 and is reached through an SSH tunnel; webapp/guard.py answers only
@@ -17,10 +17,8 @@ from fastapi import APIRouter, FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
-from .evqa_api import router as evqa_router
+from .evqa_ask_api import router as evqa_ask_router
 from .evqa_papers_api import router as evqa_papers_router
-from .evqa_questions_api import router as evqa_questions_router
-from .evqa_review_api import router as evqa_review_router
 from .evqa_runs_api import router as evqa_runs_router
 from .guard import Guard
 from .settings import Settings
@@ -41,11 +39,11 @@ def app_version() -> str:
 def create_app(settings: Settings | None = None) -> FastAPI:
     s = settings or Settings()
     app = FastAPI(title="Thesis: evqa Workbench", version=app_version(),
-                  description="Read-only views of the evqa seed, papers, questions and runs.")
+                  description="Read-only views of the evqa runs and papers, and the Ask pane's jobs.")
     app.state.settings = s
     app.add_middleware(Guard, allowed_hosts=s.hosts, write_clients=s.writers)  # webapp/guard.py
     app.include_router(health_router(), prefix="/api")
-    for router in (evqa_router, evqa_questions_router, evqa_papers_router, evqa_runs_router, evqa_review_router):
+    for router in (evqa_runs_router, evqa_papers_router, evqa_ask_router):
         app.include_router(router, prefix="/api")
     if s.web_dist.is_dir():
         add_frontend(app, s.web_dist)

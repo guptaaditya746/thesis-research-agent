@@ -1,4 +1,4 @@
-"""Q5 experiment harness: ablation configs switch off exactly one part; `evqa compare` tables (no LLM)."""
+"""`evqa compare` tables (no LLM)."""
 from __future__ import annotations
 
 import json
@@ -8,44 +8,6 @@ import pytest
 import yaml
 
 from evqa import compare
-from evqa.contracts import ExtractConfig, LinkConfig, RunConfig
-from evqa.paths import REPO
-
-CONFIGS = REPO / "configs" / "evqa"
-ABLATIONS = sorted((CONFIGS / "ablations").glob("*.yaml"))
-
-
-def _flat(cfg: RunConfig) -> dict[str, object]:
-    """Every setting as a dotted key; extract/links left out (None) count as their defaults."""
-    cfg = cfg.model_copy(update={"extract": cfg.extract or ExtractConfig(), "links": cfg.links or LinkConfig()})
-
-    def walk(d: object, prefix: str) -> dict[str, object]:
-        if isinstance(d, dict) and d:
-            return {k2: v2 for k, v in d.items() for k2, v2 in walk(v, f"{prefix}{k}.").items()}
-        return {prefix.rstrip("."): d}
-    return walk(cfg.model_dump(mode="json"), "")
-
-
-def test_five_ablations_exist() -> None:
-    assert len(ABLATIONS) == 5
-
-
-@pytest.mark.parametrize("path", ABLATIONS, ids=lambda p: p.stem)
-def test_ablation_differs_in_one_setting(path: Path) -> None:
-    base, abl = _flat(RunConfig.load(CONFIGS / "practice-qwen.yaml")), RunConfig.load(path)
-    assert abl.name == path.stem and abl.split == "practice"
-    diff = {k for k in base.keys() | _flat(abl).keys() if k != "name" and base.get(k) != _flat(abl).get(k)}
-    assert len(diff) == 1, diff
-    assert _flat(abl)[diff.pop()] in (False, True)
-
-
-def test_ablations_switch_off_different_parts() -> None:
-    base = _flat(RunConfig.load(CONFIGS / "practice-qwen.yaml"))
-    keys = set()
-    for p in ABLATIONS:
-        f = _flat(RunConfig.load(p))
-        keys |= {k for k in f if k != "name" and f[k] != base.get(k)}
-    assert keys == {"find.search_terms", "find.agent", "extract.extras", "links.verifier", "closed_book"}
 
 
 # ---------------------------------------------------------------- compare

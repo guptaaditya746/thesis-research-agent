@@ -1,8 +1,8 @@
-"""Answer for trend questions (the measure over time, or over dose): ordered rows and a direction per group. Code only.
+"""Answer for trend questions (the measure as an ordered amount grows): ordered rows and a direction per group. Code only.
 
-Axis = spec.trend_by (time_point or dose; Spec keeps it an open column). The other open columns (and the subject
-when there are several) split the rows into groups; in each group the points are ordered by the axis (canon.sort_key:
-'12 wk' < '24 wk' < '12 mo', '5 mg' < '10 mg'). Values at one axis point within the rounding step merge into one
+Axis = spec.by (an ordered column; Spec keeps it open). The other open setting columns (and the subject when there
+are several) split the rows into groups; in each group the points are ordered by the axis (canon.sort_key: amounts by
+size, units converted: '12 weeks' < '24 weeks' < '12 months', '1,000' < '50k'). Values at one axis point within the rounding step merge into one
 point (all their rows kept); values further apart make the group's direction "unclear" (they are also listed in
 Answer.conflicts when they come from different papers). Rows with no stated axis value are left out of the series.
 
@@ -16,8 +16,8 @@ from __future__ import annotations
 from decimal import Decimal
 
 from evqa.answer import canon
-from evqa.answer.core import (NOT_REPORTED, NOT_STATED, _common_unit, _fmt, _group_cells, fits, step_of, table,
-                              with_conflicts)
+from evqa.answer.core import (NOT_REPORTED, NOT_STATED, SUBJECT, _common_unit, _fmt, _group_cells, _view, describe,
+                              fits, kind_of, label, shown_columns, step_of, table, with_conflicts)
 from evqa.contracts import Answer, Row, Spec, TrendSeries
 
 
@@ -34,26 +34,26 @@ def direction(values: list[Decimal], steps: list[Decimal]) -> str:
 
 
 def trend(spec: Spec, rows: list[Row]) -> Answer:
-    axis = spec.trend_by or "time_point"
-    cols = list(spec.columns)
-    if not any(canon.slot(c) == axis for c in cols):
+    axis = spec.by
+    cols = [c for c in shown_columns(spec) if c == axis or (_view().cols.get(c) and _view().cols[c].kind == "setting")]
+    if axis not in cols:
         cols.append(axis)
-    if len(spec.subjects) > 1 and not any(canon.slot(c) == "subject" for c in cols):
-        cols = ["subject", *cols]
-    axis_col = next(c for c in cols if canon.slot(c) == axis)
+    if len(spec.subjects) != 1 and SUBJECT not in cols:
+        cols = [SUBJECT, *cols]
+    axis_col = axis
     by_cols = [c for c in cols if c != axis_col]
     used = [(i, r) for i, r in enumerate(rows) if fits(r, spec, index=i)]
-    ans = Answer(qid=spec.qid, type="trend", columns=cols)
+    ans = Answer(qid=spec.qid, type="trend", columns=[label(c) for c in cols])
     if not used:
         ans.not_reported, ans.sentence = True, NOT_REPORTED
         return ans
-    ans.table = table(used, [(c, canon.slot(c)) for c in cols])
-    cells = {c: _group_cells(used, canon.slot(c)) for c in cols}
+    ans.table = table(used, cols)
+    cells = {c: _group_cells(used, c) for c in cols}
     groups: dict[tuple[str, ...], list[tuple[int, Row]]] = {}
     for i, r in used:
         if cells[axis_col][i] != NOT_STATED:
             groups.setdefault(tuple(cells[c][i] for c in by_cols), []).append((i, r))
-    order = sorted(groups, key=lambda g: tuple(canon.sort_key(canon.slot(c), v)
+    order = sorted(groups, key=lambda g: tuple(canon.sort_key(kind_of(c), v)
                                                for c, v in zip(by_cols, g, strict=True)))
     for g in order:
         grp = groups[g]
@@ -63,7 +63,7 @@ def trend(spec: Spec, rows: list[Row]) -> Answer:
             if i in vals:
                 at.setdefault(cells[axis_col][i], []).append((i, r))
         points, values, decimals, unclear = [], [], [], []
-        for x in sorted(at, key=lambda v: canon.sort_key(axis, v)):
+        for x in sorted(at, key=lambda v: canon.sort_key(kind_of(axis), v)):
             here = at[x]
             hv = [vals[i] for i, _ in here]
             step = step_of([r.std.decimals for _, r in here])
@@ -83,9 +83,10 @@ def trend(spec: Spec, rows: list[Row]) -> Answer:
         ans.trend.append(s)
     parts = []
     for s in ans.trend:
-        where = ", ".join(s.group.values()) or "all"
-        pts = ", ".join(f"{p['at']} {_fmt(p['value'], p['unit'])}" for p in s.points)
-        parts.append(f"{where}: {s.direction} ({pts})")
+        where = describe(s.group) or "all"
+        pts = ", ".join(f"{p['at']}: {_fmt(p['value'], p['unit'])}" for p in s.points)
+        papers = ", ".join(sorted({x for p in s.points for x in p["papers"]}))
+        parts.append(f"{where}: {s.direction} ({pts}) [{papers}]")
     ans.sentence = (f"{', '.join(n.label for n in spec.subjects)}, {spec.measure.label} by {axis_col.replace('_', ' ')}"
                     f": " + "; ".join(parts) + ".")
     return with_conflicts(ans, used)

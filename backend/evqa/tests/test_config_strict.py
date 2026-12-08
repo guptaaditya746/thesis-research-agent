@@ -14,22 +14,13 @@ from evqa.paths import REPO
 CONFIGS = REPO / "configs" / "evqa"
 EVQA = Path(__file__).resolve().parents[1]
 
-# run_id of every config, computed with the code before the configs became strict (it must not move)
+# run_id of every config, as the run folders under runs/evqa name them (it must not move)
 RUN_IDS = {
-    "ablations/practice-ablate-agent-off.yaml": "practice-ablate-agent-off-b060e2bf12",
-    "ablations/practice-ablate-closed-book.yaml": "practice-ablate-closed-book-9c5b5ea590",
-    "ablations/practice-ablate-extras-off.yaml": "practice-ablate-extras-off-73dbe3ef1b",
-    "ablations/practice-ablate-search-terms-off.yaml": "practice-ablate-search-terms-off-d308774dcf",
-    "ablations/practice-ablate-verifier-off.yaml": "practice-ablate-verifier-off-f1f9b97dcc",
-    "bench-closed-book.yaml": "bench-closed-book-3ce8afcf3d",
-    "bench-qwen.yaml": "bench-qwen-9a17e6f98c",
-    "practice-haiku.yaml": "practice-haiku-aa35f2cf32",
-    "practice-qwen-q2.yaml": "practice-qwen-q2-7f186e5217",
-    "practice-qwen.yaml": "practice-qwen-9ac6c1fd8f",
-    "practice-settings-smoke-v3.yaml": "practice-settings-smoke-v3-6c4a6d5657",
-    "practice-settings-smoke.yaml": "practice-settings-smoke-d84aaeed0a",
-    "slice1-closed-book.yaml": "slice1-closed-book-d85f27357f",
-    "slice1-qwen.yaml": "slice1-qwen-8849d9b76b",
+    "webis-practice-evqa.yaml": "webis-practice-evqa-07edd6b43d",
+    "webis-practice-evqa-fix1.yaml": "webis-practice-evqa-fix1-3083373db7",
+    "webis-practice-long-context.yaml": "webis-practice-long-context-dcd6264a9a",
+    "webis-practice-pqa-agent-fixed.yaml": "webis-practice-pqa-agent-fixed-bc4e8c7206",
+    "medical-guard-evqa.yaml": "medical-guard-evqa-7fba64b8f9",
 }
 
 

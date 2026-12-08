@@ -1,0 +1,19 @@
+# Webis made-up IR papers, practice split (p01-p10), evqa on Claude Haiku 5.5 (Qwen not available, 8 Dec 2026).
+# Run: uv run evqa run --config configs/evqa/webis-practice-evqa.yaml --no-eval
+# Score: thesis-scorer (webis gold), see services/paper-factory/runs/webis-haiku-v2/evqa-morning.md
+name: webis-practice-evqa
+domain: webis
+mode: benchmark
+split: practice
+questions: []
+llm:
+  backend: claude
+  model: claude-haiku-5-5
+  think: false
+steps: {}
+find:
+  search_terms: true
+  screen_max_papers: 20
+  agent_max_steps: 6
+  agent: true
+closed_book: false

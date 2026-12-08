@@ -8,7 +8,7 @@ import pytest
 
 import evqa.corpus
 import evqa.lm
-from evqa.contracts import FindConfig, Name, OpenPoint, RunConfig, Spec, StepLLM
+from evqa.contracts import Dimension, FindConfig, Name, OpenPoint, RunConfig, Spec, StepLLM
 from evqa.find import find, run, spec_text
 from evqa.find import passages as P
 from evqa.find.search import find_term, rank_passages
@@ -59,9 +59,11 @@ CORPUS = {"A-1": A1, "B-2": B2, "C-3": C3}
 def spec() -> Spec:
     return Spec(qid="Q-1", question="How much does drugx lower HbA1c?", type="lookup",
                 subjects=[Name(label="drugx", known=False)], measure=Name(label="HbA1c"),
-                open_points=[OpenPoint(id="time_point", question="Which time?", choice="all"),
-                             OpenPoint(id="patient_group", question="Which patients?", choice="all")],
-                columns=["time point", "patient group"])
+                open_points=[OpenPoint(id="time", question="Which time?", choice="all"),
+                             OpenPoint(id="population", question="Which patients?", choice="all")],
+                dimensions=[Dimension(key="time", question="Which time?", why="w", type="ordered"),
+                            Dimension(key="population", question="Which patients?", why="w")],
+                columns=["time", "population"])
 
 
 def fields(prompt: str) -> dict[str, str]:
@@ -94,10 +96,10 @@ class FakeModel:
                 i, text = int(m.group(1)), m.group(3)
                 if "percentage points" in text or "| -0" in text:
                     marks.append({"id": i, "role": "value", "quote": "NOT IN TEXT" if self.bad_quotes else text[:15],
-                                  "subjects": ["drugx"], "columns": ["time point"] if "week" in text else []})
+                                  "subjects": ["drugx"], "columns": ["time"] if "week" in text else []})
                 elif "Adults with" in text:
                     marks.append({"id": i, "role": "context", "quote": text[:20], "subjects": [],
-                                  "columns": ["patient group"]})
+                                  "columns": ["population"]})
             return json.dumps({"marks": marks})
         if task == "terms":
             return json.dumps({"terms": self.terms})
@@ -132,7 +134,7 @@ def test_regex_is_tolerant_of_case_hyphen_and_space():
 
 
 def test_passages_have_exact_offsets_and_tables_keep_their_caption():
-    ps = P.split(A1)
+    ps = P.divide(A1)
     assert all(P.check(A1, p) and A1[p.start:p.end] == p.text for p in ps)
     assert not any(p.text.startswith("#") for p in ps)
     tables = [p for p in ps if p.kind == "table"]
@@ -143,7 +145,7 @@ def test_passages_have_exact_offsets_and_tables_keep_their_caption():
 
 
 def test_passages_are_ranked_by_how_many_search_words_they_hold():
-    ps = {pid: P.split(t) for pid, t in CORPUS.items()}
+    ps = {pid: P.divide(t) for pid, t in CORPUS.items()}
     top = rank_passages(ps, ["Otherdrug"], 5)
     assert top and all(ref.paper == "C-3" for ref, _ in top)
     best, n = rank_passages(ps, ["DX-77", "older adults", "HbA1c"], 1)[0]
@@ -154,7 +156,7 @@ def test_passages_are_ranked_by_how_many_search_words_they_hold():
 def test_spec_text_says_all_points_never_drop_a_paper():
     text = spec_text(spec(), {"drugx": ["DX-77"]})
     assert "names the papers use for it: DX-77" in text
-    assert "time point, patient group" in text and "never a reason to drop" in text
+    assert "time, population" in text and "never a reason to drop" in text
 
 
 # ---------------------------------------------------------------- the whole step
@@ -170,8 +172,8 @@ def test_find_discovers_the_code_name_and_keeps_its_paper(setup):
         assert h.passages
         for p in h.passages:
             assert CORPUS[h.paper][p.start:p.end] == p.text and p.quote.lower() in p.text.lower()
-    assert any(p.kind == "table" and p.columns == ["time point"] for p in kept["A-1"].passages)
-    assert any(p.role == "context" and p.columns == ["patient group"] for p in kept["A-1"].passages)
+    assert any(p.kind == "table" and p.columns == ["time"] for p in kept["A-1"].passages)
+    assert any(p.role == "context" and p.columns == ["population"] for p in kept["A-1"].passages)
     assert res.coverage["gaps_after_agent"] == []
     assert res.agent[0]["kind"] == "other_name" and res.agent[0]["outcome"] == "searched"
 
@@ -185,7 +187,7 @@ def test_agent_off_misses_the_code_name_paper(setup):
 def test_agent_steps_are_capped_by_code(setup):
     words = ["metformin", "adults", "older", "dose", "placebo", "daily", "tested", "measured"]
     fake, lm = setup(agent_reply=lambda f, n: {"kind": "search", "term": words[n - 1], "reason": "try"})
-    s = spec().model_copy(update={"columns": ["time point", "patient group", "dose", "region"]})
+    s = spec().model_copy(update={"columns": ["time", "population", "amount", "region"]})
     res = find(s, "medical", RunConfig(find=FindConfig(agent_max_steps=3)), lm=lm)
     assert len(res.agent) == 3 == fake.calls["kind"] == res.coverage["agent_steps"]
     assert any(g["name"] == "region" for g in res.coverage["gaps_after_agent"])
@@ -223,7 +225,24 @@ def test_an_absent_drug_cannot_borrow_another_drugs_name(setup):
 def test_spec_without_subject_or_measure_runs():
     s = spec().model_copy(update={"type": "list", "subjects": [], "measure": Name(label="", known=False)})
     text = spec_text(s)
-    assert "Subject: any drug" in text and "Measure: any measure" in text
+    assert "Subject: any (the question names none)" in text and "Measure: any measure" in text
+
+
+def test_spec_text_names_the_fixed_columns():
+    s = spec().model_copy(update={"dimensions": [*spec().dimensions, Dimension(
+        key="amount", question="?", why="w", type="number", fixed_value="20 mg", quote="20 mg")]})
+    assert "Fixed by the question: amount = 20 mg" in spec_text(s)
+
+
+def test_without_a_subject_the_question_fixed_name_finds_the_papers(setup):
+    """'Which drugs were tested in older adults?': the fixed name is searched when no subject is named."""
+    _, lm = setup()
+    s = spec().model_copy(update={"type": "list", "subjects": [], "measure": Name(label="", known=False),
+                                  "question": "Which drugs were tested in older adults?",
+                                  "dimensions": [Dimension(key="population", question="?", why="w",
+                                                           fixed_value="older adults", quote="in older adults")]})
+    res = find(s, "medical", RunConfig(find=FindConfig(agent=False)), lm=lm)
+    assert {h.paper for h in res.hits + res.dropped} == {"B-2"}
 
 
 def test_a_quote_shortened_with_an_ellipsis_checks_piece_by_piece():
@@ -246,7 +265,7 @@ def test_search_terms_are_checked_by_code_and_never_become_names(setup):
     res = find(spec(), "medical", RunConfig(find=FindConfig(agent=False)), lm=lm)
     why = {t["term"]: t["why"] for t in res.coverage["search_terms"]}
     assert why == {"Otherdrug": "", "A1c": "not in any paper", "glycated haemoglobin": "not in any paper",
-                   "Glucophage": "target not in the spec", "change": "too general"}
+                   "Glucophage": "target not in the spec", "change": ""}   # "too general" needs >= 5 papers
     assert [h.paper for h in res.dropped] == ["C-3"] and res.dropped[0].sources == ["terms"]
     assert res.dropped[0].screen == "no" and {h.paper for h in res.hits} == {"A-1"}
     assert res.aliases == [] and fake.calls["terms"] == 1

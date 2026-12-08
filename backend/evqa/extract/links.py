@@ -3,19 +3,21 @@
     links = run(spec, rows, cfg, lm=None, verifier=None)      # run.py writes <qid>/links.jsonl
 
 Only pairs Answer must compare are judged (code picks them, capped by `cfg.links.max_pairs`):
-  question pairs  QUESTION vs every setting set of a candidate row (checked quote, spec subject), on the fixed
-                  dimensions the row itself does not carry (row-level slots are compared by Answer per row).
-  set pairs       two setting sets of different papers that both hold candidate rows of one subject, on the open
-                  dimensions (so Answer can put their rows in one cell). Two sets of one paper were read as distinct
-                  combinations: "different" by code, no call.
+  question pairs  QUESTION vs every cell set of a candidate row (checked quote, spec subject), on the question's
+                  fixed setting columns.
+  set pairs       two cell sets of different papers that both hold candidate rows of one subject, on the open
+                  setting columns (so Answer can put their rows in one cell). Two sets of one paper hold different
+                  cells: "different" by code, no call.
 Per pair (docs/prompt-writing.md): one generator call (LinkSettings: verdict, differing dimensions, a quote from
 each side) and one separate blind verifier call (VerifyLink: verdict and differing dimensions, no generator output).
 Code checks: verdict on the list; differing keys are judged keys; "same" has none, "different" has some; each quote
 lies inside one of its side's setting quotes (anchor normalisation; the question side: inside the question text).
 Failed checks: one repair call with them, then "unknown". Accepted verdict = the generator's when the checks pass and
 the verifier gives the same verdict, else "unknown" (disagreement kept: both verdicts stay in the Link).
-Code only, no call: identical stated values on every judged dimension -> "same"; nothing stated on one side ->
-"unknown". Pairs over the cap -> "unknown" (by="cap").
+Code first, per column (answer/canon.same by the column's type: amounts by number and unit, names by canonical
+text): a column code finds different -> "different"; a column not stated on a side -> "unknown"; every column the same
+-> "same". Only the columns code cannot decide go to the model (a name written two ways). Pairs over the cap ->
+"unknown" (by="cap").
 """
 from __future__ import annotations
 
@@ -27,6 +29,7 @@ from typing import Literal
 import dspy
 from pydantic import BaseModel, Field
 
+from evqa.answer import canon
 from evqa.contracts import QUESTION, Dimension, Link, LinkConfig, Row, RunConfig, Setting, SettingSet, Spec
 from evqa.extract import anchor
 from evqa.llm import service_failed
@@ -34,9 +37,14 @@ from evqa.llm import service_failed
 log = logging.getLogger(__name__)
 NOT_STATED = "not stated"
 VERDICTS = ("same", "different", "unknown")
-from evqa.spec.dimensions_v3 import ROW_FIELDS   # dimensions a Row carries itself; Answer checks them per row
 
 
+# link-settings-v2 (8 Dec 2026): LinkSettings got a retrieval example (examples from more than one field); the model
+# now judges only the columns code cannot decide. v1: extract/links.py at git commit 71852d9
+# link-settings-v3, verify-link-v2 (8 Dec 2026, overfitting fix 1): the retrieval, patient and ML examples (CoralQA,
+# adults with asthma, few-shot prompting) are replaced by crop, school and materials ones (fields no test set uses);
+# rules unchanged.
+# The v2 texts were not committed: a copy is in runs/evqa/prompts-before-overfit-fix1/ (git-ignored).
 class LinkDraft(BaseModel):
     verdict: Literal["same", "different", "unknown"] = "unknown"
     differs_on: list[str] = Field(default_factory=list)
@@ -54,15 +62,18 @@ class LinkSettings(dspy.Signature):
     settle it). differs_on lists the dimension keys that differ (empty unless different). quote_a and quote_b are
     copied from one quote of set_a and of set_b that support the verdict ("" for unknown).
 
-    Medicine: dimensions [{"key":"population"}], set_a [{"dimension":"population","value":"adults with asthma",
-    "quote":"adults with asthma were enrolled"}], set_b [{"dimension":"population","value":"asthmatic adults",
-    "quote":"We recruited asthmatic adults"}] -> {"verdict":"same","differs_on":[],"quote_a":"adults with asthma",
-    "quote_b":"asthmatic adults"}.
+    Crops: dimensions [{"key":"site"}], set_a value "Brookmoor", set_b value "the Brookmoor field station" ->
+    {"verdict":"same","differs_on":[],"quote_a":"Brookmoor","quote_b":"the Brookmoor field station"}.
+    School: dimensions [{"key":"pupils"}], set_a [{"dimension":"pupils","value":"pupils with dyslexia",
+    "quote":"pupils with dyslexia took part"}], set_b [{"dimension":"pupils","value":"dyslexic pupils",
+    "quote":"We worked with dyslexic pupils"}] -> {"verdict":"same","differs_on":[],"quote_a":"pupils with dyslexia",
+    "quote_b":"dyslexic pupils"}.
     Materials: dimensions [{"key":"processing"}], set_a value "annealed at 600 C", set_b value "as-cast" ->
     {"verdict":"different","differs_on":["processing"],"quote_a":"annealed at 600 C","quote_b":"as-cast"}.
-    ML: dimensions [{"key":"prompting"}], set_a value "few-shot", set_b value "not stated" ->
+    School: dimensions [{"key":"grouping"}], set_a value "small groups", set_b value "not stated" ->
     {"verdict":"unknown","differs_on":[],"quote_a":"","quote_b":""}.
-    A narrower condition is not the same as a broader one (children with asthma vs patients with asthma: different).
+    A narrower condition is not the same as a broader one (grade 3 pupils with dyslexia vs pupils with dyslexia:
+    different).
     """
     dimensions: str = dspy.InputField()
     set_a: str = dspy.InputField()
@@ -82,8 +93,8 @@ class VerifyLink(dspy.Signature):
     Input: dimensions is a JSON list of {key, question}; set_a and set_b are JSON lists of {dimension, value, quote}.
     Output: verdict "same", "different" or "unknown" and differs_on, the differing dimension keys. Judge only from the
     values and quotes given; a missing or vague value gives "unknown"; a narrower condition is different from a
-    broader one. Example: temperature "500 C" vs "500 degrees Celsius" -> same; dataset "test split" vs "validation
-    split" -> different, ["dataset"]; population "adults" vs "not stated" -> unknown.
+    broader one. Example: temperature "500 C" vs "500 degrees Celsius" -> same; soil "clay loam" vs "sandy loam" ->
+    different, ["soil"]; pupils "grade 5" vs "not stated" -> unknown.
     """
     dimensions: str = dspy.InputField()
     set_a: str = dspy.InputField()
@@ -100,12 +111,12 @@ def candidates(spec: Spec, rows: list[Row]) -> list[Row]:
 
 
 def fixed_dims(spec: Spec) -> list[Dimension]:
-    """Fixed dimensions the question links decide (row-level slots are compared per row by Answer)."""
-    return [d for d in spec.dimensions if d.fixed_value and d.key not in ROW_FIELDS]
+    """The question's fixed setting columns (every row's fit to them is decided by a question link)."""
+    return spec.fixed_dims()
 
 
 def open_dims(spec: Spec) -> list[Dimension]:
-    return [d for d in spec.dimensions if not d.fixed_value and d.key not in ROW_FIELDS]
+    return [d for d in spec.dimensions if not d.fixed_value and d.kind == "setting"]
 
 
 def question_set(spec: Spec) -> SettingSet:
@@ -142,12 +153,14 @@ def _view(s: SettingSet, dims: list[Dimension]) -> list[dict]:
 
 
 def _inside(quote: str, side: SettingSet, question: str) -> bool:
-    n = anchor.normalize(quote)
+    n = anchor.normalize(quote).lower()
     if not n:
         return False
-    if side.id == QUESTION:
-        return n in anchor.normalize(question)
-    return any(n in anchor.normalize(x.quote) for x in side.settings if x.quote)
+    if side.id == QUESTION:   # the question, or a value the user's answer fixed
+        return n in anchor.normalize(question).lower() or any(n in anchor.normalize(x.value).lower()
+                                                              for x in side.settings)
+    return any(n in anchor.normalize(x.quote).lower() or n in anchor.normalize(x.value).lower()
+               for x in side.settings if x.quote)
 
 
 def check(draft: LinkDraft, a: SettingSet, b: SettingSet, dims: list[Dimension], question: str) -> list[str]:
@@ -169,21 +182,43 @@ def check(draft: LinkDraft, a: SettingSet, b: SettingSet, dims: list[Dimension],
     return fails
 
 
+def per_column(a: SettingSet, b: SettingSet, dims: list[Dimension]) -> dict[str, bool | None | str]:
+    """Code's verdict per column: True same, False different, NOT_STATED (a side does not state it), None (the
+    model must judge)."""
+    va, vb = _view(a, dims), _view(b, dims)
+    out: dict[str, bool | None | str] = {}
+    for d, x, y in zip(dims, va, vb, strict=True):
+        if NOT_STATED in (x["value"], y["value"]) or not x["value"].strip() or not y["value"].strip():
+            out[d.key] = NOT_STATED
+        else:
+            out[d.key] = canon.same(d.type, x["value"], y["value"])
+    return out
+
+
 def by_code(a: SettingSet, b: SettingSet, dims: list[Dimension]) -> Link | None:
     """The cases code decides without a call (module doc), else None."""
     keys = [d.key for d in dims]
     if a.id != QUESTION and a.paper == b.paper:
         return Link(a=a.id, b=b.id, dimensions=keys, verdict="different", by="code",
-                    note="two setting sets of one paper are distinct combinations")
-    va, vb = _view(a, dims), _view(b, dims)
-    if any(x["value"] == NOT_STATED for x in va) or any(x["value"] == NOT_STATED for x in vb):
-        if all(x["value"] == NOT_STATED for x in vb) or all(x["value"] == NOT_STATED for x in va):
-            return Link(a=a.id, b=b.id, dimensions=keys, verdict="unknown", by="code",
-                        note="one side states none of the dimensions")
-        return None
-    if all(anchor.normalize(x["value"]).lower() == anchor.normalize(y["value"]).lower() for x, y in zip(va, vb, strict=True)):
-        return Link(a=a.id, b=b.id, dimensions=keys, verdict="same", by="code", note="identical stated values")
+                    note="two cell sets of one paper are distinct combinations")
+    got = per_column(a, b, dims)
+    differ = [k for k, v in got.items() if v is False]
+    if differ:
+        return Link(a=a.id, b=b.id, dimensions=keys, verdict="different", differs_on=differ, by="code",
+                    note="different values (code: " + ", ".join(differ) + ")")
+    missing = [k for k, v in got.items() if v == NOT_STATED]
+    if missing:
+        return Link(a=a.id, b=b.id, dimensions=keys, verdict="unknown", by="code",
+                    note="not stated: " + ", ".join(missing))
+    if all(v is True for v in got.values()):
+        return Link(a=a.id, b=b.id, dimensions=keys, verdict="same", by="code", note="same values (code)")
     return None
+
+
+def undecided(a: SettingSet, b: SettingSet, dims: list[Dimension]) -> list[Dimension]:
+    """The columns code could not decide (the model judges only these)."""
+    got = per_column(a, b, dims)
+    return [d for d in dims if got[d.key] is None]
 
 
 # ---------------------------------------------------------------- calls
@@ -257,7 +292,9 @@ def run(spec: Spec, rows: list[Row], cfg: RunConfig, lm: dspy.BaseLM | None = No
             from evqa.lm import make_lm
             lm = make_lm(cfg.llm_for("link"))
         calls += 1
-        out.append(judge(a, b, dims, spec.question, lm, verifier, links_cfg.verifier))
+        link = judge(a, b, undecided(a, b, dims) or dims, spec.question, lm, verifier, links_cfg.verifier)
+        link.dimensions = [d.key for d in dims]
+        out.append(link)
     return out
 
 

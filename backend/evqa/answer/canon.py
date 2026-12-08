@@ -1,110 +1,125 @@
-"""Canonical forms of slot values, so rows that say the same thing in other words group together. No LLM.
+"""Canonical forms of cell values by column type, so values that say the same thing in other words group together.
+No LLM, no word lists: a column's type (contracts.ColumnType) decides how its values are read.
 
-    slot("time point") -> "time_point"        slot names from the spec (labels or ids) to one key
-    time("week 24") == time("24 weeks") == time("24-week") == "24 wk"
-    dose("20 mg daily") == dose("20mg") == "20 mg"
-    group("Adults with type 2 diabetes who are taking metformin") == group("adults with type 2 diabetes on metformin")
-    value(slot, text) -> the canonical text for any slot; sort_key(slot, text) orders time and dose by number.
+    amount("24 weeks") == amount("week 24") == Amount(24, "week")      the one number of a text and the word next to it
+    amount("50,000") == amount("50k") == Amount(50000, "")
+    value("ordered", "Week 24") == value("ordered", "24 weeks")         canonical text (for keys and table cells)
+    same(type, a, b) -> True | False | None                             None: code cannot decide (the model links it)
+    sort_key(type, text)                                                 amounts by size (units converted), names by letters
 
-Used by Extract (merge key) and Answer (filter, columns, groups). Text that does not parse stays as written
-(lower-cased, spaces collapsed), so nothing is silently merged.
+Used by Extract (merge key), Link (code verdicts) and Answer (fit, columns, groups). Text that does not parse stays as
+written (lower-cased, spaces collapsed), so nothing is silently merged.
 """
 from __future__ import annotations
 
 import re
-from decimal import Decimal
+from dataclasses import dataclass
+from decimal import Decimal, InvalidOperation
 
 from evqa import norm
 
-SLOTS = {"time_point": ("time point", "time", "week", "time_point", "timepoint", "visit"),
-         "patient_group": ("patient group", "patient_group", "patients", "population", "context", "group"),
-         "dose": ("dose", "dosage", "dose level"),
-         "subject": ("subject", "drug", "treatment", "intervention", "candidate"),
-         "comparator": ("comparator", "control"),
-         "measure": ("measure", "outcome", "endpoint")}
-_SLOT = {_w: key for key, words in SLOTS.items() for _w in words}
-
-TIME_UNITS = {"week": "wk", "weeks": "wk", "wk": "wk", "wks": "wk", "month": "mo", "months": "mo", "mo": "mo",
-              "day": "d", "days": "d", "d": "d", "year": "yr", "years": "yr", "yr": "yr", "yrs": "yr"}
-TO_WEEKS = {"wk": Decimal(1), "mo": Decimal("4.348"), "d": Decimal(1) / Decimal(7), "yr": Decimal("52.18")}
-_NUM = r"(\d+(?:\.\d+)?)"
-_TUNIT = r"(weeks?|wks?|months?|mo|days?|d|years?|yrs?)"
-TIME_BEFORE = re.compile(r"\b" + _TUNIT + r"\s*" + _NUM + r"\b", re.I)          # week 24
-TIME_AFTER = re.compile(r"\b" + _NUM + r"\s*-?\s*" + _TUNIT + r"\b", re.I)       # 24 weeks, 24-week
-# filler words that do not change who the patients are ("adults ... who are taking metformin" = "... on metformin")
-FILLER = {"a", "an", "the", "who", "are", "is", "were", "was", "already", "with", "on", "taking", "take", "takes",
-          "receiving", "treated", "using", "in", "of", "and", "patients", "patient", "people", "participants",
-          "adults", "adult", "subjects", "background", "therapy", "treatment", "existing", "current", "currently",
-          "stable", "t2d", "t2dm"}
-SPELL = {"t2d": "type 2 diabetes", "t2dm": "type 2 diabetes", "type ii": "type 2"}
+NOT_STATED = "not stated"
+_NUM = re.compile(r"(?<![\w.])[-−]?\d{1,3}(?:,\d{3})+(?:\.\d+)?(?![\d,])|(?<![\w.])[-−]?\d+(?:\.\d+)?(?:\s?[kKmM](?![a-zA-Z]))?")
+_WORD = re.compile(r"[A-Za-zµ%]+")
+_SCALE = {"k": Decimal(1000), "m": Decimal(1000000)}
 
 
-def slot(name: str) -> str:
-    """The slot key of a spec column, fixed key or open-point id; unknown names keep their own key."""
-    key = re.sub(r"[\s\-]+", " ", name.strip().lower())
-    return _SLOT.get(key, key.replace(" ", "_"))
+@dataclass(frozen=True)
+class Amount:
+    number: Decimal
+    unit: str          # a unit norm.py knows (its IRI), "" when none
 
 
-def _plain(text: str) -> str:
-    return re.sub(r"\s+", " ", text.strip().lower()).strip(" .,;:")
+def plain(text: str) -> str:
+    return re.sub(r"\s+", " ", (text or "").strip().lower()).strip(" .,;:()")
 
 
-def _num(text: str) -> str:
-    d = Decimal(text)
-    return format(d.normalize(), "f") if d == d.to_integral_value() else text
+
+def numbers(text: str) -> list[Decimal]:
+    """Every number written in `text` ("50,000" and "50k" are 50000)."""
+    out = []
+    for m in _NUM.finditer(text or ""):
+        raw = m.group(0).replace("−", "-").replace(",", "").replace(" ", "")
+        scale = Decimal(1)
+        if raw[-1:].lower() in _SCALE:
+            scale, raw = _SCALE[raw[-1].lower()], raw[:-1]
+        try:
+            out.append(Decimal(raw) * scale)
+        except InvalidOperation:
+            continue
+    return out
 
 
-def time(text: str) -> str:
-    """'week 24', '24 weeks', '24-week', 'Week 24' -> '24 wk'. Text without a number and time unit stays plain."""
-    m = TIME_BEFORE.search(text)
-    if m:
-        return f"{_num(m.group(2))} {TIME_UNITS[m.group(1).lower()]}"
-    m = TIME_AFTER.search(text)
-    if m:
-        return f"{_num(m.group(1))} {TIME_UNITS[m.group(2).lower()]}"
-    return _plain(text)
-
-
-def dose(text: str) -> str:
-    """'20 mg daily', '20mg once daily', 'Brenoxalin 20 mg' -> '20 mg'. Without a number with a unit: plain text."""
+def amount(text: str) -> Amount | None:
+    """The single amount of `text`: exactly one number, with the unit norm.py reads next to it (after it, or a unit
+    word right before it: "week 24"). Other words next to the number are not a unit (within one column they name the
+    same kind of thing: "top 100" = "depth 100"). None when the text holds no number or more than one."""
+    text = text or ""
+    found = list(_NUM.finditer(text))
+    nums = numbers(text)
+    if len(found) != 1 or len(nums) != 1:
+        return None
+    m = found[0]
+    unit = ""
     for f in norm.find_values(text):
-        if f.value.unit and f.value.value is not None:
-            sym = norm.units().get(f.value.unit, {}).get("symbol", "")
-            if sym and norm.units()[f.value.unit]["dimension"] not in ("A0E0L0I0M0H0T1D0",):   # not a time
-                return f"{_num(str(abs(f.value.value)))} {sym}"
-    return _plain(text)
+        if f.value.unit and f.value.value is not None and abs(f.value.value) == abs(nums[0]):
+            unit = f.value.unit
+            break
+    if not unit:
+        before = list(_WORD.finditer(text[:m.start()]))
+        if before and not text[before[-1].end():m.start()].strip(" -:"):
+            unit = norm.unit_of_word(before[-1].group(0)) or ""
+    return Amount(nums[0], unit)
 
 
-def group(text: str) -> str:
-    """Patient group as one comparable key: lower case, fillers dropped, words sorted."""
-    low = _plain(text)
-    for short, long in SPELL.items():
-        low = re.sub(rf"\b{short}\b", long, low)
-    words = [w for w in re.findall(r"[a-z0-9]+", low) if w not in FILLER]
-    return " ".join(sorted(set(words)))
+def _base(a: Amount) -> tuple[Decimal, str]:
+    """The amount in its dimension's base unit when norm.py knows the unit, else as written."""
+    info = norm.units().get(a.unit)
+    if info and info.get("multiplier"):
+        return (a.number * Decimal(str(info["multiplier"]))).normalize(), str(info.get("dimension", a.unit))
+    return a.number, a.unit
 
 
-def value(slot_key: str, text: str | None) -> str:
-    """The canonical text of a slot value (for keys and for table cells)."""
-    if text is None or not str(text).strip():
+def value(kind: str, text: str | None) -> str:
+    """The canonical text of a cell value of a column of type `kind`."""
+    if text is None or not str(text).strip() or plain(str(text)) == NOT_STATED:
         return ""
-    if slot_key == "time_point":
-        return time(text)
-    if slot_key == "dose":
-        return dose(text)
-    if slot_key == "patient_group":
-        return group(text)
-    return _plain(text)
+    a = amount(str(text))
+    if a is not None and (kind in ("number", "ordered") or a.unit):   # a name cell holding a measured amount
+        n, u = _base(a)                                              # ("50 mg daily") reads as that amount
+        return f"{format(n.normalize(), 'f')} {u}".strip()
+    return re.sub(r"[^a-z0-9%@.+]+", " ", plain(str(text))).strip()
 
 
-def sort_key(slot_key: str, text: str) -> tuple:
-    """Orders time points and doses by size ('12 wk' < '24 wk' < '6 mo'; '5 mg' < '10 mg'), other text by letters."""
-    if slot_key == "time_point":
-        m = re.fullmatch(_NUM + r" (wk|mo|d|yr)", text)
-        if m:
-            return (0, Decimal(m.group(1)) * TO_WEEKS[m.group(2)], "")
-    if slot_key == "dose":
-        m = re.fullmatch(_NUM + r" (\S+)", text)
-        if m:
-            return (0, Decimal(m.group(1)), m.group(2))
-    return (1, Decimal(0), text)
+def same(kind: str, a: str | None, b: str | None) -> bool | None:
+    """Do two cell values mean the same? True/False when code can tell, None when it cannot (the model links them).
+    Amounts: same number (units converted when both are known; a unit word on one side only is not a difference).
+    Names: the same canonical text is the same; anything else is for the model."""
+    va, vb = value(kind, a), value(kind, b)
+    if not va or not vb:
+        return None
+    if va == vb:
+        return True
+    if kind in ("number", "ordered"):
+        x, y = amount(str(a)), amount(str(b))
+        if x is None or y is None:
+            return None
+        (nx, ux), (ny, uy) = _base(x), _base(y)
+        if ux and uy and ux != uy:
+            return None                       # different kinds of unit: not comparable by code
+        if not (ux and uy) and x.number != y.number:
+            return False
+        return nx == ny if (ux and uy) else True
+    return None
+
+
+def sort_key(kind: str, text: str) -> tuple:
+    """Amounts by size (units converted), then other text by letters; "not stated" last."""
+    if not text or plain(text) == NOT_STATED:
+        return (2, Decimal(0), "")
+    if kind in ("number", "ordered"):
+        a = amount(text)
+        if a is not None:
+            n, u = _base(a)
+            return (0, n, u)
+    return (1, Decimal(0), plain(text))

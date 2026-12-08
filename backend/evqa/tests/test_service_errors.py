@@ -15,7 +15,7 @@ from pydantic import ValidationError
 
 from evqa import lm, slots
 from evqa.contracts import Dimension, Row, RunConfig, Setting, SettingSet
-from evqa.extract import links, settings_v2
+from evqa.extract import cells, links
 from evqa.llm import LLMError, ServiceError, service_failed
 from modelcall.dspy_lm import RecordedLM
 
@@ -53,13 +53,14 @@ def test_dspy_passes_the_transport_error_through_unwrapped():
 def test_link_and_setting_steps_raise_on_a_failed_service():
     def ask(text):
         raise urllib.error.URLError("connection refused")
-    dims = [Dimension(key="dose", question="Which dose?", why="")]
-    sets = [SettingSet(id=f"P/s{i}", paper="P", settings=[Setting(dimension="dose", value=v)], label=v)
+    dims = [Dimension(key="amount", question="Which amount?", why="")]
+    sets = [SettingSet(id=f"P/s{i}", paper="P", settings=[Setting(dimension="amount", value=v, quote=v)], label=v)
             for i, v in enumerate(["10 mg", "20 mg"])]
     with pytest.raises(urllib.error.URLError):
         links.judge(sets[0], sets[1], dims, "question", RecordedLM("f", ask), None)
-    with pytest.raises(urllib.error.URLError):
-        settings_v2.assign(Row(paper="P", subject="d", measure="m", raw="1", quote="q"), sets, "", RecordedLM("f", ask))
+    row = Row(paper="P", subject="d", measure="m", raw="1", quote="q", setting_set=sets[0], settings=sets[0].id)
+    with pytest.raises(urllib.error.URLError):                     # the cell verifier
+        cells.verify([row], dims, "10 mg", RecordedLM("f", ask))
 
 
 # ---------------------------------------------------------------- W2: retries in lm.py

@@ -1,7 +1,7 @@
 """Find v0: from a locked Spec to the papers and passages that hold its values.
 
-    hits = evqa.find.run(spec, "medical", cfg)            # list[FindHit], kept papers only
-    res = evqa.find.find(spec, "medical", cfg)            # FindResult: hits + dropped papers + agent log + coverage
+    hits = evqa.find.run(spec, "webis", cfg)              # list[FindHit], kept papers only
+    res = evqa.find.find(spec, "webis", cfg)              # FindResult: hits + dropped papers + agent log + coverage
 
 Sub-steps (each one's findings are kept in FindHit.details and FindResult):
 1. regex   (code)  every subject name/synonym as a tolerant whole word over every paper.
@@ -18,7 +18,7 @@ Sub-steps (each one's findings are kept in FindHit.details and FindResult):
 6. agent   (LLM+code, cfg.find.agent) one gap at a time: the model proposes one term seen in the papers' text,
                    code checks it occurs in the corpus and re-runs regex + screen + mark. The number of model
                    steps is capped by code at cfg.find.agent_max_steps. Every subject first gets an "other names?"
-                   gap, because a paper that calls the drug only by a code name leaves no coverage hole.
+                   gap, because a paper that calls the subject only by a code name leaves no coverage hole.
 Reads papers only through evqa.corpus.papers."""
 from __future__ import annotations
 
@@ -43,8 +43,7 @@ SNIPPET_CHARS = 200           # agent text: characters each side of a name match
 AGENT_SNIPPETS = 12
 MAX_SEARCH_TERMS = 12         # model terms read per question
 MAX_TERM_WORDS = 6
-GENERAL = set("level levels change changes effect effects result results outcome outcomes value values patients "
-              "treatment therapy drug drugs dose doses study trial measure".split())   # too general to search
+GENERAL_SHARE = 0.8           # a model term written in more than this share of the papers is too general to search
 
 
 class FindResult(BaseModel):
@@ -82,20 +81,23 @@ def spec_text(spec: Spec, found: dict[str, list[str]] | None = None) -> str:
     if spec.comparator:
         lines.append(f"Compared with: {spec.comparator.label}")
     if not spec.subjects:
-        lines.append("Subject: any drug (the question names none)")
+        lines.append("Subject: any (the question names none)")
     m = spec.measure
     if not m.label:
         lines.append("Measure: any measure (the question names none)")
     else:
         lines.append(f"Measure: {m.label}" + (f" (other names: {', '.join(m.synonyms)})" if m.synonyms else "")
                      + (f"; {m.definition}" if m.definition else ""))
-    fixed = {**spec.fixed, **{_label(o.id): o.choice for o in spec.open_points if o.choice.strip().lower() != "all"}}
-    lines.append("Fixed: " + ("; ".join(f"{_label(k)} = {v}" for k, v in fixed.items()) if fixed else "nothing"))
-    alls = [_label(o.id) for o in spec.open_points if o.choice.strip().lower() == "all"]
-    if alls:
-        lines.append("Open, answered \"all\" (show every value, never a reason to drop a paper): " + ", ".join(alls))
+    fixed = {d.key: d.fixed_value for d in spec.fixed_dims()}
+    fixed.update({o.id: o.choice for o in spec.open_points if o.id in ("measure_variant",)
+                  and o.choice.strip().lower() not in ("all", "as the papers report it")})
+    lines.append("Fixed by the question: " + ("; ".join(f"{k} = {v}" for k, v in fixed.items()) if fixed else
+                                              "nothing"))
     if spec.columns:
-        lines.append("Answer columns: " + ", ".join(spec.columns))
+        lines.append("Open columns, every value shown (never a reason to drop a paper): " + ", ".join(spec.columns))
+    asked = [d.key for d in spec.dimensions if d.kind == "result"]
+    if asked:
+        lines.append("Also asked about the values: " + ", ".join(asked))
     return "\n".join(lines)
 
 
@@ -106,12 +108,13 @@ class _Find:
         self.spec, self.cfg = spec, cfg
         self.workers = cap_for(cfg.llm_for("find").backend)   # pool size: the call cap of Find's backend
         self.texts = corpus.papers(domain)
-        self.passages = {pid: P.split(t) for pid, t in self.texts.items()}
+        self.passages = {pid: P.divide(t) for pid, t in self.texts.items()}
         self._lm = lm
         self._log = log or (lambda e: None)
         self.names = {s.label: [s.label, *s.synonyms] for s in spec.subjects}
         self.found: dict[str, list[str]] = {}          # subject -> other names found by the agent
         self.measure_terms = [t for t in (spec.measure.label, *spec.measure.synonyms) if t.strip()]
+        self.setting_terms = [d.fixed_value for d in spec.fixed_dims() if d.type == "name" and d.fixed_value.strip()]
         self.terms: dict[str, list[str]] = {}          # "measure" or subject label -> model search terms code kept
         self.details: dict[str, dict[str, Any]] = {}   # paper -> details (regex, terms, agent, screen passages, ...)
         self.sources: dict[str, set[str]] = {}
@@ -168,7 +171,8 @@ class _Find:
     def search_words(self) -> list[str]:
         """Every word Find searches: subject names (with found other names), subject terms, measure words."""
         subj = [t for ts in self.names.values() for t in ts]
-        return subj + [t for k, ts in self.terms.items() if k != "measure" for t in ts] + self.measure_words()
+        return subj + [t for k, ts in self.terms.items() if k != "measure" for t in ts] + self.measure_words() + \
+            self.setting_terms
 
     def search_terms(self) -> None:
         """Step 2: the model proposes other wordings; code keeps a term only when it is aimed at a spec target, short,
@@ -192,10 +196,11 @@ class _Find:
                 why = "no word in it"
             elif term.lower() in known:
                 why = "already known"
-            elif term.lower() in GENERAL:
-                why = "too general"
             elif not any(find_term(term, text) for text in self.texts.values()):
                 why = "not in any paper"
+            elif len(self.texts) >= 5 and sum(bool(find_term(term, text)) for text in self.texts.values()) > \
+                    GENERAL_SHARE * len(self.texts):
+                why = "too general (in most papers)"
             log.append({"target": target or t.target, "term": term, "kept": not why, "why": why})
             if not why:
                 known.add(term.lower())
@@ -282,13 +287,13 @@ class _Find:
                 p = ps[m.id].model_copy(update={
                     "role": m.role, "quote": self._quote_part(m.quote, ps[m.id].text) or m.quote,
                     "subjects": sorted(set(subjects)),
-                    "columns": self._canon(m.columns, self.spec.columns)})
+                    "columns": self._canon(m.columns, self.mark_columns())})
                 if m.id in got:   # the same passage marked twice: keep the union
                     old = got[m.id]
                     p = p.model_copy(update={
                         "role": "value" if "value" in (old.role, p.role) else "context",
                         "subjects": sorted(set(old.subjects) | set(p.subjects)),
-                        "columns": [c for c in self.spec.columns if c in old.columns or c in p.columns]})
+                        "columns": [c for c in self.mark_columns() if c in old.columns or c in p.columns]})
                 got[m.id] = p
             if failed:
                 rejected.append({"id": [i for c in failed for i in c], "quote": "", "why": "reply unreadable"})
@@ -301,6 +306,10 @@ class _Find:
             d["marks"] = sorted(got)
             d["marks_rejected"] = rejected
             self._log({"kind": "mark", "paper": pid, "marked": sorted(got), "rejected": len(rejected)})
+
+    def mark_columns(self) -> list[str]:
+        """Column keys a mark may name: every column of the question (fixed, open and result columns)."""
+        return [d.key for d in self.spec.dimensions]
 
     def _check_mark(self, pid: str, m: Any, chunk: list[int]) -> str:
         """Code acceptance of one mark; '' when accepted, else the reason."""
@@ -428,8 +437,8 @@ class _Find:
     def _search(self, gap: dict[str, str], kind: str, term: str, shown: str, entry: dict[str, Any]) -> None:
         if kind == "other_name" and gap["kind"] in ("alias", "subject"):
             # code checks: the name is in the text the agent saw, and some paper writes it next to a name the
-            # subject already has ("brenoxalin (BRN-233)"); else a drug no paper mentions could borrow another
-            # drug's name and its values
+            # subject already has ("brenoxalin (BRN-233)"); else a subject no paper mentions could borrow another
+            # subject's name and its values
             if find_term(term, shown) and self.next_to_known(gap["name"], term):
                 self.names[gap["name"]].append(term)
                 self.found.setdefault(gap["name"], []).append(term)
@@ -486,9 +495,14 @@ class _Find:
             for t in ts if k != "measure" else []:
                 for pid, n in self.regex(t, "terms", key="terms").items():
                     term_hits[pid] = term_hits.get(pid, 0) + n
-        no_subject = not self.spec.subjects   # measure words make candidates only when no subject is named
+        no_subject = not self.spec.subjects   # measure words and the question's fixed names (a collection, a
+        # population) make candidates only when no subject is named ("which systems were tested on X?")
         for t in self.measure_words():
             for pid, n in self.regex(t, "terms", key="measure_regex", candidate=no_subject).items():
+                if no_subject:
+                    term_hits[pid] = term_hits.get(pid, 0) + n
+        for t in self.setting_terms:
+            for pid, n in self.regex(t, "terms", key="setting_regex", candidate=no_subject).items():
                 if no_subject:
                     term_hits[pid] = term_hits.get(pid, 0) + n
         cands = sorted(self.sources, key=lambda pid: (pid not in regex_hits, -regex_hits.get(pid, 0),

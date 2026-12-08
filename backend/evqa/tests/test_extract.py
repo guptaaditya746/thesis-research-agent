@@ -6,7 +6,7 @@ import json
 import pytest
 
 from evqa import extract
-from evqa.contracts import FindHit, Name, Passage, RunConfig, Spec
+from evqa.contracts import Dimension, FindHit, Name, Passage, RunConfig, Spec
 from evqa.extract import anchor
 from evqa.extract.core import spec_text
 from evqa.norm import PP
@@ -35,20 +35,40 @@ PASSAGE = Passage(start=START, end=len(PAPER), text=PAPER[START:])
 SPEC = Spec(qid="Q-t", question="How much does zelnorin lower HbA1c?", type="lookup",
             subjects=[Name(label="zelnorin")], comparator=Name(label="placebo"),
             measure=Name(label="HbA1c change", synonyms=["change in HbA1c from baseline"]),
-            columns=["dose", "time point", "patient group"])
+            columns=["amount", "time", "population"],
+            dimensions=[Dimension(key="amount", question="?", why="w", type="number"),
+                        Dimension(key="time", question="?", why="w", type="ordered"),
+                        Dimension(key="population", question="?", why="w")])
 GROUP = "adults with type 2 diabetes on metformin"
+GROUP_QUOTE = "Adults with type 2 diabetes on metformin took Zelnorin."
 
 
-def draft(raw, quote, dose="10 mg daily", time="week 12", subject="Zelnorin", measure="HbA1c", unit="percentage points"):
-    return {"subject": subject, "comparator": "placebo", "measure": measure, "patient_group": GROUP, "dose": dose,
-            "time_point": time, "statistic": "mean difference vs placebo", "raw": raw, "unit": unit, "quote": quote}
+def draft(raw, quote, dose="10 mg daily", time="week 12", subject="Zelnorin", measure="HbA1c", unit="percentage points",
+          cell_quote=None):
+    cq = cell_quote or quote
+    return {"subject": subject, "comparator": "placebo", "measure": measure,
+            "cells": [{"column": "amount", "value": dose, "quote": cq}, {"column": "time", "value": time, "quote": cq},
+                      {"column": "population", "value": GROUP, "quote": GROUP_QUOTE}],
+            "statistic": "mean difference vs placebo", "raw": raw, "unit": unit, "quote": quote}
+
+
+def answer_for(prompt, drafts):
+    """ExtractRows gets the drafts; the cell verifier supports every candidate."""
+    if "candidates" in prompt and "verdicts" in prompt:
+        ids = []
+        for line in prompt.splitlines():
+            if line.strip().startswith("[{") and '"id"' in line:
+                ids = [c["id"] for c in json.loads(line.strip())]
+                break
+        return json.dumps({"verdicts": [{"id": i, "supported": True} for i in ids]})
+    return json.dumps({"rows": drafts})
 
 
 def run_with(drafts, seen=None):
     def ask(prompt):
         if seen is not None:
             seen.append(prompt)
-        return json.dumps({"rows": drafts})
+        return answer_for(prompt, drafts)
     hit = FindHit(paper="P-t", screen="yes", passages=[PASSAGE])
     return extract.run(SPEC, [hit], "medical", RunConfig(), lm=RecordedLM("fake", ask), texts={"P-t": PAPER})
 
@@ -94,14 +114,22 @@ def test_ambiguous_anchor_picks_the_occurrence_inside_the_passage():
 def test_table_row_and_sentence_with_the_same_value_merge():
     rows = run_with([draft("-0.57", "| 10 mg daily | week 12 | −0.57 |", dose="10 mg daily", time="week 12"),
                      draft("lowered HbA1c by 0.57", "At week 12, Zelnorin 10 mg lowered HbA1c by 0.57 percentage "
-                                                    "points versus placebo.", dose="10 mg", time="12 weeks")])
+                                                    "points versus placebo.", dose="10 mg", time="week 12")])
     assert len(rows) == 1 and rows[0].quote_ok and len(rows[0].also) == 1
+    cells = {s.dimension: s.value for s in rows[0].setting_set.settings}
+    assert cells == {"amount": "10 mg daily", "time": "week 12", "population": GROUP}
+
+
+def test_a_cell_whose_quote_does_not_hold_it_is_not_stated():
+    rows = run_with([draft("-0.57", "| 10 mg daily | week 12 | −0.57 |", time="week 36")])
+    cells = {s.dimension: (s.value, s.note) for s in rows[0].setting_set.settings}
+    assert cells["time"] == ("not stated", "value is not copied from the quote") and cells["amount"][0] == "10 mg daily"
 
 
 def test_different_values_for_the_same_key_are_both_kept():
     rows = run_with([draft("-0.80", "| 20 mg daily | week 24 | −0.80 |", dose="20 mg daily", time="week 24"),
-                     draft("-0.85", "At week 24, the 20 mg dose gave -0.85 percentage points.", dose="20 mg",
-                           time="week 24")])
+                     draft("-0.85", "At week 24, the 20 mg dose gave -0.85 percentage points.", dose="20 mg daily",
+                           time="week 24", cell_quote="| 20 mg daily | week 24 | −0.80 |")])
     assert sorted(r.std.value for r in rows) == ["-0.80", "-0.85"]
     assert all("conflict" in r.note for r in rows)
 
@@ -138,10 +166,13 @@ def test_a_failed_model_service_fails_the_step_instead_of_skipping_the_passage()
     assert len(calls) == 1   # not asked again as if the reply were bad
 
 
-def test_spec_text_names_fixed_slots_and_columns():
-    s = SPEC.model_copy(update={"fixed": {"time_point": "24 weeks"}})
-    text = spec_text(s)
-    assert "time point = 24 weeks" in text and "dose, time point, patient group" in text
+def test_spec_text_names_the_open_columns_and_the_prompt_gets_every_column():
+    from evqa.extract.core import columns_json
+    text = spec_text(SPEC)
+    assert "amount, time, population" in text
+    cols = json.loads(columns_json(SPEC.dimensions + [Dimension(key="t", question="?", why="w", fixed_value="24 weeks",
+                                                               quote="24 weeks", type="ordered")]))
+    assert cols[-1] == {"key": "t", "type": "ordered", "question": "?", "fixed": "24 weeks"}
 
 
 def test_list_spec_without_subject_or_measure_keeps_any_row_as_written():
@@ -152,14 +183,14 @@ def test_list_spec_without_subject_or_measure_keeps_any_row_as_written():
     r = to_spec(Row(paper="P", subject="Zelnorin", measure="fasting plasma glucose", raw="-1.1", quote="q"), spec)
     assert r.dropped is None and (r.subject, r.measure) == ("Zelnorin", "fasting plasma glucose")
     text = spec_text(spec)
-    assert "subjects: any treatment" in text and "measure: any measure" in text
+    assert "subjects: any subject" in text and "measure: any measure" in text
 
 
 def test_a_subject_the_paper_never_names_is_dropped():
     """A paper on zelnorin read for a question on quarivo: the model wrote 'quarivo' on zelnorin's value."""
     spec = SPEC.model_copy(update={"subjects": [Name(label="quarivo")]})
     hit = FindHit(paper="P-t", screen="yes", passages=[PASSAGE])
-    ask = lambda prompt: json.dumps({"rows": [draft("-0.57", "| 10 mg daily | week 12 | −0.57 |", subject="quarivo")]})  # noqa: E731
+    ask = lambda prompt: answer_for(prompt, [draft("-0.57", "| 10 mg daily | week 12 | −0.57 |", subject="quarivo")])  # noqa: E731
     rows = extract.run(spec, [hit], "medical", RunConfig(), lm=RecordedLM("fake", ask), texts={"P-t": PAPER})
     assert len(rows) == 1 and rows[0].dropped == "subject 'quarivo' is not named in the paper"
 
@@ -167,6 +198,6 @@ def test_a_subject_the_paper_never_names_is_dropped():
 def test_a_code_name_find_found_counts_as_naming_the_subject():
     spec = SPEC.model_copy(update={"subjects": [Name(label="quarivo")]})
     hit = FindHit(paper="P-t", screen="yes", passages=[PASSAGE], details={"agent": ["Zelnorin"]})
-    ask = lambda prompt: json.dumps({"rows": [draft("-0.57", "| 10 mg daily | week 12 | −0.57 |", subject="quarivo")]})  # noqa: E731
+    ask = lambda prompt: answer_for(prompt, [draft("-0.57", "| 10 mg daily | week 12 | −0.57 |", subject="quarivo")])  # noqa: E731
     rows = extract.run(spec, [hit], "medical", RunConfig(), lm=RecordedLM("fake", ask), texts={"P-t": PAPER})
     assert len(rows) == 1 and rows[0].dropped is None

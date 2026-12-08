@@ -16,7 +16,8 @@ Rules (plan, "Value matching"):
     Ranges match bound by bound. Percent and percentage points are never equal. Anything else that does not fit
     (no unit, unknown unit, units of a different kind, range vs single number) is CANT_COMPARE, not DIFFERENT.
 
-This module is used by the pipeline too, so it reads only backend/evqa/units.json (made by evqa.seed.units).
+This module is used by the pipeline too, so it reads only backend/evqa/units.json (frozen from the QUDT unit
+vocabulary by evqa/seed/units.py, removed 8 Dec 2026; see git history).
 """
 from __future__ import annotations
 
@@ -37,7 +38,7 @@ MINUS = "-−–‒—﹣－"   # hyphen, minus, en/figure/em dash, small/full-w
 DOWN = {"reduce", "reduced", "reduces", "reducing", "reduction", "reductions", "decrease", "decreased", "decreases",
         "decreasing", "lower", "lowered", "lowers", "lowering", "fell", "fall", "falls", "falling", "drop", "dropped",
         "drops", "decline", "declined", "declines", "loss", "lost", "less", "smaller", "cut"}
-# After a number only nouns and comparisons count ('0.5 kg lower'); '40 mg reduced ...' must not flip the dose.
+# After a number only nouns and comparisons count ('0.5 kg lower'); '40 mg reduced ...' must not flip the amount.
 AFTER = {"lower", "higher", "less", "more", "greater", "smaller", "reduction", "decrease", "increase", "gain", "loss",
          "drop", "decline", "rise", "fall"}
 UP = {"increase", "increased", "increases", "increasing", "raise", "raised", "raises", "rose", "rise", "rises",

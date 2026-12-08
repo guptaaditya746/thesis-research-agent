@@ -1,19 +1,30 @@
-"""/api/evqa/papers: the Workbench paper pane over the medical briefs, with and without a paper.md."""
+"""/api/evqa/papers: serves the dataset's paper.md files and nothing else (never the seed, where the gold lives)."""
 from __future__ import annotations
 
-import shutil
 from pathlib import Path
 
 import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
-from evqa.seed import l0 as dataset
-from evqa.seed import pview
-from evqa.seed import questions as seed_questions
+from evqa import paths
 from webapp.evqa_papers_api import router
 
-FIXTURE = Path(__file__).resolve().parents[2] / "evqa" / "tests" / "fixtures" / "P-med-01" / "paper.md"
+
+@pytest.fixture
+def data(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
+    dataset, seed = tmp_path / "dataset", tmp_path / "seed"
+    for pid, title in (("P1", "First paper"), ("P10", "Tenth paper"), ("P2", "Second paper")):
+        (dataset / "webis" / pid).mkdir(parents=True)
+        (dataset / "webis" / pid / "paper.md").write_text(f"# {title}\n\nnDCG@10 = 0.42\n", encoding="utf-8")
+    (dataset / "webis" / "P3").mkdir()                         # no paper.md: not listed
+    (seed / "webis" / "P1").mkdir(parents=True)
+    (seed / "webis" / "gold.json").write_text('{"secret": true}', encoding="utf-8")
+    (seed / "webis" / "P1" / "paper.md").write_text("# gold copy\n", encoding="utf-8")
+    (dataset / "webis" / "P9").symlink_to(seed / "webis" / "P1")      # a link into the seed is refused too
+    monkeypatch.setattr(paths, "DATASET", dataset)
+    monkeypatch.setattr(paths, "SEED", seed)
+    return tmp_path
 
 
 def client() -> TestClient:
@@ -22,41 +33,23 @@ def client() -> TestClient:
     return TestClient(app)
 
 
-@pytest.fixture
-def dataset_copy(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
-    """The real briefs (data/seed/medical/papers), and a temp dataset folder holding only the fixture paper.md
-    for P-med-01, so the other papers count as not written yet."""
-    root = tmp_path / "data" / "dataset"
-    (root / "medical" / "P-med-01").mkdir(parents=True)
-    shutil.copy(FIXTURE, root / "medical" / "P-med-01" / "paper.md")
-    monkeypatch.setattr(pview, "paper_file", lambda d, p: root / d / p / "paper.md")
-    monkeypatch.setattr(dataset, "DATASET", root)
-    monkeypatch.setattr(dataset, "domain_dir", lambda d: tmp_path / "data" / "seed" / d)
-    return root
-
-
-def test_paper_list_and_briefs(dataset_copy: Path) -> None:
+def test_lists_and_serves_paper_md(data: Path) -> None:
     c = client()
-    rows = {p["id"]: p for p in c.get("/api/evqa/papers/medical").json()}
-    seed = {p["id"] for p in seed_questions._blueprint("medical")["papers"]}     # every paper the seed plans
-    assert seed <= set(rows) and len(rows) >= 5 and all(p["has_brief"] for p in rows.values())
-    assert rows["P-med-01"]["has_paper"] and rows["P-med-01"]["l0"]["found"] == 18
-    assert not rows["P-med-02"]["has_paper"] and rows["P-med-02"]["l0"] is None
-    p2 = c.get("/api/evqa/papers/medical/P-med-02").json()
-    assert p2["paper"] is None and p2["l0"] is None
-    assert p2["briefs"]["experimental_log.md"].startswith("# Experimental Log")
+    assert c.get("/api/evqa/papers/webis").json() == [
+        {"id": "P1", "title": "First paper"}, {"id": "P2", "title": "Second paper"},
+        {"id": "P10", "title": "Tenth paper"}]
+    p = c.get("/api/evqa/papers/webis/P10").json()
+    assert p == {"id": "P10", "title": "Tenth paper", "text": "# Tenth paper\n\nnDCG@10 = 0.42\n"}
 
 
-def test_paper_with_l0_spans(dataset_copy: Path) -> None:
-    p = client().get("/api/evqa/papers/medical/P-med-01").json()
-    assert p["paper"].startswith("# Brenoxalin") and p["l0"]["stored"] is False
-    span = p["l0"]["facts"][0]["spans"][0]
-    assert p["paper"][span["start"]:span["end"]] == "−0.46"
-    dataset.check("medical", "P-med-01")       # once L0 is written, the view reads the file
-    assert client().get("/api/evqa/papers/medical/P-med-01").json()["l0"]["stored"] is True
-
-
-def test_refuses_unknown_things() -> None:
+def test_refuses_traversal_and_gold(data: Path) -> None:
     c = client()
-    assert c.get("/api/evqa/papers/nope").status_code == 404
-    assert c.get("/api/evqa/papers/medical/P-med-99").status_code == 404
+    for bad in ("P3", "P9", "nope", "..", "...", "%2E%2E", "..%2F..%2Fseed%2Fwebis%2Fgold.json",
+                "P1%2F..%2F..%2F..%2Fseed%2Fwebis%2FP1", "gold.json", ".hidden"):
+        r = c.get(f"/api/evqa/papers/webis/{bad}")
+        assert r.status_code == 404, bad
+        assert "secret" not in r.text and "gold copy" not in r.text, bad
+    for bad_domain in ("..", "%2E%2E", "seed", "webis%2F..%2F..%2Fseed"):
+        assert c.get(f"/api/evqa/papers/{bad_domain}").status_code == 404, bad_domain
+        assert c.get(f"/api/evqa/papers/{bad_domain}/P1").status_code == 404, bad_domain
+    assert c.get("/api/evqa/papers/../seed/webis/P1").status_code == 404

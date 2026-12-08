@@ -31,5 +31,15 @@ def pipeline_record(rec: dict[str, Any]) -> dict[str, Any]:
 def questions(domain: str, split: str = "test") -> list[dict[str, Any]]:
     """Pipeline-facing question records (pipeline_record): qid, question, intent_card [{point, answer}]."""
     path = DATASET / domain / "questions" / f"{split}.jsonl"
+    if not path.is_file() and (DATASET / domain / "questions.jsonl").is_file():
+        return export_questions(domain, split)
     return [pipeline_record(json.loads(line)) for line in path.read_text(encoding="utf-8").splitlines()
             if line.strip()]
+
+
+def export_questions(domain: str, split: str) -> list[dict[str, Any]]:
+    """The questions of a paper-factory export (data/dataset/<domain>/questions.jsonl, one file for every split,
+    key "id" instead of "qid", no intent card), as pipeline records."""
+    path = DATASET / domain / "questions.jsonl"
+    rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    return [pipeline_record({**r, "qid": r["id"]}) for r in rows if r.get("split") == split]

@@ -50,16 +50,3 @@ def test_still_wrong_after_repair_is_dropped_by_code(monkeypatch, tmp_path):
     bad = {"subjects": ["veloranide"], "comparator": "placebo", "measure": "weight loss"}
     core, seen = run_core(monkeypatch, tmp_path, [bad, bad])
     assert len(seen) == 2 and build._in_question(core.measure, Q) is None
-
-
-def test_per_row_dimension_takes_the_row_field_name():
-    # Haiku named the time "duration" (p22) and Link judged it on the whole paper; row_field renames it
-    from evqa.spec.dimensions_v3 import DraftDimension, checked
-    q = "How much does ordenvik change fasting plasma glucose at 8 weeks?"
-    dims, errors = checked([
-        DraftDimension(key="duration", question="When?", why="changes over time", fixed_value="8 weeks",
-                       quote="8 weeks", row_field="time_point"),
-        DraftDimension(key="population", question="Who?", why="differs by group"),
-        DraftDimension(key="treatment_length", question="How long?", why="x", row_field="time_point")], q)
-    assert [d.key for d in dims] == ["time_point", "population"]
-    assert dims[0].fixed_value == "8 weeks" and len(errors) == 1

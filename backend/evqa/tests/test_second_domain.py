@@ -47,15 +47,16 @@ def fake(prompt: str) -> str:
     q = f.get("question", "")
     if task == "type":
         return json.dumps({"type": "lookup", "reason": "one value"})
-    if task == "dimensions":
+    if task == "columns":
         fixed = PROCESSING.search(q)
-        return json.dumps({"dimensions": [{"key": "processing", "question": "Which processing?",
-                                           "why": "Strength depends on heat treatment.",
-                                           "fixed_value": fixed.group(0) if fixed else "",
-                                           "quote": fixed.group(0) if fixed else ""}]})
+        return json.dumps({"columns": [{"key": "processing", "question": "Which processing?",
+                                        "why": "Strength depends on heat treatment.", "type": "name",
+                                        "kind": "setting", "value": fixed.group(0) if fixed else "",
+                                        "quote": fixed.group(0) if fixed else ""}]})
     if task == "subjects":
-        return json.dumps({"subjects": ["QX-7"], "comparator": "", "measure": "yield strength", "dose": "",
-                           "time_point": "", "patient_group": ""})
+        return json.dumps({"subjects": ["QX-7"], "comparator": "", "measure": "yield strength"})
+    if task == "out":                                    # ReadPaperColumns: nothing beyond the question's columns
+        return json.dumps({"out": []})
     if task == "known":
         return json.dumps({"known": False, "definition": ""})
     if task in ("synonyms", "names"):
@@ -79,21 +80,15 @@ def fake(prompt: str) -> str:
         return json.dumps({"terms": []})
     if task == "rows":
         m = VALUE.search(f["passage"])
-        rows = [{"subject": "QX-7", "measure": "yield strength", "raw": m.group(1), "unit": "MPa",
-                 "statistic": "mean", "quote": m.group(0)}] if m else []
-        return json.dumps({"rows": rows})
-    if task == "setting_sets":
-        key = json.loads(f["dimensions"])[0]["key"]
-        text = f["context"] + "\n" + f["passages"]
-        s = SENTENCE.search(text)
+        s = SENTENCE.search(f["setup"] + "\n" + f["paper_context"] + "\n" + f["passage"])
         v = PROCESSING.search(s.group(0)) if s else None
-        setting = {"dimension": key, "value": v.group(0), "quote": s.group(0).strip(), "source": "paper"} if v else \
-            {"dimension": key, "value": "not stated", "quote": "", "source": "paper"}
-        return json.dumps({"setting_sets": [{"settings": [setting], "extra_settings": []}]})
+        cell = {"column": "processing", "value": v.group(0), "quote": s.group(0).strip()} if v else \
+            {"column": "processing", "value": "not stated", "quote": ""}
+        rows = [{"subject": "QX-7", "measure": "yield strength", "raw": m.group(1), "unit": "MPa",
+                 "statistic": "mean", "quote": m.group(0), "cells": [cell]}] if m else []
+        return json.dumps({"rows": rows})
     if task == "verdicts":
         return json.dumps({"verdicts": [{"id": c["id"], "supported": True} for c in json.loads(f["candidates"])]})
-    if task == "setting_id":
-        return json.dumps({"setting_id": ""})
     if task in ("link", "verdict"):
         a, b = json.loads(f["set_a"])[0], json.loads(f["set_b"])[0]
         verdict = "same" if same(a["value"], b["value"]) else "different"
@@ -122,15 +117,16 @@ def test_materials_questions_run_end_to_end_without_medical_parts(materials):
     q1 = Answer.model_validate_json((folder / "M-q1" / "answer.json").read_text())
     rows1 = read_jsonl(folder / "M-q1" / "rows.jsonl", Row)
     links1 = read_jsonl(folder / "M-q1" / "links.jsonl", Link)
-    # fixed "annealed at 600 C": M-1 by code (same words), M-2 by generator + verifier (°C), M-3 different
+    # fixed "annealed at 600 C": M-1 and M-2 by code (the same name once punctuation is set aside: "600 °C"), M-3 by
+    # generator + verifier (a name written another way is for the model)
     assert sorted(rows1[i].paper for a in q1.table for i in a.rows) == ["M-1", "M-2"]
-    assert {lk.b.split("/")[0]: (lk.verdict, lk.by) for lk in links1} == {
-        "M-1": ("same", "code"), "M-2": ("same", "llm"), "M-3": ("different", "llm")}
+    assert {lk.b.split("/")[0]: (lk.verdict, lk.by) for lk in links1 if lk.a == "question"} == {
+        "M-1": ("same", "code"), "M-2": ("same", "code"), "M-3": ("different", "llm")}
     assert not q1.not_reported and not q1.cant_tell
 
     q2 = Answer.model_validate_json((folder / "M-q2" / "answer.json").read_text())
     rows2 = read_jsonl(folder / "M-q2" / "rows.jsonl", Row)
     assert q2.columns == ["processing"] and len(q2.table) == 3
     label = {rows2[a.rows[0]].paper: a.cells["processing"] for a in q2.table}
-    assert label["M-1"] == label["M-2"] == "annealed at 600 C"     # one label for sets linked "same"
+    assert label["M-1"] == label["M-2"] and "annealed at 600" in label["M-1"]   # one label for the same value
     assert label["M-3"] == "As-cast"

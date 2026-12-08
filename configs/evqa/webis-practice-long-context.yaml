@@ -1,0 +1,11 @@
+# Baseline: every Webis paper in one prompt, one call per question, Claude Haiku 5.5 through evqa.claude_gateway
+# (LITELLM_BASE_URL=http://127.0.0.1:4199/v1).
+name: webis-practice-long-context
+domain: webis
+split: practice
+questions: []
+llm:
+  backend: claude
+  model: claude-haiku-5-5
+  think: false
+system: long-context

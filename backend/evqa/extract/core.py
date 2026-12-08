@@ -10,15 +10,17 @@ Per passage one LLM call (ExtractRows, at most 3 at once). Then, by code only:
              the quote holds a value equal to std (norm.same). Rows with quote_ok False stay, flagged.
   3. spec    subject, comparator and measure are matched to the spec's names (label + synonyms) and written in the
              spec's words; a row of another subject or measure is kept with a `dropped` reason, and so is a row
-             whose subject the paper never names (the model put the question's drug on another drug's value).
-  4. settings settings_v2.py: per paper the setting sets (LLM + quote checks + separate verifier); each row gets its
-             paper's set (one set: by code; several: an extra setting quoted in the row, else one pick call).
-             Links between sets (same/different) are a separate step (extract/links.py, run.py "link").
-  5. merge   same paper + same subject/comparator/measure/patient group/dose/time point + same value -> one row
-             (other quotes in `also`). Different values for the same key stay as separate rows, noted as a conflict.
+             whose subject the paper never names (the model put the question's subject on another one's value).
+  4. cells   cells.py: one cell per question column, each quote-checked by code (row.setting_set); then per paper
+             one separate blind verifier call; only the cells it rejects become "not stated". A value given only
+             as a difference to another subject is worked out from that subject's row (cells.work_out).
+             Links between cell sets and the question (same/different) are a separate step (extract/links.py).
+  5. merge   same paper + same subject/comparator/measure/cells + same value -> one row (other quotes in `also`).
+             Different values for the same key stay as separate rows, noted as a conflict.
 """
 from __future__ import annotations
 
+import json
 import logging
 import re
 from concurrent.futures import ThreadPoolExecutor
@@ -28,18 +30,18 @@ from typing import Any
 import dspy
 
 from evqa import corpus, norm
-from evqa.answer import canon
-from evqa.contracts import FindHit, Passage, Row, RunConfig, Spec, StdValue
-from evqa.extract import anchor, settings_v2
+from evqa.contracts import Dimension, FindHit, Passage, Row, RunConfig, Spec, StdValue
+from evqa.extract import anchor, cells
 from evqa.extract.prompt import ExtractRows, RowDraft
 from evqa.llm import cap_for, service_failed
 
 log = logging.getLogger(__name__)
 ATTEMPTS = 3
 CONTEXT_CHARS = 2500
-# words that name the kind of number, not the thing measured ("change in HbA1c from baseline" = "HbA1c")
+SETUP_CHARS = 4000
+# words that name the kind of number, not the thing measured ("change in Y from baseline" = "Y")
 NAME_FILLER = {"change", "changes", "in", "from", "baseline", "the", "of", "mean", "difference", "vs", "versus",
-               "placebo", "a", "an", "and", "to", "at", "on", "with", "daily", "once", "mg", "dose"}
+               "a", "an", "and", "to", "at", "on", "with"}
 
 
 # ---------------------------------------------------------------- LLM inputs
@@ -48,17 +50,21 @@ def spec_text(spec: Spec) -> str:
     def name(n: Any) -> str:
         extra = f" (other names: {', '.join(n.synonyms)})" if n.synonyms else ""
         return f"{n.label}{extra}" + (f" - {n.definition}" if n.definition else "")
-    subjects = "; ".join(name(s) for s in spec.subjects) or "any treatment (the question names none)"
+    subjects = "; ".join(name(s) for s in spec.subjects) or "any subject (the question names none)"
     lines = [f"question: {spec.question}", f"subjects: {subjects}"]
     if spec.comparator:
         lines.append(f"comparator: {name(spec.comparator)}")
     lines.append(f"measure: {name(spec.measure)}" if spec.measure.label else
                  "measure: any measure (the question names none)")
-    if spec.fixed:
-        lines.append("fixed by the question: " + "; ".join(f"{k.replace('_', ' ')} = {v}" for k, v in spec.fixed.items()))
     if spec.columns:
-        lines.append("write a row for every value of: " + ", ".join(spec.columns))
+        lines.append("write a row for every value of the open columns: " + ", ".join(spec.columns))
     return "\n".join(lines)
+
+
+def columns_json(columns: list[Dimension]) -> str:
+    """The columns for the prompt: key, type, the ask, and the question's fixed value ('' = open)."""
+    return json.dumps([{"key": c.key, "type": c.type, "question": c.question, "fixed": c.fixed_value}
+                       for c in columns], ensure_ascii=False)
 
 
 def paper_context(text: str) -> str:
@@ -104,10 +110,9 @@ def check(draft: RowDraft, paper: str, text: str, index: anchor.Index, passage: 
     unit = unit_iri(draft.unit)
     raw_v = norm.normalize_value(draft.raw, unit)
     row = Row(paper=paper, subject=draft.subject.strip(), comparator=(draft.comparator or None),
-              measure=draft.measure.strip(), patient_group=draft.patient_group or None,
-              patient_group_raw=draft.patient_group or None, dose=draft.dose or None,
-              time_point=draft.time_point or None, statistic=draft.statistic or "mean difference vs comparator",
-              raw=draft.raw, quote=draft.quote, unit_text=draft.unit or "")
+              measure=draft.measure.strip(), statistic=draft.statistic or "value",
+              raw=draft.raw, quote=draft.quote, unit_text=draft.unit or "",
+              relative_to=(draft.relative_to or "").strip() or None)
     spans = anchor.spans(index, draft.quote)
     if len(spans) > 1:
         inside = [s for s in spans if passage.start <= s[0] and s[1] <= passage.end]
@@ -172,7 +177,7 @@ def match_name(text: str | None, names: list[Any]) -> str | None:
 
 
 def to_spec(row: Row, spec: Spec) -> Row:
-    """Write subject/comparator/measure (and a same patient group) in spec words; set `dropped` when off-spec.
+    """Write subject/comparator/measure in spec words; set `dropped` when off-spec.
     A spec with no subjects or an empty measure (list questions) accepts any subject or measure, as written."""
     subject = match_name(row.subject, spec.subjects) if spec.subjects else row.subject
     measure = match_name(row.measure, [spec.measure]) if spec.measure.label else row.measure
@@ -189,16 +194,15 @@ def to_spec(row: Row, spec: Spec) -> Row:
         row.comparator = comp or row.comparator
     elif spec.comparator and not row.comparator:
         row.comparator = spec.comparator.label
-    fixed_group = next((v for k, v in spec.fixed.items() if canon.slot(k) == "patient_group"), None)
-    if fixed_group and row.patient_group and canon.group(row.patient_group) == canon.group(fixed_group):
-        row.patient_group = fixed_group
+    if row.relative_to and spec.subjects:
+        row.relative_to = match_name(row.relative_to, spec.subjects) or row.relative_to
     return row
 
 
 def named_in_paper(row: Row, spec: Spec, text: str, found_names: list[str] = ()) -> Row:
     """Drop a row whose spec subject the paper never names (by its label, a synonym, or another name Find's agent
-    found for a subject, `found_names`, e.g. the code name 'MRB-613'): the model wrote the question's drug for
-    another drug's value (a paper on drug X read for a question on drug Y)."""
+    found for a subject, `found_names`, e.g. a code name): the model wrote the question's subject for
+    another subject's value (a paper on X read for a question on Y)."""
     if row.dropped or not spec.subjects:
         return row
     name = next((n for n in spec.subjects if n.label == row.subject), None)
@@ -213,9 +217,7 @@ def named_in_paper(row: Row, spec: Spec, text: str, found_names: list[str] = ())
 
 # ---------------------------------------------------------------- merge
 def key(row: Row) -> tuple[str, ...]:
-    return (row.paper, row.subject.lower(), (row.comparator or "").lower(), row.measure.lower(),
-            (row.settings or canon.value("patient_group", row.patient_group)), canon.value("dose", row.dose),
-            canon.value("time_point", row.time_point))
+    return (row.paper, row.subject.lower(), (row.comparator or "").lower(), row.measure.lower(), row.settings or "")
 
 
 def _same_value(a: Row, b: Row) -> bool:
@@ -257,15 +259,16 @@ def merge(rows: list[Row]) -> list[Row]:
 
 
 # ---------------------------------------------------------------- run
-def read_passage(spec_lines: str, context: str, passage: Passage, lm: dspy.BaseLM) -> list[RowDraft]:
+def read_passage(spec_lines: str, cols: str, context: str, setup: str, passage: Passage, lm: dspy.BaseLM
+                 ) -> list[RowDraft]:
     """One LLM call (asked again with a new recorded attempt when the reply does not parse; after ATTEMPTS bad
     replies the passage is skipped). A failed model service raises: skipping would write a short rows.jsonl that a
     rerun takes as done."""
     for attempt in range(ATTEMPTS):
         try:
             with dspy.context(lm=lm, adapter=dspy.JSONAdapter()):
-                out = dspy.Predict(ExtractRows)(question_spec=spec_lines, paper_context=context, passage=passage.text,
-                                                config={"attempt": attempt})
+                out = dspy.Predict(ExtractRows)(paper_context=context, setup=setup, passage=passage.text,
+                                                question_spec=spec_lines, columns=cols, config={"attempt": attempt})
             return [d if isinstance(d, RowDraft) else RowDraft.model_validate(d) for d in (out.rows or [])]
         except Exception as exc:   # noqa: BLE001 - a bad reply is logged and retried, then the passage is skipped
             if service_failed(exc):
@@ -274,53 +277,69 @@ def read_passage(spec_lines: str, context: str, passage: Passage, lm: dspy.BaseL
     return []
 
 
+def setup_text(hits: list[FindHit], paper: str, skip: Passage | None = None) -> str:
+    """The paper's context passages (Find role "context"), capped: where its setup states settings."""
+    parts = [p.text for h in hits if h.paper == paper for p in h.passages
+             if p.role == "context" and (skip is None or (p.start, p.end) != (skip.start, skip.end))]
+    return "\n\n".join(parts)[:SETUP_CHARS] or "(none)"
+
+
 def run(spec: Spec, hits: list[FindHit], domain: str, cfg: RunConfig, lm: dspy.BaseLM | None = None,
-        texts: dict[str, str] | None = None, audit: list[dict] | None = None) -> list[Row]:
-    """Rows for the spec from the marked passages of `hits` (see module doc). `lm`/`texts` let tests pass a fake LM
-    and hand-made papers; by default the step's LM from `cfg` and the domain's paper.md files. `audit` (optional)
-    gets one record per paper: every setting-reading attempt (candidate sets, failed checks, verifier verdicts),
-    the final setting sets, the extras kept, and which set each row got (run.py saves it as settings.jsonl)."""
+        texts: dict[str, str] | None = None, audit: list[dict] | None = None,
+        columns: list[Dimension] | None = None) -> list[Row]:
+    """Rows for the spec from the marked passages of `hits` (see module doc). `columns`: every column of the question
+    (columns.json: the Spec's and the ones found in the papers); None = the Spec's own. `lm`/`texts` let tests pass a
+    fake LM and hand-made papers. `audit` (optional) gets one record per paper: the cells' failed code checks, the
+    verifier's candidates and verdicts, and each row's cells (run.py saves it as settings.jsonl)."""
     if lm is None:
         from evqa.lm import make_lm
         lm = make_lm(cfg.llm_for("extract"))
     texts = texts if texts is not None else corpus.papers(domain)
-    spec_lines = spec_text(spec)
+    cols = list(columns if columns is not None else spec.dimensions)
+    spec_lines, cols_text = spec_text(spec), columns_json(cols)
     jobs = [(h.paper, p) for h in hits if h.paper in texts and h.screen != "no" for p in h.passages]
     indexes = {paper: anchor.Index(texts[paper]) for paper in {j[0] for j in jobs}}
     found_names = {h.paper: [str(t) for t in h.details.get("agent", [])] for h in hits}   # Find's other names
+    failures: dict[str, list[str]] = {}
+    signs: dict[int, str] = {}
 
     def one(job: tuple[str, Passage]) -> list[Row]:
         paper, passage = job
-        drafts = read_passage(spec_lines, paper_context(texts[paper]), passage, lm)
-        return [named_in_paper(to_spec(check(d, paper, texts[paper], indexes[paper], passage), spec), spec,
-                               texts[paper], found_names.get(paper, [])) for d in drafts]
+        drafts = read_passage(spec_lines, cols_text, paper_context(texts[paper]), setup_text(hits, paper, passage),
+                              passage, lm)
+        out = []
+        for d in drafts:
+            row = named_in_paper(to_spec(check(d, paper, texts[paper], indexes[paper], passage), spec), spec,
+                                 texts[paper], found_names.get(paper, []))
+            settings, fails = cells.check_cells(d.cells, cols, indexes[paper])
+            failures.setdefault(paper, []).extend(f"{row.quote[:60]!r} {f}" for f in fails)
+            row.setting_set = cells.cell_set(paper, settings, cols)
+            row.settings = row.setting_set.id
+            if row.relative_to:
+                signs[id(row)] = (d.difference_sign or "").strip()
+            out.append(row)
+        return out
 
+    traces: dict[str, list[dict]] = {}
     with ThreadPoolExecutor(cap_for(cfg.llm_for("extract").backend)) as pool:   # the backend's call cap
         found = [r for rows in pool.map(one, jobs) for r in rows]
         papers = sorted({r.paper for r in found if not r.dropped})
-        traces: dict[str, list[dict]] = {p: [] for p in papers}
-        settings = dict(zip(papers, pool.map(lambda p: settings_v2.read(
-            p, spec.dimensions, paper_context(texts[p]),
-            "\n\n".join(passage.text for hit in hits if hit.paper == p for passage in hit.passages)[:12000],
-            texts[p], lm, trace=traces[p]), papers), strict=True))
-    if cfg.extract is not None and not cfg.extract.extras:   # ablation: no extra settings
-        for sets in settings.values():
-            for g in sets:
-                g.settings = [x for x in g.settings if not x.extra]
-    kept: dict[str, list[str]] = {}
-    for paper in papers:
-        kept[paper] = sorted(settings_v2.retain_extras([r for r in found if r.paper == paper], settings.get(paper, [])))
-    for row in found:
-        section = next((p.section for paper, p in jobs if paper == row.paper
-                        and p.start <= row.quote_start < p.end), "")
-        if not row.dropped:
-            settings_v2.assign(row, settings.get(row.paper, []), section, lm)
+
+        def check_paper(paper: str) -> None:
+            source = paper_context(texts[paper]) + "\n\n" + "\n\n".join(
+                p.text for h in hits if h.paper == paper for p in h.passages)
+            traces[paper] = []
+            mine = [r for r in found if r.paper == paper]
+            cells.read_results(mine, cols, source, indexes[paper], lm, trace=traces[paper])
+            cells.verify(mine, cols, source, lm, trace=traces[paper])
+        list(pool.map(check_paper, papers))
+    cells.work_out(found, spec, cols, signs)
     if audit is not None:
         for paper in papers:
-            audit.append({"paper": paper, "attempts": traces[paper],
-                          "final_sets": [g.model_dump() for g in settings.get(paper, [])],
-                          "extras_kept": kept[paper],
+            audit.append({"paper": paper, "cell_check_failures": failures.get(paper, []),
+                          "verifier": traces.get(paper, []),
                           "rows": [{"quote": r.quote, "quote_ok": r.quote_ok, "settings": r.settings,
+                                    "cells": {s.dimension: s.value for s in (r.setting_set.settings
+                                                                             if r.setting_set else [])},
                                     "note": r.note} for r in found if r.paper == paper and not r.dropped]})
     return merge(found)
-
