@@ -1,0 +1,30 @@
+{
+ "about": "Hand audit of the 113 evidence-set proposals in proposals.fixes.json (all read against: do the listed passages, read alone, state the gold point?).",
+ "decided_by": "Aditya (thesis author, responsible for gold)",
+ "consulted": "advisor",
+ "date": "2026-12-10",
+ "count_note": "154 sets passed the independent check; 41 were dropped before the audit: 13 used a passage that only the evaluated systems' citations surfaced (dropped_system_cited_only), 28 contained a whole existing gold set and so changed nothing (dropped_redundant). 154 - 41 = 113.",
+ "reject": {
+  "V012": "Says binary labels discard partial usefulness; the point is that binary has no category and must force the document to one side.",
+  "V016": "Adds only the counts row (9, 13); the definition comes entirely from the passage that is already gold.",
+  "V022": "The added sentence does not bear on whether the categories form an ordered scale.",
+  "V058": "A hedged remark about reruns in a different study, not about rebuilding from text.",
+  "V063": "One example of mediated uptake, not the definition.",
+  "V097": "Does not say what is measured or that the contexts are language groups.",
+  "V111": "Defines citation faithfulness from another paper; the point about what a per-citation check credits must be inferred."
+ },
+ "repair_requested": {
+  "table_rows_without_header": ["V032", "V055", "V069", "V077"],
+  "fragments_without_subject": ["V044", "V057", "V061", "V062", "V087", "V088", "V105", "V110"],
+  "rule_applied": "every new span widened to its whole sentence or whole table row; sets with table rows get the header row"
+ },
+ "no_effect_check_requested": ["V011", "V033", "V034", "V035", "V047", "V056", "V107", "V016", "V022", "V063"],
+ "hold": {
+  "V004": "Restatement by a later paper; policy decision pending (accept for ordinary questions?).",
+  "V007": "Restatement by a later paper; H01_Q18 is a citation-fidelity question, so the citing sentence alone cannot show accuracy: needs the original passage too, or reject.",
+  "V043": "Restatement by a later paper; policy decision pending.",
+  "V089": "Restatement by a later paper; policy decision pending.",
+  "V090": "Restatement by a later paper; policy decision pending."
+ },
+ "weaker_but_acceptable": ["V019", "V020", "V066"]
+}
