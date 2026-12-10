@@ -382,16 +382,47 @@ def _score(q: Any) -> dict[str, Any] | None:
             "overclaims": _judged(answer.get("overclaims"))}
 
 
+def raw_view(r: dict[str, Any]) -> dict[str, Any]:
+    """One raw answer of N (new: `answer` is an object, `evidence` a list, `resource`; old: `sentence`, `cost`) or of
+    another system (`answer` is the text), reduced to text, status, error, termination, cited evidence, resources."""
+    a = r.get("answer")
+    if isinstance(a, dict):                                       # new N format
+        text, status = a.get("answer"), a.get("status")
+        ev = r.get("evidence")
+        res = r.get("resource") if isinstance(r.get("resource"), dict) else {}
+        tokens = res.get("tokens_estimated")
+        if tokens is None and (res.get("input_tokens") is not None or res.get("output_tokens") is not None):
+            tokens = (res.get("input_tokens") or 0) + (res.get("output_tokens") or 0)
+        seconds = res.get("seconds")
+        error = r.get("error")
+    else:
+        text = a if a is not None else r.get("sentence")
+        status, ev, res, seconds, error = r.get("status"), r.get("evidence"), {}, r.get("seconds"), r.get("error")
+        cost = (r.get("cost") or {}).get("total") if isinstance(r.get("cost"), dict) else None
+        tokens = (cost.get("prompt_tokens") or 0) + (cost.get("completion_tokens") or 0) if isinstance(cost, dict) else None
+    if status == "error" and not error and isinstance(text, str):
+        error = text
+    return {"text": text if isinstance(text, str) else None, "status": status, "error": error if isinstance(error, str) else None,
+            "termination": r.get("termination") if isinstance(r.get("termination"), str) else None,
+            "evidence": len(ev) if isinstance(ev, list) else None, "tokens": tokens,
+            "llm_calls": res.get("llm_calls"), "tool_calls": res.get("tool_calls"),
+            "seconds": seconds if isinstance(seconds, (int, float)) else None}
+
+
 def _answer(file: Path | None, scored: Any) -> dict[str, Any]:
     record = _read(file) if file else None
     record = record if isinstance(record, dict) else {}
-    text = record.get("answer", record.get("sentence"))
+    view = raw_view(record)
+    text = view["text"]
     if not isinstance(text, str) and isinstance(scored, dict) and isinstance(scored.get("answer"), dict):
         text = scored["answer"].get("text")
-    seconds = record.get("seconds", scored.get("seconds") if isinstance(scored, dict) else None)
-    error = record.get("error") if isinstance(record.get("error"), str) else None
-    return {"answer": text if isinstance(text, str) else None, "status": record.get("status") or ("error" if error else None),
-            "error": error[:300] if error else None, "seconds": seconds if isinstance(seconds, (int, float)) else None}
+    seconds = view["seconds"]
+    if seconds is None and isinstance(scored, dict) and isinstance(scored.get("seconds"), (int, float)):
+        seconds = scored["seconds"]
+    error = view["error"]
+    return {"answer": text if isinstance(text, str) else None, "status": view["status"] or ("error" if error else None),
+            "error": error[:300] if error else None, "seconds": seconds,
+            **{k: view[k] for k in ("termination", "evidence", "tokens", "llm_calls", "tool_calls") if view[k] is not None}}
 
 
 def _evaluation(run: str, root: Path, detail: bool) -> list[dict[str, Any]]:

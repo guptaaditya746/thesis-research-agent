@@ -8,7 +8,7 @@
 
 POST writes runs/kgbench/eval/<id>/request.json and starts experiments/kgbench-eval/run_eval.py on it as a background
 process (webapp/jobs.py; one at a time, 409 when one runs). That script is the pipeline of
-runs/kgbench/heldout_eval/scripts: build the library, run N (evqa.research, execute mode, 50 turns, Haiku) and
+runs/kgbench/heldout_eval/scripts: build the library, run N (evqa.research (redesigned System N, autonomous), Haiku) and
 PaperQA2 (Claude gateway on 127.0.0.1:4199, MiniLM embedding on the GPU of the Slurm job, never on a CPU), then
 adapt and score with thesis-scorer. This module calls no model and no system itself.
 
@@ -48,7 +48,7 @@ from evqa.paths import REPO
 
 from . import jobs
 from .ask_job import scrub, write_json
-from .kgbench_api import _questions, _read
+from .kgbench_api import _questions, _read, raw_view
 
 RUNS = REPO / "runs" / "kgbench"                  # module variables so tests can monkeypatch them
 EVALS = RUNS / "eval"
@@ -129,7 +129,7 @@ def _state(run_dir: Path) -> str:
 
 def _ls(folder: Path) -> set[str]:
     try:
-        return {e.name for e in os.scandir(folder) if e.name.endswith(".json")}
+        return {e.name for e in os.scandir(folder) if e.name.endswith(".json") and not e.name.endswith(".record.json")}
     except OSError:
         return set()
 
@@ -165,12 +165,13 @@ def _answer(file: Path, system: str) -> dict[str, Any]:
         r = None
     r = r if isinstance(r, dict) else {}
     if system == "N":
-        failed = r.get("status") == "error"
-        text = None if failed else r.get("sentence")
-        cost = (r.get("cost") or {}).get("total") if isinstance(r.get("cost"), dict) else None
-        tokens = (cost.get("prompt_tokens") or 0) + (cost.get("completion_tokens") or 0) if isinstance(cost, dict) else None
-        error = str(r.get("sentence") or "error") if failed else None
+        v = raw_view(r)
+        failed = v["status"] == "error" or bool(v["error"])
+        text, tokens, error = (None if failed else v["text"]), v["tokens"], (v["error"] or "error") if failed else None
+        extra = {k: v[k] for k in ("status", "termination", "evidence", "llm_calls", "tool_calls")}
+        r = {**r, "seconds": v["seconds"]}
     else:
+        extra = {}
         text = r.get("answer")
         used = r.get("tokens") if isinstance(r.get("tokens"), dict) else None
         tokens = (used.get("prompt") or 0) + (used.get("completion") or 0) if used else None
@@ -178,7 +179,7 @@ def _answer(file: Path, system: str) -> dict[str, Any]:
     text = text if isinstance(text, str) else None
     cell = {"state": "error" if error else "answered", "answer": text[:PREVIEW] if text else None, "more": bool(text and len(text) > PREVIEW),
             "error": scrub(error)[:300] if error else None, "tokens": tokens,
-            "seconds": r.get("seconds") if isinstance(r.get("seconds"), (int, float)) else None}
+            "seconds": r.get("seconds") if isinstance(r.get("seconds"), (int, float)) else None, **extra}
     _cells[file] = (stamp, cell)
     return dict(cell)
 

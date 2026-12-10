@@ -8,7 +8,7 @@ request.json: {"collections": [folder names under runs/kgbench], "questions": {c
 Steps (the same commands as runs/kgbench/heldout_eval/scripts, which this folder was copied from):
 1. library  build_library.py -> EVALDIR/lib (public: papers and question texts; private: the id map). The systems
             are pointed at lib/public only; no gold, ledger or manifest is ever given to them.
-2. N        run_n.sh: evqa.research, execute mode, 50 turns, Haiku -> EVALDIR/N/answers/<key>_<Qid>.json
+2. N        run_n.sh: evqa.research (redesigned, autonomous), Haiku -> EVALDIR/N/answers/<key>_<Qid>.json + .record.json
    PaperQA2 run_pqa.sh: the PaperQA2 agent with the Claude gateway and the MiniLM embedding on the GPU of the Slurm
             job (never on a CPU) -> EVALDIR/pqa/shard*/answers, copied to EVALDIR/pqa/answers. Both run side by side.
 3. score    adapt_n.py / adapt_pqa.py -> EVALDIR/scorer_in/<key>.<N|pqa>/, then score_gpu.py (thesis-scorer, on the

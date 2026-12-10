@@ -60,26 +60,37 @@ Answer keys: `paperfactory.grow check-authored` turns authored questions (`data/
 
 ## 2. EVQA research agent (`backend/evqa/research`, `python -m evqa.research`)
 
+System N was rewritten on 10 Dec 2026: no index, a frozen protocol (optional), and a log of every text the model is
+shown. Design and run commands: `docs/system-n-redesign.md`. The original N (BM25, `execute` mode, 50 turns) is in
+git `8d30b50cd`.
+
 ```
-A  structure.py   read every paper into sections, paragraphs (numbers with offsets), tables (rows, cells,
-                  header levels, broken rows marked), figures
-B  index.py       BM25 search + exact find; start context: top hits, 2 tables, 3 texts
-C  agent.py       loop, one model call per turn (prompt investigate-v6 = HEAD + LOOK); at most 8 turns,
-                  4 tool calls per turn
-D  tools.py       search, find, outline, read, raw
-E  execute.py     checked computing: value, difference, extreme, filter, count, list, trend; every number is a
-                  reference (P4/T2/r3c2, P4/T2/r4x3 broken row, P4/p17#2 paragraph) resolved by code to the
-                  exact characters; checks incl. "other reports of the same thing" (must be used or dismissed
-                  with a reason), comparable values, scope declared, evidence was read
-F  _finish        accept: use a computed result / say none (absent) / give points; turn limit -> exhausted
-G  output         status, sentence, values, names, evidence spans, trace, cost
+question ─► [protocol stage]  optional, no corpus tools:  autonomous: none | llm-protocol | human | sim-junior
+                 │ frozen protocol (json, sha256)
+                 ▼
+            [engine]  one loop, one Haiku call per turn, up to 4 tool calls per turn
+               tools: list_documents, outline, search (ripgrep / fuzzy, no index), read, calculate, submit_answer
+               every text shown ─► exposure ledger (E1, E2 ...: document, lines, characters)
+                 ▼
+            answer: text, status, claims -> E-ids      checked by code (ids exist, numbers appear in the cited text)
+                 ▼
+            eval-record-v1 ─► adapt_n.py ─► thesis-scorer
 ```
 
-Modes: `execute` (default, system N) and `free` (the model answers in its own words: system F). `--turns 1`
-gives the one-call versions (N1, S). Scoring is separate and never seen by the agent.
+| Module | Job |
+|---|---|
+| `corpus.py` | loads `*/paper.md` read-only; aliases D1..Dn; sha256 per file; refuses roots with private/gold/ledger |
+| `search.py` | ripgrep (literal, regex) and RapidFuzz (fuzzy) on demand; results round-robin over documents |
+| `ledger.py` | exposure ledger: one E-id per distinct span shown |
+| `tools.py` | the six tools; `calculate` checks that each input number appears in its E-id's text |
+| `protocol.py`, `simulated.py` | protocol-v1: draft, freeze, terminal dialogue; a model playing a junior researcher |
+| `engine.py` | loop, budgets (calls, tools, tokens, chars, seconds), answer reserve, repeat guard, termination reason |
+| `prompts.py` | agent prompt `explore-v3` and protocol prompts |
+| `record.py` | `eval-record-v1` and the scorer view (exposed or cited passages) |
+| `structure.py` | Markdown parser for outline, tables, paragraphs (kept from the old N) |
 
-Known gap (issue #19): a number cited from a paragraph carries no subject name, so "which one?" questions can
-end with an empty name. Paragraph-number records: `execute.py`, `resolve()`.
+Modes: `autonomous`, `llm-protocol`, `human` (`ask` only), `sim-junior`. Scoring is separate and never seen by the agent.
+Removed: `index.py`, `execute.py`, `agent.py`.
 
 ## 3. Web app and UI
 
@@ -110,10 +121,13 @@ The UI (`frontend/`, React + Vite + shadcn/ui) is a normal app: a sidebar with f
 - `backend/webapp/jobs.py`: the background jobs of both (own process group, alive check by pid and command line,
   SIGTERM to the group on Cancel, log tail with secrets hidden). Jobs survive a server restart.
 - `experiments/kgbench-eval/`: the evaluation pipeline, copied from `runs/kgbench/heldout_eval/scripts/` and made
-  to work for any collection: `build_library.py`, `run_n.sh` (evqa.research, execute mode, 50 turns), `run_pqa.sh`
+  to work for any collection: `build_library.py`, `run_n.sh` (evqa.research batch, autonomous or llm-protocol, default 24 turns), `run_pqa.sh`
   (PaperQA2 agent, Claude gateway on 127.0.0.1:4199, MiniLM embedding on the GPU via `srun --jobid=... --overlap`),
-  `adapt_n.py`, `adapt_pqa.py`, `score_gpu.py` (thesis-scorer) and `run_eval.py`, which runs them in order and
-  records progress in `job.json`.
+  `adapt_n.py` (N eval records to scorer records; `--cited` keeps only cited spans), `adapt_pqa.py`, `score_gpu.py`
+  (thesis-scorer, one collection) and `run_eval.py`, which runs them in order and records progress in `job.json`.
+  `score_many.py` loads the NLI model once and scores many collections (GPU: `srun --jobid=<job> --overlap --mem=0
+  --cpu-bind=none -n1 -c8`); `score_gpu_model.py` is the shared GPU model class; `compare_subset.py` compares
+  score files of several systems on the questions all of them answered.
 - Binds 127.0.0.1, loopback host names only (`backend/webapp/guard.py`); a POST is taken from a loopback client
   only. `webapp serve` serves `frontend/dist` (`npm run build`); new backend routes need a server restart.
 - Removed on 10 Dec 2026: the pages Papers, Questions, Ask, Scores and New papers of the older number-only corpus

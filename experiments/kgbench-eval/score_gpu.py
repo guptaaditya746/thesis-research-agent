@@ -4,19 +4,8 @@ usage (inside the thesis-scorer env): python score_gpu.py RUN ANSWERS OUT"""
 import json, sys
 from pathlib import Path
 from thesis_scorer import kgbench
-
-class GpuMiniLM(kgbench.MiniLM):
-    def __init__(self):
-        super().__init__()
-        self.dev = "cuda" if self.torch.cuda.is_available() else "cpu"
-        self.model.to(self.dev)
-    def pair(self, premise, hypothesis):
-        if len(self.tokenizer(premise, hypothesis)["input_ids"]) > 512:
-            raise ValueError("NLI pair exceeds 512 tokens")
-        inputs = {k: v.to(self.dev) for k, v in self.tokenizer(premise, hypothesis, return_tensors="pt").items()}
-        with self.torch.no_grad():
-            probs = self.model(**inputs).logits.softmax(dim=-1)[0].tolist()
-        return {self.model.config.id2label[i].lower(): v for i, v in enumerate(probs)}
+sys.path.insert(0, str(Path(__file__).parent))
+from score_gpu_model import GpuMiniLM  # noqa: E402
 
 run, answers, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 records = {}
