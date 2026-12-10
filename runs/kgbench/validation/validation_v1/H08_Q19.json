@@ -1,0 +1,517 @@
+{
+ "question_id": "H08_Q19",
+ "generation_group": "H08",
+ "question": "Does 'Does Inspiration Show in the Clicks? Logged Sessions on Two Result Pages' attribute to 'Judging Inspiration: Separate Relevance Passes for Search Results' an expectation that higher-scoring inspiration engines draw more exploratory engagement, and state it accurately?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold answer is correct: the citing paper attributes the expectation to the judging study and describes it as untested. P08 restates this on its own, and P03, P06 and P13 support the qualifications. No revision is needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Whether the 'Does Inspiration Show in the Clicks?' study (S1) describes the 'Judging Inspiration' study's (S3) engagement expectation accurately",
+    "passage_ids": [
+     "P05",
+     "P08",
+     "P11"
+    ],
+    "answer_gist": "Yes. S3 stated the expectation as an untested inference for these engines and query families, needing real-session data. S1 describes it the same way, as a reasonable expectation rather than a result."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Diary study of inspirational search by a different team; not the judging study's expectation."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discussion from the diary study about goal state; not about the judging study's engagement expectation."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point",
+   "point": "QL1",
+   "reason": "States the judging study used lab judgments only, so the engagement link remains an inference."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "QL1",
+   "reason": "Says the judging study did not test real search sessions and leaves exploratory use as an open question."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Citing study's own question and result; does not state the judging study's expectation."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the judging study's expectation that higher inspiration value should bring more exploration, and calls it an untested expectation."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Citing study's own research question and contributions; no attribution of the expectation."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports the judging study's judged-inspiring shares, not its engagement expectation."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Calls the engagement idea the earlier study's expectation; the source basis comes from the gold's G5 and G1."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Refers to the expectation that higher scores bring exploration; attribution to the earlier study needs G5."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Covers query-family differences in the citing study's own results; not the judging study's expectation."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Citing study's conclusion on its own test; not the judging study's expectation."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H08_PaperA",
+   "start": 77,
+   "end": 1028,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P02": {
+   "paper": "H08_PaperA",
+   "start": 10657,
+   "end": 11095,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H08_PaperB",
+   "start": 81,
+   "end": 1111,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P04": {
+   "paper": "H08_PaperB",
+   "start": 3727,
+   "end": 4258,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H08_PaperB",
+   "start": 12362,
+   "end": 12913,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H08_PaperB",
+   "start": 13309,
+   "end": 13952,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P07": {
+   "paper": "H08_PaperC",
+   "start": 88,
+   "end": 1039,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H08_PaperC",
+   "start": 1570,
+   "end": 2045,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperC",
+   "start": 2046,
+   "end": 2584,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperC",
+   "start": 3279,
+   "end": 3949,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperC",
+   "start": 3950,
+   "end": 4365,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperC",
+   "start": 6080,
+   "end": 6494,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperC",
+   "start": 7770,
+   "end": 8238,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperC",
+   "start": 10672,
+   "end": 11307,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 8
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperC",
+   "start": 11308,
+   "end": 11650,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperC",
+   "start": 11669,
+   "end": 12256,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 7
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperC",
+   "start": 12343,
+   "end": 12417,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperC": "S1",
+  "H08_PaperA": "S2",
+  "H08_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H08_PaperC",
+     "start": 1634,
+     "end": 1805,
+     "quote": "If a page scores higher on inspiration value, it should also lead users to explore more, that is, to look past the first screen of results and follow what they find there.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H08_PaperC",
+     "start": 1806,
+     "end": 2010,
+     "quote": "An earlier study of judging inspiration stated this expectation explicitly, but treated it as a reasonable expectation rather than a result, because its design did not observe engagement in real sessions.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Whether the 'Does Inspiration Show in the Clicks?' study (S1) describes the 'Judging Inspiration' study's (S3) engagement expectation accurately",
+       "passage_ids": [
+        "P05",
+        "P08",
+        "P11"
+       ],
+       "answer_gist": "Yes. S3 stated the expectation as an untested inference for these engines and query families, needing real-session data. S1 describes it the same way, as a reasonable expectation rather than a result."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Diary study of inspirational search by a different team; not the judging study's expectation."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discussion from the diary study about goal state; not about the judging study's engagement expectation."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point",
+       "point": "QL1",
+       "reason": "States the judging study used lab judgments only, so the engagement link remains an inference."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "QL1",
+       "reason": "Says the judging study did not test real search sessions and leaves exploratory use as an open question."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Citing study's own question and result; does not state the judging study's expectation."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the judging study's expectation that higher inspiration value should bring more exploration, and calls it an untested expectation."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Citing study's own research question and contributions; no attribution of the expectation."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the judging study's judged-inspiring shares, not its engagement expectation."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Calls the engagement idea the earlier study's expectation; the source basis comes from the gold's G5 and G1."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Refers to the expectation that higher scores bring exploration; attribution to the earlier study needs G5."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Covers query-family differences in the citing study's own results; not the judging study's expectation."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Citing study's conclusion on its own test; not the judging study's expectation."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "If a page scores higher on inspiration value, it should also lead users to explore more, that is, to look past the first screen of results and follow what they find there."
+        },
+        {
+         "passage_id": "P08",
+         "quote": "An earlier study of judging inspiration stated this expectation explicitly, but treated it as a reasonable expectation rather than a result, because its design did not observe engagement in real sessions."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold answer is correct: the citing paper attributes the expectation to the judging study and describes it as untested. P08 restates this on its own, and P03, P06 and P13 support the qualifications. No revision is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

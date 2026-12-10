@@ -1,0 +1,586 @@
+{
+ "question_id": "H07_Q14",
+ "generation_group": "H07",
+ "question": "How consistent were trained annotators in judging extracted relation triples from abstracts, and how were their separate judgments combined into one decision?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: three trained annotators, majority decides, kappa 0.71. P04 restates the annotator setup in the same study, adding support for AP1 only jointly with G2. P15 adds a corpus-scope limit on agreement, which the question does not require.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The relation-triple extraction study on the crop disease abstracts corpus (S5), with three trained annotators",
+    "passage_ids": [
+     "P04",
+     "P09",
+     "P11"
+    ],
+    "answer_gist": "Agreement among the three annotators was kappa 0.71 overall. Each triple was judged correct or incorrect, and the majority of the three judgments decided it."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Assessor agreement on a different study, the Harbourline news collection, not the relation-triple study."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Assessor groups judging news pairs in a different study; not the triple annotators."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Coded reasons for disagreement in a think-aloud study on news judging; different study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study: states three trained annotators judged each triple; the majority rule is in G2."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study: names a majority decision; the three-annotator detail is in G2."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Limit: annotator agreement on other abstracts is unknown; the gold states no corpus limit on agreement."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same majority-of-three procedure, but in a different study on retrieval-augmented answer citations."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 2697,
+   "end": 3237,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperA",
+   "start": 3454,
+   "end": 3886,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperC",
+   "start": 8763,
+   "end": 9360,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperB",
+   "start": 77,
+   "end": 1145,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperB",
+   "start": 3168,
+   "end": 3580,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperB",
+   "start": 5300,
+   "end": 5984,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperB",
+   "start": 6615,
+   "end": 7135,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperB",
+   "start": 7136,
+   "end": 7714,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperB",
+   "start": 7715,
+   "end": 8392,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperB",
+   "start": 8393,
+   "end": 8648,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperB",
+   "start": 8664,
+   "end": 8879,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 11071,
+   "end": 11624,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 11625,
+   "end": 12193,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 14523,
+   "end": 15100,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperB",
+   "start": 15101,
+   "end": 15618,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperB",
+   "start": 15637,
+   "end": 16400,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperC",
+   "start": 12343,
+   "end": 12417,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperA",
+   "start": 6612,
+   "end": 7338,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperC",
+   "start": 2252,
+   "end": 2765,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperC",
+   "start": 4914,
+   "end": 5482,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H10_PaperA": "S2",
+  "H08_PaperC": "S3",
+  "H10_PaperC": "S4",
+  "H07_PaperB": "S5",
+  "H02_PaperC": "S6"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P17",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 777,
+     "end": 817,
+     "quote": "three trained annotators judged each one",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H07:E068",
+     "paper": "H07_PaperB",
+     "start": 7891,
+     "end": 8037,
+     "quote": "Each triple was judged correct or incorrect by three annotators trained on the schema, and the majority of the three judgments decided the triple.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The relation-triple extraction study on the crop disease abstracts corpus (S5), with three trained annotators",
+       "passage_ids": [
+        "P04",
+        "P09",
+        "P11"
+       ],
+       "answer_gist": "Agreement among the three annotators was kappa 0.71 overall. Each triple was judged correct or incorrect, and the majority of the three judgments decided it."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Assessor agreement on a different study, the Harbourline news collection, not the relation-triple study."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Assessor groups judging news pairs in a different study; not the triple annotators."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Coded reasons for disagreement in a think-aloud study on news judging; different study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study: states three trained annotators judged each triple; the majority rule is in G2."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study: names a majority decision; the three-annotator detail is in G2."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Limit: annotator agreement on other abstracts is unknown; the gold states no corpus limit on agreement."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same majority-of-three procedure, but in a different study on retrieval-augmented answer citations."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "three trained annotators judged each one"
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: three trained annotators, majority decides, kappa 0.71. P04 restates the annotator setup in the same study, adding support for AP1 only jointly with G2. P15 adds a corpus-scope limit on agreement, which the question does not require."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

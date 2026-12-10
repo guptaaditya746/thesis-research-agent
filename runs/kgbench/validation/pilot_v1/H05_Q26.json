@@ -1,0 +1,543 @@
+{
+ "question_id": "H05_Q26",
+ "generation_group": "H05",
+ "question": "Among articles with the lowest reporting scores, which reporting items are most often missing, and what do those gaps suggest about what drives reconstruction success?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold matches S1. P04 independently states AP1, so it gets a second supporting passage. AP2 and AP3 rest only on the gold. P20 notes the software-version confound, which the gold covers only via G4, so the qualifications could be tightened later.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The reporting checklist study (S1): the lowest-band articles and what their missing items suggest about reconstruction success",
+    "passage_ids": [
+     "P15",
+     "P16",
+     "P17"
+    ],
+    "answer_gist": "The parameter setting behind the main estimate is most often missing, then the order of processing steps. The authors infer parameter and processing gaps drive failure, but software drift is not ruled out."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2, reruns in ecology and epidemiology); the question concerns the checklist study S1."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discussion from the S2 rerun study, not the S1 checklist study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the S2 rerun study with its own rates (83.3% vs 27.8%); a different study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "States that in S1's lowest band the parameter setting behind the main estimate was the item most often missing."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Restates S2's rerun findings and inference; it does not report S1's low-band item results."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "unclear",
+   "point": null,
+   "reason": "Proposal sentence names settings and orders as most lacking without giving their frequency order."
+  },
+  {
+   "passage_id": "P20",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States the checklist cannot separate parameter reporting from software versions, a limit the gold's qualifications omit."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 9106,
+   "end": 9612,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperC",
+   "start": 3075,
+   "end": 3680,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperC",
+   "start": 3681,
+   "end": 4255,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 7
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperC",
+   "start": 4298,
+   "end": 5007,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperC",
+   "start": 5008,
+   "end": 5093,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperC",
+   "start": 6027,
+   "end": 6332,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperC",
+   "start": 6863,
+   "end": 7533,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperC",
+   "start": 7587,
+   "end": 7846,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 7847,
+   "end": 7978,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 9042,
+   "end": 9511,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 9556,
+   "end": 10281,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 2
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 10343,
+   "end": 11179,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 11180,
+   "end": 11941,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P18": {
+   "paper": "H05_PaperC",
+   "start": 11963,
+   "end": 12634,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P19": {
+   "paper": "H05_PaperC",
+   "start": 12657,
+   "end": 13364,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P20": {
+   "paper": "H05_PaperC",
+   "start": 13383,
+   "end": 14049,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperA": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 927,
+     "end": 1021,
+     "quote": "The item most often missing from that band was the parameter setting behind the main estimate.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The reporting checklist study (S1): the lowest-band articles and what their missing items suggest about reconstruction success",
+       "passage_ids": [
+        "P15",
+        "P16",
+        "P17"
+       ],
+       "answer_gist": "The parameter setting behind the main estimate is most often missing, then the order of processing steps. The authors infer parameter and processing gaps drive failure, but software drift is not ruled out."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2, reruns in ecology and epidemiology); the question concerns the checklist study S1."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discussion from the S2 rerun study, not the S1 checklist study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the S2 rerun study with its own rates (83.3% vs 27.8%); a different study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States that in S1's lowest band the parameter setting behind the main estimate was the item most often missing."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates S2's rerun findings and inference; it does not report S1's low-band item results."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "unclear",
+       "point": null,
+       "reason": "Proposal sentence names settings and orders as most lacking without giving their frequency order."
+      },
+      {
+       "passage_id": "P20",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States the checklist cannot separate parameter reporting from software versions, a limit the gold's qualifications omit."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "The item most often missing from that band was the parameter setting behind the main estimate."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold matches S1. P04 independently states AP1, so it gets a second supporting passage. AP2 and AP3 rest only on the gold. P20 notes the software-version confound, which the gold covers only via G4, so the qualifications could be tightened later."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

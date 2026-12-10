@@ -1,0 +1,629 @@
+{
+ "question_id": "H07_Q03",
+ "generation_group": "H07",
+ "question": "How do a typed-graph browser and keyword search compare on indirect and direct literature questions in a controlled user comparison, and does the difference depend on question type?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the indirect gap (72.5 vs 37.5) and the near-tie on direct questions show the difference depends on question type. New passages restate or tabulate the same study's figures, adding alternative support. No revision needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The controlled user study comparing the typed-graph browser with keyword search on direct and indirect literature questions (S3)",
+    "passage_ids": [
+     "P01",
+     "P04",
+     "P07",
+     "P14"
+    ],
+    "answer_gist": "Graph browser was far better on indirect questions (72.5% vs 37.5%) and showed no clear difference on direct questions (90.0% vs 92.5%). The gap depends on question type."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same study's abstract states the pattern: much better on indirect, no clear advantage on direct."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's table gives 72.5% graph vs 37.5% keyword on indirect questions; also gives direct figures."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Median time measure, not the correctness comparison the question asks about."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Time-to-answer table caption; a different measure from correctness."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Median times by interface; the question concerns success rates."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same study's conclusion: much better on indirect, no clear advantage on direct questions."
+  },
+  {
+   "passage_id": "P15",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Notes the 2019 study's edges were added by verb matching with no precision estimate; a limit the gold omits."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Later paper restates the 2019 study's 72.5% vs 37.5% indirect-question result; the question does not ask for the original source."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Question set for a different language-model study, not the browser comparison."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Qualitative remark on a different system comparison; explicitly not a replication, and gives no figures."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1801,
+   "end": 2200,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 2201,
+   "end": 2739,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 9
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 6779,
+   "end": 7147,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 7148,
+   "end": 7500,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 7501,
+   "end": 7698,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperA",
+   "start": 7699,
+   "end": 7910,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 2
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperA",
+   "start": 8280,
+   "end": 8626,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperA",
+   "start": 8627,
+   "end": 8824,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperA",
+   "start": 8825,
+   "end": 9027,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperA",
+   "start": 10548,
+   "end": 11171,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperA",
+   "start": 12024,
+   "end": 12522,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperA",
+   "start": 12541,
+   "end": 13314,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperA",
+   "start": 14283,
+   "end": 14963,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperB",
+   "start": 16416,
+   "end": 16502,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 4456,
+   "end": 4824,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 9057,
+   "end": 9340,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P20": {
+   "paper": "H07_PaperC",
+   "start": 11615,
+   "end": 11702,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P14",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperC",
+     "start": 1940,
+     "end": 2073,
+     "quote": "It reported that its graph browser gave correct answers to indirect questions in 72.5 % of cases, against 37.5 % with keyword search.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper, \"Language-Model Answers Traced to Paths in a Literature Graph,\" not the listed study. It does not clearly refer to the listed study.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 7864,
+     "end": 7910,
+     "quote": "| graph browser | 90.0 | -2.5 | 72.5 | +35.0 |",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H07_PaperA",
+     "start": 7813,
+     "end": 7863,
+     "quote": "| keyword search interface | 92.5 | – | 37.5 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 14284,
+     "end": 14458,
+     "quote": "The graph browser performed much better than keyword search on indirect literature questions in a controlled comparison, and it showed no clear advantage on direct questions.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The controlled user study comparing the typed-graph browser with keyword search on direct and indirect literature questions (S3)",
+       "passage_ids": [
+        "P01",
+        "P04",
+        "P07",
+        "P14"
+       ],
+       "answer_gist": "Graph browser was far better on indirect questions (72.5% vs 37.5%) and showed no clear difference on direct questions (90.0% vs 92.5%). The gap depends on question type."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study's abstract states the pattern: much better on indirect, no clear advantage on direct."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's table gives 72.5% graph vs 37.5% keyword on indirect questions; also gives direct figures."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Median time measure, not the correctness comparison the question asks about."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Time-to-answer table caption; a different measure from correctness."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Median times by interface; the question concerns success rates."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study's conclusion: much better on indirect, no clear advantage on direct questions."
+      },
+      {
+       "passage_id": "P15",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Notes the 2019 study's edges were added by verb matching with no precision estimate; a limit the gold omits."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Later paper restates the 2019 study's 72.5% vs 37.5% indirect-question result; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Question set for a different language-model study, not the browser comparison."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Qualitative remark on a different system comparison; explicitly not a replication, and gives no figures."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "It reported that its graph browser gave correct answers to indirect questions in 72.5 % of cases, against 37.5 % with keyword search."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "| graph browser | 90.0 | -2.5 | 72.5 | +35.0 |"
+        },
+        {
+         "passage_id": "P07",
+         "quote": "| keyword search interface | 92.5 | – | 37.5 | – |"
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "The graph browser performed much better than keyword search on indirect literature questions in a controlled comparison, and it showed no clear advantage on direct questions."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the indirect gap (72.5 vs 37.5) and the near-tie on direct questions show the difference depends on question type. New passages restate or tabulate the same study's figures, adding alternative support. No revision needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

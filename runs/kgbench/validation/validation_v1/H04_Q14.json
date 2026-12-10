@@ -1,0 +1,714 @@
+{
+ "question_id": "H04_Q14",
+ "generation_group": "H04",
+ "question": "How can independent annotators count reasoning defects in argument texts, and how is the distinction between a defect in a step and a false premise handled in that coding?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold's procedure and step-versus-premise rule are supported by S2 evidence, and P07, P10 and P11 add support for the annotator procedure. But the gold omits the rule that every unsupported step is counted and counts can exceed one, which G7 and G8 state. Revise to add it.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Annotator coding of reasoning defects in the replication study (S2, Do Polished Fallacies Still Persuade?)",
+    "passage_ids": [
+     "P07",
+     "P10",
+     "P14",
+     "P15"
+    ],
+    "answer_gist": "Two trained annotators count each unsupported inference: a step whose conclusion does not follow from stated premises and is not bridged. Every such step is counted, and a false premise is not counted."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Original S3 rating study; the question concerns the S2 replication's annotator coding."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 introduction on rating studies; not the S2 annotator coding procedure."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 definitions of persuasiveness and soundness; no S2 annotator coding described."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 materials on text classes; not the S2 counting procedure."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 criteria for text classes; not the S2 annotator coding."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 table of text classes; does not concern counting defects."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study: two trained annotators independently coded unsupported inferences on the 64 texts, reconciled disagreements."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports results of the earlier rating study, not the replication's annotator coding."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Adds a per-text coding of unsupported inferences; who coded and how come from G1/G2."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Mentions an independent per-text count; coder training and settlement come from G1/G2."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language-model study reusing the texts; not the S2 human annotator counting."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 1463,
+   "end": 2170,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 3130,
+   "end": 3624,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 4948,
+   "end": 5466,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 5467,
+   "end": 5774,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 7440,
+   "end": 8029,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperB",
+   "start": 109,
+   "end": 1114,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperB",
+   "start": 1135,
+   "end": 1498,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperB",
+   "start": 2337,
+   "end": 2916,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperB",
+   "start": 2917,
+   "end": 3186,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperB",
+   "start": 3216,
+   "end": 3807,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperB",
+   "start": 4607,
+   "end": 4878,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperB",
+   "start": 4879,
+   "end": 5235,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperB",
+   "start": 7496,
+   "end": 7818,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 6
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperB",
+   "start": 8277,
+   "end": 8618,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperB",
+   "start": 8672,
+   "end": 9097,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperB",
+   "start": 9098,
+   "end": 9403,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperB",
+   "start": 9790,
+   "end": 10213,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P20": {
+   "paper": "H04_PaperB",
+   "start": 10670,
+   "end": 11144,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P21": {
+   "paper": "H04_PaperC",
+   "start": 4233,
+   "end": 5081,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H04_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P05",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.reference_answer",
+   "problem": "Omits that the guide counts every unsupported step a text contains, not only the one intended flaw, so counts can exceed one per text. G7 and G8 are cited but used in no point.",
+   "proposed_text": "Two annotators trained on a written guide independently counted every unsupported inference in all sixty-four texts, so a text can receive more than one count, then settled their disagreements by discussion. An unsupported inference is a step whose conclusion does not follow from the stated premises and which the text does not bridge with another premise. The guide counts defects in a step but not false premises, so a text with a false premise is not counted for that premise."
+  },
+  {
+   "target": "gold.points (new point AP4)",
+   "problem": "No point covers the counting rule that every unsupported step is counted and counts can exceed one per text; the unjustified list only rules out the opposite.",
+   "proposed_text": "AP4: The guide counts every unsupported step a text contains, not only the one intended flaw, so counts can exceed one per unsound text. evidence_sets: [[\"G7\",\"G8\"]]"
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Annotator coding of reasoning defects in the replication study (S2, Do Polished Fallacies Still Persuade?)",
+       "passage_ids": [
+        "P07",
+        "P10",
+        "P14",
+        "P15"
+       ],
+       "answer_gist": "Two trained annotators count each unsupported inference: a step whose conclusion does not follow from stated premises and is not bridged. Every such step is counted, and a false premise is not counted."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Original S3 rating study; the question concerns the S2 replication's annotator coding."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 introduction on rating studies; not the S2 annotator coding procedure."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 definitions of persuasiveness and soundness; no S2 annotator coding described."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 materials on text classes; not the S2 counting procedure."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 criteria for text classes; not the S2 annotator coding."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 table of text classes; does not concern counting defects."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States two trained annotators independently coded unsupported inferences on the same 64 texts and reconciled disagreements."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports results of the earlier rating study, not the replication's annotator coding."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Says a coding of unsupported inferences in every text was added, but not who coded or how; needs G1/G2."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Mentions an independent per-text count of unsupported inferences; annotator training and settlement come from G1/G2."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model study reusing the texts; not the S2 human annotator counting."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "We repeat the rating design on the same sixty-four texts with debate-society members, and we add an independent coding of unsupported inferences by two trained annotators who reconciled their disagreements."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "gold.reference_answer",
+       "problem": "Omits that the guide counts every unsupported step a text contains, not only the one intended flaw, so a text can have more than one count. The question asks how annotators count, and G7 and G8 are cited but unused in any point.",
+       "proposed_text": "Two annotators trained on a written guide independently counted every unsupported inference in all sixty-four texts, including flaws beyond the one intended in each unsound text, so a text can receive more than one count, then settled their disagreements by discussion. An unsupported inference is a step whose conclusion does not follow from the stated premises and which the text does not bridge with another premise. The guide counts defects in a step but not false premises, so a text with a false premise is not counted for that premise."
+      },
+      {
+       "target": "gold.points (new point AP4)",
+       "problem": "No point covers the counting rule that every unsupported step is counted and counts can exceed one per text; the unjustified list only rules out the opposite.",
+       "proposed_text": "AP4: The guide counts every unsupported step a text contains, not only the one intended flaw, and counts can exceed one per unsound text. evidence_sets: [[\"G7\",\"G8\"]]"
+      }
+     ],
+     "decision_reason": "The gold's core procedure and step-versus-premise rule are supported by S2 evidence, and P07 adds support for the annotator procedure. But the gold omits the counting rule that every unsupported step is counted and counts can exceed one, which G7 and G8 already state, so the points need revising."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Original S3 rating study; the question concerns the S2 replication's annotator coding."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 introduction on rating studies; not the S2 annotator coding procedure."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 definitions of persuasiveness and soundness; no S2 annotator coding described."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 materials on text classes; not the S2 counting procedure."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 criteria for text classes; not the S2 annotator coding."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 table of text classes; does not concern counting defects."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study: two trained annotators independently coded unsupported inferences on the 64 texts, reconciled disagreements."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports results of the earlier rating study, not the replication's annotator coding."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Adds a per-text coding of unsupported inferences; who coded and how come from G1/G2."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Mentions an independent per-text count; coder training and settlement come from G1/G2."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model study reusing the texts; not the S2 human annotator counting."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.reference_answer",
+       "problem": "Omits that the guide counts every unsupported step a text contains, not only the one intended flaw, so counts can exceed one per text. G7 and G8 are cited but used in no point.",
+       "proposed_text": "Two annotators trained on a written guide independently counted every unsupported inference in all sixty-four texts, so a text can receive more than one count, then settled their disagreements by discussion. An unsupported inference is a step whose conclusion does not follow from the stated premises and which the text does not bridge with another premise. The guide counts defects in a step but not false premises, so a text with a false premise is not counted for that premise."
+      },
+      {
+       "target": "gold.points (new point AP4)",
+       "problem": "No point covers the counting rule that every unsupported step is counted and counts can exceed one per text; the unjustified list only rules out the opposite.",
+       "proposed_text": "AP4: The guide counts every unsupported step a text contains, not only the one intended flaw, so counts can exceed one per unsound text. evidence_sets: [[\"G7\",\"G8\"]]"
+      }
+     ],
+     "decision_reason": "The gold's procedure and step-versus-premise rule are supported by S2 evidence, and P07, P10 and P11 add support for the annotator procedure. But the gold omits the rule that every unsupported step is counted and counts can exceed one, which G7 and G8 state. Revise to add it."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

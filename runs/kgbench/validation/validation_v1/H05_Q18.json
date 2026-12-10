@@ -1,0 +1,675 @@
+{
+ "question_id": "H05_Q18",
+ "generation_group": "H05",
+ "question": "When reruns under a lock file fail, in which of the two later rebuild environments do the failures appear, and what does that pattern say about the design of the rebuild?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: all lock-file failures were in the newer OS release, and the system-layer reading is an inference. Abstract and a restating paper add support. The one-lab limit should be added as a qualification.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Lock-file reruns in the declaration study (S2): which rebuild environment showed the failures, and what the pattern implies about the rebuild design",
+    "passage_ids": [
+     "P05",
+     "P08",
+     "P10"
+    ],
+    "answer_gist": "All three failed lock-file reruns occurred in the newer OS release, none in the patch release. This suggests a lock file controls libraries but not the OS and hardware beneath them, an inference only."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract states every failed lock-file rerun occurred in the newer OS release, so none in the patch release."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Lock-file failures with matching libraries trace to core count or OS decoder; supports the system-layer reading only with G5."
+  },
+  {
+   "passage_id": "P12",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Limits the pattern to one lab's archive and two OS releases; the gold omits this limit."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Says lock-file failures depended on OS release and core count, supporting the system-layer reading as an inference."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Conclusion says lock-file failures may come from the OS and hardware, flagged as an inference."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Restates the declaration study's reading that a lock file controls the library layer but not the system layer."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperB",
+   "start": 1974,
+   "end": 2506,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperB",
+   "start": 2507,
+   "end": 2957,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 10
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperB",
+   "start": 4004,
+   "end": 4424,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperB",
+   "start": 4425,
+   "end": 4908,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 3
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperB",
+   "start": 6466,
+   "end": 6820,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperB",
+   "start": 6821,
+   "end": 7456,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperB",
+   "start": 7457,
+   "end": 7702,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperB",
+   "start": 7703,
+   "end": 8460,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 8501,
+   "end": 9157,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperB",
+   "start": 9624,
+   "end": 10161,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 8
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperB",
+   "start": 10604,
+   "end": 10946,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperB",
+   "start": 10994,
+   "end": 11418,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 6
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperB",
+   "start": 11419,
+   "end": 11852,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperB",
+   "start": 11871,
+   "end": 12423,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperB",
+   "start": 12424,
+   "end": 12819,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperB",
+     "start": 955,
+     "end": 1030,
+     "quote": "Every failed lock-file rerun occurred in the newer operating system release",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H05:E069",
+     "paper": "H05_PaperB",
+     "start": 7540,
+     "end": 7575,
+     "quote": "None occurred in the patch release.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The number of failed reruns (three). The quotes do not give a count, only that every failure was in the newer OS release.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperB",
+     "start": 1151,
+     "end": 1256,
+     "quote": "We read this as evidence that a lock file controls the library layer but not the system layer beneath it.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 2599,
+     "end": 2697,
+     "quote": "Its authors read a lock file as controlling the library layer but not the system layer beneath it.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The only quote comes from a different paper, \"A Reporting Checklist and Independent Reconstruction of Computational Methods\", not from \"Declaring the Environment\". It does not state the rerun failure pattern.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [
+  {
+   "target": "qualifications QL1",
+   "problem": "The gold omits that the pattern rests on one lab's archive and two later OS releases, so it generalizes beyond the sample.",
+   "proposed_text": "Add: The pattern comes from pipelines of one lab's archive and two later environments, and may not hold for other labs or other operating system releases."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Lock-file reruns in the declaration study (S2): which rebuild environment showed the failures, and what the pattern implies about the rebuild design",
+       "passage_ids": [
+        "P05",
+        "P08",
+        "P10"
+       ],
+       "answer_gist": "All three failed lock-file reruns occurred in the newer OS release, none in the patch release. This suggests a lock file controls libraries but not the OS and hardware beneath them, an inference only."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study states every failed lock-file rerun occurred in the newer OS release, implying none in the patch release."
+      },
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's abstract states the reading that a lock file controls the library layer but not the system layer."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Two lock-file failures with matching libraries trace to cores or OS decoder, supporting the system-layer reading only with the gold's examples."
+      },
+      {
+       "passage_id": "P12",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Pattern rests on one lab's archive and two OS releases; the gold omits this generalization limit."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Says failures under lock files depended on OS release and core count, supporting the system-layer reading as an inference."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Conclusion states failures under the lock file may come from OS and hardware, flagged as an inference."
+      },
+      {
+       "passage_id": "P16",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Says the system-layer account is untested; overlaps the gold's existing inference qualification."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates the declaration study's reading that a lock file controls the library layer but not the system layer."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Every failed lock-file rerun occurred in the newer operating system release"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "We read this as evidence that a lock file controls the library layer but not the system layer beneath it."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's answer (all lock-file failures in the newer OS release, none in the patch release; lock file controls libraries not the system layer, as an inference) is correct. Restatements in the abstract and a second paper add support for both points. The gold omits the one-lab limit, which is noted as a qualification."
+    },
+    "fails": [
+     "label every passage exactly once; missing [], unknown [], repeated ['P01']"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract states every failed lock-file rerun occurred in the newer OS release, so none in the patch release."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Lock-file failures with matching libraries trace to core count or OS decoder; supports the system-layer reading only with G5."
+      },
+      {
+       "passage_id": "P12",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Limits the pattern to one lab's archive and two OS releases; the gold omits this limit."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Says lock-file failures depended on OS release and core count, supporting the system-layer reading as an inference."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Conclusion says lock-file failures may come from the OS and hardware, flagged as an inference."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates the declaration study's reading that a lock file controls the library layer but not the system layer."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Every failed lock-file rerun occurred in the newer operating system release"
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "We read this as evidence that a lock file controls the library layer but not the system layer beneath it."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "Its authors read a lock file as controlling the library layer but not the system layer beneath it."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "qualifications QL1",
+       "problem": "The gold omits that the pattern rests on one lab's archive and two later OS releases, so it generalizes beyond the sample.",
+       "proposed_text": "Add: The pattern comes from pipelines of one lab's archive and two later environments, and may not hold for other labs or other operating system releases."
+      }
+     ],
+     "decision_reason": "The gold is correct: all lock-file failures were in the newer OS release, and the system-layer reading is an inference. Abstract and a restating paper add support. The one-lab limit should be added as a qualification."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

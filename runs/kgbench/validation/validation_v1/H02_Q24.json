@@ -1,0 +1,576 @@
+{
+ "question_id": "H02_Q24",
+ "generation_group": "H02",
+ "question": "How can a document with correct content but no named author be judged differently by different assessors, and what does the case show about trust in relevance judging?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct on the blog-post case and its trust reading. P12 adds that trust doubts persist even after content is accepted, supporting AP2 with G4. The S1 and Lantern passages are other studies, and the S5, S4 and S3 passages are authorship work.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The think-aloud study's blog-post example of an unsigned document with correct facts (Why Assessors Disagree)",
+    "passage_ids": [
+     "P11",
+     "P12",
+     "P07",
+     "P16"
+    ],
+    "answer_gist": "Specialists judged the unsigned post not relevant on source-credibility grounds, while general assessors judged it relevant. Content matched, so the split was over trusting an unsigned source, showing trust is a separate criterion a consensus label can hide."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes assessor groups in the earlier Harbourline study (S1), not the think-aloud blog case."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the S1 consensus-label procedure, not the unsigned blog-post case."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Council budget report case comes from the S1 study; a different document and study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Scope-disagreement interpretation from the S1 study; not the source-trust case."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Binary versus graded practice on the Lantern forum collection; different study entirely."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Forum answer example from the Lantern study; different collection and document."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Says disagreement combines criteria and consensus can hide them, including credibility; no content-match case given."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Summarises the earlier S1 study's findings rather than the blog-post case."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Defines source credibility as a criterion separate from content match, so trust is a distinct ground."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Defines credibility doubt as separate from topicality; its unsigned-forum example is illustrative only."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Relevant-label assessors named trust doubts even after accepting content; needs G4 for the group split."
+  },
+  {
+   "passage_id": "P15",
+   "label": "adds_qualification",
+   "point": "QL1",
+   "reason": "Limits the counts to eight assessors and spoken sessions; the gold omits these limits."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Conclusion says consensus labels can hide distinct criteria such as source credibility; needs case context."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 3454,
+   "end": 3886,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperA",
+   "start": 3908,
+   "end": 4241,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperA",
+   "start": 8315,
+   "end": 8727,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperA",
+   "start": 8728,
+   "end": 9230,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 9
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperB",
+   "start": 10207,
+   "end": 10672,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperC",
+   "start": 78,
+   "end": 1199,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperC",
+   "start": 1681,
+   "end": 2468,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperC",
+   "start": 3926,
+   "end": 4450,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 7
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperC",
+   "start": 4876,
+   "end": 5487,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 3
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperC",
+   "start": 7173,
+   "end": 7754,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperC",
+   "start": 7755,
+   "end": 8160,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperC",
+   "start": 8222,
+   "end": 8762,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperC",
+   "start": 9405,
+   "end": 9987,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperC",
+   "start": 10796,
+   "end": 11200,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperC",
+   "start": 11654,
+   "end": 12308,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperA",
+   "start": 5575,
+   "end": 5973,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperB",
+   "start": 8192,
+   "end": 8727,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P19": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P20": {
+   "paper": "H03_PaperC",
+   "start": 7219,
+   "end": 7627,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H03_PaperC": "S3",
+  "H03_PaperB": "S4",
+  "H03_PaperA": "S5",
+  "H02_PaperC": "S6"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 7846,
+     "end": 8006,
+     "quote": "Assessors who gave a relevant label often named a second doubt, such as whether the source could be trusted, even when they had accepted the document's content.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H02:E110",
+     "paper": "H02_PaperC",
+     "start": 8467,
+     "end": 8594,
+     "quote": "The blog post and archive article cases fit the reading: in each, the two groups disagreed without disagreeing about the topic.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The think-aloud study's blog-post example of an unsigned document with correct facts (Why Assessors Disagree)",
+       "passage_ids": [
+        "P11",
+        "P12",
+        "P07",
+        "P16"
+       ],
+       "answer_gist": "Specialists judged the unsigned post not relevant on source-credibility grounds, while general assessors judged it relevant. Content matched, so the split was over trusting an unsigned source, showing trust is a separate criterion a consensus label can hide."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes assessor groups in the earlier Harbourline study (S1), not the think-aloud blog case."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the S1 consensus-label procedure, not the unsigned blog-post case."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Council budget report case comes from the S1 study; a different document and study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Scope-disagreement interpretation from the S1 study; not the source-trust case."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Binary versus graded practice on the Lantern forum collection; different study entirely."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Forum answer example from the Lantern study; different collection and document."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Says disagreement combines criteria and consensus can hide them, including credibility; no content-match case given."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Summarises the earlier S1 study's findings rather than the blog-post case."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Defines source credibility as a criterion separate from content match, so trust is a distinct ground."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Defines credibility doubt as separate from topicality; its unsigned-forum example is illustrative only."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Relevant-label assessors named trust doubts even after accepting content; needs G4 for the group split."
+      },
+      {
+       "passage_id": "P15",
+       "label": "adds_qualification",
+       "point": "QL1",
+       "reason": "Limits the counts to eight assessors and spoken sessions; the gold omits these limits."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Conclusion says consensus labels can hide distinct criteria such as source credibility; needs case context."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "Assessors who gave a relevant label often named a second doubt, such as whether the source could be trusted, even when they had accepted the document's content."
+        },
+        {
+         "passage_id": "G4",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct on the blog-post case and its trust reading. P12 adds that trust doubts persist even after content is accepted, supporting AP2 with G4. The S1 and Lantern passages are other studies, and the S5, S4 and S3 passages are authorship work."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

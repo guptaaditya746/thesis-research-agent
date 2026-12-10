@@ -1,0 +1,532 @@
+{
+ "question_id": "H06_Q25",
+ "generation_group": "H06",
+ "question": "How should revision lag in general reference articles be reported in coverage studies, and how large is the gap in lag between replicated and unreplicated findings?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct for the three-area study. Two same-study passages (abstract and conclusion) restate the reporting recommendation for AP1. No new passage gives the 1.5–1.7 ratio for AP2. The chemistry-only sample is other_scope, and \"in general\" points to the main study, so the question is not ambiguous.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Recommended reporting practice for revision lag in coverage studies, from the three-area study",
+    "passage_ids": [
+     "P09",
+     "P10"
+    ],
+    "answer_gist": "Report lag by finding group (replicated, unreplicated, contested) rather than as one pooled figure, since pooled lags hide group differences. The authors note this rests on three areas and one window."
+   },
+   {
+    "scope": "Gap in lag between replicated and unreplicated findings across the three subject areas of the original study",
+    "passage_ids": [
+     "P09"
+    ],
+    "answer_gist": "Unreplicated findings lag replicated ones by a ratio of about 1.5 to 1.7 times across the three areas."
+   },
+   {
+    "scope": "Gap in lag between replicated and unreplicated findings in the second materials-chemistry sample",
+    "passage_ids": [
+     "P13"
+    ],
+    "answer_gist": "Replicated findings averaged 8.9 months and unreplicated 13.2 months, a gap of 4.3 months (about 1.5 times) in chemistry only."
+   }
+  ],
+  "materially_different_answers": true,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract states the recommendation to report lag by finding group, not a pooled figure."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's conclusion recommends reporting lag by finding group over pooled figures."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second chemistry sample from a different study; not the three-area study the question asks about."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Later paper citing the earlier study's chemistry figure; the question concerns the original three-area study."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Chemistry-only gap of 4.3 months in a second sample; not the three-area ratio the gold states."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Table from the second chemistry sample; different study and only one subject area."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Comparison of the second chemistry sample with the earlier study; a different sample and scope."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Table of different measures (apparently incorporation shares) from another sample; not lag."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperA",
+   "start": 1651,
+   "end": 1924,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperB",
+   "start": 101,
+   "end": 1193,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperB",
+   "start": 6792,
+   "end": 7541,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 9
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperB",
+   "start": 7542,
+   "end": 7739,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 7
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperB",
+   "start": 8097,
+   "end": 8473,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperB",
+   "start": 8474,
+   "end": 8823,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperB",
+   "start": 9353,
+   "end": 9804,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperB",
+   "start": 9805,
+   "end": 10143,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperB",
+   "start": 13175,
+   "end": 13720,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 1
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 13736,
+   "end": 14478,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperC",
+   "start": 1068,
+   "end": 1662,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperC",
+   "start": 4019,
+   "end": 4433,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperC",
+   "start": 4627,
+   "end": 4819,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperC",
+   "start": 4820,
+   "end": 5112,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperC",
+   "start": 5548,
+   "end": 5733,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 8310,
+   "end": 8406,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperA": "S2",
+  "H06_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperB",
+     "start": 1084,
+     "end": 1193,
+     "quote": "The paper recommends that coverage studies report lag by finding group rather than as a single pooled figure.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperB",
+     "start": 14304,
+     "end": 14401,
+     "quote": "Coverage studies that report lag by finding group would give a fuller picture than pooled figures",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Recommended reporting practice for revision lag in coverage studies, from the three-area study",
+       "passage_ids": [
+        "P09",
+        "P10"
+       ],
+       "answer_gist": "Report lag by finding group (replicated, unreplicated, contested) rather than as one pooled figure, since pooled lags hide group differences. The authors note this rests on three areas and one window."
+      },
+      {
+       "scope": "Gap in lag between replicated and unreplicated findings across the three subject areas of the original study",
+       "passage_ids": [
+        "P09"
+       ],
+       "answer_gist": "Unreplicated findings lag replicated ones by a ratio of about 1.5 to 1.7 times across the three areas."
+      },
+      {
+       "scope": "Gap in lag between replicated and unreplicated findings in the second materials-chemistry sample",
+       "passage_ids": [
+        "P13"
+       ],
+       "answer_gist": "Replicated findings averaged 8.9 months and unreplicated 13.2 months, a gap of 4.3 months (about 1.5 times) in chemistry only."
+      }
+     ],
+     "materially_different_answers": true,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract states the recommendation to report lag by finding group, not a pooled figure."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's conclusion recommends reporting lag by finding group over pooled figures."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second chemistry sample from a different study; not the three-area study the question asks about."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Later paper citing the earlier study's chemistry figure; the question concerns the original three-area study."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Chemistry-only gap of 4.3 months in a second sample; not the three-area ratio the gold states."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Table from the second chemistry sample; different study and only one subject area."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Comparison of the second chemistry sample with the earlier study; a different sample and scope."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Table of different measures (apparently incorporation shares) from another sample; not lag."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "The paper recommends that coverage studies report lag by finding group rather than as a single pooled figure."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "Coverage studies that report lag by finding group would give a fuller picture than pooled figures"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct for the three-area study. Two same-study passages (abstract and conclusion) restate the reporting recommendation for AP1. No new passage gives the 1.5–1.7 ratio for AP2. The chemistry-only sample is other_scope, and \"in general\" points to the main study, so the question is not ambiguous."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

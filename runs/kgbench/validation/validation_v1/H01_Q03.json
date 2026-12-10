@@ -1,0 +1,647 @@
+{
+ "question_id": "H01_Q03",
+ "generation_group": "H01",
+ "question": "How were queries sampled and how many relevant documents did each query have in a comparison of retrieval scorers across topic-count subsets?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "AMBIGUOUS",
+ "decision_reason": "The question names no study. Two other studies compare scorers across topic-count groups with different query counts (200/150/100; 250 each) and no stated random sampling. The gold covers only the Harbor study, so the wording fits two readings with different answers.",
+ "review_required": true,
+ "primary_evaluation_eligible": false,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Harbor Passage Set comparison of a late-interaction and a single-vector scorer on single-topic and multi-topic query subsets",
+    "passage_ids": [
+     "P03",
+     "P05",
+     "P06"
+    ],
+    "answer_gist": "Queries were sampled at random within each subset, 300 per subset, split by topic labels of the relevant document. Each query had exactly one relevant document."
+   },
+   {
+    "scope": "The clinical guideline sections study comparing scorers across two-, three- and four-or-more-topic groups",
+    "passage_ids": [
+     "P10"
+    ],
+    "answer_gist": "Sections were grouped by agreed topic-label count and 200, 150 and 100 queries were sampled from the two-, three- and four-or-more-topic groups. Each query had one relevant document, the section it came from."
+   }
+  ],
+  "materially_different_answers": true,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study; states 300 queries per subset but not random sampling, which comes from G2."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "unclear",
+   "point": null,
+   "reason": "Table caption only; the table contents are not shown."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study table: one relevant document per query in both subsets."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study; states equal relevant documents per query, and the count of one comes from P05 or G2."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Clinical guideline study comparing scorers across topic-count groups; a different reading of the question."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Clinical study samples 200, 150, 100 queries with one relevant section each; counts differ and random sampling is not stated."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Clinical study's minor-topic definitions and query counts; no sampling method or subset sizes matching the gold study."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical study results; gives no sampling or relevant-document details."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on a policy briefing corpus; gives no sampling or relevant-document details."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Policy briefing study with 250 queries per subset and one relevant briefing; counts differ from the gold study and no random sampling stated."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Same briefing study; 250 queries per subset; counts differ from the gold study."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 1627,
+   "end": 2272,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 2317,
+   "end": 2797,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 1
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 2798,
+   "end": 2876,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 2877,
+   "end": 3063,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperA",
+   "start": 3064,
+   "end": 3319,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperA",
+   "start": 5429,
+   "end": 5770,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperA",
+   "start": 5949,
+   "end": 6131,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperB",
+   "start": 79,
+   "end": 980,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 2369,
+   "end": 2766,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 10
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 3392,
+   "end": 3812,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperB",
+   "start": 4324,
+   "end": 4834,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 6
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 4482,
+   "end": 4870,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 4871,
+   "end": 5280,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 5
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperA",
+   "start": 2697,
+   "end": 3237,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperB",
+   "start": 5703,
+   "end": 6157,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperB",
+   "start": 9555,
+   "end": 10206,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H01_PaperC": "S3",
+  "H01_PaperA": "S4",
+  "H01_PaperB": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Harbor Passage Set comparison of a late-interaction and a single-vector scorer on single-topic and multi-topic query subsets",
+       "passage_ids": [
+        "P03",
+        "P05",
+        "P06"
+       ],
+       "answer_gist": "Queries were sampled at random within each subset, 300 per subset, split by topic labels of the relevant document. Each query had exactly one relevant document."
+      },
+      {
+       "scope": "The clinical guideline sections study comparing scorers across two-, three- and four-or-more-topic groups",
+       "passage_ids": [
+        "P10"
+       ],
+       "answer_gist": "Sections were grouped by agreed topic-label count and 200, 150 and 100 queries were sampled from the two-, three- and four-or-more-topic groups. Each query had one relevant document, the section it came from."
+      }
+     ],
+     "materially_different_answers": true,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study; states 300 queries per subset but not random sampling. Sampling comes from G2."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "unclear",
+       "point": null,
+       "reason": "Table caption only; the table contents are not shown."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study table: one relevant document per query in both subsets."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study; states equal relevant documents per query, and the count of one comes from P05 or G2."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Clinical guideline study comparing scorers across topic-count groups; a different reading of the question."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Clinical study samples 200, 150, 100 queries, one relevant section each; counts differ and random sampling is not stated."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Clinical study's minor-topic query counts; subset sizes differ from the gold study."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical study results; no sampling or relevant-document details given."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on a policy briefing corpus; no sampling or relevant-document details given."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Policy briefing study: 250 queries per subset, one relevant briefing; different counts from the gold study."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Same briefing study; 250 queries per subset; counts differ from the gold study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "AMBIGUOUS",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P05",
+         "quote": "| Relevant documents per query | 1 | 1 |"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The question names no study. Two other studies compare scorers across topic-count groups with different query counts (200/150/100; 250 each). The wording does not clearly point to the Harbor study, so the gold covers only one reading."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is AMBIGUOUS"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study; states 300 queries per subset but not random sampling, which comes from G2."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "unclear",
+       "point": null,
+       "reason": "Table caption only; the table contents are not shown."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study table: one relevant document per query in both subsets."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study; states equal relevant documents per query, and the count of one comes from P05 or G2."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Clinical guideline study comparing scorers across topic-count groups; a different reading of the question."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Clinical study samples 200, 150, 100 queries with one relevant section each; counts differ and random sampling is not stated."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Clinical study's minor-topic definitions and query counts; no sampling method or subset sizes matching the gold study."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical study results; gives no sampling or relevant-document details."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on a policy briefing corpus; gives no sampling or relevant-document details."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Policy briefing study with 250 queries per subset and one relevant briefing; counts differ from the gold study and no random sampling stated."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Same briefing study; 250 queries per subset; counts differ from the gold study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "AMBIGUOUS",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The question names no study. Two other studies compare scorers across topic-count groups with different query counts (200/150/100; 250 each) and no stated random sampling. The gold covers only the Harbor study, so the wording fits two readings with different answers."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

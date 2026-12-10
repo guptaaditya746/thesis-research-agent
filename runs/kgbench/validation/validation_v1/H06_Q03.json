@@ -1,0 +1,504 @@
+{
+ "question_id": "H06_Q03",
+ "generation_group": "H06",
+ "question": "How were findings selected for a qualitative case study of routes into general reference articles, and was the route a finding took used as a selection criterion?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold matches the source study: twelve findings, four per subject area, with route explicitly not a selection criterion. The new passages add no independent support for either point beyond G1 and G2.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The qualitative case study in the 'Pathways from Discovery to Reference Article' typology paper (S2)",
+    "passage_ids": [
+     "P05",
+     "P01"
+    ],
+    "answer_gist": "Twelve journal-paper findings, four from each of three subject areas, chosen to span subject areas. Route membership was explicitly not a selection criterion."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study: twelve case histories from three subject areas; the four-per-area split comes only from G1."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "A different later study on revision lag; it does not describe how the twelve findings were selected."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Citing paper mentions the twelve cases only for route frequencies; it does not state the selection method."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on revision lag; no statement about case selection."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's measures and design; not the typology case study's selection."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines lag in a different study; unrelated to selecting the twelve findings."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses sample restrictions of the later study; not the selection of the earlier case study."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusions of the later lag study; no bearing on the earlier case selection."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second chemistry sample study; does not describe the earlier case study's selection."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperA",
+   "start": 82,
+   "end": 994,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperA",
+   "start": 1012,
+   "end": 1650,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperA",
+   "start": 1651,
+   "end": 1924,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperA",
+   "start": 4382,
+   "end": 4945,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperA",
+   "start": 4957,
+   "end": 5502,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperA",
+   "start": 5954,
+   "end": 6330,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperA",
+   "start": 6331,
+   "end": 6814,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperA",
+   "start": 6815,
+   "end": 7303,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperA",
+   "start": 9269,
+   "end": 9911,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 101,
+   "end": 1193,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 7
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperB",
+   "start": 1211,
+   "end": 2062,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperB",
+   "start": 2063,
+   "end": 2560,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperB",
+   "start": 2879,
+   "end": 3174,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperB",
+   "start": 3202,
+   "end": 3764,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperB",
+   "start": 12786,
+   "end": 13174,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperB",
+   "start": 13736,
+   "end": 14478,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 1068,
+   "end": 1662,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 4
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperC",
+   "start": 8310,
+   "end": 8406,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperA": "S2",
+  "H06_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The qualitative case study in the 'Pathways from Discovery to Reference Article' typology paper (S2)",
+       "passage_ids": [
+        "P05",
+        "P01"
+       ],
+       "answer_gist": "Twelve journal-paper findings, four from each of three subject areas, chosen to span subject areas. Route membership was explicitly not a selection criterion."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study: twelve case histories from three subject areas; the four-per-area split comes only from G1."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "A different later study on revision lag; it does not describe how the twelve findings were selected."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Citing paper mentions the twelve cases only for route frequencies; it does not state the selection method."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on revision lag; no statement about case selection."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's measures and design; not the typology case study's selection."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines lag in a different study; unrelated to selecting the twelve findings."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses sample restrictions of the later study; not the selection of the earlier case study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusions of the later lag study; no bearing on the earlier case selection."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second chemistry sample study; does not describe the earlier case study's selection."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold matches the source study: twelve findings, four per subject area, with route explicitly not a selection criterion. The new passages add no independent support for either point beyond G1 and G2."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

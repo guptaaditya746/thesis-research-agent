@@ -1,0 +1,676 @@
+{
+ "question_id": "H02_Q10",
+ "generation_group": "H02",
+ "question": "How can binary and graded relevance practices be compared on the same pool of documents?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold's method points are correct and restated by P02 and P18. It omits the limit that the graded reference may favour graded practice (P17), so it needs a qualification. No new evidence is added, so the decision is REVISE_GOLD.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Method used in the Lantern forum study (S2) to compare binary and graded practice on one pool",
+    "passage_ids": [
+     "P08",
+     "P10"
+    ],
+    "answer_gist": "Use a paired design: the same specialist assessors judge the same pool under each practice, four weeks apart. Collapse graded labels to binary by counting relevant and highly relevant as relevant."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on the Harbourline news collection with other systems and labels."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "States the same specialist assessors judged the same pool under each practice, four weeks apart."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Describes a side-by-side comparison on the same pool; the same-assessor detail comes from P02."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "adds_qualification",
+   "point": "AP3",
+   "reason": "The graded reference shares the graded scheme and may favour graded practice; the gold omits this limit."
+  },
+  {
+   "passage_id": "P18",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Conclusion restates the same assessors and pool, and the full-depth graded consensus reference (also AP3)."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Another study's categories; refers to the 2019 collapse rule only indirectly and never states it."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 4834,
+   "end": 5245,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperB",
+   "start": 94,
+   "end": 1123,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperB",
+   "start": 1853,
+   "end": 2255,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperB",
+   "start": 2711,
+   "end": 3083,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperB",
+   "start": 3115,
+   "end": 3445,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperB",
+   "start": 3446,
+   "end": 4062,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperB",
+   "start": 4516,
+   "end": 5037,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperB",
+   "start": 5453,
+   "end": 5702,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperB",
+   "start": 5703,
+   "end": 6157,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperB",
+   "start": 8089,
+   "end": 8354,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperB",
+   "start": 8779,
+   "end": 9268,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperB",
+   "start": 9269,
+   "end": 9536,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperB",
+   "start": 10207,
+   "end": 10672,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperB",
+   "start": 10673,
+   "end": 11106,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperB",
+   "start": 11107,
+   "end": 11605,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperB",
+   "start": 11606,
+   "end": 12278,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperB",
+   "start": 12782,
+   "end": 13664,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 10012,
+   "end": 10779,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P20": {
+   "paper": "H02_PaperC",
+   "start": 12416,
+   "end": 12503,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H02_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "qualifications",
+   "problem": "The gold has no qualifications, but the study says the graded consensus reference shares the graded scheme and may favour graded practice. A correct answer should state this limit on the reference point (AP3). P17 states it, and P02 and P18 confirm the design, so this is a gap in the gold, not a new point.",
+   "proposed_text": "Qualification Q1: The full-depth consensus reference is built from graded labels, so it shares the graded scheme and may favour graded practice; closer agreement with it is not proof of a better ordering of systems. The comparison covers one collection (two forum subsets) and one team of specialist assessors."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Method used in the Lantern forum study (S2) to compare binary and graded practice on one pool",
+       "passage_ids": [
+        "P08",
+        "P10"
+       ],
+       "answer_gist": "Use a paired design: the same specialist assessors judge the same pool under each practice, four weeks apart. Collapse graded labels to binary by counting relevant and highly relevant as relevant."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes a different study on the Harbourline news collection with different systems and labels."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States that the same specialist assessors judged the same pool under each practice, four weeks apart."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "States a side-by-side comparison on the same pool; the same assessors are stated in P02."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "adds_qualification",
+       "point": "AP3",
+       "reason": "States the graded reference shares the graded scheme and may favour graded practice; the gold omits this limit."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States the same assessors compared both practices on one pool, against a full-depth graded consensus reference."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Another study's categories; it mentions the 2019 study's collapse rule only indirectly and never states the rule."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "The same specialist assessors judged the same pool under each practice, four weeks apart."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "System rankings from fifteen systems were compared with a full-depth graded consensus reference"
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold has no qualifications, but the study says the graded consensus reference shares the graded scheme and may favour graded practice. A correct answer should state this limit on the reference point.",
+       "proposed_text": "Qualification Q1: The full-depth consensus reference is built from graded labels, so it shares the graded scheme and may favour graded practice; closer agreement with it is not proof of a better ordering of systems. The comparison was made on one collection (two forum subsets) with one team of specialist assessors."
+      }
+     ],
+     "decision_reason": "Gold's method points are supported: P02 and P18 restate the same-assessor, same-pool design and the graded reference. The gold omits the limit that the graded reference may favour graded practice, so it needs a qualification."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on the Harbourline news collection with other systems and labels."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States the same specialist assessors judged the same pool under each practice, four weeks apart."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Describes a side-by-side comparison on the same pool; the same-assessor detail comes from P02."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "adds_qualification",
+       "point": "AP3",
+       "reason": "The graded reference shares the graded scheme and may favour graded practice; the gold omits this limit."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Conclusion restates the same assessors and pool, and the full-depth graded consensus reference (also AP3)."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Another study's categories; refers to the 2019 collapse rule only indirectly and never states it."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold has no qualifications, but the study says the graded consensus reference shares the graded scheme and may favour graded practice. A correct answer should state this limit on the reference point (AP3). P17 states it, and P02 and P18 confirm the design, so this is a gap in the gold, not a new point.",
+       "proposed_text": "Qualification Q1: The full-depth consensus reference is built from graded labels, so it shares the graded scheme and may favour graded practice; closer agreement with it is not proof of a better ordering of systems. The comparison covers one collection (two forum subsets) and one team of specialist assessors."
+      }
+     ],
+     "decision_reason": "The gold's method points are correct and restated by P02 and P18. It omits the limit that the graded reference may favour graded practice (P17), so it needs a qualification. No new evidence is added, so the decision is REVISE_GOLD."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

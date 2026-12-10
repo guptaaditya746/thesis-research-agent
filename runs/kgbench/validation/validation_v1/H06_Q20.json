@@ -1,0 +1,503 @@
+{
+ "question_id": "H06_Q20",
+ "generation_group": "H06",
+ "question": "How do the shares of findings incorporated into general reference articles within two years compare across replicated, unreplicated and contested findings in the subject areas examined?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold matches the S1 Table 3 values (G5–G8 are internally consistent). The new passages either address mean lag or come from the S2 replication sample, which is a different study and sample. None adds support for or conflicts with the gold points.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The 'How Long Findings Wait' study (S1), 24-month incorporation shares (Table 3) across its three subject areas",
+    "passage_ids": [
+     "P01",
+     "P07",
+     "P08",
+     "P10"
+    ],
+    "answer_gist": "Replicated findings have the highest 24-month share in each area. Unreplicated findings are lower than replicated in all three areas, lowest in field ecology. Contested findings are much lower in chemistry (50 vs 85%) and ecology (55 vs 70%), and nearly equal in genetics (85 vs 90%)."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication study on a second chemistry sample from a different window; not the original three-area 24-month shares."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study citing S1's mean lag of 8.2 months, a different measure from 24-month incorporation shares."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study's mean lag figures for a different sample; not the question's incorporation shares."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study's mean lag table; different sample and measure from the gold's findings."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second sample's 24-month shares (80/55/45) differ from S1's; a different study, so not a contradiction."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Table caption for the second study's replication analysis; a different sample."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study's chemistry 24-month shares on a different sample; not S1's conditions."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperB",
+   "start": 101,
+   "end": 1193,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperB",
+   "start": 2561,
+   "end": 2878,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperB",
+   "start": 5458,
+   "end": 5642,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperB",
+   "start": 6792,
+   "end": 7541,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperB",
+   "start": 7740,
+   "end": 8096,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperB",
+   "start": 8097,
+   "end": 8473,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperB",
+   "start": 8474,
+   "end": 8823,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperB",
+   "start": 8824,
+   "end": 9016,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperB",
+   "start": 9017,
+   "end": 9352,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 9353,
+   "end": 9804,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 1
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperB",
+   "start": 9805,
+   "end": 10143,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperB",
+   "start": 13736,
+   "end": 14478,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperC",
+   "start": 1068,
+   "end": 1662,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 10
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperC",
+   "start": 4019,
+   "end": 4433,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperC",
+   "start": 4627,
+   "end": 4819,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 5113,
+   "end": 5359,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperC",
+   "start": 5360,
+   "end": 5547,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P19": {
+   "paper": "H06_PaperC",
+   "start": 5548,
+   "end": 5733,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P20": {
+   "paper": "H06_PaperC",
+   "start": 8310,
+   "end": 8406,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperC": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The 'How Long Findings Wait' study (S1), 24-month incorporation shares (Table 3) across its three subject areas",
+       "passage_ids": [
+        "P01",
+        "P07",
+        "P08",
+        "P10"
+       ],
+       "answer_gist": "Replicated findings have the highest 24-month share in each area. Unreplicated findings are lower than replicated in all three areas, lowest in field ecology. Contested findings are much lower in chemistry (50 vs 85%) and ecology (55 vs 70%), and nearly equal in genetics (85 vs 90%)."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication study on a second chemistry sample from a different window; not the original three-area 24-month shares."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study citing S1's mean lag of 8.2 months, a different measure from 24-month incorporation shares."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study's mean lag figures for a different sample; not the question's incorporation shares."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study's mean lag table; different sample and measure from the gold's findings."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second sample's 24-month shares (80/55/45) differ from S1's; a different study, so not a contradiction."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Table caption for the second study's replication analysis; a different sample."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study's chemistry 24-month shares on a different sample; not S1's conditions."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold matches the S1 Table 3 values (G5–G8 are internally consistent). The new passages either address mean lag or come from the S2 replication sample, which is a different study and sample. None adds support for or conflicts with the gold points."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

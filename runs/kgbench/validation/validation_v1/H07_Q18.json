@@ -1,0 +1,572 @@
+{
+ "question_id": "H07_Q18",
+ "generation_group": "H07",
+ "question": "Is the indirect-question correctness figure attributed to \"Typed Graph Browsing Against Keyword Search for Indirect Literature Questions\" in \"Language-Model Answers Traced to Paths in a Literature Graph\" consistent with that study's own results?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct. The 2019 study's own results table (P05) reports 72.5% for the graph browser and 37.5% for keyword search on indirect questions, matching the attribution in S1. P05 gives an independent source for the earlier study's figures.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Whether the 72.5% indirect-question figure that the language-model paper (S1) attributes to the 2019 typed-graph study (S3) matches what S3 reports itself.",
+    "passage_ids": [
+     "P12",
+     "P04"
+    ],
+    "answer_gist": "Yes. S1 attributes 72.5% correct on indirect questions (vs 37.5% keyword search) to S3, and S3's own results section reports the same 72.5% and 37.5%."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Gives the earlier study's own indirect figures (72.5 vs 37.5); the attribution match needs G3."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Figures are for the language-model study (S1), not the 2019 browsing study."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports S1's own 80.0, 46.7 and 53.3 results, a different experiment from S3."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Unsupported-claim rates from S1; not about the browsing study's correctness figures."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Unsupported-claim table from S1; a different measure and study."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S1 notes a qualitative resemblance to S3 but gives no S3 figures."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1801,
+   "end": 2200,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 2201,
+   "end": 2739,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 7148,
+   "end": 7500,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 2
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 7699,
+   "end": 7910,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 10548,
+   "end": 11171,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperA",
+   "start": 12024,
+   "end": 12522,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperA",
+   "start": 14283,
+   "end": 14963,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperB",
+   "start": 16416,
+   "end": 16502,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperC",
+   "start": 1354,
+   "end": 1714,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperC",
+   "start": 4007,
+   "end": 4455,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperC",
+   "start": 5849,
+   "end": 6154,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperC",
+   "start": 6155,
+   "end": 6662,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 6663,
+   "end": 7096,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 7305,
+   "end": 7613,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 9057,
+   "end": 9340,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 11615,
+   "end": 11702,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H07:E085",
+     "paper": "H07_PaperC",
+     "start": 1940,
+     "end": 2073,
+     "quote": "It reported that its graph browser gave correct answers to indirect questions in 72.5 % of cases, against 37.5 % with keyword search.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H07_PaperA",
+     "start": 7815,
+     "end": 7861,
+     "quote": "keyword search interface | 92.5 | – | 37.5 | –",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H07_PaperA",
+     "start": 7866,
+     "end": 7908,
+     "quote": "graph browser | 90.0 | -2.5 | 72.5 | +35.0",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Whether the 72.5% indirect-question figure that the language-model paper (S1) attributes to the 2019 typed-graph study (S3) matches what S3 reports itself.",
+       "passage_ids": [
+        "P12",
+        "P04"
+       ],
+       "answer_gist": "Yes. S1 attributes 72.5% correct on indirect questions (vs 37.5% keyword search) to S3, and S3's own results section reports the same 72.5% and 37.5%."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Gives the earlier study's own indirect figures (72.5 vs 37.5); the attribution match needs G3."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Figures are for the language-model study (S1), not the 2019 browsing study."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports S1's own 80.0, 46.7 and 53.3 results, a different experiment from S3."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Unsupported-claim rates from S1; not about the browsing study's correctness figures."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Unsupported-claim table from S1; a different measure and study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S1 notes a qualitative resemblance to S3 but gives no S3 figures."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G3",
+         "quote": ""
+        },
+        {
+         "passage_id": "P05",
+         "quote": "keyword search interface | 92.5 | – | 37.5 | –"
+        },
+        {
+         "passage_id": "P05",
+         "quote": "graph browser | 90.0 | -2.5 | 72.5 | +35.0"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct. The 2019 study's own results table (P05) reports 72.5% for the graph browser and 37.5% for keyword search on indirect questions, matching the attribution in S1. P05 gives an independent source for the earlier study's figures."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

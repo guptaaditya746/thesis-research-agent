@@ -1,0 +1,595 @@
+{
+ "question_id": "H02_Q03",
+ "generation_group": "H02",
+ "question": "On which kinds of test collections, and with how many retrieval systems, has the effect of the assessor group on system rankings been measured?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the assessor-group effect was measured on one collection (Harbourline news) with twelve systems. New same-study passages (P04, P01) support both points. Other Lantern and coded-reasons studies do not measure assessor-group effects, so they are other scope.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Measurements of assessor-group effects on system rankings across the passages; only the Harbourline news collection study measures this",
+    "passage_ids": [
+     "P01",
+     "P06",
+     "P11"
+    ],
+    "answer_gist": "Only one collection was tested: the Harbourline news collection, with twelve retrieval systems. The authors note the effect may differ on other collections."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; names the Harbourline news collection and one collection. Also states twelve systems (AP2)."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; names the Harbourline news collection as the single setting for the group comparison."
+  },
+  {
+   "passage_id": "P07",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Limits the ranking shift to this one collection; other collections are untested. Gold lists no qualifications."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on the Lantern forum collection with fifteen systems; not the assessor-group effect."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction to the Lantern study comparing binary and graded relevance practices, not assessor groups."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern study on forum subsets comparing labelling practices, not assessor groups."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates that the Harbourline 2016 study examined assessor groups on a news collection."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern study measures and relevant-document counts; different collection and comparison."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern study results on forum subsets comparing binary and graded practice."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates that the earlier Harbourline study compared assessor groups on a news collection; the present study holds assessors fixed."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Recommendation about grading scales from the Lantern study, not assessor groups."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the Lantern study on labelling practice; not the assessor-group effect."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study of coded disagreement reasons in think-aloud judging; no assessor-group effect on rankings."
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates that the 2016 Harbourline study had specialist and general assessors judge pooled pairs on that collection."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Recommendation from a coded-reasons study; different study and no ranking effect measured."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 98,
+   "end": 1031,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperA",
+   "start": 1049,
+   "end": 1725,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperA",
+   "start": 1726,
+   "end": 2168,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperA",
+   "start": 2169,
+   "end": 2648,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperA",
+   "start": 2697,
+   "end": 3237,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperA",
+   "start": 9833,
+   "end": 10362,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperA",
+   "start": 10404,
+   "end": 10909,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperB",
+   "start": 94,
+   "end": 1123,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperB",
+   "start": 1853,
+   "end": 2255,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperB",
+   "start": 2256,
+   "end": 2710,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperB",
+   "start": 6158,
+   "end": 6724,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperB",
+   "start": 8089,
+   "end": 8354,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperB",
+   "start": 9555,
+   "end": 10206,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 4
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperB",
+   "start": 12279,
+   "end": 12763,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperB",
+   "start": 12782,
+   "end": 13664,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperB",
+   "start": 13680,
+   "end": 13770,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperC",
+   "start": 1220,
+   "end": 1680,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 1681,
+   "end": 2468,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P20": {
+   "paper": "H02_PaperC",
+   "start": 11239,
+   "end": 11635,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H02_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P18",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperA",
+     "start": 2170,
+     "end": 2325,
+     "quote": "This paper compares the two groups against a consensus label on the Harbourline news collection and reports how their labels change the ranking of systems.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not say the collection contains regional newspaper articles, or that it was the only collection tested.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperA",
+     "start": 772,
+     "end": 871,
+     "quote": "their labels kept the ranking of twelve systems closer to the consensus ranking on both topic sets.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Measurements of assessor-group effects on system rankings across the passages; only the Harbourline news collection study measures this",
+       "passage_ids": [
+        "P01",
+        "P06",
+        "P11"
+       ],
+       "answer_gist": "Only one collection was tested: the Harbourline news collection, with twelve retrieval systems. The authors note the effect may differ on other collections."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; names the Harbourline news collection and one collection. Also states twelve systems (AP2)."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; names the Harbourline news collection as the single setting for the group comparison."
+      },
+      {
+       "passage_id": "P07",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Limits the ranking shift to this one collection; other collections are untested. Gold lists no qualifications."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on the Lantern forum collection with fifteen systems; not the assessor-group effect."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction to the Lantern study comparing binary and graded relevance practices, not assessor groups."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern study on forum subsets comparing labelling practices, not assessor groups."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates that the Harbourline 2016 study examined assessor groups on a news collection."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern study measures and relevant-document counts; different collection and comparison."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern study results on forum subsets comparing binary and graded practice."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates that the earlier Harbourline study compared assessor groups on a news collection; the present study holds assessors fixed."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Recommendation about grading scales from the Lantern study, not assessor groups."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the Lantern study on labelling practice; not the assessor-group effect."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study of coded disagreement reasons in think-aloud judging; no assessor-group effect on rankings."
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates that the 2016 Harbourline study had specialist and general assessors judge pooled pairs on that collection."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Recommendation from a coded-reasons study; different study and no ranking effect measured."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "This paper compares the two groups against a consensus label on the Harbourline news collection and reports how their labels change the ranking of systems."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "their labels kept the ranking of twelve systems closer to the consensus ranking on both topic sets."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the assessor-group effect was measured on one collection (Harbourline news) with twelve systems. New same-study passages (P04, P01) support both points. Other Lantern and coded-reasons studies do not measure assessor-group effects, so they are other scope."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,628 @@
+{
+ "question_id": "H07_Q02",
+ "generation_group": "H07",
+ "question": "How well does keyword search over abstracts reveal a connection between a method and a finding when that connection passes through a third entity?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold answer (poorly, because keyword search returns abstracts with the query terms and does not show the link through a third entity) is supported. Several new passages, including the same study's discussion and an example, restate this. No contradiction found.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Keyword search over abstracts for method-finding links through a third entity, as reported in the 2019 typed-graph vs keyword study (S4) and the literature it cites",
+    "passage_ids": [
+     "P01",
+     "P02",
+     "P10",
+     "P11",
+     "P12"
+    ],
+    "answer_gist": "Poorly. Keyword search returns abstracts naming the query terms but not the linking entity, so users stop at a candidate. The graph browser did much better on indirect questions. Exact table values are not in the passages."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Describes keyword search returning ranked abstracts containing the terms; needs the gold's non-linkage statement."
+  },
+  {
+   "passage_id": "P08",
+   "label": "unclear",
+   "point": null,
+   "reason": "Table header only; success-rate values are not shown, so it cannot be judged."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study: keyword search does not present the path through the intermediate entity, so users stop at a candidate."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study: keyword search found abstracts naming the method but none linked it to the finding."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Different paper restating that keyword search answers multi-link questions poorly; the question is general, so this counts."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) comparing keyword retrieval in an answer pipeline; no performance claim about keyword search."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1266,
+   "end": 1800,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 2201,
+   "end": 2739,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 2776,
+   "end": 3012,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 3013,
+   "end": 3598,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 4034,
+   "end": 4533,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperA",
+   "start": 5023,
+   "end": 5443,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperA",
+   "start": 7501,
+   "end": 7698,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperA",
+   "start": 8627,
+   "end": 8824,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperA",
+   "start": 9327,
+   "end": 9951,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperA",
+   "start": 9952,
+   "end": 10547,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 1166,
+   "end": 1694,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 4167,
+   "end": 4645,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperB",
+   "start": 5300,
+   "end": 5984,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 3118,
+   "end": 3678,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 7
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 4007,
+   "end": 4455,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P18": {
+   "paper": "H08_PaperB",
+   "start": 5589,
+   "end": 6022,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperB": "S1",
+  "H07_PaperC": "S2",
+  "H07_PaperB": "S3",
+  "H07_PaperA": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 9672,
+     "end": 9786,
+     "quote": "An indirect question needs a path through an intermediate entity, and a keyword search does not present that path.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That keyword search handles such questions poorly, and that it returns abstracts containing the query terms.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 10156,
+     "end": 10257,
+     "quote": "keyword users found three abstracts that named the imaging method, but none linked it to the finding.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not state that keyword search handles such questions poorly overall, or that it returns abstracts containing only the query terms.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 1385,
+     "end": 1546,
+     "quote": "a reader can ask questions that keyword search answers poorly, in particular questions whose answer lies several links away from the entities the question names.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper, \"Relation Types and Extraction Precision in a Literature Graph,\" not the named study. It also omits the mechanism: keyword search returns abstracts containing the query terms and does not show the link through a third entity.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 5259,
+     "end": 5331,
+     "quote": "receives ranked abstracts that contain them, with the terms highlighted.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H07:E003",
+     "paper": "H07_PaperA",
+     "start": 1539,
+     "end": 1696,
+     "quote": "It returns abstracts that contain the query terms, but it does not show which method, finding, author or concept is linked to another through a third entity.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Keyword search over abstracts for method-finding links through a third entity, as reported in the 2019 typed-graph vs keyword study (S4) and the literature it cites",
+       "passage_ids": [
+        "P01",
+        "P02",
+        "P10",
+        "P11",
+        "P12"
+       ],
+       "answer_gist": "Poorly. Keyword search returns abstracts naming the query terms but not the linking entity, so users stop at a candidate. The graph browser did much better on indirect questions. Exact table values are not in the passages."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Describes keyword search returning ranked abstracts containing the terms; needs the gold's non-linkage statement."
+      },
+      {
+       "passage_id": "P08",
+       "label": "unclear",
+       "point": null,
+       "reason": "Table header only; success-rate values are not shown, so it cannot be judged."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study: keyword search does not present the path through the intermediate entity, so users stop at a candidate."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study: keyword search found abstracts naming the method but none linked it to the finding."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Different paper restating that keyword search answers multi-link questions poorly; the question is general, so this counts."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) comparing keyword retrieval in an answer pipeline; no performance claim about keyword search."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "An indirect question needs a path through an intermediate entity, and a keyword search does not present that path."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "keyword users found three abstracts that named the imaging method, but none linked it to the finding."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "a reader can ask questions that keyword search answers poorly, in particular questions whose answer lies several links away from the entities the question names."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "receives ranked abstracts that contain them, with the terms highlighted."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold answer (poorly, because keyword search returns abstracts with the query terms and does not show the link through a third entity) is supported. Several new passages, including the same study's discussion and an example, restate this. No contradiction found."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

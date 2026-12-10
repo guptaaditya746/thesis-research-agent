@@ -1,0 +1,762 @@
+{
+ "question_id": "H02_Q06",
+ "generation_group": "H02",
+ "question": "Why might two qualified assessors give different relevance labels to the same document, and what rival accounts have been offered for such differences?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold is correct on S1's partial-topic finding, its reading-versus-care interpretation, and the untested care rival, all restated by P02, P09 and P17. But the question is general, and the think-aloud study's criteria-based account (P15, P19, P20) is missing, so the gold needs revision.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Why qualified assessors' relevance labels differ, and the rival explanations offered for those differences",
+    "passage_ids": [
+     "P02",
+     "P04",
+     "P09",
+     "P16",
+     "P18",
+     "P20"
+    ],
+    "answer_gist": "Disagreement stems from topicality and completeness mismatch, and from differing readings of partial-topic scope. Rivals: general assessors attend less closely (untested), or criteria beyond relevance differ."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract states that a substantial share of disagreements fell on partial-topic documents."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study's conclusion links partial-topic disagreement to differing readings of scope, not careless judging; also states the untested rival."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Binary versus graded practice study on a different collection; not the assessor-group comparison asked about."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Background on relevance practices from a different study; no assessor-disagreement point for this study."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Paired binary/graded session design from a different study on the Lantern collection."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Mechanism for marginal documents in the Lantern binary/graded study; a different study and condition."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the Lantern binary/graded study; different collection and practices."
+  },
+  {
+   "passage_id": "P15",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Think-aloud study reports source credibility and currency as further disagreement reasons that the gold omits."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Later paper restates the earlier study's finding that disagreement mostly reflects differing readings of on-topic scope."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "States the follow-up study's research question, not the findings of the gold study."
+  },
+  {
+   "passage_id": "P19",
+   "label": "adds_qualification",
+   "point": "AP2",
+   "reason": "Says the topicality-reading account does not cover the credibility and currency share, which the gold lacks."
+  },
+  {
+   "passage_id": "P20",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Conclusion says consensus labels can hide distinct criteria such as source credibility and currency, which the gold omits."
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P22",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 2317,
+   "end": 2797,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperA",
+   "start": 98,
+   "end": 1031,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperA",
+   "start": 1049,
+   "end": 1725,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 9
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperA",
+   "start": 1726,
+   "end": 2168,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperA",
+   "start": 3908,
+   "end": 4241,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperA",
+   "start": 8315,
+   "end": 8727,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperA",
+   "start": 8728,
+   "end": 9230,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperA",
+   "start": 9231,
+   "end": 9816,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperA",
+   "start": 10925,
+   "end": 11578,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperB",
+   "start": 94,
+   "end": 1123,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperB",
+   "start": 4516,
+   "end": 5037,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperB",
+   "start": 10207,
+   "end": 10672,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperB",
+   "start": 12782,
+   "end": 13664,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperC",
+   "start": 78,
+   "end": 1199,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperC",
+   "start": 1220,
+   "end": 1680,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperC",
+   "start": 1681,
+   "end": 2468,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperC",
+   "start": 2469,
+   "end": 3039,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 8763,
+   "end": 9360,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P20": {
+   "paper": "H02_PaperC",
+   "start": 11654,
+   "end": 12308,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P21": {
+   "paper": "H03_PaperC",
+   "start": 2598,
+   "end": 3099,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P22": {
+   "paper": "H05_PaperB",
+   "start": 9624,
+   "end": 10161,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H05_PaperB": "S3",
+  "H03_PaperC": "S4",
+  "H01_PaperA": "S5",
+  "H02_PaperC": "S6"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P18",
+  "P20",
+  "P21",
+  "P22"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.points (new point AP4) and reference_answer",
+   "problem": "The question is general and asks for rival accounts of why qualified assessors differ. The gold covers only the S1 partial-topic/reading account and its untested care rival. It omits the later think-aloud study's account that disagreement also reflects other criteria, such as source credibility and currency (P15, P19, P20).",
+   "proposed_text": "AP4: Disagreement can also reflect criteria beyond topical fit. In a think-aloud study on the same collection, source credibility and currency mismatch together made up about a quarter of coded disagreement reasons, so a topicality-only account does not cover all disagreement. Qualification: these counts come from one collection and from sessions where assessors spoke as they judged. Add P15, P19 and P20 as supporting passages for AP4, and state AP4 in the reference answer."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Why qualified assessors' relevance labels differ, and the rival explanations offered for those differences",
+       "passage_ids": [
+        "P02",
+        "P04",
+        "P09",
+        "P16",
+        "P18",
+        "P20"
+       ],
+       "answer_gist": "Disagreement stems from topicality and completeness mismatch, and from differing readings of partial-topic scope. Rivals: general assessors attend less closely (untested), or criteria beyond relevance differ."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract states that a substantial share of disagreements fell on partial-topic documents."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's conclusion links partial-topic disagreement to differing readings of scope, not careless judging; also states the untested rival (AP3)."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Binary versus graded practice study on a different collection; not the assessor-group comparison asked about."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Background on relevance practices from a different study; no assessor-disagreement point for this study."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Paired binary/graded session design from a different study on the Lantern collection."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Mechanism for marginal documents in the Lantern binary/graded study; a different study and condition."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the Lantern binary/graded study; different collection and practices."
+      },
+      {
+       "passage_id": "P15",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Think-aloud study gives source credibility and currency as further disagreement reasons; the gold omits this account."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Later paper restates the earlier study's finding that disagreement mostly reflects differing readings of on-topic scope."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "States the research question of the think-aloud follow-up study, not the gold study's findings."
+      },
+      {
+       "passage_id": "P19",
+       "label": "adds_qualification",
+       "point": "AP2",
+       "reason": "Says the topicality-reading account does not cover the credibility and currency share, so the gold's account is incomplete."
+      },
+      {
+       "passage_id": "P20",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Concludes consensus labels can hide distinct criteria, including source credibility and currency, which the gold leaves out."
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "A substantial share of the disagreements fell on documents that cover the topic only in part."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "Disagreements were concentrated on documents that cover the topic only in part, which points toward differing readings of scope rather than careless judging."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "It also suggested that disagreement mostly reflects differing readings of what counts as on topic, rather than careless judging."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "The rival view that general assessors attend less closely remains untested."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "gold.points (new point AP4)",
+       "problem": "The question is general and asks for rival accounts of why qualified assessors differ. The gold covers only the S1 topicality/reading account and its care rival. It omits the later think-aloud study's account that disagreement also reflects other criteria, such as source credibility and currency.",
+       "proposed_text": "AP4: Disagreement can also reflect criteria beyond topical fit. In a think-aloud study on the same collection, source credibility and currency mismatch together made up about a quarter of coded disagreement reasons, so a topicality-only account does not cover all disagreement. Evidence: P15, P19, P20. Qualification: these counts come from one collection and from sessions where assessors spoke as they judged."
+      }
+     ],
+     "decision_reason": "The gold correctly reports S1's partial-topic finding, its reading-versus-care interpretation, and the untested rival, all restated by P02, P09 and P17. But the question is general, and the later think-aloud study (P15, P19, P20) offers a criteria-based account the gold omits, so it should be added."
+    },
+    "fails": [
+     "new_evidence quote for P17 is not an exact, unique part of that passage",
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract states that a substantial share of disagreements fell on partial-topic documents."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's conclusion links partial-topic disagreement to differing readings of scope, not careless judging; also states the untested rival."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Binary versus graded practice study on a different collection; not the assessor-group comparison asked about."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Background on relevance practices from a different study; no assessor-disagreement point for this study."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Paired binary/graded session design from a different study on the Lantern collection."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Mechanism for marginal documents in the Lantern binary/graded study; a different study and condition."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the Lantern binary/graded study; different collection and practices."
+      },
+      {
+       "passage_id": "P15",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Think-aloud study reports source credibility and currency as further disagreement reasons that the gold omits."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Later paper restates the earlier study's finding that disagreement mostly reflects differing readings of on-topic scope."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "States the follow-up study's research question, not the findings of the gold study."
+      },
+      {
+       "passage_id": "P19",
+       "label": "adds_qualification",
+       "point": "AP2",
+       "reason": "Says the topicality-reading account does not cover the credibility and currency share, which the gold lacks."
+      },
+      {
+       "passage_id": "P20",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Conclusion says consensus labels can hide distinct criteria such as source credibility and currency, which the gold omits."
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.points (new point AP4) and reference_answer",
+       "problem": "The question is general and asks for rival accounts of why qualified assessors differ. The gold covers only the S1 partial-topic/reading account and its untested care rival. It omits the later think-aloud study's account that disagreement also reflects other criteria, such as source credibility and currency (P15, P19, P20).",
+       "proposed_text": "AP4: Disagreement can also reflect criteria beyond topical fit. In a think-aloud study on the same collection, source credibility and currency mismatch together made up about a quarter of coded disagreement reasons, so a topicality-only account does not cover all disagreement. Qualification: these counts come from one collection and from sessions where assessors spoke as they judged. Add P15, P19 and P20 as supporting passages for AP4, and state AP4 in the reference answer."
+      }
+     ],
+     "decision_reason": "The gold is correct on S1's partial-topic finding, its reading-versus-care interpretation, and the untested care rival, all restated by P02, P09 and P17. But the question is general, and the think-aloud study's criteria-based account (P15, P19, P20) is missing, so the gold needs revision."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

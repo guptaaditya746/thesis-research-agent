@@ -1,0 +1,612 @@
+{
+ "question_id": "H01_Q27",
+ "generation_group": "H01",
+ "question": "Can pooling a multi-topic document's token vectors into clusters make queries about one of its topics fail, and would aggregate recall show that?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the procurement example shows a topic lost under cluster pooling, and aggregate recall can hide it. Passage P19 restates the example, adding minor support for AP1. No passage gives new support for AP2 beyond G6.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Cluster-pooled late interaction on multi-topic documents: whether merging topic clusters can make one topic's queries fail, and whether aggregate recall reveals it",
+    "passage_ids": [
+     "P19",
+     "P14",
+     "P15",
+     "P07"
+    ],
+    "answer_gist": "Yes. When clusters merge, individual topics can be lost (procurement example). Aggregate recall (62.7% pooled vs 66.0% full) averages this out, so it would not by itself reveal topic-level failure; per-topic measures are needed."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Earlier Token Matching study on a different passage set; not the cluster-pooling study the gold cites."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes scorers of the earlier Token Matching study, not the cluster-pooled study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Metric definitions from the earlier Token Matching study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Storage counts from the earlier study; not the briefing or cluster experiment."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Housing-policy worked cases from the earlier passage study, not the procurement briefing."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discussion of the earlier passage study's mechanism; different study and collection."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical guideline study on a different collection and setup."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical guideline study introduction citing the earlier passage study."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical study's minor-topic definition and query counts; different study."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical study discussion of dilution explanation; different study and collection."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction summarising the earlier Token Matching study; not the cluster-pooled experiment."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Says the procurement example shows topics can be lost when clusters merge; needs G3 and G4 for the details."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 4187,
+   "end": 4409,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 5784,
+   "end": 5948,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 6702,
+   "end": 7205,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperA",
+   "start": 7530,
+   "end": 8340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 6
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperB",
+   "start": 79,
+   "end": 980,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperB",
+   "start": 1387,
+   "end": 2000,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperB",
+   "start": 3392,
+   "end": 3812,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 6259,
+   "end": 6973,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 8114,
+   "end": 8183,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 9
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 3617,
+   "end": 4168,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 7638,
+   "end": 8147,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 8550,
+   "end": 9173,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 9174,
+   "end": 9634,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 9635,
+   "end": 10081,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P19": {
+   "paper": "H01_PaperC",
+   "start": 10099,
+   "end": 10620,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 3
+   }
+  },
+  "P20": {
+   "paper": "H01_PaperC",
+   "start": 10636,
+   "end": 10704,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H01:E084",
+     "paper": "H01_PaperC",
+     "start": 8611,
+     "end": 8760,
+     "quote": "A briefing covering procurement rules, staffing and budgets was pooled into three clusters, and the procurement terms merged into the budget cluster.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "gold_evidence": "H01:E085",
+     "paper": "H01_PaperC",
+     "start": 8761,
+     "end": 8835,
+     "quote": "A procurement query then dropped out of the top ten under cluster pooling.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 10422,
+     "end": 10506,
+     "quote": "the procurement example shows that individual topics can be lost when clusters merge",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Cluster-pooled late interaction on multi-topic documents: whether merging topic clusters can make one topic's queries fail, and whether aggregate recall reveals it",
+       "passage_ids": [
+        "P19",
+        "P14",
+        "P15",
+        "P07"
+       ],
+       "answer_gist": "Yes. When clusters merge, individual topics can be lost (procurement example). Aggregate recall (62.7% pooled vs 66.0% full) averages this out, so it would not by itself reveal topic-level failure; per-topic measures are needed."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Earlier Token Matching study on a different passage set; not the cluster-pooling study the gold cites."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes scorers of the earlier Token Matching study, not the cluster-pooled study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Metric definitions from the earlier Token Matching study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Storage counts from the earlier study; not the briefing or cluster experiment."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Housing-policy worked cases from the earlier passage study, not the procurement briefing."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discussion of the earlier passage study's mechanism; different study and collection."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical guideline study on a different collection and setup."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical guideline study introduction citing the earlier passage study."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical study's minor-topic definition and query counts; different study."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical study discussion of dilution explanation; different study and collection."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction summarising the earlier Token Matching study; not the cluster-pooled experiment."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Says the procurement example shows topics can be lost when clusters merge; needs G3 and G4 for the details."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G3",
+         "quote": ""
+        },
+        {
+         "passage_id": "G4",
+         "quote": ""
+        },
+        {
+         "passage_id": "P19",
+         "quote": "the procurement example shows that individual topics can be lost when clusters merge"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the procurement example shows a topic lost under cluster pooling, and aggregate recall can hide it. Passage P19 restates the example, adding minor support for AP1. No passage gives new support for AP2 beyond G6."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

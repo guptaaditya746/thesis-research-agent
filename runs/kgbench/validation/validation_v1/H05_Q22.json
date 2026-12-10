@@ -1,0 +1,487 @@
+{
+ "question_id": "H05_Q22",
+ "generation_group": "H05",
+ "question": "Does 'A Reporting Checklist and Independent Reconstruction of Computational Methods' report the lock-file, text-version and no-version match rates from 'Declaring the Environment: Dependency Records and the Rerun of Analysis Pipelines' accurately?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: S1 matches the S2 pooled rates of 90.0, 70.0 and 40.0 %. The S2 abstract and results table state the same rates, so they can be added as support.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "comparison",
+  "interpretations": [
+   {
+    "scope": "Whether the reporting checklist study (S1) accurately states the lock-file, text-version and no-version match rates from the declaration study (S2)",
+    "passage_ids": [
+     "P14",
+     "P06"
+    ],
+    "answer_gist": "Yes. S1 reports 90.0 %, 70.0 % and 40.0 % for lock file, text version and no versions, which matches the pooled rates in S2 (27/30, 21/30, 12/30)."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same declaration study states the 90.0, 70.0 and 40.0 % rates for lock file, text version and no versions."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Results table for all 30 pipelines gives 90, 70 and 40 for the three declarations."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Gives the pooled lock-file 90.0 % and text 70.0 % rates; the no-version rate comes from other passages."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperB",
+   "start": 1974,
+   "end": 2506,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperB",
+   "start": 3418,
+   "end": 4003,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperB",
+   "start": 4004,
+   "end": 4424,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperB",
+   "start": 6156,
+   "end": 6465,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperB",
+   "start": 6466,
+   "end": 6820,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperB",
+   "start": 6821,
+   "end": 7456,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperB",
+   "start": 7457,
+   "end": 7702,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperB",
+   "start": 7703,
+   "end": 8460,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 8501,
+   "end": 9157,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperB",
+   "start": 11419,
+   "end": 11852,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperB",
+   "start": 11871,
+   "end": 12423,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 3075,
+   "end": 3680,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 3681,
+   "end": 4255,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 14065,
+   "end": 14156,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperB",
+     "start": 743,
+     "end": 856,
+     "quote": "Lock-file reruns matched in 90.0 % of cases, text-version reruns in 70.0 % and reruns with no versions in 40.0 %.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "comparison",
+     "interpretations": [
+      {
+       "scope": "Whether the reporting checklist study (S1) accurately states the lock-file, text-version and no-version match rates from the declaration study (S2)",
+       "passage_ids": [
+        "P14",
+        "P06"
+       ],
+       "answer_gist": "Yes. S1 reports 90.0 %, 70.0 % and 40.0 % for lock file, text version and no versions, which matches the pooled rates in S2 (27/30, 21/30, 12/30)."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same declaration study states the 90.0, 70.0 and 40.0 % rates for lock file, text version and no versions."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Results table for all 30 pipelines gives 90, 70 and 40 for the three declarations."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Gives the pooled lock-file 90.0 % and text 70.0 % rates; the no-version rate comes from other passages."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Lock-file reruns matched in 90.0 % of cases, text-version reruns in 70.0 % and reruns with no versions in 40.0 %."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: S1 matches the S2 pooled rates of 90.0, 70.0 and 40.0 %. The S2 abstract and results table state the same rates, so they can be added as support."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

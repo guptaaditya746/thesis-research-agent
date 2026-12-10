@@ -1,0 +1,597 @@
+{
+ "question_id": "H05_Q05",
+ "generation_group": "H05",
+ "question": "How often do articles in applied ecology and epidemiology give a resolving link to their analysis data, and what counts as a valid link?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's figures (30%, 40% ecology, 20% epidemiology) and its validity definition are correct for the S3 audit. Table 2 (P06 caption with P07 values) jointly restates AP1, so it can be added as extra support. No new passage defines the link rule beyond G2.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Reruns of Published Computational Analyses study (S3) audit of applied ecology and epidemiology articles",
+    "passage_ids": [
+     "P04",
+     "P08",
+     "P10"
+    ],
+    "answer_gist": "30% overall: 40% of ecology and 20% of epidemiology articles. A valid link must resolve and point to a data file in the article or its supplement; a link to scripts alone does not count."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Table caption names public data availability by discipline for the audit; the numbers are in P07."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Table gives 40, 20 and 30 percent for ecology, epidemiology and combined; the measure is named in P06."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Other study's restatement of reproduction rates; gives no data availability figures."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1, 2019–2021 articles, checklist reconstruction); not the S3 data availability audit."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Other study's summary of reproduction findings; no data availability figures."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's research question on checklists and reconstruction; not data availability rates."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines data shared in a different study (S1); not the S3 valid-link rule."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reconstruction success by data context in a different study (S1)."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 2614,
+   "end": 3180,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 3196,
+   "end": 3515,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 4114,
+   "end": 4558,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 5958,
+   "end": 6209,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 6210,
+   "end": 6314,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperA",
+   "start": 6315,
+   "end": 6475,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperA",
+   "start": 7328,
+   "end": 7457,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 3
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperA",
+   "start": 7556,
+   "end": 7798,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperA",
+   "start": 7799,
+   "end": 8075,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperA",
+   "start": 8076,
+   "end": 8375,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperB",
+   "start": 1277,
+   "end": 1973,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperB",
+   "start": 12835,
+   "end": 12924,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 3075,
+   "end": 3680,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P18": {
+   "paper": "H05_PaperC",
+   "start": 6863,
+   "end": 7533,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P19": {
+   "paper": "H05_PaperC",
+   "start": 8231,
+   "end": 8830,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P20": {
+   "paper": "H05_PaperC",
+   "start": 14157,
+   "end": 14245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H05_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P08",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperA",
+     "start": 6211,
+     "end": 6314,
+     "quote": "**Table 2.** Public data availability (%) by article group and sample context in the audit with reruns.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 6367,
+     "end": 6401,
+     "quote": "| ecology articles (n = 30) | 40 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 6402,
+     "end": 6441,
+     "quote": "| epidemiology articles (n = 30) | 20 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 6442,
+     "end": 6475,
+     "quote": "| combined sample (n = 60) | 30 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Reruns of Published Computational Analyses study (S3) audit of applied ecology and epidemiology articles",
+       "passage_ids": [
+        "P04",
+        "P08",
+        "P10"
+       ],
+       "answer_gist": "30% overall: 40% of ecology and 20% of epidemiology articles. A valid link must resolve and point to a data file in the article or its supplement; a link to scripts alone does not count."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Table caption names public data availability by discipline for the audit; the numbers are in P07."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Table gives 40, 20 and 30 percent for ecology, epidemiology and combined; the measure is named in P06."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Other study's restatement of reproduction rates; gives no data availability figures."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1, 2019–2021 articles, checklist reconstruction); not the S3 data availability audit."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Other study's summary of reproduction findings; no data availability figures."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's research question on checklists and reconstruction; not data availability rates."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines data shared in a different study (S1); not the S3 valid-link rule."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reconstruction success by data context in a different study (S1)."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "**Table 2.** Public data availability (%) by article group and sample context in the audit with reruns."
+        },
+        {
+         "passage_id": "P07",
+         "quote": "| ecology articles (n = 30) | 40 |"
+        },
+        {
+         "passage_id": "P07",
+         "quote": "| epidemiology articles (n = 30) | 20 |"
+        },
+        {
+         "passage_id": "P07",
+         "quote": "| combined sample (n = 60) | 30 |"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's figures (30%, 40% ecology, 20% epidemiology) and its validity definition are correct for the S3 audit. Table 2 (P06 caption with P07 values) jointly restates AP1, so it can be added as extra support. No new passage defines the link rule beyond G2."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

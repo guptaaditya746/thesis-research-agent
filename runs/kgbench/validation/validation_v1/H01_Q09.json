@@ -1,0 +1,703 @@
+{
+ "question_id": "H01_Q09",
+ "generation_group": "H01",
+ "question": "On which languages, encoder models, and query set sizes has the comparison of per-token and pooled retrieval recall been tested, and what remains unknown outside those settings?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold correctly gives each study's encoder, language or collection, and query counts, plus the qualifications. New passages only restate these same settings. None contradicts the gold or adds a new setting, so the gold stands with extra supporting evidence.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Tested settings across the per-token vs pooled comparison studies (mainly the Harbor Passage Set study, plus the cluster-pooling follow-up)",
+    "passage_ids": [
+     "P01",
+     "P06",
+     "P07",
+     "P13",
+     "P16",
+     "P19",
+     "P21",
+     "P22"
+    ],
+    "answer_gist": "Tested with one encoder. Harbor study: English, 300 queries per subset. Follow-up: one encoder, one briefing corpus, unstated language and query count. Unknown: other encoders, languages, and sizes; gap magnitude."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same Harbor study: one shared encoder and 300 queries per subset; English comes from G1."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same Harbor study: 300 queries per subset; encoder and language are not stated here, so joint with G1."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same Harbor study table: 300 queries per subset; encoder and English come from G1."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same clinical study: one shared encoder and one clinical guideline collection; query counts from G3."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same briefing study: one encoder and one labelled policy briefing corpus; 250 queries per subset from G8."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Restates the clinical study's single-collection setting; encoder and query counts come from G3 and G4."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same briefing study: a labelled briefing corpus benchmark with no new encoder; query count from G8."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same briefing study: one shared passage encoder; corpus and 250 queries come from G7 and G8."
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same briefing study: states one corpus and one encoder; query count from G8."
+  },
+  {
+   "passage_id": "P20",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same briefing study: single encoder and single corpus; restates that results may not carry over."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 2317,
+   "end": 2797,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 2877,
+   "end": 3063,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 7530,
+   "end": 8340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperA",
+   "start": 8626,
+   "end": 8912,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperA",
+   "start": 9356,
+   "end": 9805,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 9
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperB",
+   "start": 79,
+   "end": 980,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperB",
+   "start": 1001,
+   "end": 1386,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 2369,
+   "end": 2766,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 2767,
+   "end": 3391,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 1954,
+   "end": 2356,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 2357,
+   "end": 2741,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 2742,
+   "end": 3033,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 3060,
+   "end": 3616,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 4482,
+   "end": 4870,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P19": {
+   "paper": "H01_PaperC",
+   "start": 7638,
+   "end": 8147,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P20": {
+   "paper": "H01_PaperC",
+   "start": 8148,
+   "end": 8549,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P21": {
+   "paper": "H01_PaperC",
+   "start": 9174,
+   "end": 9634,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P22": {
+   "paper": "H01_PaperC",
+   "start": 10099,
+   "end": 10620,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P09",
+  "P11",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P19",
+  "P20",
+  "P21",
+  "P22"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperA",
+     "start": 446,
+     "end": 565,
+     "quote": "Both scorers run on one shared passage encoder over the Harbor Passage Set, using two query subsets of 300 queries each",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H01:E028",
+     "paper": "H01_PaperA",
+     "start": 8660,
+     "end": 8791,
+     "quote": "It used one encoder, English passages and 300 queries per subset, so the size of the gap on other models or languages is not known.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperB",
+     "start": 538,
+     "end": 594,
+     "quote": "Both scorers share one encoder and neither is retrained.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 407,
+     "end": 537,
+     "quote": "This paper repeats the comparison between a late-interaction scorer and a single-vector scorer on a clinical guideline collection.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H01:E038",
+     "paper": "H01_PaperB",
+     "start": 2579,
+     "end": 2701,
+     "quote": "From these groups 200, 150 and 100 queries were sampled, giving the two-topic, three-topic and four-or-more-topic subsets.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperC",
+     "start": 551,
+     "end": 656,
+     "quote": "We compare three scorers on a labelled policy briefing corpus, using single-topic and multi-topic subsets",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1022,
+     "end": 1070,
+     "quote": "The results come from one encoder and one corpus",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H01:E070",
+     "paper": "H01_PaperC",
+     "start": 4779,
+     "end": 4812,
+     "quote": "Each subset contains 250 queries.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Tested settings across the per-token vs pooled comparison studies (mainly the Harbor Passage Set study, plus the cluster-pooling follow-up)",
+       "passage_ids": [
+        "P01",
+        "P06",
+        "P07",
+        "P13",
+        "P16",
+        "P19",
+        "P21",
+        "P22"
+       ],
+       "answer_gist": "Tested with one encoder. Harbor study: English, 300 queries per subset. Follow-up: one encoder, one briefing corpus, unstated language and query count. Unknown: other encoders, languages, and sizes; gap magnitude."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same Harbor study: one shared encoder and 300 queries per subset; English comes from G1."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same Harbor study: 300 queries per subset; encoder and language are not stated here, so joint with G1."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same Harbor study table: 300 queries per subset; encoder and English come from G1."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same clinical study: one shared encoder and one clinical guideline collection; query counts from G3."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same briefing study: one encoder and one labelled policy briefing corpus; 250 queries per subset from G8."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the clinical study's single-collection setting; encoder and query counts come from G3 and G4."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same briefing study: a labelled briefing corpus benchmark with no new encoder; query count from G8."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same briefing study: one shared passage encoder; corpus and 250 queries come from G7 and G8."
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same briefing study: states one corpus and one encoder; query count from G8."
+      },
+      {
+       "passage_id": "P20",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same briefing study: single encoder and single corpus; restates that results may not carry over."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Both scorers run on one shared passage encoder over the Harbor Passage Set, using two query subsets of 300 queries each"
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "Both scorers share one encoder and neither is retrained."
+        },
+        {
+         "passage_id": "P08",
+         "quote": "This paper repeats the comparison between a late-interaction scorer and a single-vector scorer on a clinical guideline collection."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "We compare three scorers on a labelled policy briefing corpus, using single-topic and multi-topic subsets"
+        },
+        {
+         "passage_id": "P12",
+         "quote": "The results come from one encoder and one corpus"
+        },
+        {
+         "passage_id": "G8",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold correctly gives each study's encoder, language or collection, and query counts, plus the qualifications. New passages only restate these same settings. None contradicts the gold or adds a new setting, so the gold stands with extra supporting evidence."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,515 @@
+{
+ "question_id": "H05_Q20",
+ "generation_group": "H05",
+ "question": "Under what circumstances can a pipeline with no declared library versions still rerun to its original output in a later environment, and does a clean build cache matter for that?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its points and cache qualification hold. The abstract restates the no-cache rebuild design, which supports AP2 jointly with G3. No passage supports AP1 beyond G5 or addresses cache comparison.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Declaring the Environment study (S2): when a no-version pipeline matched and whether the cache mattered",
+    "passage_ids": [
+     "P12",
+     "P07"
+    ],
+    "answer_gist": "It matches only if none of its libraries changed in the interval. The rebuilds used machines with no cache, so no old library copy was reused and the match rested on fresh installs alone."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reruns of different published analyses in ecology and epidemiology, not the declaration study."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Abstract states rebuilds used machines with no cache from the original analysis; needs G3 for the no-reuse consequence."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Reports match rates by field but does not state when a no-version pipeline matched."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Concerns indirect library drift under text-version declarations, not the no-version condition."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Secondary report of the study's rates; does not state the matching condition or cache role."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 4559,
+   "end": 4851,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 4
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperB",
+   "start": 1974,
+   "end": 2506,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 7
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperB",
+   "start": 2507,
+   "end": 2957,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 8
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperB",
+   "start": 3418,
+   "end": 4003,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperB",
+   "start": 4004,
+   "end": 4424,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperB",
+   "start": 4425,
+   "end": 4908,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperB",
+   "start": 4909,
+   "end": 5107,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperB",
+   "start": 5108,
+   "end": 5182,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 6048,
+   "end": 6155,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperB",
+   "start": 6821,
+   "end": 7456,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperB",
+   "start": 7703,
+   "end": 8460,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 3
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperB",
+   "start": 8501,
+   "end": 9157,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperB",
+   "start": 10162,
+   "end": 10603,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 10
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperB",
+   "start": 11871,
+   "end": 12423,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 5
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 14065,
+   "end": 14156,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H05_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperB",
+     "start": 621,
+     "end": 742,
+     "quote": "rebuilt each declaration in two later operating system environments on machines with no cache from the original analysis.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H05:E053",
+     "paper": "H05_PaperB",
+     "start": 4791,
+     "end": 4908,
+     "quote": "No earlier installed copy of a library could therefore be reused, and each rebuild depended on its declaration alone.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Declaring the Environment study (S2): when a no-version pipeline matched and whether the cache mattered",
+       "passage_ids": [
+        "P12",
+        "P07"
+       ],
+       "answer_gist": "It matches only if none of its libraries changed in the interval. The rebuilds used machines with no cache, so no old library copy was reused and the match rested on fresh installs alone."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reruns of different published analyses in ecology and epidemiology, not the declaration study."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Abstract states rebuilds used machines with no cache from the original analysis; needs G3 for the no-reuse consequence."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Reports match rates by field but does not state when a no-version pipeline matched."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns indirect library drift under text-version declarations, not the no-version condition."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Secondary report of the study's rates; does not state the matching condition or cache role."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "rebuilt each declaration in two later operating system environments on machines with no cache from the original analysis."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its points and cache qualification hold. The abstract restates the no-cache rebuild design, which supports AP2 jointly with G3. No passage supports AP1 beyond G5 or addresses cache comparison."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

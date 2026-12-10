@@ -1,0 +1,598 @@
+{
+ "question_id": "H02_Q27",
+ "generation_group": "H02",
+ "question": "What is unknown about whether consensus-based relevance collections depend on which qualified assessor produced the labels?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: it states the untested assessor-substitutability assumption and the scarcity of group comparisons. The new passages add support for both points. Single-collection findings are bounded by the gold's \"unclear\" framing, so no revision is needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The open question about consensus-based collections and assessor identity, as framed in the Harbourline study's introduction and conclusion",
+    "passage_ids": [
+     "P02",
+     "P09"
+    ],
+    "answer_gist": "It is unclear whether the choice of assessor group changes what a collection says about systems. This assumption is seldom tested, and whether the pattern holds on other collections remains open."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study states that few studies compare assessor groups against a shared reference on one collection."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Reports that one collection's specialist and general labels gave different rankings; a single-collection finding the answer should bound."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Limits the rank effects to one collection and twelve systems; the answer should note they may not carry over."
+  },
+  {
+   "passage_id": "P09",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States that the pattern on other collections is untested; the answer should not generalise beyond this collection."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on binary versus graded labelling on a forum collection, not assessor identity."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern paper citing the Harbourline study; it does not restate the assessor-identity assumption as a finding."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern paper's discussion of the earlier study and its own held-assessor design; a different comparison."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern conclusion on graded versus binary practice; a different study and question."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Different study describes the usual assumption that assessors are substitutable; with G2 it supports the untested-assumption point."
+  },
+  {
+   "passage_id": "P17",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Restates that the Harbourline collection showed rankings shift by assessor group; a one-collection result the answer should bound."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 98,
+   "end": 1031,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperA",
+   "start": 1049,
+   "end": 1725,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperA",
+   "start": 3908,
+   "end": 4241,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperA",
+   "start": 4242,
+   "end": 4614,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperA",
+   "start": 4652,
+   "end": 4833,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperA",
+   "start": 7050,
+   "end": 7435,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperA",
+   "start": 7436,
+   "end": 7972,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperA",
+   "start": 9833,
+   "end": 10362,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperA",
+   "start": 10925,
+   "end": 11578,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperB",
+   "start": 94,
+   "end": 1123,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperB",
+   "start": 2256,
+   "end": 2710,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperB",
+   "start": 9555,
+   "end": 10206,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperB",
+   "start": 12782,
+   "end": 13664,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperB",
+   "start": 13680,
+   "end": 13770,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperC",
+   "start": 1220,
+   "end": 1680,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperC",
+   "start": 1681,
+   "end": 2468,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperC",
+   "start": 11239,
+   "end": 11635,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 12324,
+   "end": 12415,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H02_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperA",
+     "start": 216,
+     "end": 302,
+     "quote": "few studies compare assessor groups against a shared reference on the same collection.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "Whether the choice of assessor group changes what the collection says about the evaluated systems is not stated.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 1447,
+     "end": 1612,
+     "quote": "The usual defence is to assume that assessors can be substituted for one another, and disagreement studies test that assumption by measuring how often labels differ.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H02:E002",
+     "paper": "H02_PaperA",
+     "start": 1487,
+     "end": 1520,
+     "quote": "This assumption is seldom tested.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The open question about consensus-based collections and assessor identity, as framed in the Harbourline study's introduction and conclusion",
+       "passage_ids": [
+        "P02",
+        "P09"
+       ],
+       "answer_gist": "It is unclear whether the choice of assessor group changes what a collection says about systems. This assumption is seldom tested, and whether the pattern holds on other collections remains open."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study states that few studies compare assessor groups against a shared reference on one collection."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Reports that one collection's specialist and general labels gave different rankings; a single-collection finding the answer should bound."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Limits the rank effects to one collection and twelve systems; the answer should note they may not carry over."
+      },
+      {
+       "passage_id": "P09",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States that the pattern on other collections is untested; the answer should not generalise beyond this collection."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on binary versus graded labelling on a forum collection, not assessor identity."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern paper citing the Harbourline study; it does not restate the assessor-identity assumption as a finding."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern paper's discussion of the earlier study and its own held-assessor design; a different comparison."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern conclusion on graded versus binary practice; a different study and question."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Different study describes the usual assumption that assessors are substitutable; with G2 it supports the untested-assumption point."
+      },
+      {
+       "passage_id": "P17",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Restates that the Harbourline collection showed rankings shift by assessor group; a one-collection result the answer should bound."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "few studies compare assessor groups against a shared reference on the same collection."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "The usual defence is to assume that assessors can be substituted for one another, and disagreement studies test that assumption by measuring how often labels differ."
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: it states the untested assessor-substitutability assumption and the scarcity of group comparisons. The new passages add support for both points. Single-collection findings are bounded by the gold's \"unclear\" framing, so no revision is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,749 @@
+{
+ "question_id": "H04_Q25",
+ "generation_group": "H04",
+ "question": "For automatic scoring of written arguments, does reliance on fluent prose risk rewarding unsound reasoning, and what checks might guard against it?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the risk, the independent defect count, and the separate persuasiveness and soundness questions are all supported. New passages add support for AP1, AP3 and AP4. The model-scope and check-first qualifications are already covered by the gold. No revision is needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "General concept: fluency-based scoring of written arguments and the checks that guard against it",
+    "passage_ids": [
+     "P17",
+     "P22",
+     "P03",
+     "P21"
+    ],
+    "answer_gist": "Yes: scorers relying on fluent text may reward unsound, well-written arguments. Guards include separate persuasiveness and soundness questions, and checking inferences; the ablation check is not shown to be reliable."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP4",
+   "reason": "Same lay-rating study as G1; says persuasion and reasoning should be measured and reported separately."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Concerns lay readers in human rating studies, not automatic scoring of arguments."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point",
+   "point": "AP4",
+   "reason": "Same study; states each property needs its own rater question rather than one quality rating."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Human persuasion ratings from the lay study; not about automatic scorers."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same replication study; reports an independent annotator coding of unsupported inferences alongside ratings."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes earlier lay-adult human rating results; not automatic scoring."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "States the replication adds a defect coding of every text; the coding method is in G2."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Lists an independent per-text count of inferences and its relation to ratings; method is in G2."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Uses annotator counts to show polish raised ratings without changing defects; needs G2 method."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same replication; recommends counting reasoning defects separately so prose and reasoning effects can be told apart."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Background on earlier human rating studies; reports no language-model scoring result."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same language-model study; soundness judgments that follow fluent prose judge the text, not the inference; needs G13."
+  },
+  {
+   "passage_id": "P23",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 2171,
+   "end": 2674,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 3625,
+   "end": 4115,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 4948,
+   "end": 5466,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 7440,
+   "end": 8029,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 8388,
+   "end": 8702,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperA",
+   "start": 15287,
+   "end": 16042,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperB",
+   "start": 109,
+   "end": 1114,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperB",
+   "start": 1135,
+   "end": 1498,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperB",
+   "start": 2337,
+   "end": 2916,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperB",
+   "start": 2917,
+   "end": 3186,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperB",
+   "start": 3216,
+   "end": 3807,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperB",
+   "start": 8672,
+   "end": 9097,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperB",
+   "start": 10670,
+   "end": 11144,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperB",
+   "start": 11160,
+   "end": 11227,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperC",
+   "start": 1176,
+   "end": 1927,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperC",
+   "start": 1928,
+   "end": 2687,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperC",
+   "start": 2688,
+   "end": 3102,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P20": {
+   "paper": "H04_PaperC",
+   "start": 4233,
+   "end": 5081,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P21": {
+   "paper": "H04_PaperC",
+   "start": 15050,
+   "end": 15357,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P22": {
+   "paper": "H04_PaperC",
+   "start": 16617,
+   "end": 17139,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P23": {
+   "paper": "H04_PaperC",
+   "start": 19258,
+   "end": 19324,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H04_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P09",
+  "P10",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21",
+  "P22",
+  "P23"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 15125,
+     "end": 15255,
+     "quote": "A soundness judgment that follows fluent prose is a judgment about the text as written, not about the inference the text contains.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E109",
+     "paper": "H04_PaperC",
+     "start": 16736,
+     "end": 16869,
+     "quote": "Scorers that take fluency as a signal of quality could give high soundness marks to unsound arguments that happen to be well written.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 593,
+     "end": 709,
+     "quote": "we add an independent coding of unsupported inferences by two trained annotators who reconciled their disagreements.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E062",
+     "paper": "H04_PaperB",
+     "start": 4608,
+     "end": 4721,
+     "quote": "Two annotators, trained on a written guide, independently counted unsupported inferences in all sixty-four texts.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes do not state that the counts were kept apart from the ratings, or that they exist so ratings can be compared with the reasoning defects.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 10931,
+     "end": 11063,
+     "quote": "Rating studies would gain from counting reasoning defects separately, so that prose effects and reasoning effects can be told apart.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E062",
+     "paper": "H04_PaperB",
+     "start": 4608,
+     "end": 4721,
+     "quote": "Two annotators, trained on a written guide, independently counted unsupported inferences in all sixty-four texts.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP4",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 3919,
+     "end": 3983,
+     "quote": "For this reason, each property needs its own question to raters.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the two ratings (persuasiveness and soundness of reasoning) should be reported separately, not just asked separately.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "General concept: fluency-based scoring of written arguments and the checks that guard against it",
+       "passage_ids": [
+        "P17",
+        "P22",
+        "P03",
+        "P21"
+       ],
+       "answer_gist": "Yes: scorers relying on fluent text may reward unsound, well-written arguments. Guards include separate persuasiveness and soundness questions, and checking inferences; the ablation check is not shown to be reliable."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP4",
+       "reason": "Same lay-rating study as G1; says persuasion and reasoning should be measured and reported separately."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns lay readers in human rating studies, not automatic scoring of arguments."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point",
+       "point": "AP4",
+       "reason": "Same study; states each property needs its own rater question rather than one quality rating."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Human persuasion ratings from the lay study; not about automatic scorers."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same replication study; reports an independent annotator coding of unsupported inferences alongside ratings."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes earlier lay-adult human rating results; not automatic scoring."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "States the replication adds a defect coding of every text; the coding method is in G2."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Lists an independent per-text count of inferences and its relation to ratings; method is in G2."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Uses annotator counts to show polish raised ratings without changing defects; needs G2 method."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same replication; recommends counting reasoning defects separately so prose and reasoning effects can be told apart."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Background on earlier human rating studies; reports no language-model scoring result."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same language-model study; soundness judgments that follow fluent prose judge the text, not the inference; needs G13."
+      },
+      {
+       "passage_id": "P23",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P21",
+         "quote": "A soundness judgment that follows fluent prose is a judgment about the text as written, not about the inference the text contains."
+        },
+        {
+         "passage_id": "G13",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "we add an independent coding of unsupported inferences by two trained annotators who reconciled their disagreements."
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "Rating studies would gain from counting reasoning defects separately, so that prose effects and reasoning effects can be told apart."
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP4",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "For this reason, each property needs its own question to raters."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the risk, the independent defect count, and the separate persuasiveness and soundness questions are all supported. New passages add support for AP1, AP3 and AP4. The model-scope and check-first qualifications are already covered by the gold. No revision is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

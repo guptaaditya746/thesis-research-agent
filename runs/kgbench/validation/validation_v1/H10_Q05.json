@@ -1,0 +1,614 @@
+{
+ "question_id": "H10_Q05",
+ "generation_group": "H10",
+ "question": "For answers to questions about municipal reports, on which question type do answers most often omit a condition that the reference attaches to a claim?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold answer (comparative questions, both generators) is correct and supported by the same study. Two new same-study passages restate it with G3. P18 adds a scope limit worth recording in the qualifications list.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The municipal report annotation study (S1, Valdor Municipal Reports corpus) on which question type had the most omitted qualifications",
+    "passage_ids": [
+     "P07",
+     "P19"
+    ],
+    "answer_gist": "Comparative questions. Answers most often omitted a qualification on comparative questions, for both generator systems."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S3) on indirect literature questions and edge reliability, not omitted qualifications."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) on a literature graph; reports direct-question correctness, not omitted qualifications."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) table of unsupported-claim rates on a literature graph."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) discussing path citation gains; not the municipal report study."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) recommending unsupported-claim reporting by question type."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limitations of a different study (S2) on a literature graph."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study states comparative questions had most omitted qualifications; both-generator scope comes from G3."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study, but reports citation support shares by question type, not omitted qualifications."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Limits findings to this corpus, two generators and one report type; gold has no qualifications entry for this."
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study conclusion: omitted qualifications most common on comparative questions; both-generator scope from G3."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperC",
+   "start": 5252,
+   "end": 5644,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperC",
+   "start": 7097,
+   "end": 7304,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperC",
+   "start": 7924,
+   "end": 8543,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 9
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperC",
+   "start": 9341,
+   "end": 9639,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperC",
+   "start": 10549,
+   "end": 11074,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P07": {
+   "paper": "H10_PaperA",
+   "start": 110,
+   "end": 1115,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H10_PaperA",
+   "start": 2236,
+   "end": 2732,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P09": {
+   "paper": "H10_PaperA",
+   "start": 2768,
+   "end": 3339,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H10_PaperA",
+   "start": 3340,
+   "end": 3947,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P11": {
+   "paper": "H10_PaperA",
+   "start": 3948,
+   "end": 4808,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P12": {
+   "paper": "H10_PaperA",
+   "start": 4918,
+   "end": 5510,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H10_PaperA",
+   "start": 5525,
+   "end": 5941,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P14": {
+   "paper": "H10_PaperA",
+   "start": 6612,
+   "end": 7338,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P15": {
+   "paper": "H10_PaperA",
+   "start": 7841,
+   "end": 8141,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H10_PaperA",
+   "start": 8535,
+   "end": 8646,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H10_PaperA",
+   "start": 9109,
+   "end": 9756,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperA",
+   "start": 11306,
+   "end": 11847,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperA",
+   "start": 12476,
+   "end": 13115,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H07_PaperC": "S2",
+  "H07_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P16",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperA",
+     "start": 895,
+     "end": 971,
+     "quote": "Answers most often omitted a qualification on comparative questions as well.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E015",
+     "paper": "H10_PaperA",
+     "start": 9110,
+     "end": 9198,
+     "quote": "Omitted qualifications occurred most often on comparative questions for both generators.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperA",
+     "start": 12758,
+     "end": 12831,
+     "quote": "omitted qualifications were most common on the same comparative questions",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E015",
+     "paper": "H10_PaperA",
+     "start": 9110,
+     "end": 9198,
+     "quote": "Omitted qualifications occurred most often on comparative questions for both generators.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [
+  {
+   "target": "qualifications",
+   "problem": "P18 states the finding holds only for this corpus, these two generators and one report type; the gold has no qualification entry, only an unjustified item.",
+   "proposed_text": "Add qualification: the finding describes these two generator systems on the Valdor Municipal Reports corpus and does not establish the same ordering for other collections, domains or generators."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The municipal report annotation study (S1, Valdor Municipal Reports corpus) on which question type had the most omitted qualifications",
+       "passage_ids": [
+        "P07",
+        "P19"
+       ],
+       "answer_gist": "Comparative questions. Answers most often omitted a qualification on comparative questions, for both generator systems."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S3) on indirect literature questions and edge reliability, not omitted qualifications."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) on a literature graph; reports direct-question correctness, not omitted qualifications."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) table of unsupported-claim rates on a literature graph."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) discussing path citation gains; not the municipal report study."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) recommending unsupported-claim reporting by question type."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limitations of a different study (S2) on a literature graph."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study states comparative questions had most omitted qualifications; both-generator scope comes from G3."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study, but reports citation support shares by question type, not omitted qualifications."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Limits findings to this corpus, two generators and one report type; gold has no qualifications entry for this."
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study conclusion: omitted qualifications most common on comparative questions; both-generator scope from G3."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "Answers most often omitted a qualification on comparative questions as well."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P19",
+         "quote": "omitted qualifications were most common on the same comparative questions"
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "P18 states the finding holds only for this corpus, these two generators and one report type; the gold has no qualification entry, only an unjustified item.",
+       "proposed_text": "Add qualification: the finding describes these two generator systems on the Valdor Municipal Reports corpus and does not establish the same ordering for other collections, domains or generators."
+      }
+     ],
+     "decision_reason": "The gold answer (comparative questions, both generators) is correct and supported by the same study. Two new same-study passages restate it with G3. P18 adds a scope limit worth recording in the qualifications list."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

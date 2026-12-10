@@ -1,0 +1,643 @@
+{
+ "question_id": "H05_Q08",
+ "generation_group": "H05",
+ "question": "How can judgments about whether a methods section is complete be made reliably, and what independence problem arises if the coders are also the investigators?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct for the reruns audit. P06 restates the two-coder, discussion-settled procedure and P09 implies the coding was not independent, so both add support. P11 misdescribes the audit as single-pass; the primary source governs, so the gold stands.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "General practice for judging methods-section completeness, and the independence problem when coders are the study's authors (reruns audit, S5; checklist refinement, S1)",
+    "passage_ids": [
+     "P05",
+     "P07",
+     "P08",
+     "P11",
+     "P15"
+    ],
+    "answer_gist": "Use an explicit completeness criterion applied by two coders, settling disagreements by discussion, or count checklist items met. If authors code, coding may not be independent of the study question, so borderline articles may be coded in either direction."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study's methods table gives two coders with discussion; the criterion itself comes from G1."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study says independent coding is a next step, implying the current coding was not independent; needs G4 to state why."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "contradicts",
+   "point": "AP1",
+   "reason": "Secondary paper says the 2018 audit judged completeness in a single pass, conflicting with the primary source's two coders."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Checklist study from a different paper; one coder with a second pass on sixteen articles, not the audit's coding."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Table of checklist items in a different study; not the audit's completeness criterion."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Two coders settling disagreements by discussion, but in a diary study rather than the methods-completeness audit."
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperC",
+   "start": 1220,
+   "end": 1680,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperC",
+   "start": 6687,
+   "end": 7172,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperC",
+   "start": 11239,
+   "end": 11635,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 2073,
+   "end": 2613,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 3583,
+   "end": 4113,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperA",
+   "start": 5185,
+   "end": 5591,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperA",
+   "start": 11132,
+   "end": 11588,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 1277,
+   "end": 1973,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 4
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 3075,
+   "end": 3680,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 3681,
+   "end": 4255,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 4298,
+   "end": 5007,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 6027,
+   "end": 6332,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 1663,
+   "end": 2035,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperC",
+   "start": 2036,
+   "end": 2441,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperA",
+   "start": 14017,
+   "end": 14265,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P20": {
+   "paper": "H08_PaperA",
+   "start": 4462,
+   "end": 4935,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P21": {
+   "paper": "H10_PaperC",
+   "start": 2252,
+   "end": 2765,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H08_PaperA": "S3",
+  "H10_PaperC": "S4",
+  "H05_PaperA": "S5",
+  "H06_PaperC": "S6",
+  "H07_PaperA": "S7",
+  "H02_PaperC": "S8"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P05",
+  "P07",
+  "P08",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperA",
+     "start": 4043,
+     "end": 4111,
+     "quote": "Description coding | two coders, disagreements settled by discussion",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H05:E007",
+     "paper": "H05_PaperA",
+     "start": 2136,
+     "end": 2313,
+     "quote": "We call a methods section fully described when it states software, versions, parameter settings and processing steps so that the analysis could be rewritten from the text alone.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperA",
+     "start": 12918,
+     "end": 13002,
+     "quote": "independent coding and a more generous rerun budget would be the natural next steps.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H05:E035",
+     "paper": "H05_PaperA",
+     "start": 11226,
+     "end": 11332,
+     "quote": "The coders were the study's authors, so the completeness coding was not independent of the study question.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "General practice for judging methods-section completeness, and the independence problem when coders are the study's authors (reruns audit, S5; checklist refinement, S1)",
+       "passage_ids": [
+        "P05",
+        "P07",
+        "P08",
+        "P11",
+        "P15"
+       ],
+       "answer_gist": "Use an explicit completeness criterion applied by two coders, settling disagreements by discussion, or count checklist items met. If authors code, coding may not be independent of the study question, so borderline articles may be coded in either direction."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study's methods table gives two coders with discussion; the criterion itself comes from G1."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study says independent coding is a next step, implying the current coding was not independent; needs G4 to state why."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "contradicts",
+       "point": "AP1",
+       "reason": "Secondary paper says the 2018 audit judged completeness in a single pass, conflicting with the primary source's two coders."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Checklist study from a different paper; one coder with a second pass on sixteen articles, not the audit's coding."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Table of checklist items in a different study; not the audit's completeness criterion."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Two coders settling disagreements by discussion, but in a diary study rather than the methods-completeness audit."
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "Description coding | two coders, disagreements settled by discussion"
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "independent coding and a more generous rerun budget would be the natural next steps."
+        },
+        {
+         "passage_id": "G4",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct for the reruns audit. P06 restates the two-coder, discussion-settled procedure and P09 implies the coding was not independent, so both add support. P11 misdescribes the audit as single-pass; the primary source governs, so the gold stands."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

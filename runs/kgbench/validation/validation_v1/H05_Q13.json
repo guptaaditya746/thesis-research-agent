@@ -1,0 +1,660 @@
+{
+ "question_id": "H05_Q13",
+ "generation_group": "H05",
+ "question": "What should authors record about random seeds and their software environment so that their own analyses can be rerun later?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its points rest on G2. New passages from the same reruns study and the declaration study add support: an unstated seed blocked reproduction, and lock files miss the system layer, so the full environment must be recorded. The qualification about inference holds.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Practice recommendation for authors rerunning their own analyses: what to record about random seeds and the software environment",
+    "passage_ids": [
+     "P06",
+     "P05",
+     "P08"
+    ],
+    "answer_gist": "Record random seeds and the full environment, including parameter settings. Lock files cover library versions but not the operating system layer, so the system environment must also be recorded."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Example shows an unstated random seed blocked reproduction; the recommendation to record seeds comes from G2."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Lock file covers library layer but not the system layer; with G2, shows the full environment must be recorded."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "QL1",
+   "reason": "Restates that the 2018 audit's conclusion was an inference from the sample, not a demonstrated finding."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Restates that a lock file controls only the library layer, not the system layer; with G2 supports full-environment recording."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Checklist software row serves independent reconstruction by readers, not authors rerunning their own analyses."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 7
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 1277,
+   "end": 2072,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 3
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 4559,
+   "end": 4851,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 5607,
+   "end": 5957,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 8
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 8394,
+   "end": 9105,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 11589,
+   "end": 12240,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperB",
+   "start": 1974,
+   "end": 2506,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 2507,
+   "end": 2957,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 3681,
+   "end": 4255,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 6027,
+   "end": 6332,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 11180,
+   "end": 11941,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 14065,
+   "end": 14156,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 7329,
+   "end": 7862,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperB",
+   "start": 4167,
+   "end": 4645,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperB",
+   "start": 12860,
+   "end": 13145,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H07_PaperB": "S3",
+  "H05_PaperA": "S4",
+  "H06_PaperC": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H05:E040",
+     "paper": "H05_PaperA",
+     "start": 11870,
+     "end": 12049,
+     "quote": "Authors who rerun their own analysis should also record random seeds and the full environment, because unrecorded settings were the commonest blockers in the examples we examined.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 8506,
+     "end": 8640,
+     "quote": "In one ecology article, the published value was reproduced only after a random seed was set to a value that the article did not state.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "gold_evidence": "H05:E040",
+     "paper": "H05_PaperA",
+     "start": 11870,
+     "end": 12049,
+     "quote": "Authors who rerun their own analysis should also record random seeds and the full environment, because unrecorded settings were the commonest blockers in the examples we examined.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H05_PaperB",
+     "start": 1151,
+     "end": 1256,
+     "quote": "We read this as evidence that a lock file controls the library layer but not the system layer beneath it.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "gold_evidence": "H05:E040",
+     "paper": "H05_PaperA",
+     "start": 11870,
+     "end": 12049,
+     "quote": "Authors who rerun their own analysis should also record random seeds and the full environment, because unrecorded settings were the commonest blockers in the examples we examined.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H05_PaperC",
+     "start": 2599,
+     "end": 2697,
+     "quote": "Its authors read a lock file as controlling the library layer but not the system layer beneath it.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Practice recommendation for authors rerunning their own analyses: what to record about random seeds and the software environment",
+       "passage_ids": [
+        "P06",
+        "P05",
+        "P08"
+       ],
+       "answer_gist": "Record random seeds and the full environment, including parameter settings. Lock files cover library versions but not the operating system layer, so the system environment must also be recorded."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Example shows an unstated random seed blocked reproduction; the recommendation to record seeds comes from G2."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Lock file covers library layer but not the system layer; with G2, shows the full environment must be recorded."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "QL1",
+       "reason": "Restates that the 2018 audit's conclusion was an inference from the sample, not a demonstrated finding."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates that a lock file controls only the library layer, not the system layer; with G2 supports full-environment recording."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Checklist software row serves independent reconstruction by readers, not authors rerunning their own analyses."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G2",
+         "quote": ""
+        },
+        {
+         "passage_id": "P05",
+         "quote": "In one ecology article, the published value was reproduced only after a random seed was set to a value that the article did not state."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "G2",
+         "quote": ""
+        },
+        {
+         "passage_id": "P08",
+         "quote": "We read this as evidence that a lock file controls the library layer but not the system layer beneath it."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "G2",
+         "quote": ""
+        },
+        {
+         "passage_id": "P12",
+         "quote": "Its authors read a lock file as controlling the library layer but not the system layer beneath it."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its points rest on G2. New passages from the same reruns study and the declaration study add support: an unstated seed blocked reproduction, and lock files miss the system layer, so the full environment must be recorded. The qualification about inference holds."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

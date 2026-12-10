@@ -1,0 +1,731 @@
+{
+ "question_id": "H10_Q17",
+ "generation_group": "H10",
+ "question": "What is the recommended way to judge citation support for answers whose conclusions combine several cited passages, and why is that recommended?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the joint-support study recommends joint judging and says per-citation checks underestimate multi-source answers. New passages add support for both points. The gold's limit on scale is consistent; P10 and P19 suggest extra limits but are not required.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Recommended practice for judging cited support when a conclusion needs several cited passages, per the joint-support study and its definitions",
+    "passage_ids": [
+     "P04",
+     "P06",
+     "P07",
+     "P12"
+    ],
+    "answer_gist": "Judge the whole cited set jointly, not each citation alone. Per-citation checks cannot credit conclusions that several passages together entail, so they undercount correct multi-source answers."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Separates correctness from cited support in a different study; does not address judging combined citations."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the contributions of the single-citation study, not joint judging of several passages."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method of the per-citation study; judges each citation alone, a different study from the gold's."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; argues evaluators should judge the cited set jointly. Also states AP2."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Summarises the earlier per-citation study's results; background for this study, not a gold point."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Defines joint support and says per-citation judging has nothing to credit; needs G5 for the underestimate."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Shows joint-support answers look unsupported under per-citation checks even when correct; needs G5."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study's results: per-citation support falls with more sources, joint judging recovers more; needs G6."
+  },
+  {
+   "passage_id": "P10",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Joint judging checks entailment and may miss wrong combinations of correct passages; an untested hypothesis the gold omits."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second-corpus replication with a different corpus and judges; gap is smaller there."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Restates the earlier study's finding that joint judging accepts far more two-source answers than per-citation."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "States the second study's aims on a different corpus; not a gold point."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Procedures of the second-corpus study, including an automated judge; a different study."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Measure definition in the second-corpus study; not about the gold's recommendation."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second-corpus results with different figures; different study from the gold's."
+  },
+  {
+   "passage_id": "P19",
+   "label": "adds_qualification",
+   "point": "AP2",
+   "reason": "Size of the per-citation undercount varies by corpus and should not be carried as one figure; gold omits this."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H10_PaperA",
+   "start": 1650,
+   "end": 2235,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P02": {
+   "paper": "H10_PaperA",
+   "start": 2236,
+   "end": 2732,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P03": {
+   "paper": "H10_PaperA",
+   "start": 6612,
+   "end": 7338,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P04": {
+   "paper": "H10_PaperB",
+   "start": 75,
+   "end": 1282,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H10_PaperB",
+   "start": 1771,
+   "end": 2601,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P06": {
+   "paper": "H10_PaperB",
+   "start": 2922,
+   "end": 3226,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H10_PaperB",
+   "start": 3227,
+   "end": 3836,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H10_PaperB",
+   "start": 4313,
+   "end": 4865,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P09": {
+   "paper": "H10_PaperB",
+   "start": 5745,
+   "end": 6278,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H10_PaperB",
+   "start": 7680,
+   "end": 8109,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P11": {
+   "paper": "H10_PaperB",
+   "start": 8110,
+   "end": 8457,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P12": {
+   "paper": "H10_PaperB",
+   "start": 8475,
+   "end": 9078,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P13": {
+   "paper": "H10_PaperC",
+   "start": 84,
+   "end": 1171,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P14": {
+   "paper": "H10_PaperC",
+   "start": 1579,
+   "end": 2251,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P15": {
+   "paper": "H10_PaperC",
+   "start": 2252,
+   "end": 2765,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P16": {
+   "paper": "H10_PaperC",
+   "start": 3286,
+   "end": 3872,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 7
+   }
+  },
+  "P17": {
+   "paper": "H10_PaperC",
+   "start": 3873,
+   "end": 4256,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperC",
+   "start": 4914,
+   "end": 5482,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperC",
+   "start": 5909,
+   "end": 6463,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H10_PaperB": "S2",
+  "H10_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 1075,
+     "end": 1135,
+     "quote": "we argue that evaluators should judge the cited set jointly.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 985,
+     "end": 1069,
+     "quote": "We read this as evidence that per-citation checks underestimate multi-source answers",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote hedges this as \"evidence\" and says \"multi-source answers,\" not conclusions established only by several passages together.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 3046,
+     "end": 3226,
+     "quote": "The definition makes the presence of joint support a property of a cited set rather than of any one citation, which is why per-citation judging has nothing to credit in such cases.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E049",
+     "paper": "H10_PaperB",
+     "start": 8476,
+     "end": 8645,
+     "quote": "Per-citation judging is a reasonable check for single-passage support, but it underestimates answers whose conclusions are established only by several passages together.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 3719,
+     "end": 3836,
+     "quote": "Under joint support, it finds none in any single passage, and the answer appears unsupported even when it is correct.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E049",
+     "paper": "H10_PaperB",
+     "start": 8476,
+     "end": 8645,
+     "quote": "Per-citation judging is a reasonable check for single-passage support, but it underestimates answers whose conclusions are established only by several passages together.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 5890,
+     "end": 5987,
+     "quote": "so answers that need more passages are judged less supported when each citation is checked alone.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E050",
+     "paper": "H10_PaperB",
+     "start": 8710,
+     "end": 8885,
+     "quote": "In the annotation study, joint judging accepted substantially more answers than per-citation judging, and the difference was greater for conclusions that needed three sources.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperC",
+     "start": 2142,
+     "end": 2251,
+     "quote": "reported that joint judging accepted far more two-source answers than per-citation judging on its own corpus.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote is from a different paper's own corpus and does not clearly refer to the original study's finding that per-citation judging underestimates.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Recommended practice for judging cited support when a conclusion needs several cited passages, per the joint-support study and its definitions",
+       "passage_ids": [
+        "P04",
+        "P06",
+        "P07",
+        "P12"
+       ],
+       "answer_gist": "Judge the whole cited set jointly, not each citation alone. Per-citation checks cannot credit conclusions that several passages together entail, so they undercount correct multi-source answers."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Separates correctness from cited support in a different study; does not address judging combined citations."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the contributions of the single-citation study, not joint judging of several passages."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method of the per-citation study; judges each citation alone, a different study from the gold's."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; argues evaluators should judge the cited set jointly. Also states AP2."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Summarises the earlier per-citation study's results; background for this study, not a gold point."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Defines joint support and says per-citation judging has nothing to credit; needs G5 for the underestimate."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Shows joint-support answers look unsupported under per-citation checks even when correct; needs G5."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study's results: per-citation support falls with more sources, joint judging recovers more; needs G6."
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Joint judging checks entailment and may miss wrong combinations of correct passages; an untested hypothesis the gold omits."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second-corpus replication with a different corpus and judges; gap is smaller there."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates the earlier study's finding that joint judging accepts far more two-source answers than per-citation."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "States the second study's aims on a different corpus; not a gold point."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Procedures of the second-corpus study, including an automated judge; a different study."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Measure definition in the second-corpus study; not about the gold's recommendation."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second-corpus results with different figures; different study from the gold's."
+      },
+      {
+       "passage_id": "P19",
+       "label": "adds_qualification",
+       "point": "AP2",
+       "reason": "Size of the per-citation undercount varies by corpus and should not be carried as one figure; gold omits this."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "we argue that evaluators should judge the cited set jointly."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "We read this as evidence that per-citation checks underestimate multi-source answers"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "The definition makes the presence of joint support a property of a cited set rather than of any one citation, which is why per-citation judging has nothing to credit in such cases."
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "Under joint support, it finds none in any single passage, and the answer appears unsupported even when it is correct."
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "so answers that need more passages are judged less supported when each citation is checked alone."
+        },
+        {
+         "passage_id": "G6",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "reported that joint judging accepted far more two-source answers than per-citation judging on its own corpus."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the joint-support study recommends joint judging and says per-citation checks underestimate multi-source answers. New passages add support for both points. The gold's limit on scale is consistent; P10 and P19 suggest extra limits but are not required."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

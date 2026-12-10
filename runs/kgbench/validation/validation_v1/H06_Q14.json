@@ -1,0 +1,598 @@
+{
+ "question_id": "H06_Q14",
+ "generation_group": "H06",
+ "question": "How is the lag between a finding's publication and its first citation in general reference articles defined when the citation may be to a secondary source built on the finding?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct. P16 restates the same lag definition, and P12 adds method support for the first-citing-edit criterion. No new passage supports AP2 for this study, since the secondary-source passage is from the other typology study.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Definition of revision lag when the first citing edit may cite a secondary source built on the finding",
+    "passage_ids": [
+     "P11",
+     "P16"
+    ],
+    "answer_gist": "Lag is the number of months from the finding's publication to the first edit citing the finding, its paper, or a source built on it. Secondary sources count equally."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Typology paper (S2) on uptake routes, not the lag definition in the S1 study."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines uptake in the S2 typology paper; a different study and concept from the S1 lag measure."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines direct and mediated routes in the S2 typology; not the lag definition of S1."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Route table from the S2 typology paper; different study."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Route counts from the S2 typology's twelve cases; different study."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Recommendation from the S2 typology paper about studying uptake; different study."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study (S1) records the first edit citing the finding, paper, or source built on it; months-from-publication needs G1."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 study's loose wording of revision lag, not the S1 definition; a different study."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the S2 typology's route criteria; different study and topic from lag definition."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the same lag definition: months from publication to first edit citing the finding, its paper, or a source built on it."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lag results for a second chemistry sample in S3; not a definition."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Route coding agreement in S3; not about the lag definition."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperA",
+   "start": 82,
+   "end": 994,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperA",
+   "start": 1012,
+   "end": 1650,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperA",
+   "start": 2322,
+   "end": 2832,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperA",
+   "start": 2833,
+   "end": 3361,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperA",
+   "start": 3803,
+   "end": 4381,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperA",
+   "start": 5954,
+   "end": 6330,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperA",
+   "start": 8748,
+   "end": 9253,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperB",
+   "start": 101,
+   "end": 1193,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 5
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperB",
+   "start": 1211,
+   "end": 2062,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 2879,
+   "end": 3174,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 8
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperB",
+   "start": 3202,
+   "end": 3764,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperB",
+   "start": 4562,
+   "end": 5384,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperB",
+   "start": 13736,
+   "end": 14478,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperC",
+   "start": 1068,
+   "end": 1662,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 9
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperC",
+   "start": 1663,
+   "end": 2035,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperC",
+   "start": 3206,
+   "end": 3552,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 4019,
+   "end": 4433,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperC",
+   "start": 5734,
+   "end": 6076,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P19": {
+   "paper": "H06_PaperC",
+   "start": 8310,
+   "end": 8406,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperA": "S2",
+  "H06_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperC",
+     "start": 3248,
+     "end": 3415,
+     "quote": "The mean lag to first citing edit is the average number of months from a finding's publication to the first edit citing the finding, its paper or a source built on it.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote defines mean lag as an average. It does not state that lag itself is the per-finding interval in months.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperB",
+     "start": 4605,
+     "end": 4754,
+     "quote": "It follows 180 findings for 36 months and records the first edit in each reference article that cites the finding, its paper or a source built on it.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H06:E034",
+     "paper": "H06_PaperB",
+     "start": 3203,
+     "end": 3372,
+     "quote": "This study proposes a definition of lag as the number of months from a finding's publication to the first edit that cites the finding, its paper or a source built on it.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Definition of revision lag when the first citing edit may cite a secondary source built on the finding",
+       "passage_ids": [
+        "P11",
+        "P16"
+       ],
+       "answer_gist": "Lag is the number of months from the finding's publication to the first edit citing the finding, its paper, or a source built on it. Secondary sources count equally."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Typology paper (S2) on uptake routes, not the lag definition in the S1 study."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines uptake in the S2 typology paper; a different study and concept from the S1 lag measure."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines direct and mediated routes in the S2 typology; not the lag definition of S1."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Route table from the S2 typology paper; different study."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Route counts from the S2 typology's twelve cases; different study."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Recommendation from the S2 typology paper about studying uptake; different study."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study (S1) records the first edit citing the finding, paper, or source built on it; months-from-publication needs G1."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 study's loose wording of revision lag, not the S1 definition; a different study."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the S2 typology's route criteria; different study and topic from lag definition."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the same lag definition: months from publication to first edit citing the finding, its paper, or a source built on it."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lag results for a second chemistry sample in S3; not a definition."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Route coding agreement in S3; not about the lag definition."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "The mean lag to first citing edit is the average number of months from a finding's publication to the first edit citing the finding, its paper or a source built on it."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "It follows 180 findings for 36 months and records the first edit in each reference article that cites the finding, its paper or a source built on it."
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct. P16 restates the same lag definition, and P12 adds method support for the first-citing-edit criterion. No new passage supports AP2 for this study, since the secondary-source passage is from the other typology study."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

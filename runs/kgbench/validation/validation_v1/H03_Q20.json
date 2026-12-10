@@ -1,0 +1,601 @@
+{
+ "question_id": "H03_Q20",
+ "generation_group": "H03",
+ "question": "Does the advantage of topic-masked verification under subject matching carry over to letters, a different text type with different subjects and register?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold answer is correct and its points hold. The letters-study table and conclusion restate its numbers and finding, so they add support. The new limits on the subject-line proxy and register caution are useful but not needed for the Yes answer. Forum passages are other_scope.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The letters replication study (municipal correspondence corpus) testing whether topic-masked verification's advantage holds on letters",
+    "passage_ids": [
+     "P09",
+     "P13",
+     "P14",
+     "P17",
+     "P21"
+    ],
+    "answer_gist": "Yes. Under subject matching the masked verifier dropped 5.5 points versus 18.0 for the character-trigram verifier, so the advantage appears on letters, with caveats about 12 categories and register."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the forum-corpus study, not the letters test the question asks about."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduces the forum-corpus study's research question."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports forum-corpus accuracy figures, a different study and corpus."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Forum-corpus results; explicitly answers the question for the Harbor forum corpus."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses the function-word verifier in the forum study; not the letters comparison."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the forum-corpus study."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "The 2020 masking study on forum data; a different study from the letters replication."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limitations of the 2020 forum-corpus masking study, with its own 5.0 point loss."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduces the forum study's 6.5 and 28.5 point drops; these are the other study's figures."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Subject-line category is only a proxy for topic, and some letters cover several subjects; the gold omits this limit."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Letters table gives 80.0 for masked versus 70.0 for character-trigram on subject-matched pairs."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Warns that the letters data do not show the residual gap is free of other influences; the gold lacks this caution."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same letters study states the masked verifier loses far less accuracy under subject matching."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 2137,
+   "end": 2579,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 4556,
+   "end": 5220,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 5221,
+   "end": 5574,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperA",
+   "start": 6671,
+   "end": 7170,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperA",
+   "start": 8180,
+   "end": 8870,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 9823,
+   "end": 10472,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperC",
+   "start": 2013,
+   "end": 2597,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperC",
+   "start": 2598,
+   "end": 3099,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperC",
+   "start": 3868,
+   "end": 4454,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperC",
+   "start": 5483,
+   "end": 5739,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 9
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperC",
+   "start": 5740,
+   "end": 6187,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 6394,
+   "end": 6663,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 7219,
+   "end": 7627,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 8002,
+   "end": 8477,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 8478,
+   "end": 8863,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P19": {
+   "paper": "H03_PaperC",
+   "start": 8864,
+   "end": 9522,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P20": {
+   "paper": "H03_PaperC",
+   "start": 9523,
+   "end": 9904,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P21": {
+   "paper": "H03_PaperC",
+   "start": 10173,
+   "end": 10638,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P05",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperC",
+     "start": 10265,
+     "end": 10380,
+     "quote": "where the topic-masked verifier loses far less accuracy under subject matching than the character-trigram verifier.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperC",
+     "start": 6556,
+     "end": 6608,
+     "quote": "| character-trigram verifier | 88.0 | – | 70.0 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H03_PaperC",
+     "start": 6609,
+     "end": 6663,
+     "quote": "| topic-masked verifier | 85.5 | -2.5 | 80.0 | +10.0 |",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes are an unlabeled table, so they do not show which column is subject-matched. Only one column has the topic-masked verifier ahead (80.0 vs 70.0).",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The letters replication study (municipal correspondence corpus) testing whether topic-masked verification's advantage holds on letters",
+       "passage_ids": [
+        "P09",
+        "P13",
+        "P14",
+        "P17",
+        "P21"
+       ],
+       "answer_gist": "Yes. Under subject matching the masked verifier dropped 5.5 points versus 18.0 for the character-trigram verifier, so the advantage appears on letters, with caveats about 12 categories and register."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the forum-corpus study, not the letters test the question asks about."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduces the forum-corpus study's research question."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports forum-corpus accuracy figures, a different study and corpus."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Forum-corpus results; explicitly answers the question for the Harbor forum corpus."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses the function-word verifier in the forum study; not the letters comparison."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the forum-corpus study."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "The 2020 masking study on forum data; a different study from the letters replication."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limitations of the 2020 forum-corpus masking study, with its own 5.0 point loss."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduces the forum study's 6.5 and 28.5 point drops; these are the other study's figures."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Subject-line category is only a proxy for topic, and some letters cover several subjects; the gold omits this limit."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Letters table gives 80.0 for masked versus 70.0 for character-trigram on subject-matched pairs."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Warns that the letters data do not show the residual gap is free of other influences; the gold lacks this caution."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same letters study states the masked verifier loses far less accuracy under subject matching."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P21",
+         "quote": "where the topic-masked verifier loses far less accuracy under subject matching than the character-trigram verifier."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "| character-trigram verifier | 88.0 | – | 70.0 | – |"
+        },
+        {
+         "passage_id": "P15",
+         "quote": "| topic-masked verifier | 85.5 | -2.5 | 80.0 | +10.0 |"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold answer is correct and its points hold. The letters-study table and conclusion restate its numbers and finding, so they add support. The new limits on the subject-line proxy and register caution are useful but not needed for the Yes answer. Forum passages are other_scope."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

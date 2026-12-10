@@ -1,0 +1,651 @@
+{
+ "question_id": "H07_Q01",
+ "generation_group": "H07",
+ "question": "How can an indirect literature question be told apart from a direct one in a typed literature graph?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its two definitions match the S3 study. Two later papers restate them: P13 restates the indirect definition and P16 restates the direct one. Each supports its point alone, so the gold only needs more evidence.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Definition of how indirect and direct questions are distinguished in a typed literature graph, as used across the S3 study and its follow-ups",
+    "passage_ids": [
+     "P05",
+     "P13",
+     "P17"
+    ],
+    "answer_gist": "By the number of typed edges the answer requires, not relation strength. Direct: one edge from a named entity. Indirect: two or more edges through an intermediate entity."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2); discusses multi-link questions loosely, without the defining boundary."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the S3 definition of indirect questions as two or more typed edges through an intermediate entity."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1); reports the earlier study's accuracy result, not the definition."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "States that a direct question needs only a single edge from a named entity."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates both definitions from the earlier study; also supports AP2 but AP1 is the primary point."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results from a language-model study with different systems and measures."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results from a language-model study with different systems and measures."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P22",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1801,
+   "end": 2200,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 2201,
+   "end": 2739,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 2776,
+   "end": 3012,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 3013,
+   "end": 3598,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 1
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 3599,
+   "end": 3997,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperA",
+   "start": 7699,
+   "end": 7910,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperA",
+   "start": 8825,
+   "end": 9027,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperA",
+   "start": 9327,
+   "end": 9951,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperA",
+   "start": 12024,
+   "end": 12522,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperA",
+   "start": 14283,
+   "end": 14963,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 1166,
+   "end": 1694,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 16416,
+   "end": 16502,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 3118,
+   "end": 3678,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 4456,
+   "end": 4824,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 2
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 5849,
+   "end": 6154,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 7305,
+   "end": 7613,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P20": {
+   "paper": "H07_PaperC",
+   "start": 10232,
+   "end": 10548,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P21": {
+   "paper": "H07_PaperC",
+   "start": 11093,
+   "end": 11599,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P22": {
+   "paper": "H07_PaperC",
+   "start": 11615,
+   "end": 11702,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P03",
+  "P05",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21",
+  "P22"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 1954,
+     "end": 2063,
+     "quote": "In that study, an indirect question is one that needs two or more typed edges through an intermediate entity.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the intermediate entity must be neither of the two named entities.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperC",
+     "start": 3529,
+     "end": 3591,
+     "quote": "a direct question needs only a single edge from a named entity",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Definition of how indirect and direct questions are distinguished in a typed literature graph, as used across the S3 study and its follow-ups",
+       "passage_ids": [
+        "P05",
+        "P13",
+        "P17"
+       ],
+       "answer_gist": "By the number of typed edges the answer requires, not relation strength. Direct: one edge from a named entity. Indirect: two or more edges through an intermediate entity."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2); discusses multi-link questions loosely, without the defining boundary."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the S3 definition of indirect questions as two or more typed edges through an intermediate entity."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1); reports the earlier study's accuracy result, not the definition."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "States that a direct question needs only a single edge from a named entity."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates both definitions from the earlier study; also supports AP2 but AP1 is the primary point."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results from a language-model study with different systems and measures."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results from a language-model study with different systems and measures."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "In that study, an indirect question is one that needs two or more typed edges through an intermediate entity."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "a direct question needs only a single edge from a named entity"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its two definitions match the S3 study. Two later papers restate them: P13 restates the indirect definition and P16 restates the direct one. Each supports its point alone, so the gold only needs more evidence."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,492 @@
+{
+ "question_id": "H09_Q19",
+ "generation_group": "H09",
+ "question": "What should indexers publish so that site operators can act on opt-outs against their crawlers?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "No new passage directly states the recommendation, so no new point evidence. Several passages add limits the gold omits: the inference is untested, sample-bound, and indifference remains open. The qualification should be expanded.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Recommended practice for indexers, as inferred in the operator interview study (S2)",
+    "passage_ids": [
+     "P09"
+    ],
+    "answer_gist": "Indexers that want their opt-outs honoured should publish the crawler names they use, so operators can identify and act on them."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "adds_qualification",
+   "point": "QL1",
+   "reason": "States the crawler-name reading is an untested inference limited to this interview sample."
+  },
+  {
+   "passage_id": "P08",
+   "label": "adds_qualification",
+   "point": "QL1",
+   "reason": "Indifference is left open as an alternative, and the dashboard-based gain for small sites is untested."
+  },
+  {
+   "passage_id": "P10",
+   "label": "adds_qualification",
+   "point": "QL1",
+   "reason": "Sample limits: 24 interviews, no population rates, possible recruitment bias favouring crawler-aware operators."
+  },
+  {
+   "passage_id": "P11",
+   "label": "adds_qualification",
+   "point": "QL1",
+   "reason": "Conclusion keeps indifference open and limits findings to these operators, not a wider population."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different audit study of 900 sites measuring published opt-out files, not crawler-name publication."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of a different study restating the interview finding; does not address what indexers should publish."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit paper describing the earlier interview study; it does not state the indexer recommendation."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit paper discussing whether its own results test the interview account; not about indexer publication."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limits of the audit's size assignment and public-file reading; a different study."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Suggests platforms default opt-outs for small sites, a different actor and practice from indexers publishing crawler names."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperB",
+   "start": 76,
+   "end": 1267,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperB",
+   "start": 1288,
+   "end": 1974,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperB",
+   "start": 1975,
+   "end": 2653,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 7
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperB",
+   "start": 6241,
+   "end": 6431,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperB",
+   "start": 8234,
+   "end": 8842,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperB",
+   "start": 8843,
+   "end": 9570,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperB",
+   "start": 9571,
+   "end": 9981,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperB",
+   "start": 9982,
+   "end": 10779,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperB",
+   "start": 11269,
+   "end": 12057,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperC",
+   "start": 106,
+   "end": 990,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperC",
+   "start": 1011,
+   "end": 1576,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperC",
+   "start": 3245,
+   "end": 4093,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 4
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 8586,
+   "end": 9250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 9251,
+   "end": 9678,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "qualifications QL1",
+   "problem": "The gold notes the recommendation is an inference, but omits that it is untested, rests on a 24-interview sample with no population rates, and that indifference to indexing is an open alternative explanation (P07, P08, P10, P11).",
+   "proposed_text": "The paper presents this as an inference from its finding that operators cannot act on a crawler they cannot name. It applies to indexers that crawl public sites. The inference is untested, rests on 24 interviews with no population rates, and the interviews cannot exclude indifference to indexing as an alternative explanation."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Recommended practice for indexers, as inferred in the operator interview study (S2)",
+       "passage_ids": [
+        "P09"
+       ],
+       "answer_gist": "Indexers that want their opt-outs honoured should publish the crawler names they use, so operators can identify and act on them."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "adds_qualification",
+       "point": "QL1",
+       "reason": "States the crawler-name reading is an untested inference limited to this interview sample."
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": "QL1",
+       "reason": "Indifference is left open as an alternative, and the dashboard-based gain for small sites is untested."
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": "QL1",
+       "reason": "Sample limits: 24 interviews, no population rates, possible recruitment bias favouring crawler-aware operators."
+      },
+      {
+       "passage_id": "P11",
+       "label": "adds_qualification",
+       "point": "QL1",
+       "reason": "Conclusion keeps indifference open and limits findings to these operators, not a wider population."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different audit study of 900 sites measuring published opt-out files, not crawler-name publication."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of a different study restating the interview finding; does not address what indexers should publish."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit paper describing the earlier interview study; it does not state the indexer recommendation."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit paper discussing whether its own results test the interview account; not about indexer publication."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limits of the audit's size assignment and public-file reading; a different study."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Suggests platforms default opt-outs for small sites, a different actor and practice from indexers publishing crawler names."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "qualifications QL1",
+       "problem": "The gold notes the recommendation is an inference, but omits that it is untested, rests on a 24-interview sample with no population rates, and that indifference to indexing is an open alternative explanation (P07, P08, P10, P11).",
+       "proposed_text": "The paper presents this as an inference from its finding that operators cannot act on a crawler they cannot name. It applies to indexers that crawl public sites. The inference is untested, rests on 24 interviews with no population rates, and the interviews cannot exclude indifference to indexing as an alternative explanation."
+      }
+     ],
+     "decision_reason": "No new passage directly states the recommendation, so no new point evidence. Several passages add limits the gold omits: the inference is untested, sample-bound, and indifference remains open. The qualification should be expanded."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

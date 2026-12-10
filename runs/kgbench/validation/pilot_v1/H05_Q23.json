@@ -1,0 +1,546 @@
+{
+ "question_id": "H05_Q23",
+ "generation_group": "H05",
+ "question": "How is a countable reporting score for a computational article constructed, and how is an individual reporting item counted as met?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct on both points. P10 from the same study independently states that each article is scored by the number of items its methods section meets. No new support for AP2 was found, and no passage conflicts with the gold.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The twelve-item reporting checklist in the reconstruction study: how the score is built and when an item counts as met",
+    "passage_ids": [
+     "P07",
+     "P10",
+     "P11"
+    ],
+    "answer_gist": "Twelve items; each item is met when its criterion is satisfied, meaning the methods section gives a specified piece of information (e.g., a seed). The score is the count of items met, 0 to 12, grouped into bands."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of a different study on reruns in ecology and epidemiology, not the twelve-item checklist study."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Data and code availability coding in the reruns study, a different study and measure."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Headline-value reproduction criterion from the reruns study; not the checklist scoring."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Description-completeness coding in the reruns study, using a different criterion and grouping."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Illustrative examples of gaps in the reruns study; a different study and outcome."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Describes a declaration study and restates reruns findings; nothing on how the checklist score is built."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Abstract of the same study; mentions the twelve-item checklist and bands but not how score or item-met is defined."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Introduction discussing the earlier reruns audit and motivation; no scoring or item-met rule."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Framing of the research question; does not describe how the score or items are counted."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "States the study scores each article by the number of items its methods section meets, with twelve items."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Describes how reconstruction success is judged within 5 percent, not how checklist items are met."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Interprets which items predict reconstruction; does not describe score construction or item-met criteria."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Discusses competing explanations for reconstruction failure; not the scoring method."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Conclusion on reconstruction patterns; does not explain score construction or item-met criteria."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Field-ecology revision-lag case from an unrelated study."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Retrieval-augmented answer evaluation; unrelated to the reporting checklist."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 2614,
+   "end": 3180,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 4114,
+   "end": 4558,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 4852,
+   "end": 5184,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 5185,
+   "end": 5591,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 8394,
+   "end": 9105,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperB",
+   "start": 1277,
+   "end": 1973,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperC",
+   "start": 3075,
+   "end": 3680,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperC",
+   "start": 3681,
+   "end": 4255,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperC",
+   "start": 4298,
+   "end": 5007,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperC",
+   "start": 5008,
+   "end": 5093,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 6027,
+   "end": 6332,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 6363,
+   "end": 6828,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 6863,
+   "end": 7533,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 10343,
+   "end": 11179,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 11180,
+   "end": 11941,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H05_PaperC",
+   "start": 13383,
+   "end": 14049,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 6
+   }
+  },
+  "P19": {
+   "paper": "H06_PaperB",
+   "start": 10144,
+   "end": 10589,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperA",
+   "start": 10870,
+   "end": 11305,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H10_PaperA": "S2",
+  "H05_PaperB": "S3",
+  "H06_PaperB": "S4",
+  "H05_PaperA": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P14",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 4115,
+     "end": 4183,
+     "quote": "scores each article by the number of items its methods section meets",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The score's range, zero to twelve, i.e. that the checklist has twelve items in total.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The twelve-item reporting checklist in the reconstruction study: how the score is built and when an item counts as met",
+       "passage_ids": [
+        "P07",
+        "P10",
+        "P11"
+       ],
+       "answer_gist": "Twelve items; each item is met when its criterion is satisfied, meaning the methods section gives a specified piece of information (e.g., a seed). The score is the count of items met, 0 to 12, grouped into bands."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of a different study on reruns in ecology and epidemiology, not the twelve-item checklist study."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Data and code availability coding in the reruns study, a different study and measure."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Headline-value reproduction criterion from the reruns study; not the checklist scoring."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Description-completeness coding in the reruns study, using a different criterion and grouping."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Illustrative examples of gaps in the reruns study; a different study and outcome."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Describes a declaration study and restates reruns findings; nothing on how the checklist score is built."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Abstract of the same study; mentions the twelve-item checklist and bands but not how score or item-met is defined."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Introduction discussing the earlier reruns audit and motivation; no scoring or item-met rule."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Framing of the research question; does not describe how the score or items are counted."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States the study scores each article by the number of items its methods section meets, with twelve items."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Describes how reconstruction success is judged within 5 percent, not how checklist items are met."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Interprets which items predict reconstruction; does not describe score construction or item-met criteria."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Discusses competing explanations for reconstruction failure; not the scoring method."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Conclusion on reconstruction patterns; does not explain score construction or item-met criteria."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Field-ecology revision-lag case from an unrelated study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Retrieval-augmented answer evaluation; unrelated to the reporting checklist."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "scores each article by the number of items its methods section meets"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct on both points. P10 from the same study independently states that each article is scored by the number of items its methods section meets. No new support for AP2 was found, and no passage conflicts with the gold."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

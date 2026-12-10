@@ -1,0 +1,503 @@
+{
+ "question_id": "H02_Q09",
+ "generation_group": "H02",
+ "question": "Does \"Why Assessors Disagree: Coded Reasons from Think-Aloud Judging\" describe the treatment of graded relevance levels in \"Binary and Graded Relevance Practices Compared on the Lantern Forum Collection\" accurately?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold is correct: G2 (S1) states the ordering with marginal between not relevant and relevant, and G4 (S2) restates it accurately. No new passage adds support, and none contradicts the gold.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Whether the Why Assessors Disagree study (S2) accurately describes how the Lantern graded-relevance study (S1) treats graded levels",
+    "passage_ids": [
+     "P17",
+     "P08",
+     "P10"
+    ],
+    "answer_gist": "Partly. S1 uses a four-level graded scale and collapses relevant and highly relevant into relevant, and it mentions a marginal level. It never says marginal sits between the other levels or that ordering is the basis of the collapse rule."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "unclear",
+   "point": null,
+   "reason": "Mentions marginal placement by assessors but does not state ordering of levels; does not support the point."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperB",
+   "start": 94,
+   "end": 1123,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperB",
+   "start": 1853,
+   "end": 2255,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperB",
+   "start": 3115,
+   "end": 3445,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperB",
+   "start": 4063,
+   "end": 4501,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperB",
+   "start": 5038,
+   "end": 5452,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperB",
+   "start": 5453,
+   "end": 5702,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperB",
+   "start": 5703,
+   "end": 6157,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperB",
+   "start": 7539,
+   "end": 8088,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperB",
+   "start": 9269,
+   "end": 9536,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 8
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperB",
+   "start": 10207,
+   "end": 10672,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperB",
+   "start": 12279,
+   "end": 12763,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperB",
+   "start": 12782,
+   "end": 13664,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperC",
+   "start": 78,
+   "end": 1199,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperC",
+   "start": 1220,
+   "end": 1680,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperC",
+   "start": 5735,
+   "end": 5832,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperC",
+   "start": 10012,
+   "end": 10779,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperC",
+   "start": 10796,
+   "end": 11200,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 10
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 12416,
+   "end": 12503,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperB": "S1",
+  "H02_PaperC": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Whether the Why Assessors Disagree study (S2) accurately describes how the Lantern graded-relevance study (S1) treats graded levels",
+       "passage_ids": [
+        "P17",
+        "P08",
+        "P10"
+       ],
+       "answer_gist": "Partly. S1 uses a four-level graded scale and collapses relevant and highly relevant into relevant, and it mentions a marginal level. It never says marginal sits between the other levels or that ordering is the basis of the collapse rule."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "unclear",
+       "point": null,
+       "reason": "Mentions marginal placement by assessors but does not state ordering of levels; does not support the point."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold is correct: G2 (S1) states the ordering with marginal between not relevant and relevant, and G4 (S2) restates it accurately. No new passage adds support, and none contradicts the gold."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

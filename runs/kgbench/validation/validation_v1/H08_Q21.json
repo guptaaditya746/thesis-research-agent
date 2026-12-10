@@ -1,0 +1,636 @@
+{
+ "question_id": "H08_Q21",
+ "generation_group": "H08",
+ "question": "How were participants assigned to result pages in a logged field study of search engines?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: random assignment to one engine's page for one search, one session each. Two new same-study passages (P10, P15) restate these details and support the point jointly with G1 or G2.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The field logging study comparing Engine Alpha and Engine Beta result pages (S1, 'Does Inspiration Show in the Clicks?')",
+    "passage_ids": [
+     "P13",
+     "P15"
+    ],
+    "answer_gist": "Each of the 800 participants was assigned at random to one engine's result page for one search, drawn from one of two query families."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Random assignment in a different study: graduate researchers on typed graph versus keyword interfaces."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same different study (S3) with twenty researchers per interface; not the logged engine study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Task success table from the S3 controlled study, not the logged engine field study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Median time table from the S3 controlled study, not the logged engine field study."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "States one session on one engine for one search; random assignment comes from G2."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Table caption only; no assignment content."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "States random assignment to one engine's page for one search; session count comes from G1 or P10."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": "Exploratory share results table; does not describe how participants were assigned."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 5444,
+   "end": 5888,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 5961,
+   "end": 6351,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 7501,
+   "end": 7698,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 8627,
+   "end": 8824,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H08_PaperA",
+   "start": 77,
+   "end": 1028,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P06": {
+   "paper": "H08_PaperA",
+   "start": 1563,
+   "end": 2048,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P07": {
+   "paper": "H08_PaperA",
+   "start": 2049,
+   "end": 2418,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P08": {
+   "paper": "H08_PaperA",
+   "start": 4079,
+   "end": 4461,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 10
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperA",
+   "start": 9306,
+   "end": 10029,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperC",
+   "start": 88,
+   "end": 1039,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperC",
+   "start": 1060,
+   "end": 1569,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 9
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperC",
+   "start": 2046,
+   "end": 2584,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperC",
+   "start": 4380,
+   "end": 4780,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperC",
+   "start": 6031,
+   "end": 6079,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperC",
+   "start": 6080,
+   "end": 6494,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperC",
+   "start": 6495,
+   "end": 6726,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperC",
+   "start": 6727,
+   "end": 7031,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P18": {
+   "paper": "H08_PaperC",
+   "start": 7172,
+   "end": 7316,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P19": {
+   "paper": "H08_PaperC",
+   "start": 8446,
+   "end": 9156,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P20": {
+   "paper": "H08_PaperC",
+   "start": 11669,
+   "end": 12256,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperC": "S1",
+  "H08_PaperA": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P18",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H08_PaperC",
+     "start": 395,
+     "end": 460,
+     "quote": "800 participants each completed one session on one of two engines",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H08:E088",
+     "paper": "H08_PaperC",
+     "start": 4472,
+     "end": 4608,
+     "quote": "Each participant was assigned at random to one engine's result page for one search, and each search came from one of two query families.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H08_PaperC",
+     "start": 6125,
+     "end": 6203,
+     "quote": "each participant assigned at random to one engine's result page for one search",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H08:E087",
+     "paper": "H08_PaperC",
+     "start": 4417,
+     "end": 4471,
+     "quote": "Eight hundred participants each completed one session.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The field logging study comparing Engine Alpha and Engine Beta result pages (S1, 'Does Inspiration Show in the Clicks?')",
+       "passage_ids": [
+        "P13",
+        "P15"
+       ],
+       "answer_gist": "Each of the 800 participants was assigned at random to one engine's result page for one search, drawn from one of two query families."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Random assignment in a different study: graduate researchers on typed graph versus keyword interfaces."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same different study (S3) with twenty researchers per interface; not the logged engine study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Task success table from the S3 controlled study, not the logged engine field study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Median time table from the S3 controlled study, not the logged engine field study."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "States one session on one engine for one search; random assignment comes from G2."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Table caption only; no assignment content."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "States random assignment to one engine's page for one search; session count comes from G1 or P10."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": "Exploratory share results table; does not describe how participants were assigned."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "800 participants each completed one session on one of two engines"
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "each participant assigned at random to one engine's result page for one search"
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: random assignment to one engine's page for one search, one session each. Two new same-study passages (P10, P15) restate these details and support the point jointly with G1 or G2."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

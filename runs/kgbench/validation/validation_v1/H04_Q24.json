@@ -1,0 +1,573 @@
+{
+ "question_id": "H04_Q24",
+ "generation_group": "H04",
+ "question": "How far can conclusions about language model judgments of argument quality be generalized across models, sampling settings, and prompt wordings?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the study used one model, one sampling level and one wording, and it does not claim generality. The conclusion paper's call for testing other models and wordings supports the limit point jointly with G2. No revision needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The language model rating study (S1) and how far its conclusions extend beyond its single model, sampling level and prompt wordings",
+    "passage_ids": [
+     "P15",
+     "P16"
+    ],
+    "answer_gist": "Not far. The study used one model, one sampling level and one wording per instruction, so its pattern is bounded by those choices and is not claimed for language models in general."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Human replication study on debate students; not the language model study asked about."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "adds_qualification",
+   "point": "AP2",
+   "reason": "Says the check-first drop may reflect prompt wording, not reasoning, so the drop's meaning depends on wording."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Says other models and instruction wordings remain to be tested, so results beyond these choices are untested; needs G2."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limit on transfer concerns a different study on a different corpus and judge."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes judging procedures in a different study on a second corpus."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 1463,
+   "end": 2170,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 7
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 15287,
+   "end": 16042,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperB",
+   "start": 9790,
+   "end": 10213,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperC",
+   "start": 119,
+   "end": 1155,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperC",
+   "start": 1176,
+   "end": 1927,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperC",
+   "start": 2688,
+   "end": 3102,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperC",
+   "start": 3103,
+   "end": 3827,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperC",
+   "start": 9903,
+   "end": 10074,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperC",
+   "start": 11596,
+   "end": 12111,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperC",
+   "start": 13594,
+   "end": 14178,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperC",
+   "start": 14232,
+   "end": 15049,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperC",
+   "start": 15799,
+   "end": 16572,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperC",
+   "start": 16617,
+   "end": 17139,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperC",
+   "start": 17657,
+   "end": 18116,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperC",
+   "start": 18533,
+   "end": 19140,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperA",
+   "start": 9531,
+   "end": 10220,
+   "group": "H09",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 6
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperC",
+   "start": 84,
+   "end": 1171,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperC",
+   "start": 3286,
+   "end": 3872,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H09_PaperA": "S3",
+  "H10_PaperC": "S4",
+  "H04_PaperA": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P12",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 18979,
+     "end": 19140,
+     "quote": "Future work should test other models and other instruction wordings, and should compare the ordering of classes and the size of their gaps as separate questions.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E112",
+     "paper": "H04_PaperC",
+     "start": 17741,
+     "end": 17825,
+     "quote": "The results may not hold for other models, other sampling settings or other prompts.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes do not state that the study makes no claim that the pattern holds for language models in general.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The language model rating study (S1) and how far its conclusions extend beyond its single model, sampling level and prompt wordings",
+       "passage_ids": [
+        "P15",
+        "P16"
+       ],
+       "answer_gist": "Not far. The study used one model, one sampling level and one wording per instruction, so its pattern is bounded by those choices and is not claimed for language models in general."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Human replication study on debate students; not the language model study asked about."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "adds_qualification",
+       "point": "AP2",
+       "reason": "Says the check-first drop may reflect prompt wording, not reasoning, so the drop's meaning depends on wording."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Says other models and instruction wordings remain to be tested, so results beyond these choices are untested; needs G2."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limit on transfer concerns a different study on a different corpus and judge."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes judging procedures in a different study on a second corpus."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "Future work should test other models and other instruction wordings, and should compare the ordering of classes and the size of their gaps as separate questions."
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the study used one model, one sampling level and one wording, and it does not claim generality. The conclusion paper's call for testing other models and wordings supports the limit point jointly with G2. No revision needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

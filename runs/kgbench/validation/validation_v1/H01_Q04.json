@@ -1,0 +1,603 @@
+{
+ "question_id": "H01_Q04",
+ "generation_group": "H01",
+ "question": "How does the recall gap between late-interaction scoring (one vector per token, matched at query time) and single-vector scoring change between passages with one topic and passages with several topics?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's figures (0.8-point gap on single-topic, 16.2 on multi-topic) match the Token Matching study. The repeats and table add support. The clinical follow-up is a different study and does not change the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Recall gap between late-interaction and single-vector scorers on single-topic versus multi-topic passages, from the Token Matching study and the clinical guideline follow-up",
+    "passage_ids": [
+     "P01",
+     "P05",
+     "P15"
+    ],
+    "answer_gist": "The gap widens with topic count: 0.8 points on single-topic passages versus 16.2 points on multi-topic passages. The clinical guideline collection shows a similar widening."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Same study states the source of the multi-topic gap is not settled; a correct answer should not imply its cause."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's table gives 71.0 vs 70.2 on single-topic documents, the AP1 values; also gives AP2 values."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Same study calls the pooling mechanism an untested inference; answer should not present it as established."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of a different clinical guideline study, not the Token Matching passage study."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Restates the earlier study's 64.5% vs 48.3% multi-topic figures; the question does not ask for the original source."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Setup of the clinical guideline study with its own encoder and data."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Minor-topic recall results from the clinical guideline study; different collection and numbers."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Restates the earlier study's 64.5% vs 48.3% multi-topic recall figures without asking for the original source."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the clinical guideline collection study about topic-count trend; a different study."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different cluster-pooling study on a policy briefing corpus with its own results."
+  },
+  {
+   "passage_id": "P17",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Describes the Token Matching study and states it did not settle whether the gap came from pooling or the encoder."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Frames the latency gap of a different cluster-pooling study; no gold point is stated."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method description for the cluster-pooling study, not the Token Matching study's gap."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 5
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 1024,
+   "end": 1626,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 1627,
+   "end": 2272,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 4440,
+   "end": 4736,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperA",
+   "start": 4737,
+   "end": 5009,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperA",
+   "start": 5189,
+   "end": 5428,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperA",
+   "start": 6702,
+   "end": 7205,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperA",
+   "start": 7530,
+   "end": 8340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 1001,
+   "end": 1386,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 1387,
+   "end": 2000,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 4
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperB",
+   "start": 2767,
+   "end": 3391,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperB",
+   "start": 5336,
+   "end": 5926,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperB",
+   "start": 6259,
+   "end": 6973,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperB",
+   "start": 7548,
+   "end": 8098,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 8
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 2357,
+   "end": 2741,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P19": {
+   "paper": "H01_PaperC",
+   "start": 3060,
+   "end": 3616,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperA",
+     "start": 5327,
+     "end": 5379,
+     "quote": "late-interaction scorer | 71.0 | +0.8 | 64.5 | +16.2",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5384,
+     "end": 5426,
+     "quote": "single-vector scorer | 70.2 | – | 48.3 | –",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote gives the 71.0 and 70.2 figures but does not label them as single-topic or recall at 10. Column headers are absent.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperB",
+     "start": 1494,
+     "end": 1663,
+     "quote": "It reported that on multi-topic documents the late-interaction scorer reached 64.5 % recall at 10 against 48.3 % for the single-vector scorer, on one passage collection.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper and does not refer to the \"Token Matching Versus Pooled Vectors\" study. It also omits the 16.2-point gap.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperB",
+     "start": 6353,
+     "end": 6588,
+     "quote": "An earlier study, Token Matching Versus Pooled Vectors on Multi-Topic Passages, reported that on multi-topic documents late interaction reached 64.5 % recall at 10 against 48.3 % for the single-vector scorer, on one passage collection.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The explicit 16.2-point gap is not stated; the quote gives only the 64.5% and 48.3% figures, from which the gap could be computed.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Recall gap between late-interaction and single-vector scorers on single-topic versus multi-topic passages, from the Token Matching study and the clinical guideline follow-up",
+       "passage_ids": [
+        "P01",
+        "P05",
+        "P15"
+       ],
+       "answer_gist": "The gap widens with topic count: 0.8 points on single-topic passages versus 16.2 points on multi-topic passages. The clinical guideline collection shows a similar widening."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Same study states the source of the multi-topic gap is not settled; a correct answer should not imply its cause."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's table gives 71.0 vs 70.2 on single-topic documents, the AP1 values; also gives AP2 values."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Same study calls the pooling mechanism an untested inference; answer should not present it as established."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of a different clinical guideline study, not the Token Matching passage study."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates the earlier study's 64.5% vs 48.3% multi-topic figures; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Setup of the clinical guideline study with its own encoder and data."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Minor-topic recall results from the clinical guideline study; different collection and numbers."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates the earlier study's 64.5% vs 48.3% multi-topic recall figures without asking for the original source."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the clinical guideline collection study about topic-count trend; a different study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different cluster-pooling study on a policy briefing corpus with its own results."
+      },
+      {
+       "passage_id": "P17",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Describes the Token Matching study and states it did not settle whether the gap came from pooling or the encoder."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Frames the latency gap of a different cluster-pooling study; no gold point is stated."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method description for the cluster-pooling study, not the Token Matching study's gap."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "late-interaction scorer | 71.0 | +0.8 | 64.5 | +16.2"
+        },
+        {
+         "passage_id": "P07",
+         "quote": "single-vector scorer | 70.2 | – | 48.3 | –"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "It reported that on multi-topic documents the late-interaction scorer reached 64.5 % recall at 10 against 48.3 % for the single-vector scorer, on one passage collection."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "An earlier study, Token Matching Versus Pooled Vectors on Multi-Topic Passages, reported that on multi-topic documents late interaction reached 64.5 % recall at 10 against 48.3 % for the single-vector scorer, on one passage collection."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's figures (0.8-point gap on single-topic, 16.2 on multi-topic) match the Token Matching study. The repeats and table add support. The clinical follow-up is a different study and does not change the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

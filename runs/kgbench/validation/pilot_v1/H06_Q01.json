@@ -1,0 +1,612 @@
+{
+ "question_id": "H06_Q01",
+ "generation_group": "H06",
+ "question": "How do the direct and mediated routes by which a finding enters a general reference article differ in the source cited and in timing?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: direct uptake cites the paper within twelve months, mediated cites a later review at any time. The 2019 paper's own criteria table (P06) states both points directly, so it adds support. No qualification is missing.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The typology of uptake routes from the 2019 Pathways paper: how direct and mediated routes differ in source cited and timing",
+    "passage_ids": [
+     "P01",
+     "P04",
+     "P07"
+    ],
+    "answer_gist": "Direct uptake cites the original paper within twelve months of publication. Mediated uptake cites a later review or textbook, with no time limit. They differ in source cited and in timing."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Abstract says direct and mediated uptake differ in source cited; does not state what each cites."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Late route after twelve months citing the original paper marks the 12-month boundary; needs G1 for the direct window."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Table states direct cites the original paper within twelve months and mediated cites a review at any time; also gives AP2 timing."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "States mediated route is defined regardless of timing and the two original-citing routes differ by timing."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Direct case cites the paper; mediated case cites the review and never the original paper."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "States direct and mediated edits differ in the source cited; specific sources come from the gold passages."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Conclusion says criteria separate routes by source cited and timing; general, not specific to each route."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study that adopts the routes; names them without stating how their sources or timing differ."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on lag; says the 2019 typology leaves timing unmeasured, which is not the route timing asked about."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines lag in a different study; not the route timing criteria of the 2019 typology."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on replication and lag; mentions the routes only in passing."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study restating the typology only generally as defined by source cited and time; no route-level detail."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperA",
+   "start": 82,
+   "end": 994,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperA",
+   "start": 1651,
+   "end": 1924,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperA",
+   "start": 2322,
+   "end": 2832,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperA",
+   "start": 2833,
+   "end": 3361,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperA",
+   "start": 3362,
+   "end": 3727,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperA",
+   "start": 3803,
+   "end": 4381,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperA",
+   "start": 4382,
+   "end": 4945,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperA",
+   "start": 4957,
+   "end": 5502,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperA",
+   "start": 5503,
+   "end": 5941,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperA",
+   "start": 5954,
+   "end": 6330,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperA",
+   "start": 6331,
+   "end": 6814,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperA",
+   "start": 6815,
+   "end": 7303,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperA",
+   "start": 8748,
+   "end": 9253,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperA",
+   "start": 9269,
+   "end": 9911,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperB",
+   "start": 1211,
+   "end": 2062,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperB",
+   "start": 2063,
+   "end": 2560,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperB",
+   "start": 3202,
+   "end": 3764,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperB",
+   "start": 13736,
+   "end": 14478,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P19": {
+   "paper": "H06_PaperC",
+   "start": 1663,
+   "end": 2035,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperA": "S2",
+  "H06_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperA",
+     "start": 3861,
+     "end": 3922,
+     "quote": "first edit within twelve months that cites the original paper",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H06_PaperA",
+     "start": 4003,
+     "end": 4079,
+     "quote": "first edit, at any time, citing a review or textbook written after the paper",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperA",
+     "start": 3861,
+     "end": 3922,
+     "quote": "first edit within twelve months that cites the original paper",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H06_PaperA",
+     "start": 4003,
+     "end": 4079,
+     "quote": "first edit, at any time, citing a review or textbook written after the paper",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The typology of uptake routes from the 2019 Pathways paper: how direct and mediated routes differ in source cited and timing",
+       "passage_ids": [
+        "P01",
+        "P04",
+        "P07"
+       ],
+       "answer_gist": "Direct uptake cites the original paper within twelve months of publication. Mediated uptake cites a later review or textbook, with no time limit. They differ in source cited and in timing."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Abstract says direct and mediated uptake differ in source cited; does not state what each cites."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Late route after twelve months citing the original paper marks the 12-month boundary; needs G1 for the direct window."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Table states direct cites the original paper within twelve months and mediated cites a review at any time; also gives AP2 timing."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "States mediated route is defined regardless of timing and the two original-citing routes differ by timing."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Direct case cites the paper; mediated case cites the review and never the original paper."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "States direct and mediated edits differ in the source cited; specific sources come from the gold passages."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Conclusion says criteria separate routes by source cited and timing; general, not specific to each route."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study that adopts the routes; names them without stating how their sources or timing differ."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on lag; says the 2019 typology leaves timing unmeasured, which is not the route timing asked about."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines lag in a different study; not the route timing criteria of the 2019 typology."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on replication and lag; mentions the routes only in passing."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study restating the typology only generally as defined by source cited and time; no route-level detail."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "first edit within twelve months that cites the original paper"
+        },
+        {
+         "passage_id": "P06",
+         "quote": "first edit, at any time, citing a review or textbook written after the paper"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "first edit within twelve months that cites the original paper"
+        },
+        {
+         "passage_id": "P06",
+         "quote": "first edit, at any time, citing a review or textbook written after the paper"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: direct uptake cites the paper within twelve months, mediated cites a later review at any time. The 2019 paper's own criteria table (P06) states both points directly, so it adds support. No qualification is missing."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

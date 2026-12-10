@@ -1,0 +1,622 @@
+{
+ "question_id": "H04_Q01",
+ "generation_group": "H04",
+ "question": "How do researchers distinguish the persuasiveness of a written argument from the soundness of its reasoning, and why might a single quality rating fail to separate them?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its points hold. A restating passage (P17) supports the persuasiveness and soundness definitions, and P09 with G2 supports the claim that a single rating blurs the two. No change to the answer is needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "General approach to separating persuasiveness from soundness in argument-quality research, and why a single rating blurs them",
+    "passage_ids": [
+     "P01",
+     "P02",
+     "P04",
+     "P05",
+     "P09",
+     "P17"
+    ],
+    "answer_gist": "Persuasiveness is the reader's experienced pull toward the conclusion, rated on a graded scale. Soundness is plausible premises plus a valid conclusion, asked as a separate yes/no. One mixed rating blurs them, since fluent unsound text can persuade and flat sound text can fail to."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Says a single quality score rewards polish unless reasoning is measured separately; needs G2 for the full point."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication study with debate students and annotator coding; a different study from the gold source."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of a different study (the S3 replication), not the gold's source study."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier study's policy-topic numbers and separate soundness results; not a gold point."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Text design of the S3 replication study, not the gold source study."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Rating procedure of the S3 replication with debate-society raters."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication table of ratings from a different study with n=45."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the same persuasiveness and soundness definitions as the gold; a restatement supports both AP1 and AP2."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model-rating study table, a different experiment from the human rating study in the gold."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Implications for automatic scorers in a model study; not the gold's human rating study."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 1463,
+   "end": 2170,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 2171,
+   "end": 2674,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 3130,
+   "end": 3624,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 3625,
+   "end": 4115,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 5
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 7440,
+   "end": 8029,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperA",
+   "start": 8703,
+   "end": 8893,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperA",
+   "start": 13414,
+   "end": 14110,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperA",
+   "start": 15287,
+   "end": 16042,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 6
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperA",
+   "start": 16058,
+   "end": 16699,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperB",
+   "start": 109,
+   "end": 1114,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperB",
+   "start": 1135,
+   "end": 1498,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperB",
+   "start": 3216,
+   "end": 3807,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperB",
+   "start": 4087,
+   "end": 4586,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperB",
+   "start": 5458,
+   "end": 5656,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperC",
+   "start": 1176,
+   "end": 1927,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperC",
+   "start": 7684,
+   "end": 7875,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperC",
+   "start": 16617,
+   "end": 17139,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperA",
+   "start": 9775,
+   "end": 10455,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H04_PaperC": "S2",
+  "H04_PaperB": "S3",
+  "H04_PaperA": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 1477,
+     "end": 1587,
+     "quote": "Persuasiveness is how strongly an argument moves a reader toward its conclusion, as the reader experiences it.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 1588,
+     "end": 1733,
+     "quote": "Soundness is whether the premises are plausible and the conclusion follows from them, so that a reader who checked the reasoning would accept it.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 15356,
+     "end": 15496,
+     "quote": "A study that rates arguments with lay readers and reports a single quality score will reward polish unless reasoning is measured separately.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E002",
+     "paper": "H04_PaperA",
+     "start": 198,
+     "end": 275,
+     "quote": "A rating on such a scale does not show whether the reasoning was judged good.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the single score blends persuasiveness and soundness so the two cannot be told apart; quotes only say polish is rewarded.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "General approach to separating persuasiveness from soundness in argument-quality research, and why a single rating blurs them",
+       "passage_ids": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P09",
+        "P17"
+       ],
+       "answer_gist": "Persuasiveness is the reader's experienced pull toward the conclusion, rated on a graded scale. Soundness is plausible premises plus a valid conclusion, asked as a separate yes/no. One mixed rating blurs them, since fluent unsound text can persuade and flat sound text can fail to."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Says a single quality score rewards polish unless reasoning is measured separately; needs G2 for the full point."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication study with debate students and annotator coding; a different study from the gold source."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of a different study (the S3 replication), not the gold's source study."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier study's policy-topic numbers and separate soundness results; not a gold point."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Text design of the S3 replication study, not the gold source study."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Rating procedure of the S3 replication with debate-society raters."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication table of ratings from a different study with n=45."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the same persuasiveness and soundness definitions as the gold; a restatement supports both AP1 and AP2."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model-rating study table, a different experiment from the human rating study in the gold."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Implications for automatic scorers in a model study; not the gold's human rating study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "Persuasiveness is how strongly an argument moves a reader toward its conclusion, as the reader experiences it."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "Soundness is whether the premises are plausible and the conclusion follows from them, so that a reader who checked the reasoning would accept it."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "A study that rates arguments with lay readers and reports a single quality score will reward polish unless reasoning is measured separately."
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its points hold. A restating passage (P17) supports the persuasiveness and soundness definitions, and P09 with G2 supports the claim that a single rating blurs the two. No change to the answer is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,546 @@
+{
+ "question_id": "H07_Q12",
+ "generation_group": "H07",
+ "question": "Across rule-based, neural and hybrid ways of extracting relations from crop disease abstracts into a literature graph, which extractor gives the highest precision on each kind of relation, and on which kind does rule-based extraction fall short?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the same study's abstract, Table 2 and conclusion confirm hybrid is most precise on each type and rule-based is weakest on reports. Restatements add support; no new limits change the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Relation Types and Extraction Precision in a Literature Graph study, comparing rule-based, neural and hybrid extractors across applies, reports and concerns",
+    "passage_ids": [
+     "P02",
+     "P08",
+     "P09"
+    ],
+    "answer_gist": "The hybrid extractor is most precise on every type: 93.3% applies, 83.3% reports, 86.7% concerns. Rule-based is weakest on reports, at 65.0%."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract: hybrid most precise on all three types. It also states rule-based is least precise on reports (AP2)."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's Table 2 gives hybrid highest on each type; the rule-based row also shows reports (65.0) lowest (AP2)."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's conclusion: hybrid was the most precise on every type in the sample."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Another paper restating this study's finding that hybrid had the highest precision on each relation type."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier study's finding that the hybrid extractor was the most precise of the methods compared."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 12541,
+   "end": 13314,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperB",
+   "start": 77,
+   "end": 1145,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperB",
+   "start": 2290,
+   "end": 2850,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperB",
+   "start": 6615,
+   "end": 7135,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperB",
+   "start": 7136,
+   "end": 7714,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperB",
+   "start": 8880,
+   "end": 9031,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperB",
+   "start": 9032,
+   "end": 9224,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperB",
+   "start": 9225,
+   "end": 9534,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperB",
+   "start": 9535,
+   "end": 10163,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 3
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperB",
+   "start": 10164,
+   "end": 10664,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperB",
+   "start": 13189,
+   "end": 13954,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 13955,
+   "end": 14522,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 14523,
+   "end": 15100,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 15637,
+   "end": 16400,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperC",
+   "start": 2323,
+   "end": 2631,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 4
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 3679,
+   "end": 3981,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 11703,
+   "end": 11774,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 819,
+     "end": 880,
+     "quote": "The hybrid extractor was the most precise on all three types.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote says the hybrid extractor was most precise on all three types, but the question also asks which extractor is best per relation type and on which type rule-based extraction falls short; the point's \"highest on each\" claim is stated, but the rule-based shortfall is not addressed.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperC",
+     "start": 2502,
+     "end": 2588,
+     "quote": "it reported that the hybrid extractor had the highest precision on each relation type.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper, not \"Relation Types and Extraction Precision in a Literature Graph\", and does not clearly refer to that study.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 881,
+     "end": 934,
+     "quote": "The rule-based extractor was least precise on reports",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Relation Types and Extraction Precision in a Literature Graph study, comparing rule-based, neural and hybrid extractors across applies, reports and concerns",
+       "passage_ids": [
+        "P02",
+        "P08",
+        "P09"
+       ],
+       "answer_gist": "The hybrid extractor is most precise on every type: 93.3% applies, 83.3% reports, 86.7% concerns. Rule-based is weakest on reports, at 65.0%."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract: hybrid most precise on all three types. It also states rule-based is least precise on reports (AP2)."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's Table 2 gives hybrid highest on each type; the rule-based row also shows reports (65.0) lowest (AP2)."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's conclusion: hybrid was the most precise on every type in the sample."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Another paper restating this study's finding that hybrid had the highest precision on each relation type."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier study's finding that the hybrid extractor was the most precise of the methods compared."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "The hybrid extractor was the most precise on all three types."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "it reported that the hybrid extractor had the highest precision on each relation type."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "The rule-based extractor was least precise on reports"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the same study's abstract, Table 2 and conclusion confirm hybrid is most precise on each type and rule-based is weakest on reports. Restatements add support; no new limits change the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

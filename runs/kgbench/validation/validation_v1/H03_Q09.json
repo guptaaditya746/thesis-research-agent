@@ -1,0 +1,588 @@
+{
+ "question_id": "H03_Q09",
+ "generation_group": "H03",
+ "question": "In authorship verification, what representation of a text hides its content words, and which parts of the text remain visible to the verifier?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold correctly defines the topic-masked representation and what stays visible. Several new passages, including restatements in the replication paper, support both points. Qualifications about untested tagging accuracy and approximate function-word split are noted but do not change the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The topic-masked representation used in authorship verification, as described across the masking study and the replication study",
+    "passage_ids": [
+     "P02",
+     "P05",
+     "P08",
+     "P15"
+    ],
+    "answer_gist": "Content words are replaced by part-of-speech tags. Visible to the verifier: function words, punctuation, and the tags themselves, giving the grammatical skeleton without subject matter."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Abstract states that content words are replaced by POS tags, and that function words, punctuation and tags remain (AP2 too)."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "States content words are replaced by their part-of-speech tags in the proposed representation; does not list visible parts."
+  },
+  {
+   "passage_id": "P07",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Notes POS tagging accuracy is an untested assumption; a correct answer should not present tagging as verified error-free."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Method section: every content word replaced by its tag, so function words, punctuation and tags remain (AP1 and AP2)."
+  },
+  {
+   "passage_id": "P09",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Function-word split is approximate; function words may carry topic information, and masking may discard some style."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Conclusion restates that content words are replaced by part-of-speech tags in the proposed representation."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication on a municipal letters corpus; the question concerns the original masking study's representation."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the masking proposal: every content word replaced by a POS tag, with function words, punctuation and tags remaining (AP1 and AP2)."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same representation in the replication: content words tagged, function words, punctuation and tags kept; the question is general."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 1003,
+   "end": 1550,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 4
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperB",
+   "start": 2217,
+   "end": 2596,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperB",
+   "start": 2597,
+   "end": 3158,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 6
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperB",
+   "start": 3196,
+   "end": 3660,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperB",
+   "start": 3661,
+   "end": 4498,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 4774,
+   "end": 5180,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 5732,
+   "end": 6421,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 5
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperB",
+   "start": 9823,
+   "end": 10472,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 7
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 12189,
+   "end": 12246,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperC",
+   "start": 1618,
+   "end": 2012,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperC",
+   "start": 2013,
+   "end": 2597,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 10654,
+   "end": 10725,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 10726,
+   "end": 10783,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 467,
+     "end": 629,
+     "quote": "This paper proposes a topic-masked representation in which every content word is replaced by its part-of-speech tag, leaving function words, punctuation and tags.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 467,
+     "end": 629,
+     "quote": "This paper proposes a topic-masked representation in which every content word is replaced by its part-of-speech tag, leaving function words, punctuation and tags.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 6088,
+     "end": 6208,
+     "quote": "Every content word is replaced by its tag before features are extracted, so function words, punctuation and tags remain.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote says content words are replaced by \"its tag\" but never states that the tag is a part-of-speech tag.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 6088,
+     "end": 6208,
+     "quote": "Every content word is replaced by its tag before features are extracted, so function words, punctuation and tags remain.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The topic-masked representation used in authorship verification, as described across the masking study and the replication study",
+       "passage_ids": [
+        "P02",
+        "P05",
+        "P08",
+        "P15"
+       ],
+       "answer_gist": "Content words are replaced by part-of-speech tags. Visible to the verifier: function words, punctuation, and the tags themselves, giving the grammatical skeleton without subject matter."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Abstract states that content words are replaced by POS tags, and that function words, punctuation and tags remain (AP2 too)."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States content words are replaced by their part-of-speech tags in the proposed representation; does not list visible parts."
+      },
+      {
+       "passage_id": "P07",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Notes POS tagging accuracy is an untested assumption; a correct answer should not present tagging as verified error-free."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Method section: every content word replaced by its tag, so function words, punctuation and tags remain (AP1 and AP2)."
+      },
+      {
+       "passage_id": "P09",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Function-word split is approximate; function words may carry topic information, and masking may discard some style."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Conclusion restates that content words are replaced by part-of-speech tags in the proposed representation."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication on a municipal letters corpus; the question concerns the original masking study's representation."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the masking proposal: every content word replaced by a POS tag, with function words, punctuation and tags remaining (AP1 and AP2)."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same representation in the replication: content words tagged, function words, punctuation and tags kept; the question is general."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "This paper proposes a topic-masked representation in which every content word is replaced by its part-of-speech tag, leaving function words, punctuation and tags."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "This paper proposes a topic-masked representation in which every content word is replaced by its part-of-speech tag, leaving function words, punctuation and tags."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "Every content word is replaced by its tag before features are extracted, so function words, punctuation and tags remain."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "Every content word is replaced by its tag before features are extracted, so function words, punctuation and tags remain."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold correctly defines the topic-masked representation and what stays visible. Several new passages, including restatements in the replication paper, support both points. Qualifications about untested tagging accuracy and approximate function-word split are noted but do not change the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

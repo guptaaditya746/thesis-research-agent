@@ -1,0 +1,483 @@
+{
+ "question_id": "H09_Q12",
+ "generation_group": "H09",
+ "question": "What problem arises when indexing projects honour consent signals without a shared vocabulary for consent?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold is correct: G1 and G4 state directly that signals cannot be compared across projects without a shared consent vocabulary. No new passage supports or qualifies this point; the other passages cover different topics or studies.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The general problem for open web indexing projects that honour opt-out signals without a shared consent vocabulary, as described in the framework paper",
+    "passage_ids": [
+     "P05",
+     "P06"
+    ],
+    "answer_gist": "Opt-out signals cannot be compared across projects, so an operator must guess which signals a given project will respect and cannot reliably refuse collection everywhere."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (2021 interview work) on how operators learn crawler identity; does not address signal comparability."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different audit study on site size and language; does not address comparability of opt-out signals."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes a different interview study on small-site operators; not the vocabulary or comparability problem."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperB",
+   "start": 1194,
+   "end": 1579,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 4
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperC",
+   "start": 1089,
+   "end": 1617,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 7
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperA",
+   "start": 946,
+   "end": 1568,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperA",
+   "start": 3788,
+   "end": 4388,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperA",
+   "start": 6050,
+   "end": 6438,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperA",
+   "start": 7218,
+   "end": 7924,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperA",
+   "start": 8444,
+   "end": 9530,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperB",
+   "start": 1288,
+   "end": 1974,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 8
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperB",
+   "start": 2685,
+   "end": 3524,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperB",
+   "start": 12073,
+   "end": 12148,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 5
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 1577,
+   "end": 1888,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 3245,
+   "end": 4093,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 10220,
+   "end": 10298,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 10299,
+   "end": 10370,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H03_PaperC": "S3",
+  "H03_PaperB": "S4",
+  "H03_PaperA": "S5",
+  "H09_PaperC": "S6"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The general problem for open web indexing projects that honour opt-out signals without a shared consent vocabulary, as described in the framework paper",
+       "passage_ids": [
+        "P05",
+        "P06"
+       ],
+       "answer_gist": "Opt-out signals cannot be compared across projects, so an operator must guess which signals a given project will respect and cannot reliably refuse collection everywhere."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (2021 interview work) on how operators learn crawler identity; does not address signal comparability."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different audit study on site size and language; does not address comparability of opt-out signals."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes a different interview study on small-site operators; not the vocabulary or comparability problem."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold is correct: G1 and G4 state directly that signals cannot be compared across projects without a shared consent vocabulary. No new passage supports or qualifies this point; the other passages cover different topics or studies."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

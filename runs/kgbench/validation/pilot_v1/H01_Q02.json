@@ -1,0 +1,594 @@
+{
+ "question_id": "H01_Q02",
+ "generation_group": "H01",
+ "question": "How do single-vector retrieval scorers and late-interaction scorers differ in how they compare a query with a document, and what must be held fixed before differences in their results can be attributed to the scorer?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's reference answer is correct and its three points hold. New passages P15 and P10 restate the scorer definitions and the shared, non-retrained encoder, so they add support. P13 adds a caution that the shared encoder does not settle the cause of the gap.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "General difference between single-vector and late-interaction scoring, and the controls needed before attributing result differences to the scorer",
+    "passage_ids": [
+     "P01",
+     "P03",
+     "P09",
+     "P10",
+     "P15"
+    ],
+    "answer_gist": "Single-vector pools tokens into one vector and uses a dot product; late interaction keeps a vector per token, takes best matches per query token and sums them. Hold fixed: one shared pretrained encoder, with no scorer retrained."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's introduction states the single-vector dot-product scorer and per-token query-time matching."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication on a clinical guideline collection in a different study; reports its own results."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Another study's introduction; describes both designs without the dot product or best-match summation."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "States the shared pretrained encoder, no retraining, and both scorer definitions; general description of the same design."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results on a different clinical collection in another study."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooling study on policy briefings; a different proposed method and corpus."
+  },
+  {
+   "passage_id": "P13",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Notes the shared-encoder design did not settle whether the multi-topic gap comes from pooling or encoder handling."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "States the shared encoder with no retraining, plus both scorer mechanisms; general description matching the gold points."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 1024,
+   "end": 1626,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 3858,
+   "end": 4186,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 4737,
+   "end": 5009,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperA",
+   "start": 5784,
+   "end": 5948,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperA",
+   "start": 7206,
+   "end": 7514,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperB",
+   "start": 79,
+   "end": 980,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperB",
+   "start": 1001,
+   "end": 1386,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 2767,
+   "end": 3391,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 3
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 4324,
+   "end": 4834,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 8
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 2742,
+   "end": 3033,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 3060,
+   "end": 3616,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 5295,
+   "end": 5578,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 6181,
+   "end": 6491,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 6492,
+   "end": 7120,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P19": {
+   "paper": "H01_PaperC",
+   "start": 7309,
+   "end": 7620,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P03",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperC",
+     "start": 3216,
+     "end": 3369,
+     "quote": "The single-vector scorer pools all token vectors of a text into one vector, and relevance is the dot product of the query vector and the document vector.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperC",
+     "start": 3061,
+     "end": 3215,
+     "quote": "The late-interaction scorer keeps one vector per token. For each query token it takes the best-matching document token vector and sums these best matches.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the token matching is performed at query time. The quote does not say when matching happens.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperC",
+     "start": 3370,
+     "end": 3616,
+     "quote": "Both scorers run on a shared passage encoder, a pretrained transformer whose weights serve both scorers. No scorer is retrained, so differences between them come from how the token vectors are scored and stored rather than from separate training.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper, not clearly the Token Matching study's own shared-encoder design.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "General difference between single-vector and late-interaction scoring, and the controls needed before attributing result differences to the scorer",
+       "passage_ids": [
+        "P01",
+        "P03",
+        "P09",
+        "P10",
+        "P15"
+       ],
+       "answer_gist": "Single-vector pools tokens into one vector and uses a dot product; late interaction keeps a vector per token, takes best matches per query token and sums them. Hold fixed: one shared pretrained encoder, with no scorer retrained."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's introduction states the single-vector dot-product scorer and per-token query-time matching."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication on a clinical guideline collection in a different study; reports its own results."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Another study's introduction; describes both designs without the dot product or best-match summation."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "States the shared pretrained encoder, no retraining, and both scorer definitions; general description of the same design."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results on a different clinical collection in another study."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooling study on policy briefings; a different proposed method and corpus."
+      },
+      {
+       "passage_id": "P13",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Notes the shared-encoder design did not settle whether the multi-topic gap comes from pooling or encoder handling."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "States the shared encoder with no retraining, plus both scorer mechanisms; general description matching the gold points."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The single-vector scorer pools all token vectors of a text into one vector, and relevance is the dot product of the query vector and the document vector."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The late-interaction scorer keeps one vector per token. For each query token it takes the best-matching document token vector and sums these best matches."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "Both scorers run on a shared passage encoder, a pretrained transformer whose weights serve both scorers. No scorer is retrained, so differences between them come from how the token vectors are scored and stored rather than from separate training."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's reference answer is correct and its three points hold. New passages P15 and P10 restate the scorer definitions and the shared, non-retrained encoder, so they add support. P13 adds a caution that the shared encoder does not settle the cause of the gap."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,491 @@
+{
+ "question_id": "H08_Q12",
+ "generation_group": "H08",
+ "question": "How do a diversity-ranked engine and a keyword engine compare, across two query families, on results judged inspiring and results judged factually relevant?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's reference answer and both points match the lab study's figures and direction. P15 restates the inspiring shares with the same numbers, adding an alternative citation for AP1. No conflicts or missing qualifications found.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "comparison",
+  "interpretations": [
+   {
+    "scope": "Judging Inspiration lab study comparing the diversity-ranked engine (Beta) and keyword engine (Alpha) on inspiring and factually relevant shares, by query family",
+    "passage_ids": [
+     "P01",
+     "P06",
+     "P10",
+     "P12",
+     "P13",
+     "P15"
+    ],
+    "answer_gist": "Beta was judged inspiring more often in both families (52.0 vs 34.5 design; 29.5 vs 21.0 engineering). Alpha was judged factually relevant more often in both (41 vs 38 design; 63 vs 58 engineering)."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract states the inspiring direction in both families; gives no numbers, which the gold supplies."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Single-query anecdote from the same study, not the family-level shares the question asks about."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study's discussion states the keyword engine scored higher on factual relevance in both families; no numbers."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's conclusion states the diversity engine was judged inspiring more often in both families; no numbers."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Field click-logging study measuring exploratory engagement, not the lab inspiring or relevance shares."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier study's inspiring shares with the same numbers for both query families, which is enough on its own."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the engines and query families of the click study; reports no inspiring or relevance shares."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Click-based engagement shares from the logged-session study, a different measure and study."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Exploratory engagement from logged sessions, not inspiration or factual relevance judgments."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the logged-session study on click-based engagement, not the question's measures."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H08_PaperB",
+   "start": 81,
+   "end": 1111,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H08_PaperB",
+   "start": 4295,
+   "end": 4752,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H08_PaperB",
+   "start": 4753,
+   "end": 5172,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P04": {
+   "paper": "H08_PaperB",
+   "start": 6895,
+   "end": 6978,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H08_PaperB",
+   "start": 7116,
+   "end": 7254,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H08_PaperB",
+   "start": 7255,
+   "end": 7790,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H08_PaperB",
+   "start": 7791,
+   "end": 7892,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P08": {
+   "paper": "H08_PaperB",
+   "start": 7893,
+   "end": 8038,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperB",
+   "start": 8039,
+   "end": 8169,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperB",
+   "start": 8170,
+   "end": 8875,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperB",
+   "start": 9231,
+   "end": 9841,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperB",
+   "start": 9860,
+   "end": 10272,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperB",
+   "start": 13309,
+   "end": 13952,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperC",
+   "start": 88,
+   "end": 1039,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperC",
+   "start": 3279,
+   "end": 3949,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperC",
+   "start": 4781,
+   "end": 5425,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperC",
+   "start": 7456,
+   "end": 7769,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P18": {
+   "paper": "H08_PaperC",
+   "start": 7770,
+   "end": 8238,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H08_PaperC",
+   "start": 11669,
+   "end": 12256,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperC": "S1",
+  "H08_PaperB": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H08_PaperC",
+     "start": 3532,
+     "end": 3751,
+     "quote": "Engine Beta's results were judged inspiring more often than Engine Alpha's in both query families: 52.0 percent against 34.5 percent on design-brief queries, and 29.5 percent against 21.0 percent on engineering queries.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper, \"Does Inspiration Show in the Clicks?\", and does not refer to \"Judging Inspiration\". It also never names Engine Beta as the diversity-ranked engine.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "comparison",
+     "interpretations": [
+      {
+       "scope": "Judging Inspiration lab study comparing the diversity-ranked engine (Beta) and keyword engine (Alpha) on inspiring and factually relevant shares, by query family",
+       "passage_ids": [
+        "P01",
+        "P06",
+        "P10",
+        "P12",
+        "P13",
+        "P15"
+       ],
+       "answer_gist": "Beta was judged inspiring more often in both families (52.0 vs 34.5 design; 29.5 vs 21.0 engineering). Alpha was judged factually relevant more often in both (41 vs 38 design; 63 vs 58 engineering)."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract states the inspiring direction in both families; gives no numbers, which the gold supplies."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Single-query anecdote from the same study, not the family-level shares the question asks about."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's discussion states the keyword engine scored higher on factual relevance in both families; no numbers."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's conclusion states the diversity engine was judged inspiring more often in both families; no numbers."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Field click-logging study measuring exploratory engagement, not the lab inspiring or relevance shares."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier study's inspiring shares with the same numbers for both query families, which is enough on its own."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the engines and query families of the click study; reports no inspiring or relevance shares."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Click-based engagement shares from the logged-session study, a different measure and study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Exploratory engagement from logged sessions, not inspiration or factual relevance judgments."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the logged-session study on click-based engagement, not the question's measures."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "Engine Beta's results were judged inspiring more often than Engine Alpha's in both query families: 52.0 percent against 34.5 percent on design-brief queries, and 29.5 percent against 21.0 percent on engineering queries."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's reference answer and both points match the lab study's figures and direction. P15 restates the inspiring shares with the same numbers, adding an alternative citation for AP1. No conflicts or missing qualifications found."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

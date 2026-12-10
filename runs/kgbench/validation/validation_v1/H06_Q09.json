@@ -1,0 +1,510 @@
+{
+ "question_id": "H06_Q09",
+ "generation_group": "H06",
+ "question": "In a small qualitative sample of reference-article histories, what conditions accompanied the findings that reached articles through direct citation, and did any other route share those conditions?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: G2 states both the direct-case editor-group pattern and its absence elsewhere. P11 from the same study restates the AP1 pattern, adding a supporting passage. No new passage supports AP2 or contradicts the gold.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The 2019 typology study (S3) and its twelve-case qualitative sample of uptake routes",
+    "passage_ids": [
+     "P01",
+     "P12"
+    ],
+    "answer_gist": "Every direct route coincided with an active editor group on the relevant articles, and no other route did. The paper notes this does not establish why."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study restates that every direct case had an active editor group, framed as a pattern consistent with a hypothesis."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperA",
+   "start": 82,
+   "end": 994,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperA",
+   "start": 1012,
+   "end": 1650,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 10
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperA",
+   "start": 1651,
+   "end": 1924,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperA",
+   "start": 2322,
+   "end": 2832,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperA",
+   "start": 2833,
+   "end": 3361,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperA",
+   "start": 3803,
+   "end": 4381,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 9
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperA",
+   "start": 4957,
+   "end": 5502,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperA",
+   "start": 5954,
+   "end": 6330,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 7
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperA",
+   "start": 6331,
+   "end": 6814,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 4
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperA",
+   "start": 6815,
+   "end": 7303,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperA",
+   "start": 7737,
+   "end": 8410,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperA",
+   "start": 9269,
+   "end": 9911,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 8
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperB",
+   "start": 1211,
+   "end": 2062,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperB",
+   "start": 3202,
+   "end": 3764,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperB",
+   "start": 12786,
+   "end": 13174,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 1068,
+   "end": 1662,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperB",
+   "start": 9982,
+   "end": 10779,
+   "group": "H09",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H09_PaperB": "S2",
+  "H06_PaperA": "S3",
+  "H06_PaperC": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperA",
+     "start": 7886,
+     "end": 7969,
+     "quote": "The pattern that every direct case had an active editor group is consistent with it",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the active editor group was on the articles for the finding's topic. The quote only says the pattern is \"consistent with\" something.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The 2019 typology study (S3) and its twelve-case qualitative sample of uptake routes",
+       "passage_ids": [
+        "P01",
+        "P12"
+       ],
+       "answer_gist": "Every direct route coincided with an active editor group on the relevant articles, and no other route did. The paper notes this does not establish why."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study restates that every direct case had an active editor group, framed as a pattern consistent with a hypothesis."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "The pattern that every direct case had an active editor group is consistent with it"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: G2 states both the direct-case editor-group pattern and its absence elsewhere. P11 from the same study restates the AP1 pattern, adding a supporting passage. No new passage supports AP2 or contradicts the gold."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,622 @@
+{
+ "question_id": "H10_Q10",
+ "generation_group": "H10",
+ "question": "What distinguishes a conclusion that several cited passages support only together from one that several passages each support on their own?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: joint support means no single passage contains the conclusion but the set entails it, and redundancy means each passage alone supports it. Several new passages from the same study restate the AP1 definition with examples. No new passage adds to AP2, and no qualification is missing.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Definition distinguishing joint support from redundancy in cited passages (Joint Support study)",
+    "passage_ids": [
+     "P07",
+     "P08"
+    ],
+    "answer_gist": "Joint support: no single cited passage contains the conclusion, but together they entail it. Redundancy: each passage alone supports the claim, so the citations repeat the same support."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; says joint support covers conclusions no single passage states that several passages together entail."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; neither passage alone supports the conclusion, yet the answer is correct when read together."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; worked example where neither passage alone states the conclusion but together they establish it."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; conclusions established only by several passages together are missed by per-citation judging."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second-corpus study on the Tidewater guidelines; does not define joint support or contrast it with redundancy."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's introduction on its own two-source setting; does not state the defining distinction from redundancy."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Restates joint support as several passages together entailing a conclusion; the no-single-passage condition comes from G1."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the Tidewater corpus answers in a different study; not the defining distinction."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Judging procedures of the second-corpus study; a different study setting."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H10_PaperA",
+   "start": 110,
+   "end": 1115,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P02": {
+   "paper": "H10_PaperA",
+   "start": 1650,
+   "end": 2235,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P03": {
+   "paper": "H10_PaperA",
+   "start": 4918,
+   "end": 5510,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P04": {
+   "paper": "H10_PaperB",
+   "start": 75,
+   "end": 1282,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P05": {
+   "paper": "H10_PaperB",
+   "start": 1302,
+   "end": 1770,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 8
+   }
+  },
+  "P06": {
+   "paper": "H10_PaperB",
+   "start": 1771,
+   "end": 2601,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P07": {
+   "paper": "H10_PaperB",
+   "start": 2922,
+   "end": 3226,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P08": {
+   "paper": "H10_PaperB",
+   "start": 3227,
+   "end": 3836,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H10_PaperB",
+   "start": 4313,
+   "end": 4865,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H10_PaperB",
+   "start": 6296,
+   "end": 6831,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P11": {
+   "paper": "H10_PaperB",
+   "start": 7680,
+   "end": 8109,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P12": {
+   "paper": "H10_PaperB",
+   "start": 8475,
+   "end": 9078,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H10_PaperB",
+   "start": 9094,
+   "end": 9196,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P14": {
+   "paper": "H10_PaperC",
+   "start": 84,
+   "end": 1171,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P15": {
+   "paper": "H10_PaperC",
+   "start": 1189,
+   "end": 1578,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H10_PaperC",
+   "start": 1579,
+   "end": 2251,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H10_PaperC",
+   "start": 2802,
+   "end": 3261,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperC",
+   "start": 3286,
+   "end": 3872,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperC",
+   "start": 3873,
+   "end": 4256,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperC",
+   "start": 8684,
+   "end": 8753,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H10_PaperB": "S2",
+  "H10_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 398,
+     "end": 484,
+     "quote": "This paper defines joint support for conclusions that several passages together entail",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H10_PaperB",
+     "start": 318,
+     "end": 397,
+     "quote": "Such a check cannot credit an answer whose conclusion no single passage states.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 6481,
+     "end": 6511,
+     "quote": "Neither passage alone says it.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "paper": "H10_PaperB",
+     "start": 6792,
+     "end": 6830,
+     "quote": "although the two together establish it",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Definition distinguishing joint support from redundancy in cited passages (Joint Support study)",
+       "passage_ids": [
+        "P07",
+        "P08"
+       ],
+       "answer_gist": "Joint support: no single cited passage contains the conclusion, but together they entail it. Redundancy: each passage alone supports the claim, so the citations repeat the same support."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; says joint support covers conclusions no single passage states that several passages together entail."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; neither passage alone supports the conclusion, yet the answer is correct when read together."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; worked example where neither passage alone states the conclusion but together they establish it."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; conclusions established only by several passages together are missed by per-citation judging."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second-corpus study on the Tidewater guidelines; does not define joint support or contrast it with redundancy."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's introduction on its own two-source setting; does not state the defining distinction from redundancy."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Restates joint support as several passages together entailing a conclusion; the no-single-passage condition comes from G1."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the Tidewater corpus answers in a different study; not the defining distinction."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Judging procedures of the second-corpus study; a different study setting."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "This paper defines joint support for conclusions that several passages together entail"
+        },
+        {
+         "passage_id": "P04",
+         "quote": "Such a check cannot credit an answer whose conclusion no single passage states."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "Neither passage alone says it."
+        },
+        {
+         "passage_id": "P10",
+         "quote": "although the two together establish it"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: joint support means no single passage contains the conclusion but the set entails it, and redundancy means each passage alone supports it. Several new passages from the same study restate the AP1 definition with examples. No new passage adds to AP2, and no qualification is missing."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

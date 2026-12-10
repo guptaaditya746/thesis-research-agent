@@ -1,0 +1,664 @@
+{
+ "question_id": "H05_Q12",
+ "generation_group": "H05",
+ "question": "What could journals require from authors about methods reporting so that a published computation can be rerun from the text?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The parameter-settings point (AP1) is correct and P01 restates it for the same audit. The question asks what journals could require, and P17 adds checklist-at-submission and codebook proposals the gold omits, so the gold needs a revision, not just an extension.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Practices journals could require from authors so a published computation can be rerun from the text (proposals from the 2018 audit and the checklist study)",
+    "passage_ids": [
+     "P01",
+     "P09",
+     "P17"
+    ],
+    "answer_gist": "Ask authors to state parameter settings and processing order, not only software names; record seeds and full environment; use a reporting checklist at submission and require a codebook with shared data. These are untested proposals."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same 2018 audit, same wording: journals should ask authors to state parameter settings and processing order, not only software names."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Software drift could explain failures instead of omitted settings, so a parameter-settings requirement may not raise reruns much."
+  },
+  {
+   "passage_id": "P10",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Sample-limited conclusion that also notes software drift may account for much of the failure; qualifies the requirement's rationale."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study restating the 2018 audit's findings, not its recommendation to journals."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Checklist study reports missing parameter settings but makes no journal-requirement recommendation."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Restates the 2018 audit's findings as an inference; does not say what journals should require."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Declaration study on lock files and reruns; not about journal requirements for methods text."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Question asks what journals could require; this proposes checklist items at submission and a codebook with shared data, which the gold omits."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Checklist study conclusion restating limits and future work; not a journal requirement."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 1277,
+   "end": 2072,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 2073,
+   "end": 2613,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 2614,
+   "end": 3180,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 5607,
+   "end": 5957,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 8076,
+   "end": 8375,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperA",
+   "start": 8394,
+   "end": 9105,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 7
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperA",
+   "start": 9613,
+   "end": 10315,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperA",
+   "start": 11589,
+   "end": 12240,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 1
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 6
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperB",
+   "start": 1277,
+   "end": 1973,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 3681,
+   "end": 4255,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 6363,
+   "end": 6828,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 12657,
+   "end": 13364,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 9
+   }
+  },
+  "P18": {
+   "paper": "H05_PaperC",
+   "start": 13383,
+   "end": 14049,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H05_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.reference_answer and gold.points (AP1 and QL1 kept)",
+   "problem": "The question asks what journals could require, but the gold gives only the parameter-settings item. P17 (checklist study) proposes two further journal-level requirements that the gold omits.",
+   "proposed_text": "Journals could ask authors to state parameter settings and processing order, not only the software name (2018 audit). They could also ask for the reporting checklist items at submission, with the score used as a pre-publication check, and for a codebook with any shared data (checklist study). These are untested proposals; whether they would raise the reproduction rate is unknown."
+  },
+  {
+   "target": "gold.points (new point AP2)",
+   "problem": "P17 supports a second journal-requirement point that the gold does not state. It is hedged as a proposal beyond the evidence, so the qualification must be kept.",
+   "proposed_text": "AP2: Journals could ask for the reporting checklist items at submission and use the score as a pre-publication check, and could require a codebook with shared data. Support: P17 (checklist study). Qualification: the study presents this as a proposal for testing, not an established requirement; it would not certify that a headline value can be rebuilt."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Practices journals could require from authors so a published computation can be rerun from the text (proposals from the 2018 audit and the checklist study)",
+       "passage_ids": [
+        "P01",
+        "P09",
+        "P17"
+       ],
+       "answer_gist": "Ask authors to state parameter settings and processing order, not only software names; record seeds and full environment; use a reporting checklist at submission and require a codebook with shared data. These are untested proposals."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same 2018 audit recommends journals ask for parameter settings and processing order, not only software names."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Software drift may explain failures instead of omitted settings, so the proposed requirement's payoff is uncertain."
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Notes software drift may account for much of the failure and that findings are sample-limited; qualifies the requirement's rationale."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study restating the 2018 audit's findings, not its recommendation to journals."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Checklist study; reports missing parameter settings but makes no journal-requirement recommendation."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the 2018 audit's finding as an inference; does not state what journals should require."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Declaration study on lock files and reruns; not about journal requirements for methods text."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Question asks what journals could require; this proposes checklist items at submission and a codebook with shared data, which the gold omits."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Checklist study conclusion; restates limits and future work, not a journal requirement."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "We suggest that journals ask authors to state parameter settings and processing order, not only software names."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "gold.reference_answer and gold.points",
+       "problem": "The question asks what journals could require, but the gold gives only the parameter-settings item. The checklist study (P17) proposes a second requirement that the gold omits: checklist items at submission and a codebook with shared data.",
+       "proposed_text": "Journals could ask authors to state parameter settings and processing order, not only the software name (2018 audit). They could also ask for the reporting checklist items at submission and a codebook with shared data (checklist study). These are untested proposals; whether they would raise the reproduction rate is unknown."
+      },
+      {
+       "target": "gold.points (new point AP2)",
+       "problem": "New supported item not in gold.",
+       "proposed_text": "AP2: Journals could ask for checklist items at submission and use the score as a pre-publication check, and could require a codebook with shared data. Support: P17 (checklist study, hedged as a proposal)."
+      }
+     ],
+     "decision_reason": "The parameter-settings point is correct and P01 restates it. But the question asks what journals could require, and the checklist study (P17) adds checklist-at-submission and codebook proposals the gold omits, so the gold should be extended."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same 2018 audit, same wording: journals should ask authors to state parameter settings and processing order, not only software names."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Software drift could explain failures instead of omitted settings, so a parameter-settings requirement may not raise reruns much."
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Sample-limited conclusion that also notes software drift may account for much of the failure; qualifies the requirement's rationale."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study restating the 2018 audit's findings, not its recommendation to journals."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Checklist study reports missing parameter settings but makes no journal-requirement recommendation."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the 2018 audit's findings as an inference; does not say what journals should require."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Declaration study on lock files and reruns; not about journal requirements for methods text."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Question asks what journals could require; this proposes checklist items at submission and a codebook with shared data, which the gold omits."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Checklist study conclusion restating limits and future work; not a journal requirement."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.reference_answer and gold.points (AP1 and QL1 kept)",
+       "problem": "The question asks what journals could require, but the gold gives only the parameter-settings item. P17 (checklist study) proposes two further journal-level requirements that the gold omits.",
+       "proposed_text": "Journals could ask authors to state parameter settings and processing order, not only the software name (2018 audit). They could also ask for the reporting checklist items at submission, with the score used as a pre-publication check, and for a codebook with any shared data (checklist study). These are untested proposals; whether they would raise the reproduction rate is unknown."
+      },
+      {
+       "target": "gold.points (new point AP2)",
+       "problem": "P17 supports a second journal-requirement point that the gold does not state. It is hedged as a proposal beyond the evidence, so the qualification must be kept.",
+       "proposed_text": "AP2: Journals could ask for the reporting checklist items at submission and use the score as a pre-publication check, and could require a codebook with shared data. Support: P17 (checklist study). Qualification: the study presents this as a proposal for testing, not an established requirement; it would not certify that a headline value can be rebuilt."
+      }
+     ],
+     "decision_reason": "The parameter-settings point (AP1) is correct and P01 restates it for the same audit. The question asks what journals could require, and P17 adds checklist-at-submission and codebook proposals the gold omits, so the gold needs a revision, not just an extension."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

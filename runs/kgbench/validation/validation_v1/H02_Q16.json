@@ -1,0 +1,849 @@
+{
+ "question_id": "H02_Q16",
+ "generation_group": "H02",
+ "question": "What distinct reasons do assessors give when they disagree about a document's relevance, and how do these differ from a single topical judgment?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its four categories and several-criteria point are supported by the same study's abstract, results, and conclusion. New passages add support for AP1, AP2, AP4 and AP5, and P19 adds a limit on spoken-judging sessions the gold lacks.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Think-aloud judging study (S5) coding reasons for disagreement on the Harbourline collection",
+    "passage_ids": [
+     "P07",
+     "P15",
+     "P21",
+     "P18"
+    ],
+    "answer_gist": "Four reasons: topicality, completeness, source credibility and currency mismatch. A label can carry several reasons, unlike a single topical judgment, which a consensus label would hide. Credibility and currency are about a quarter of cases."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier Harbourline agreement study's unit of judgment, not this study's reasons for disagreement."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier study's consensus design, a different study from the one the question asks about."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports the earlier study's interpretation of disagreement as differing readings of topic; not this study's coded reasons."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP5",
+   "reason": "Same study: argues disagreement combines several criteria so a consensus label can hide them."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the 2016 earlier study's agreement findings and its topic-reading suggestion, not this study's coded reasons."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP5",
+   "reason": "Same study: four-category scheme with boundary criteria shows distinct reasons, jointly with the gold definitions."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "Same study's count table shows currency and credibility reasons occurred; it gives counts, not the definition."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study: topicality and completeness were the two largest reasons; counts show they occur, with the gold definitions."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP5",
+   "reason": "Same study: credibility and currency form a substantial share a topicality-only account does not cover."
+  },
+  {
+   "passage_id": "P18",
+   "label": "supports_point",
+   "point": "AP5",
+   "reason": "Same study: the four failure types are not ranked on one scale, so topicality is not the only criterion."
+  },
+  {
+   "passage_id": "P19",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Adds limits the gold lacks: eight assessors, and spoken justifications may differ from reasons that shaped silent labels."
+  },
+  {
+   "passage_id": "P20",
+   "label": "supports_point",
+   "point": "AP5",
+   "reason": "Same study: if disagreement combines criteria, a consensus label discards why assessors differed."
+  },
+  {
+   "passage_id": "P21",
+   "label": "supports_point",
+   "point": "AP5",
+   "reason": "Same study conclusion: consensus labels can hide distinct criteria; also notes the answer rests on one collection."
+  },
+  {
+   "passage_id": "P22",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on inspiration versus factual relevance passes; not assessor disagreement reasons."
+  },
+  {
+   "passage_id": "P23",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study reporting engine results on inspiration and factual relevance; not about assessor disagreement."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 2317,
+   "end": 2797,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperB",
+   "start": 1001,
+   "end": 1386,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperA",
+   "start": 3238,
+   "end": 3432,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperA",
+   "start": 3908,
+   "end": 4241,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperA",
+   "start": 8728,
+   "end": 9230,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperC",
+   "start": 78,
+   "end": 1199,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperC",
+   "start": 1220,
+   "end": 1680,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperC",
+   "start": 1681,
+   "end": 2468,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperC",
+   "start": 2469,
+   "end": 3039,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperC",
+   "start": 3926,
+   "end": 4450,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperC",
+   "start": 4876,
+   "end": 5487,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperC",
+   "start": 5833,
+   "end": 6050,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperC",
+   "start": 6051,
+   "end": 6686,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperC",
+   "start": 7755,
+   "end": 8160,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperC",
+   "start": 8222,
+   "end": 8762,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperC",
+   "start": 8763,
+   "end": 9360,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperC",
+   "start": 10012,
+   "end": 10779,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 10796,
+   "end": 11200,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P20": {
+   "paper": "H02_PaperC",
+   "start": 11239,
+   "end": 11635,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P21": {
+   "paper": "H02_PaperC",
+   "start": 11654,
+   "end": 12308,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  },
+  "P22": {
+   "paper": "H08_PaperB",
+   "start": 1132,
+   "end": 1750,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P23": {
+   "paper": "H08_PaperB",
+   "start": 9860,
+   "end": 10272,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H08_PaperB": "S2",
+  "H01_PaperA": "S3",
+  "H01_PaperB": "S4",
+  "H02_PaperC": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P15",
+  "P18",
+  "P19",
+  "P21",
+  "P22",
+  "P23"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H02:E091",
+     "paper": "H02_PaperC",
+     "start": 4042,
+     "end": 4126,
+     "quote": "Topicality mismatch means the document is off topic or answers a different question.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H02_PaperC",
+     "start": 6122,
+     "end": 6251,
+     "quote": "Topicality mismatch and completeness mismatch were the two largest categories on both sets, and they swapped places between them.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "gold_evidence": "H02:E092",
+     "paper": "H02_PaperC",
+     "start": 4127,
+     "end": 4215,
+     "quote": "Completeness mismatch means the document is on topic but answers only part of the query.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H02_PaperC",
+     "start": 6122,
+     "end": 6251,
+     "quote": "Topicality mismatch and completeness mismatch were the two largest categories on both sets, and they swapped places between them.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP4",
+   "evidence_set": [
+    {
+     "gold_evidence": "H02:E097",
+     "paper": "H02_PaperC",
+     "start": 5360,
+     "end": 5487,
+     "quote": "| Currency mismatch | Information is out of date for the query's purpose | A guide to a tax rule that has since been replaced |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H02_PaperC",
+     "start": 6020,
+     "end": 6050,
+     "quote": "| currency mismatch | 9 | 13 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP5",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 1000,
+     "end": 1158,
+     "quote": "We argue that disagreement combines several criteria, so a consensus label can hide them, and we suggest that collections record the reason behind each label.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not say that topicality is only one of the criteria. It also does not name topicality or contrast it with the other criteria.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP5",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 9249,
+     "end": 9360,
+     "quote": "Disagreement on the Harbourline collection therefore appears to involve more than differing judgments of topic.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote says disagreement involves more than topic, but not that it comes from several distinct criteria. It also omits that a verdict-only consensus label can hide differing criteria.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP5",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 10410,
+     "end": 10548,
+     "quote": "A document can fail on topicality, on completeness, on credibility, or on currency, and these failures are not ranked against one another.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not say that a consensus label recording only the verdict can hide that assessors' criteria differed.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP5",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 11240,
+     "end": 11351,
+     "quote": "If disagreement combines several criteria, a consensus label discards information about why assessors differed.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That disagreement actually involves several distinct criteria, with topicality being only one of them. The quote is conditional (\"if\") and does not establish this.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP5",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 12034,
+     "end": 12191,
+     "quote": "The findings suggest that consensus labels can hide distinct criteria, and that graded practice may need to account for categories that do not form an order.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not say that topicality is only one of several criteria, or that disagreement is better read as multiple criteria. It mentions only that consensus labels can hide distinct criteria.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Think-aloud judging study (S5) coding reasons for disagreement on the Harbourline collection",
+       "passage_ids": [
+        "P07",
+        "P15",
+        "P21",
+        "P18"
+       ],
+       "answer_gist": "Four reasons: topicality, completeness, source credibility and currency mismatch. A label can carry several reasons, unlike a single topical judgment, which a consensus label would hide. Credibility and currency are about a quarter of cases."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier Harbourline agreement study's unit of judgment, not this study's reasons for disagreement."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier study's consensus design, a different study from the one the question asks about."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the earlier study's interpretation of disagreement as differing readings of topic; not this study's coded reasons."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP5",
+       "reason": "Same study: argues disagreement combines several criteria so a consensus label can hide them."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the 2016 earlier study's agreement findings and its topic-reading suggestion, not this study's coded reasons."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP5",
+       "reason": "Same study: four-category scheme with boundary criteria shows distinct reasons, jointly with the gold definitions."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "Same study's count table shows currency and credibility reasons occurred; it gives counts, not the definition."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study: topicality and completeness were the two largest reasons; counts show they occur, with the gold definitions."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP5",
+       "reason": "Same study: credibility and currency form a substantial share a topicality-only account does not cover."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point",
+       "point": "AP5",
+       "reason": "Same study: the four failure types are not ranked on one scale, so topicality is not the only criterion."
+      },
+      {
+       "passage_id": "P19",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Adds limits the gold lacks: eight assessors, and spoken justifications may differ from reasons that shaped silent labels."
+      },
+      {
+       "passage_id": "P20",
+       "label": "supports_point",
+       "point": "AP5",
+       "reason": "Same study: if disagreement combines criteria, a consensus label discards why assessors differed."
+      },
+      {
+       "passage_id": "P21",
+       "label": "supports_point",
+       "point": "AP5",
+       "reason": "Same study conclusion: consensus labels can hide distinct criteria; also notes the answer rests on one collection."
+      },
+      {
+       "passage_id": "P22",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on inspiration versus factual relevance passes; not assessor disagreement reasons."
+      },
+      {
+       "passage_id": "P23",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study reporting engine results on inspiration and factual relevance; not about assessor disagreement."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G1",
+         "quote": ""
+        },
+        {
+         "passage_id": "P14",
+         "quote": "Topicality mismatch and completeness mismatch were the two largest categories on both sets, and they swapped places between them."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "G2",
+         "quote": ""
+        },
+        {
+         "passage_id": "P14",
+         "quote": "Topicality mismatch and completeness mismatch were the two largest categories on both sets, and they swapped places between them."
+        }
+       ]
+      },
+      {
+       "point": "AP4",
+       "items": [
+        {
+         "passage_id": "G6",
+         "quote": ""
+        },
+        {
+         "passage_id": "P13",
+         "quote": "| currency mismatch | 9 | 13 |"
+        }
+       ]
+      },
+      {
+       "point": "AP5",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "We argue that disagreement combines several criteria, so a consensus label can hide them, and we suggest that collections record the reason behind each label."
+        }
+       ]
+      },
+      {
+       "point": "AP5",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "Disagreement on the Harbourline collection therefore appears to involve more than differing judgments of topic."
+        }
+       ]
+      },
+      {
+       "point": "AP5",
+       "items": [
+        {
+         "passage_id": "P18",
+         "quote": "A document can fail on topicality, on completeness, on credibility, or on currency, and these failures are not ranked against one another."
+        }
+       ]
+      },
+      {
+       "point": "AP5",
+       "items": [
+        {
+         "passage_id": "P20",
+         "quote": "If disagreement combines several criteria, a consensus label discards information about why assessors differed."
+        }
+       ]
+      },
+      {
+       "point": "AP5",
+       "items": [
+        {
+         "passage_id": "P21",
+         "quote": "The findings suggest that consensus labels can hide distinct criteria, and that graded practice may need to account for categories that do not form an order."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its four categories and several-criteria point are supported by the same study's abstract, results, and conclusion. New passages add support for AP1, AP2, AP4 and AP5, and P19 adds a limit on spoken-judging sessions the gold lacks."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

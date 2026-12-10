@@ -1,0 +1,555 @@
+{
+ "question_id": "H06_Q12",
+ "generation_group": "H06",
+ "question": "Can the share of cases in each uptake route, taken from a small qualitative sample of reference-article histories, be read as the frequency with which findings generally reach such articles?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold answer (\"No\", categories not frequencies) is correct and its qualification holds. Two new passages from the same S3 study, one from its abstract and one restated in S1, directly support the gold point AP1.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Pathways from Discovery to Reference Article typology study (S3) and its twelve-case route shares",
+    "passage_ids": [
+     "P01",
+     "P06",
+     "P07",
+     "P11"
+    ],
+    "answer_gist": "No. Twelve cases give categories, not frequencies. The route proportions are not estimates of how findings generally travel into reference articles."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study (S3) states the proportions are categories, not estimates of how often findings travel by each route."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study says route proportions should not be used before larger samples; only partly states the point."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) on revision lag across 180 findings; not the twelve-case route shares."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the S3 caveat that twelve cases do not give route frequencies; the question does not ask for the original source."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S1 discusses its own sample's route counts, not the S3 twelve-case proportions."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S4) with a second chemistry sample and coding agreement; not the S3 cases."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) of twenty-four interviews about crawling; not the uptake route cases."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperA",
+   "start": 82,
+   "end": 994,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperA",
+   "start": 1012,
+   "end": 1650,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperA",
+   "start": 1651,
+   "end": 1924,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperA",
+   "start": 1925,
+   "end": 2296,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperA",
+   "start": 4957,
+   "end": 5502,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperA",
+   "start": 5954,
+   "end": 6330,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 8
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperA",
+   "start": 8411,
+   "end": 8747,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperA",
+   "start": 8748,
+   "end": 9253,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperA",
+   "start": 9269,
+   "end": 9911,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 101,
+   "end": 1193,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperB",
+   "start": 1211,
+   "end": 2062,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperB",
+   "start": 2063,
+   "end": 2560,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperB",
+   "start": 12786,
+   "end": 13174,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperB",
+   "start": 14494,
+   "end": 14571,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperC",
+   "start": 1663,
+   "end": 2035,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 8407,
+   "end": 8484,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperB",
+   "start": 4392,
+   "end": 4799,
+   "group": "H09",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H09_PaperB": "S2",
+  "H06_PaperA": "S3",
+  "H06_PaperC": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperA",
+     "start": 875,
+     "end": 994,
+     "quote": "The categories are offered as a basis for studying uptake, not as estimates of how often findings travel by each route.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the proportions come from only twelve cases, a small sample; the quote does not mention the sample size.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperB",
+     "start": 1900,
+     "end": 2062,
+     "quote": "It notes that its twelve cases cannot give frequencies of routes across science, so the proportions it reports are not estimates of how findings generally travel.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The only quote comes from a different paper about its own twelve cases. Nothing shows the Pathways typology study itself makes this claim.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Pathways from Discovery to Reference Article typology study (S3) and its twelve-case route shares",
+       "passage_ids": [
+        "P01",
+        "P06",
+        "P07",
+        "P11"
+       ],
+       "answer_gist": "No. Twelve cases give categories, not frequencies. The route proportions are not estimates of how findings generally travel into reference articles."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study (S3) states the proportions are categories, not estimates of how often findings travel by each route."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study says route proportions should not be used before larger samples; only partly states the point."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) on revision lag across 180 findings; not the twelve-case route shares."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the S3 caveat that twelve cases do not give route frequencies; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S1 discusses its own sample's route counts, not the S3 twelve-case proportions."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S4) with a second chemistry sample and coding agreement; not the S3 cases."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) of twenty-four interviews about crawling; not the uptake route cases."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "The categories are offered as a basis for studying uptake, not as estimates of how often findings travel by each route."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "It notes that its twelve cases cannot give frequencies of routes across science, so the proportions it reports are not estimates of how findings generally travel."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold answer (\"No\", categories not frequencies) is correct and its qualification holds. Two new passages from the same S3 study, one from its abstract and one restated in S1, directly support the gold point AP1."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

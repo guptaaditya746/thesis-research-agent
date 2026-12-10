@@ -1,0 +1,692 @@
+{
+ "question_id": "H07_Q08",
+ "generation_group": "H07",
+ "question": "What risks does building a literature graph from pattern-matched sentences carry for answers that need several linked steps?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its points match the source study. New passages add support for the no-precision-check point and the cited-study error point, and P10 supports the dependence point only jointly with G4. No revision is needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "General risks of building a literature graph from pattern-matched sentences for answers that need several linked steps",
+    "passage_ids": [
+     "P03",
+     "P10",
+     "P11",
+     "P08"
+    ],
+    "answer_gist": "Verb-pattern edges may be wrong, and their reliability is often unmeasured. Entities under different names can split across nodes. Answers needing several edges depend on every edge being right, so errors can break or mislead the chain."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study's abstract states its edges were added without a precision check."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study's conclusion treats measuring edge precision as a future step, implying it was not measured."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP5",
+   "reason": "Same S4 study as G8; states most incorrect reports triples came from cited studies' findings, mechanism given in G8."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "General claim that multi-link answers depend on edges being right; needs G4 for the unchecked-error consequence."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Restates the S5 study: edges added by verb matching with no estimate of how often they were correct."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Concerns a graph built with a hybrid extractor in a different study, not the pattern-matched graph."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes this paper's two-edge retrieval depth limit, not risks of pattern-matched edges."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P22",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1801,
+   "end": 2200,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 4034,
+   "end": 4533,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 4534,
+   "end": 4988,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 9952,
+   "end": 10547,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 12541,
+   "end": 13314,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperA",
+   "start": 13315,
+   "end": 14016,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperA",
+   "start": 14283,
+   "end": 14963,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperB",
+   "start": 77,
+   "end": 1145,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperB",
+   "start": 1166,
+   "end": 1694,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 5
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 11071,
+   "end": 11624,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 13955,
+   "end": 14522,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperC",
+   "start": 2323,
+   "end": 2631,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 3118,
+   "end": 3678,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 4007,
+   "end": 4455,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 7614,
+   "end": 7905,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 11615,
+   "end": 11702,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P20": {
+   "paper": "H07_PaperC",
+   "start": 11703,
+   "end": 11774,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P21": {
+   "paper": "H10_PaperB",
+   "start": 8475,
+   "end": 9078,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P22": {
+   "paper": "H10_PaperC",
+   "start": 1579,
+   "end": 2251,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperB": "S1",
+  "H10_PaperC": "S2",
+  "H07_PaperC": "S3",
+  "H07_PaperB": "S4",
+  "H07_PaperA": "S5"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P03",
+  "P05",
+  "P08",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21",
+  "P22"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 1135,
+     "end": 1246,
+     "quote": "The findings rest on one corpus, on edges added without a precision check, and on small groups of participants.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 2064,
+     "end": 2185,
+     "quote": "The same study added its edges by matching verbs in sentences and gave no estimate of how often those edges were correct.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a differently titled paper and says only \"the same study,\" so it does not clearly identify \"Typed Graph Browsing\" as the source of the no-estimate claim.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP5",
+   "evidence_set": [
+    {
+     "gold_evidence": "H07:E078",
+     "paper": "H07_PaperB",
+     "start": 11072,
+     "end": 11248,
+     "quote": "Most incorrect reports triples came from sentences describing a finding of a study cited within the abstract, which the rule patterns matched as if the authors had obtained it.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H07_PaperB",
+     "start": 881,
+     "end": 1027,
+     "quote": "The rule-based extractor was least precise on reports, and most incorrect reports triples came from findings of studies cited within the abstract.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 1547,
+     "end": 1694,
+     "quote": "Question answering of this kind depends on the edges being right, and the labels on those edges carry much of the meaning a reader takes from them.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H07:E048",
+     "paper": "H07_PaperA",
+     "start": 12851,
+     "end": 12988,
+     "quote": "Unchecked edge precision means that some of the graph's paths may be wrong, so a graph user who follows a path may be following an error.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "General risks of building a literature graph from pattern-matched sentences for answers that need several linked steps",
+       "passage_ids": [
+        "P03",
+        "P10",
+        "P11",
+        "P08"
+       ],
+       "answer_gist": "Verb-pattern edges may be wrong, and their reliability is often unmeasured. Entities under different names can split across nodes. Answers needing several edges depend on every edge being right, so errors can break or mislead the chain."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's abstract states its edges were added without a precision check."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's conclusion treats measuring edge precision as a future step, implying it was not measured."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP5",
+       "reason": "Same S4 study as G8; states most incorrect reports triples came from cited studies' findings, mechanism given in G8."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "General claim that multi-link answers depend on edges being right; needs G4 for the unchecked-error consequence."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates the S5 study: edges added by verb matching with no estimate of how often they were correct."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns a graph built with a hybrid extractor in a different study, not the pattern-matched graph."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes this paper's two-edge retrieval depth limit, not risks of pattern-matched edges."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "The findings rest on one corpus, on edges added without a precision check, and on small groups of participants."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "The same study added its edges by matching verbs in sentences and gave no estimate of how often those edges were correct."
+        }
+       ]
+      },
+      {
+       "point": "AP5",
+       "items": [
+        {
+         "passage_id": "G8",
+         "quote": ""
+        },
+        {
+         "passage_id": "P09",
+         "quote": "The rule-based extractor was least precise on reports, and most incorrect reports triples came from findings of studies cited within the abstract."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "Question answering of this kind depends on the edges being right, and the labels on those edges carry much of the meaning a reader takes from them."
+        },
+        {
+         "passage_id": "G4",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its points match the source study. New passages add support for the no-precision-check point and the cited-study error point, and P10 supports the dependence point only jointly with G4. No revision is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

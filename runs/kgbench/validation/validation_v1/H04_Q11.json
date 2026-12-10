@@ -1,0 +1,574 @@
+{
+ "question_id": "H04_Q11",
+ "generation_group": "H04",
+ "question": "What might explain why polished writing raises judgments of reasoning soundness, and what alternative account would predict the same rating pattern?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the cue-lowering-scrutiny explanation and the comprehension rival match the study, and its limits are kept. New passages from the same study and a restatement add support for AP1. No revision needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The 2019 lay rating study (S4) and its explanation of why polish raises soundness judgments, plus the rival comprehension account it names",
+    "passage_ids": [
+     "P01",
+     "P04",
+     "P06"
+    ],
+    "answer_gist": "Polish may act as a general cue that lowers scrutiny, so flawed text looks sound. The rival account is that fluent text is simply easier to follow, which predicts the same pattern."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract states polish may act as a general cue that lowers scrutiny."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study's conclusion names the comprehension account as an open rival; it lacks the credibility contrast, so needs G5/G6."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes an earlier rating study's persuasiveness and soundness results, not its explanation of the polish effect."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication's reading of its own annotator counts; a different study than the question asks about."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication study's conclusion about its own results and a general public sample."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language model study; the question concerns human lay raters in the 2019 study."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Restates the earlier study's rating findings but not its explanation of the polish effect."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language model study's research question; a different subject than the lay rating study."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language model study's contributions and comparison design."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model soundness results on separate judgments; not the lay study's explanation."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model-versus-human results; a different study and rater population."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model prompt-effect account; concerns language model judgments, not lay raters."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier lay study's suggestion that polish acts as a general cue lowering scrutiny; no original-source request."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language model study's conclusion about model soundness judgments."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 2171,
+   "end": 2674,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 8388,
+   "end": 8702,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 12390,
+   "end": 13096,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 13414,
+   "end": 14110,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 16058,
+   "end": 16699,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 8
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperB",
+   "start": 9098,
+   "end": 9403,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperB",
+   "start": 10670,
+   "end": 11144,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperC",
+   "start": 119,
+   "end": 1155,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperC",
+   "start": 1928,
+   "end": 2687,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperC",
+   "start": 2688,
+   "end": 3102,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperC",
+   "start": 3103,
+   "end": 3827,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperC",
+   "start": 10345,
+   "end": 10851,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperC",
+   "start": 14232,
+   "end": 15049,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 6
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperC",
+   "start": 15799,
+   "end": 16572,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperC",
+   "start": 17140,
+   "end": 17635,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperC",
+   "start": 18533,
+   "end": 19140,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P19": {
+   "paper": "H08_PaperA",
+   "start": 10030,
+   "end": 10656,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H08_PaperA": "S3",
+  "H04_PaperA": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P06",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 1192,
+     "end": 1344,
+     "quote": "We suggest that polish may act as a general cue that lowers scrutiny, a reading that competes with the view that fluent text is simply easier to follow.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the paper's soundness results are consistent with this account. The quote only suggests the account as a hypothesis and does not report that finding.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 17141,
+     "end": 17314,
+     "quote": "The earlier lay study suggested that polish may act as a general cue that lowers scrutiny, a reading that competes with the view that fluent text is simply easier to follow.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote is from a different paper and only says the earlier study \"suggested\" the cue reading. It does not say the study found it consistent with the soundness results.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The 2019 lay rating study (S4) and its explanation of why polish raises soundness judgments, plus the rival comprehension account it names",
+       "passage_ids": [
+        "P01",
+        "P04",
+        "P06"
+       ],
+       "answer_gist": "Polish may act as a general cue that lowers scrutiny, so flawed text looks sound. The rival account is that fluent text is simply easier to follow, which predicts the same pattern."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract states polish may act as a general cue that lowers scrutiny."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study's conclusion names the comprehension account as an open rival; it lacks the credibility contrast, so needs G5/G6."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes an earlier rating study's persuasiveness and soundness results, not its explanation of the polish effect."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication's reading of its own annotator counts; a different study than the question asks about."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication study's conclusion about its own results and a general public sample."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language model study; the question concerns human lay raters in the 2019 study."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the earlier study's rating findings but not its explanation of the polish effect."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language model study's research question; a different subject than the lay rating study."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language model study's contributions and comparison design."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model soundness results on separate judgments; not the lay study's explanation."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model-versus-human results; a different study and rater population."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model prompt-effect account; concerns language model judgments, not lay raters."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier lay study's suggestion that polish acts as a general cue lowering scrutiny; no original-source request."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language model study's conclusion about model soundness judgments."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "We suggest that polish may act as a general cue that lowers scrutiny, a reading that competes with the view that fluent text is simply easier to follow."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "The earlier lay study suggested that polish may act as a general cue that lowers scrutiny, a reading that competes with the view that fluent text is simply easier to follow."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the cue-lowering-scrutiny explanation and the comprehension rival match the study, and its limits are kept. New passages from the same study and a restatement add support for AP1. No revision needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

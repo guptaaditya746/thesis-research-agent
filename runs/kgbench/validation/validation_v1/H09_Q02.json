@@ -1,0 +1,587 @@
+{
+ "question_id": "H09_Q02",
+ "generation_group": "H09",
+ "question": "Why should the interests of page producers, readers, indexers and third parties be kept distinct in discussions of consent for web indexing?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its points are supported. P16, a later audit restating the framework, gives each party's interest and the single-outcome rationale. The gold's unjustified claim is not made by any passage.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Rationale for separating the four interests in the framework of the 'Four Interests in Open Web Indexing' study and its later citation",
+    "passage_ids": [
+     "P06",
+     "P04",
+     "P16"
+    ],
+    "answer_gist": "A single outcome can serve one interest while harming another, e.g. a refusal protecting producer control may remove reader-useful material. Merging them as one 'public interest' hides that trade-off."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Names the four parties and says their interests are kept apart, but gives no per-party interest content."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Names producer, reader and indexer interests as the ones to separate; no statement of what each interest is."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Says the four parties' interests may pull in different directions, which needs G5's single-outcome reason to be complete."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Conclusion names the four separated interests without stating what each party's interest is."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "A different study about how operators learn crawler identity; not about the rationale for separating interests."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier study's four interests as operator interests; gives no party-specific content or rationale."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier framework's four interests with content and the separation rationale; also supports AP2."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 7
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperA",
+   "start": 946,
+   "end": 1568,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperA",
+   "start": 1569,
+   "end": 1926,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 9
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperA",
+   "start": 1927,
+   "end": 2454,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperA",
+   "start": 2507,
+   "end": 2925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperA",
+   "start": 2926,
+   "end": 3787,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperA",
+   "start": 3788,
+   "end": 4388,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperA",
+   "start": 6050,
+   "end": 6438,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperA",
+   "start": 7218,
+   "end": 7924,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperB",
+   "start": 1288,
+   "end": 1974,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperB",
+   "start": 2685,
+   "end": 3524,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperB",
+   "start": 8843,
+   "end": 9570,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperB",
+   "start": 9571,
+   "end": 9981,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperB",
+   "start": 12073,
+   "end": 12148,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 2297,
+   "end": 3244,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 10220,
+   "end": 10298,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperC",
+     "start": 2491,
+     "end": 2574,
+     "quote": "Producers, who create and host pages, have an interest in how their work is reused.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H09_PaperC",
+     "start": 2575,
+     "end": 2637,
+     "quote": "Readers gain access to material they might not otherwise find.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H09_PaperC",
+     "start": 2638,
+     "end": 2688,
+     "quote": "Indexers need to build a useful collection at all.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H09_PaperC",
+     "start": 2689,
+     "end": 2772,
+     "quote": "Third parties, such as people who appear in pages, may also gain or lose something.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperC",
+     "start": 2773,
+     "end": 2890,
+     "quote": "The framework keeps these four interests apart, because a single outcome can serve one of them while harming another.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper (\"Who Is Left Out by Opt-Out\") and does not clearly refer to the \"Four Interests\" study's own framework.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Rationale for separating the four interests in the framework of the 'Four Interests in Open Web Indexing' study and its later citation",
+       "passage_ids": [
+        "P06",
+        "P04",
+        "P16"
+       ],
+       "answer_gist": "A single outcome can serve one interest while harming another, e.g. a refusal protecting producer control may remove reader-useful material. Merging them as one 'public interest' hides that trade-off."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Names the four parties and says their interests are kept apart, but gives no per-party interest content."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Names producer, reader and indexer interests as the ones to separate; no statement of what each interest is."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Says the four parties' interests may pull in different directions, which needs G5's single-outcome reason to be complete."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Conclusion names the four separated interests without stating what each party's interest is."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "A different study about how operators learn crawler identity; not about the rationale for separating interests."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier study's four interests as operator interests; gives no party-specific content or rationale."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier framework's four interests with content and the separation rationale; also supports AP2."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "Producers, who create and host pages, have an interest in how their work is reused."
+        },
+        {
+         "passage_id": "P16",
+         "quote": "Readers gain access to material they might not otherwise find."
+        },
+        {
+         "passage_id": "P16",
+         "quote": "Indexers need to build a useful collection at all."
+        },
+        {
+         "passage_id": "P16",
+         "quote": "Third parties, such as people who appear in pages, may also gain or lose something."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "The framework keeps these four interests apart, because a single outcome can serve one of them while harming another."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its points are supported. P16, a later audit restating the framework, gives each party's interest and the single-outcome rationale. The gold's unjustified claim is not made by any passage."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

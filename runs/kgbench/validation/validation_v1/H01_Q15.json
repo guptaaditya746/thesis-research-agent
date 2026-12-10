@@ -1,0 +1,526 @@
+{
+ "question_id": "H01_Q15",
+ "generation_group": "H01",
+ "question": "On clinical guideline sections with four or more topics, how does recall on minor-topic queries compare between late-interaction and single-vector retrieval?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold's numbers (58.3 % vs 25.0 %) match the same study's table and are correctly stated. Other passages are other studies or overall recall. The gold omits the single-collection, partly documented annotation limit, so a qualification should be added.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Topic Count and Pooled Retrieval on Clinical Guideline Sections (S3), minor-topic recall on four-or-more-topic sections",
+    "passage_ids": [
+     "P11",
+     "P12"
+    ],
+    "answer_gist": "Late-interaction scorer reached 58.3% minor-topic recall versus 25.0% for the single-vector scorer, a 33.3-point gap."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (Harbor Passage Set), with its own multi-topic definition and numbers."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of the earlier Harbor passage study, not the clinical guideline study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Single-topic results from the earlier Harbor passage study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Multi-topic recall from the earlier study; different collection and numbers."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discussion of the earlier passage study; mechanism is an untested inference."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study states the gap was widest on minor-topic queries in the most multi-topic group, but gives no figures; also notes single-collection limit."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study and subset, but overall recall rather than minor-topic recall."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses overall recall trends across subsets, not minor-topic recall."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cites the earlier study's overall numbers; the minor-topic pattern is a qualitative inference without figures."
+  },
+  {
+   "passage_id": "P14",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Limits the result to one collection with partly documented annotation, which the gold omits."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on a policy briefing corpus with cluster pooling."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier Harbor passage study; not the clinical guideline comparison."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports overall recall gains (7.5 to 22.6 points), not minor-topic recall; notes single-collection limit."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 1627,
+   "end": 2272,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 4440,
+   "end": 4736,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 4737,
+   "end": 5009,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 7530,
+   "end": 8340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperB",
+   "start": 79,
+   "end": 980,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperB",
+   "start": 2001,
+   "end": 2346,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperB",
+   "start": 2369,
+   "end": 2766,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperB",
+   "start": 3968,
+   "end": 4323,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 8
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 4324,
+   "end": 4834,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 4981,
+   "end": 5335,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 2
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperB",
+   "start": 5336,
+   "end": 5926,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperB",
+   "start": 6259,
+   "end": 6973,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperB",
+   "start": 7548,
+   "end": 8098,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 5
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 1954,
+   "end": 2356,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 2742,
+   "end": 3033,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P19": {
+   "paper": "H01_PaperC",
+   "start": 10705,
+   "end": 10776,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "qualifications",
+   "problem": "The gold omits that the minor-topic result comes from a single clinical guideline collection with partly documented topic annotation, a limit a correct answer should state (P06, P14).",
+   "proposed_text": "QL2: The 58.3 % versus 25.0 % minor-topic figures come from one clinical guideline collection (Regional Clinic Guideline Set) whose topic annotation is only partly documented, so the trend is not established on other collections."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Topic Count and Pooled Retrieval on Clinical Guideline Sections (S3), minor-topic recall on four-or-more-topic sections",
+       "passage_ids": [
+        "P11",
+        "P12"
+       ],
+       "answer_gist": "Late-interaction scorer reached 58.3% minor-topic recall versus 25.0% for the single-vector scorer, a 33.3-point gap."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (Harbor Passage Set), with its own multi-topic definition and numbers."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of the earlier Harbor passage study, not the clinical guideline study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Single-topic results from the earlier Harbor passage study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Multi-topic recall from the earlier study; different collection and numbers."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discussion of the earlier passage study; mechanism is an untested inference."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study states the gap was widest on minor-topic queries in the most multi-topic group, but gives no figures; also notes single-collection limit."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study and subset, but overall recall rather than minor-topic recall."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses overall recall trends across subsets, not minor-topic recall."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cites the earlier study's overall numbers; the minor-topic pattern is a qualitative inference without figures."
+      },
+      {
+       "passage_id": "P14",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Limits the result to one collection with partly documented annotation, which the gold omits."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on a policy briefing corpus with cluster pooling."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier Harbor passage study; not the clinical guideline comparison."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports overall recall gains (7.5 to 22.6 points), not minor-topic recall; notes single-collection limit."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold omits that the minor-topic result comes from a single clinical guideline collection with partly documented topic annotation, a limit a correct answer should state (P06, P14).",
+       "proposed_text": "QL2: The 58.3 % versus 25.0 % minor-topic figures come from one clinical guideline collection (Regional Clinic Guideline Set) whose topic annotation is only partly documented, so the trend is not established on other collections."
+      }
+     ],
+     "decision_reason": "The gold's numbers (58.3 % vs 25.0 %) match the same study's table and are correctly stated. Other passages are other studies or overall recall. The gold omits the single-collection, partly documented annotation limit, so a qualification should be added."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

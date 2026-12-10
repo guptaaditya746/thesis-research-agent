@@ -1,0 +1,620 @@
+{
+ "question_id": "H09_Q06",
+ "generation_group": "H09",
+ "question": "Do published opt-out signals ever treat different kinds of material on the same site differently, and how would such a signal be classified?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct. Its single news-site example stands, and no new passage names that site. Two passages support the classification point AP2 from the same study or a restatement, so they can be added. The gold's qualification that the sample has one example still holds.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Whether published opt-out signals can treat different kinds of material on one site differently, and how such a signal is classified in the framework",
+    "passage_ids": [
+     "P05",
+     "P11"
+    ],
+    "answer_gist": "Yes. A purpose-scoped refusal allows collection for some uses and refuses others. One regional news site allowed headlines but refused full article text, and was classed as purpose-scoped."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study's table classes headlines-allowed, full-text-refused as a purpose-scoped refusal."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Later paper restates the purpose-scoped definition; classing the news file needs G6 and G7."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different audit of site size and language; applies categories but reports no purpose-scoped example."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperA",
+   "start": 1569,
+   "end": 1926,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperA",
+   "start": 2507,
+   "end": 2925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 7
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperA",
+   "start": 3788,
+   "end": 4388,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperA",
+   "start": 4429,
+   "end": 4873,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperA",
+   "start": 4874,
+   "end": 4970,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperA",
+   "start": 4971,
+   "end": 5342,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperA",
+   "start": 5343,
+   "end": 6049,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperA",
+   "start": 6050,
+   "end": 6438,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperA",
+   "start": 7218,
+   "end": 7924,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperA",
+   "start": 7925,
+   "end": 8425,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperA",
+   "start": 10221,
+   "end": 10894,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperB",
+   "start": 1288,
+   "end": 1974,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 10
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperB",
+   "start": 1975,
+   "end": 2653,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperB",
+   "start": 2685,
+   "end": 3524,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperB",
+   "start": 3525,
+   "end": 3919,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 1577,
+   "end": 1888,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P19": {
+   "paper": "H09_PaperC",
+   "start": 5115,
+   "end": 5367,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P20": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P21": {
+   "paper": "H09_PaperC",
+   "start": 8586,
+   "end": 9250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperA",
+     "start": 5216,
+     "end": 5342,
+     "quote": "| Purpose-scoped refusal | allows collection for some uses and refuses others | headlines allowed, full article text refused |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperB",
+     "start": 3042,
+     "end": 3214,
+     "quote": "The earlier study reports that a blanket refusal asks that a whole site be skipped, and that a purpose-scoped refusal allows collection for some uses while refusing others.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H09:E046",
+     "paper": "H09_PaperA",
+     "start": 7990,
+     "end": 8074,
+     "quote": "Its policy file allowed its headlines to be collected and refused full article text.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "gold_evidence": "H09:E047",
+     "paper": "H09_PaperA",
+     "start": 8075,
+     "end": 8134,
+     "quote": "The coders placed this file in the purpose-scoped category.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Whether published opt-out signals can treat different kinds of material on one site differently, and how such a signal is classified in the framework",
+       "passage_ids": [
+        "P05",
+        "P11"
+       ],
+       "answer_gist": "Yes. A purpose-scoped refusal allows collection for some uses and refuses others. One regional news site allowed headlines but refused full article text, and was classed as purpose-scoped."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's table classes headlines-allowed, full-text-refused as a purpose-scoped refusal."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Later paper restates the purpose-scoped definition; classing the news file needs G6 and G7."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different audit of site size and language; applies categories but reports no purpose-scoped example."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "| Purpose-scoped refusal | allows collection for some uses and refuses others | headlines allowed, full article text refused |"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "The earlier study reports that a blanket refusal asks that a whole site be skipped, and that a purpose-scoped refusal allows collection for some uses while refusing others."
+        },
+        {
+         "passage_id": "G6",
+         "quote": ""
+        },
+        {
+         "passage_id": "G7",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct. Its single news-site example stands, and no new passage names that site. Two passages support the classification point AP2 from the same study or a restatement, so they can be added. The gold's qualification that the sample has one example still holds."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

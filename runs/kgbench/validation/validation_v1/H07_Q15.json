@@ -1,0 +1,542 @@
+{
+ "question_id": "H07_Q15",
+ "generation_group": "H07",
+ "question": "Could a neural sentence classifier's weaker precision on some relation types reflect how few labelled sentences it was trained on, rather than what the extraction task demands?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct. The study's own Table 2 (P10) gives the neural classifier's lower applies and concerns precision, which supports AP1 as a second source. No new passage bears on AP2 or the untested-hypothesis qualification.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The relation-types extraction study (S2): whether the neural classifier's weakness on applies and concerns stems from its 300-sentence training set",
+    "passage_ids": [
+     "P14",
+     "P12"
+    ],
+    "answer_gist": "Possibly, but untested. The study offers only a hypothesis that the 300-sentence training set may cause the weakness; the training set was never varied, so the question stays open."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's table gives neural precision 80.0 vs 85.0 on applies and 70.0 vs 75.0 on concerns."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "A different study (S1) restating the hybrid's precision; no neural-versus-rule comparison on applies or concerns."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limitations of a different study (S1); cites reports precision but not the neural classifier's applies or concerns results."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperB",
+   "start": 77,
+   "end": 1145,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperB",
+   "start": 2851,
+   "end": 3167,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperB",
+   "start": 3168,
+   "end": 3580,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperB",
+   "start": 3634,
+   "end": 4166,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperB",
+   "start": 5300,
+   "end": 5984,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperB",
+   "start": 7136,
+   "end": 7714,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperB",
+   "start": 7715,
+   "end": 8392,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperB",
+   "start": 8880,
+   "end": 9031,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperB",
+   "start": 9032,
+   "end": 9224,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperB",
+   "start": 9225,
+   "end": 9534,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperB",
+   "start": 9535,
+   "end": 10163,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 10164,
+   "end": 10664,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 11625,
+   "end": 12193,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 13189,
+   "end": 13954,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperB",
+   "start": 13955,
+   "end": 14522,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperB",
+   "start": 15637,
+   "end": 16400,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 7
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 2323,
+   "end": 2631,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 10
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 10549,
+   "end": 11074,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 11703,
+   "end": 11774,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 9396,
+     "end": 9469,
+     "quote": "| neural sentence classifier | 80.0 | -5.0 | 76.7 | +11.7 | 70.0 | -5.0 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote is an unlabeled table row. It does not show the precision metric, the applies or concerns relation types, or any comparison with the rule-based extractor.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The relation-types extraction study (S2): whether the neural classifier's weakness on applies and concerns stems from its 300-sentence training set",
+       "passage_ids": [
+        "P14",
+        "P12"
+       ],
+       "answer_gist": "Possibly, but untested. The study offers only a hypothesis that the 300-sentence training set may cause the weakness; the training set was never varied, so the question stays open."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's table gives neural precision 80.0 vs 85.0 on applies and 70.0 vs 75.0 on concerns."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "A different study (S1) restating the hybrid's precision; no neural-versus-rule comparison on applies or concerns."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limitations of a different study (S1); cites reports precision but not the neural classifier's applies or concerns results."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "| neural sentence classifier | 80.0 | -5.0 | 76.7 | +11.7 | 70.0 | -5.0 |"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct. The study's own Table 2 (P10) gives the neural classifier's lower applies and concerns precision, which supports AP1 as a second source. No new passage bears on AP2 or the untested-hypothesis qualification."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,568 @@
+{
+ "question_id": "H09_Q25",
+ "generation_group": "H09",
+ "question": "Does 'Indexing Without Asking: How Operators Learn Who Crawls Them' describe the categories of 'Four Interests in Open Web Indexing: Toward a Framework for Consent' accurately, and what does it add to them?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the earlier framework's three categories are described accurately by gold evidence (AP1-AP3 unaffected). New same-study passages restate and extend the contribution (crawler-identity routes, publisher vs small-site difference, starting codes), supporting AP4 and adding a descriptive-only limit on the group comparison.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "comparison",
+  "interpretations": [
+   {
+    "scope": "How Indexing Without Asking describes the Four Interests framework's categories, and what it adds to them",
+    "passage_ids": [
+     "P01",
+     "P03",
+     "P07",
+     "P11",
+     "P08",
+     "P09",
+     "P14"
+    ],
+    "answer_gist": "Its account of the blanket, path-scoped and purpose-scoped categories matches the earlier paper, though it calls the four interests operators' interests. It adds the operator-side question of crawler identity."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Abstract of the earlier framework paper; it describes that study, not the later study's account."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of the earlier framework paper; the question asks about the later study's description."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines the three categories in the earlier framework paper; duplicates gold G2-G4 rather than the later study."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Elaborates the earlier framework's categories; it is not the later study's description."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the earlier framework paper, not the later study."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "Same later study; states publisher vs small-site crawler-naming difference and earlier interests as starting codes, jointly with G5."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "Same later study; frames the operator-side crawler-identity question it addresses, but gives no account of routes."
+  },
+  {
+   "passage_id": "P13",
+   "label": "adds_qualification",
+   "point": "AP4",
+   "reason": "Same later study; the publisher vs small-site difference is only a description of these 24 interviews, with no wider rates."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "Same later study; states the publisher vs small-site difference and hosting-dashboard learning, jointly with G5."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reference-list entry for the earlier framework paper; no content about the later study's account."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "Third paper restating the later study's finding that small-operator opt-out pattern is located in how operators learn crawlers."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Third paper describing the earlier framework's interests; not the later study's account."
+  },
+  {
+   "passage_id": "P18",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "Third paper accurately restating the later study's account of crawler-name learning and small-site opt-out reasoning, with its limits."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reference-list entry for the earlier framework paper."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reference-list entry for the later study; no content about it."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperA",
+   "start": 946,
+   "end": 1568,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperA",
+   "start": 2926,
+   "end": 3787,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperA",
+   "start": 4429,
+   "end": 4873,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperA",
+   "start": 4971,
+   "end": 5342,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperA",
+   "start": 5343,
+   "end": 6049,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperB",
+   "start": 76,
+   "end": 1267,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperB",
+   "start": 1288,
+   "end": 1974,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperB",
+   "start": 1975,
+   "end": 2653,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperB",
+   "start": 2685,
+   "end": 3524,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperB",
+   "start": 5474,
+   "end": 5877,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperB",
+   "start": 9982,
+   "end": 10779,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperB",
+   "start": 11269,
+   "end": 12057,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperB",
+   "start": 12073,
+   "end": 12148,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 1011,
+   "end": 1576,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 2297,
+   "end": 3244,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 9
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 3245,
+   "end": 4093,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P19": {
+   "paper": "H09_PaperC",
+   "start": 10220,
+   "end": 10298,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 8
+   }
+  },
+  "P20": {
+   "paper": "H09_PaperC",
+   "start": 10299,
+   "end": 10370,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP4",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperB",
+     "start": 11414,
+     "end": 11593,
+     "quote": "Publishers were much more able to name visiting crawlers than small-site operators, and the small-site operators who could name one had mostly learned it from a hosting dashboard.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "paper": "H09_PaperB",
+     "start": 540,
+     "end": 602,
+     "quote": "using the interests of an earlier framework as starting codes.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    },
+    {
+     "gold_evidence": "H09:E066",
+     "paper": "H09_PaperB",
+     "start": 2342,
+     "end": 2574,
+     "quote": "The contribution is an account of the routes by which operators learn crawler identities, a description of how those routes differ between two kinds of operator, and a tentative reading of what the differences may mean for opt-outs.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "comparison",
+     "interpretations": [
+      {
+       "scope": "How Indexing Without Asking describes the Four Interests framework's categories, and what it adds to them",
+       "passage_ids": [
+        "P01",
+        "P03",
+        "P07",
+        "P11",
+        "P08",
+        "P09",
+        "P14"
+       ],
+       "answer_gist": "Its account of the blanket, path-scoped and purpose-scoped categories matches the earlier paper, though it calls the four interests operators' interests. It adds the operator-side question of crawler identity."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Abstract of the earlier framework paper; it describes that study, not the later study's account."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of the earlier framework paper; the question asks about the later study's description."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines the three categories in the earlier framework paper; duplicates gold G2-G4 rather than the later study."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Elaborates the earlier framework's categories; it is not the later study's description."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the earlier framework paper, not the later study."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "Same later study; states publisher vs small-site crawler-naming difference and earlier interests as starting codes, jointly with G5."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "Same later study; frames the operator-side crawler-identity question it addresses, but gives no account of routes."
+      },
+      {
+       "passage_id": "P13",
+       "label": "adds_qualification",
+       "point": "AP4",
+       "reason": "Same later study; the publisher vs small-site difference is only a description of these 24 interviews, with no wider rates."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "Same later study; states the publisher vs small-site difference and hosting-dashboard learning, jointly with G5."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reference-list entry for the earlier framework paper; no content about the later study's account."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "Third paper restating the later study's finding that small-operator opt-out pattern is located in how operators learn crawlers."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Third paper describing the earlier framework's interests; not the later study's account."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "Third paper accurately restating the later study's account of crawler-name learning and small-site opt-out reasoning, with its limits."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reference-list entry for the earlier framework paper."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reference-list entry for the later study; no content about it."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP4",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "Publishers were much more able to name visiting crawlers than small-site operators, and the small-site operators who could name one had mostly learned it from a hosting dashboard."
+        },
+        {
+         "passage_id": "P08",
+         "quote": "using the interests of an earlier framework as starting codes."
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the earlier framework's three categories are described accurately by gold evidence (AP1-AP3 unaffected). New same-study passages restate and extend the contribution (crawler-identity routes, publisher vs small-site difference, starting codes), supporting AP4 and adding a descriptive-only limit on the group comparison."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

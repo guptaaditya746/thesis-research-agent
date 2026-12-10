@@ -1,0 +1,712 @@
+{
+ "question_id": "H07_Q20",
+ "generation_group": "H07",
+ "question": "How do a language model alone, keyword retrieval followed by a language model, and a path-grounded language model compare on indirect literature questions, and how was each answer graded?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold's correctness figures and grading rule are supported by the paper, and Table 1 gives a second source for AP2. But the question asks how the systems compare, and the study also reports indirect unsupported-claim rates the gold omits. The gold also lacks the causal and missing-edge limits.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The language-model paper's comparison of three answer systems on 30 indirect questions, including how answers were graded",
+    "passage_ids": [
+     "P03",
+     "P08",
+     "P12",
+     "P13",
+     "P14"
+    ],
+    "answer_gist": "Correct on indirect questions: LM alone 46.7%, keyword then LM 53.3%, graph-grounded 80.0%. Unsupported claims: 63.3%, 43.3%, 16.7%. Two blinded graders scored each answer."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes keyword-user behaviour in the earlier 2019 browsing study, not this paper's comparison."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Restates blinded two-grader scoring, but adds that path citation cannot be separated from the prompt restriction; gold lacks this limit."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports the 2019 browser study's figures (72.5% vs 37.5%), a different study and system."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Gives direct-question results; the question and gold concern indirect questions."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Table 1 gives the same study's indirect correctness figures: 46.7, 53.3 and 80.0."
+  },
+  {
+   "passage_id": "P13",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Gives indirect unsupported-claim rates for all three systems; the comparison includes this outcome, which gold omits."
+  },
+  {
+   "passage_id": "P14",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Table 2 repeats the indirect unsupported-claim comparison; gold omits this outcome."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Missing edge still yielded a flagged answer; the correctness figure does not cover missing relations."
+  },
+  {
+   "passage_id": "P18",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States that whether path citation causes the gain is open; gold lacks this causal limit."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 9327,
+   "end": 9951,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperB",
+   "start": 16416,
+   "end": 16502,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperC",
+   "start": 76,
+   "end": 932,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperC",
+   "start": 953,
+   "end": 1353,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperC",
+   "start": 1354,
+   "end": 1714,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 7
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperC",
+   "start": 2632,
+   "end": 2754,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperC",
+   "start": 4007,
+   "end": 4455,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperC",
+   "start": 4825,
+   "end": 5236,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperC",
+   "start": 5252,
+   "end": 5644,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperC",
+   "start": 5849,
+   "end": 6154,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperC",
+   "start": 6155,
+   "end": 6662,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperC",
+   "start": 6663,
+   "end": 7096,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperC",
+   "start": 7305,
+   "end": 7613,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperC",
+   "start": 7614,
+   "end": 7905,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 9341,
+   "end": 9639,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 9659,
+   "end": 10231,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 11093,
+   "end": 11599,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 11615,
+   "end": 11702,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P19"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.reference_answer",
+   "problem": "The question asks how the three systems compare and how answers were graded. The answer gives only indirect correctness and omits the unsupported-claim comparison that the same study reports and that the grading flags.",
+   "proposed_text": "...On indirect questions the graph-grounded system was correct in 80.0 % of cases, against 46.7 % for the language model alone and 53.3 % with keyword retrieval, and unsupported claims occurred in 16.7 %, 63.3 % and 43.3 % of answers respectively."
+  },
+  {
+   "target": "gold.points (new point AP3)",
+   "problem": "No point covers the indirect unsupported-claim comparison. P13 states it for all three systems, and P14 repeats it in table form. Both are new evidence, so this point needs them added to the gold evidence.",
+   "proposed_text": "AP3: On indirect questions, unsupported claims occurred in 63.3 % of answers from the language model alone, 43.3 % with keyword retrieval and 16.7 % with the graph-grounded system. Evidence: P13 (add as gold evidence); P14 optional."
+  },
+  {
+   "target": "gold.qualifications",
+   "problem": "The gold states no limits. The study says the design cannot show that path citation alone caused the gain (P03, P18), and the correctness figure does not show behaviour when the graph lacks a needed relation, where the system still gave a flagged, unsupported link (P17).",
+   "proposed_text": "The design cannot separate path citation from the prompt restriction, so the gain is not shown to come from path citation alone. The indirect correctness figure does not cover questions where the graph lacks a needed relation; in one such case the system still gave a link that graders flagged as unsupported."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The language-model paper's comparison of three answer systems on 30 indirect questions, including how answers were graded",
+       "passage_ids": [
+        "P03",
+        "P08",
+        "P12",
+        "P13",
+        "P14"
+       ],
+       "answer_gist": "Correct on indirect questions: LM alone 46.7%, keyword then LM 53.3%, graph-grounded 80.0%. Unsupported claims: 63.3%, 43.3%, 16.7%. Two blinded graders scored each answer."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes keyword-user behaviour in the earlier 2019 browsing study, not this paper's comparison."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Says path citation cannot be separated from the prompt restriction, a causal limit the gold omits; grading is only restated."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the 2019 browser study's figures (72.5% vs 37.5%), a different study and system."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Gives direct-question results; the question and gold concern indirect questions."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Table 1 gives the same study's indirect correctness figures: 46.7, 53.3 and 80.0."
+      },
+      {
+       "passage_id": "P13",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Gives indirect unsupported-claim rates (63.3, 43.3, 16.7%) for the three systems, a comparison the gold leaves out."
+      },
+      {
+       "passage_id": "P14",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Table 2 gives the same unsupported-claim comparison on indirect questions, which the gold omits."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "A missing graph edge still produced a flagged answer, so the correctness figure does not cover missing relations; gold lacks this limit."
+      },
+      {
+       "passage_id": "P18",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States that whether path citation causes the gain remains open, a limit the gold lacks."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "| language model without retrieval | 86.7 | – | 46.7 | – |"
+        },
+        {
+         "passage_id": "P11",
+         "quote": "| keyword retrieval then language model | 83.3 | -3.4 | 53.3 | +6.6 |"
+        },
+        {
+         "passage_id": "P11",
+         "quote": "| graph-grounded language model | 90.0 | +3.3 | 80.0 | +33.3 |"
+        }
+       ]
+      },
+      {
+       "point": "new unsupported-claim comparison on indirect questions",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "On indirect questions they occurred in 63.3 % of answers from the language model alone, 43.3 % with keyword retrieval and 16.7 % with the graph-grounded system."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "gold.reference_answer",
+       "problem": "The question asks how the three systems compare, but the answer gives only correctness on indirect questions. It omits the unsupported-claim rates on indirect questions, which the same study reports.",
+       "proposed_text": "...On indirect questions unsupported claims occurred in 63.3 % of answers from the language model alone, 43.3 % with keyword retrieval and 16.7 % with the graph-grounded system."
+      },
+      {
+       "target": "gold.points",
+       "problem": "No point covers the unsupported-claim comparison, which the grading description and the question's comparison both involve.",
+       "proposed_text": "AP3: On indirect questions, unsupported claims occurred in 63.3 % of answers from the language model alone, 43.3 % with keyword retrieval and 16.7 % with the graph-grounded system. Evidence: P13 (new) (or G-equivalent table)."
+      },
+      {
+       "target": "gold.qualifications",
+       "problem": "The gold draws no limits, but the study says the design cannot show that path citation caused the gain, and that the correctness figure does not cover cases where the graph lacks a needed edge.",
+       "proposed_text": "The gain is not shown to be caused by path citation alone, since the design cannot separate that from the prompt restriction. The indirect figure does not show behaviour when the graph lacks a needed relation; in one such case the system still gave a flagged, unsupported link."
+      }
+     ],
+     "decision_reason": "The gold's correctness figures and grading description are supported by the paper, and Table 1 adds a second source for AP2. However, the question also asks how the systems compare, and the study reports indirect unsupported-claim rates the gold omits. It also lacks the causal and missing-edge limits."
+    },
+    "fails": [
+     "new_evidence point 'new unsupported-claim comparison on indirect questions' is not a gold point id",
+     "new_evidence passage P13 is not labelled supports_point or supports_point_jointly",
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes keyword-user behaviour in the earlier 2019 browsing study, not this paper's comparison."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Restates blinded two-grader scoring, but adds that path citation cannot be separated from the prompt restriction; gold lacks this limit."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the 2019 browser study's figures (72.5% vs 37.5%), a different study and system."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Gives direct-question results; the question and gold concern indirect questions."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Table 1 gives the same study's indirect correctness figures: 46.7, 53.3 and 80.0."
+      },
+      {
+       "passage_id": "P13",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Gives indirect unsupported-claim rates for all three systems; the comparison includes this outcome, which gold omits."
+      },
+      {
+       "passage_id": "P14",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Table 2 repeats the indirect unsupported-claim comparison; gold omits this outcome."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Missing edge still yielded a flagged answer; the correctness figure does not cover missing relations."
+      },
+      {
+       "passage_id": "P18",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States that whether path citation causes the gain is open; gold lacks this causal limit."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.reference_answer",
+       "problem": "The question asks how the three systems compare and how answers were graded. The answer gives only indirect correctness and omits the unsupported-claim comparison that the same study reports and that the grading flags.",
+       "proposed_text": "...On indirect questions the graph-grounded system was correct in 80.0 % of cases, against 46.7 % for the language model alone and 53.3 % with keyword retrieval, and unsupported claims occurred in 16.7 %, 63.3 % and 43.3 % of answers respectively."
+      },
+      {
+       "target": "gold.points (new point AP3)",
+       "problem": "No point covers the indirect unsupported-claim comparison. P13 states it for all three systems, and P14 repeats it in table form. Both are new evidence, so this point needs them added to the gold evidence.",
+       "proposed_text": "AP3: On indirect questions, unsupported claims occurred in 63.3 % of answers from the language model alone, 43.3 % with keyword retrieval and 16.7 % with the graph-grounded system. Evidence: P13 (add as gold evidence); P14 optional."
+      },
+      {
+       "target": "gold.qualifications",
+       "problem": "The gold states no limits. The study says the design cannot show that path citation alone caused the gain (P03, P18), and the correctness figure does not show behaviour when the graph lacks a needed relation, where the system still gave a flagged, unsupported link (P17).",
+       "proposed_text": "The design cannot separate path citation from the prompt restriction, so the gain is not shown to come from path citation alone. The indirect correctness figure does not cover questions where the graph lacks a needed relation; in one such case the system still gave a link that graders flagged as unsupported."
+      }
+     ],
+     "decision_reason": "The gold's correctness figures and grading rule are supported by the paper, and Table 1 gives a second source for AP2. But the question asks how the systems compare, and the study also reports indirect unsupported-claim rates the gold omits. The gold also lacks the causal and missing-edge limits."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

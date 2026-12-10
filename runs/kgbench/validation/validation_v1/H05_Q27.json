@@ -1,0 +1,881 @@
+{
+ "question_id": "H05_Q27",
+ "generation_group": "H05",
+ "question": "What kinds of gaps in a methods section can stop an independent researcher from rebuilding a headline value?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is sound and its points are supported. New passages from the same two studies, and restatements of them, add support for the parameter, processing-order, environment and variable-mapping points. No gold change is needed; the sign-convention, seed and convergence points gained no new support.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Kinds of methods-text gaps that stop an independent rebuild of a headline value, across the reruns audit and the reconstruction study",
+    "passage_ids": [
+     "P01",
+     "P06",
+     "P20"
+    ],
+    "answer_gist": "Missing parameter settings behind the main estimate, missing order of processing steps, unstated variable-to-column mapping, and unstated sign conventions. Software versions are also raised but remain unresolved."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same rerun audit: most failed reruns trace to parameter choices and processing steps missing from the text."
+  },
+  {
+   "passage_id": "P02",
+   "label": "unclear",
+   "point": null,
+   "reason": "Defines fully described methods by listed elements; does not itself say these gaps block a rebuild."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same audit conclusion restated: failed reruns trace to parameter and processing gaps in the text, not missing code."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP8",
+   "reason": "Same declaration study: failed lock-file reruns came from OS and hardware although libraries were fixed."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP8",
+   "reason": "Same study: both lock-file failures had matching libraries; core count and image decoding caused the differences."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same reconstruction study: the parameter setting was the item most often missing in the lowest band; needs G12."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the 2018 audit's finding on missing parameter and processing gaps; the question does not ask for the original source."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP8",
+   "reason": "Restates the declaration study's system-layer reading; links to a lock-file failure example such as G8."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "unclear",
+   "point": null,
+   "reason": "Checklist criteria table; lists items without stating that missing items block rebuilds."
+  },
+  {
+   "passage_id": "P17",
+   "label": "unclear",
+   "point": null,
+   "reason": "Says the parameter and processing rows matter most, without stating that gaps there block rebuilds."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P22",
+   "label": "supports_point_jointly",
+   "point": "AP5",
+   "reason": "Cites the low-band article whose data lacked a variable mapping; joins with G16's mapping failure."
+  },
+  {
+   "passage_id": "P23",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P24",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 2073,
+   "end": 2613,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 4852,
+   "end": 5184,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 8394,
+   "end": 9105,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 11132,
+   "end": 11588,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperB",
+   "start": 3418,
+   "end": 4003,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperB",
+   "start": 4004,
+   "end": 4424,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 8501,
+   "end": 9157,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 3075,
+   "end": 3680,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 3681,
+   "end": 4255,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 5094,
+   "end": 6026,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 6027,
+   "end": 6332,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P18": {
+   "paper": "H05_PaperC",
+   "start": 6363,
+   "end": 6828,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P19": {
+   "paper": "H05_PaperC",
+   "start": 8831,
+   "end": 9006,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P20": {
+   "paper": "H05_PaperC",
+   "start": 9556,
+   "end": 10281,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 1
+   }
+  },
+  "P21": {
+   "paper": "H05_PaperC",
+   "start": 11963,
+   "end": 12634,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P22": {
+   "paper": "H05_PaperC",
+   "start": 12657,
+   "end": 13364,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P23": {
+   "paper": "H05_PaperC",
+   "start": 13383,
+   "end": 14049,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P24": {
+   "paper": "H08_PaperA",
+   "start": 2049,
+   "end": 2418,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H08_PaperA": "S3",
+  "H05_PaperA": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P03",
+  "P05",
+  "P06",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P18",
+  "P19",
+  "P20",
+  "P21",
+  "P22",
+  "P23",
+  "P24"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperA",
+     "start": 977,
+     "end": 1144,
+     "quote": "Most failed reruns appear to trace to parameter choices and processing steps missing from the text rather than to missing code, although the sample cannot settle this.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 1773,
+     "end": 2019,
+     "quote": "It also concluded that most failed reruns were traced to parameter choices and processing steps that the methods text left out, rather than to missing code, and it presented this as an inference from the sample rather than a demonstrated finding.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the omitted settings lie behind the main estimate specifically. The quote covers parameter choices and processing steps generally, and presents this as an inference.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 927,
+     "end": 1021,
+     "quote": "The item most often missing from that band was the parameter setting behind the main estimate.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H05:E100",
+     "paper": "H05_PaperC",
+     "start": 9557,
+     "end": 9706,
+     "quote": "In the low checklist band, the item most often missing was the parameter setting behind the main estimate, followed by the order of processing steps.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That omitted parameter settings can stop a rebuild from matching the published value. Quotes only say such settings are often missing.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperA",
+     "start": 1145,
+     "end": 1256,
+     "quote": "We suggest that journals ask authors to state parameter settings and processing order, not only software names.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That a missing processing order can stop a rerun from matching the published value. The quote only recommends reporting processing order, without stating this consequence.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP8",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperB",
+     "start": 955,
+     "end": 1150,
+     "quote": "Every failed lock-file rerun occurred in the newer operating system release, and the two failures we examined in detail came from the operating system and hardware rather than from the libraries.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "Does not state that library versions matched, nor the specific examples (core count, OS file-format decoding).",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP8",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperB",
+     "start": 8612,
+     "end": 8729,
+     "quote": "In both examples where a lock-file rerun failed, the library versions matched and the difference came from elsewhere.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H05_PaperB",
+     "start": 8730,
+     "end": 8825,
+     "quote": "The processor core count and the decoding of an image file format both sit below the libraries.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP8",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 2599,
+     "end": 2697,
+     "quote": "Its authors read a lock file as controlling the library layer but not the system layer beneath it.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "gold_evidence": "H05:E072",
+     "paper": "H05_PaperB",
+     "start": 7747,
+     "end": 7854,
+     "quote": "A simulation pipeline under a lock file failed in the newer release although every library version matched.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes do not name the specific causes, such as processor core count or OS file-format decoding.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP5",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 13166,
+     "end": 13275,
+     "quote": "The low-band article whose data came without a variable mapping shows the kind of gap a codebook would close.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "gold_evidence": "H05:E104",
+     "paper": "H05_PaperC",
+     "start": 10191,
+     "end": 10281,
+     "quote": "The first failed in mapping variables to data, and the second in reading the coefficients.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "Quotes do not clearly tie the \"first\" failing article to the low-band article whose data lacked a variable mapping.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Kinds of methods-text gaps that stop an independent rebuild of a headline value, across the reruns audit and the reconstruction study",
+       "passage_ids": [
+        "P01",
+        "P06",
+        "P20"
+       ],
+       "answer_gist": "Missing parameter settings behind the main estimate, missing order of processing steps, unstated variable-to-column mapping, and unstated sign conventions. Software versions are also raised but remain unresolved."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same rerun audit: most failed reruns trace to parameter choices and processing steps missing from the text."
+      },
+      {
+       "passage_id": "P02",
+       "label": "unclear",
+       "point": null,
+       "reason": "Defines fully described methods by listed elements; does not itself say these gaps block a rebuild."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same audit conclusion restated: failed reruns trace to parameter and processing gaps in the text, not missing code."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP8",
+       "reason": "Same declaration study: failed lock-file reruns came from OS and hardware although libraries were fixed."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP8",
+       "reason": "Same study: both lock-file failures had matching libraries; core count and image decoding caused the differences."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same reconstruction study: the parameter setting was the item most often missing in the lowest band; needs G12."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the 2018 audit's finding on missing parameter and processing gaps; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP8",
+       "reason": "Restates the declaration study's system-layer reading; links to a lock-file failure example such as G8."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "unclear",
+       "point": null,
+       "reason": "Checklist criteria table; lists items without stating that missing items block rebuilds."
+      },
+      {
+       "passage_id": "P17",
+       "label": "unclear",
+       "point": null,
+       "reason": "Says the parameter and processing rows matter most, without stating that gaps there block rebuilds."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "supports_point_jointly",
+       "point": "AP5",
+       "reason": "Cites the low-band article whose data lacked a variable mapping; joins with G16's mapping failure."
+      },
+      {
+       "passage_id": "P23",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P24",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Most failed reruns appear to trace to parameter choices and processing steps missing from the text rather than to missing code, although the sample cannot settle this."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "It also concluded that most failed reruns were traced to parameter choices and processing steps that the methods text left out, rather than to missing code, and it presented this as an inference from the sample rather than a demonstrated finding."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "The item most often missing from that band was the parameter setting behind the main estimate."
+        },
+        {
+         "passage_id": "G12",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "We suggest that journals ask authors to state parameter settings and processing order, not only software names."
+        }
+       ]
+      },
+      {
+       "point": "AP8",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "Every failed lock-file rerun occurred in the newer operating system release, and the two failures we examined in detail came from the operating system and hardware rather than from the libraries."
+        }
+       ]
+      },
+      {
+       "point": "AP8",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "In both examples where a lock-file rerun failed, the library versions matched and the difference came from elsewhere."
+        },
+        {
+         "passage_id": "P10",
+         "quote": "The processor core count and the decoding of an image file format both sit below the libraries."
+        }
+       ]
+      },
+      {
+       "point": "AP8",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "Its authors read a lock file as controlling the library layer but not the system layer beneath it."
+        },
+        {
+         "passage_id": "G8",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP5",
+       "items": [
+        {
+         "passage_id": "P22",
+         "quote": "The low-band article whose data came without a variable mapping shows the kind of gap a codebook would close."
+        },
+        {
+         "passage_id": "G16",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is sound and its points are supported. New passages from the same two studies, and restatements of them, add support for the parameter, processing-order, environment and variable-mapping points. No gold change is needed; the sign-convention, seed and convergence points gained no new support."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

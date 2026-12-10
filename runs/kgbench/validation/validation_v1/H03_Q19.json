@@ -1,0 +1,555 @@
+{
+ "question_id": "H03_Q19",
+ "generation_group": "H03",
+ "question": "How well does the split of function words from content words track the boundary between style and topic in masked text, and what does a function-word verifier's accuracy under topic matching imply about that split?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and sourced from the masking study. P15 restates the approximate split in the same study, giving a second route to AP1 that still needs G5 for the 13-point inference.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Masking-study reading: the function/content split as a working approximation, judged from the function-word verifier's 13-point topic-matching loss",
+    "passage_ids": [
+     "P14",
+     "P15"
+    ],
+    "answer_gist": "The split is only approximate. The function-word verifier's 13-point loss under topic matching suggests function words carry some topic information, so the split is not a clean style-topic separation."
+   },
+   {
+    "scope": "Topic-leakage study reading: the function-word verifier's smaller loss as evidence about subject information in function words",
+    "passage_ids": [
+     "P04",
+     "P05",
+     "P06"
+    ],
+    "answer_gist": "The function-word verifier lost less accuracy under matching than the character-trigram verifier. This fits a hypothesis that function words carry less subject information, but the study did not test it, so the split's fit is unresolved."
+   }
+  ],
+  "materially_different_answers": true,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Abstract reads the smaller function-word loss as a hypothesis-level signal; does not state the split claim with the 13.0 figure."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Gives the same study's figures (84.0 to 71.0, a 13-point loss); the approximation and inference need G4 and G5."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Notes the smaller function-word loss without the 13.0 figure or any claim that the split is approximate."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Offers an untested hypothesis that function words carry less subject information; a different reading from the gold's inference."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Conclusion treats the smaller function-word loss as an open hypothesis about subject information, not the split's approximation."
+  },
+  {
+   "passage_id": "P07",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Says masking may discard some style; overlaps the gold's content-word qualification (G3), so no new limit is added."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States the masked verifier may not measure style alone, a limit on how well the split tracks style that the gold lacks."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Restates that the function-word split is only approximate; the 13.0-point inference still comes from G5."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication on a municipal letter corpus, a different dataset from the forum study the question concerns."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 2137,
+   "end": 2579,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 4556,
+   "end": 5220,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 5221,
+   "end": 5574,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperA",
+   "start": 6671,
+   "end": 7170,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 5
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperA",
+   "start": 8180,
+   "end": 8870,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 9
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperB",
+   "start": 3196,
+   "end": 3660,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 3661,
+   "end": 4498,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 5732,
+   "end": 6421,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperB",
+   "start": 7662,
+   "end": 8191,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperB",
+   "start": 8746,
+   "end": 9399,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperB",
+   "start": 9823,
+   "end": 10472,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 2013,
+   "end": 2597,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 11794,
+     "end": 11890,
+     "quote": "The representation may also discard some style, and the function-word split is only approximate.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H03:E062",
+     "paper": "H03_PaperB",
+     "start": 10180,
+     "end": 10332,
+     "quote": "The earlier study's function-word verifier lost 13.0 points under topic matching, which we infer means that function words carry some topic information.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Masking-study reading: the function/content split as a working approximation, judged from the function-word verifier's 13-point topic-matching loss",
+       "passage_ids": [
+        "P14",
+        "P15"
+       ],
+       "answer_gist": "The split is only approximate. The function-word verifier's 13-point loss under topic matching suggests function words carry some topic information, so the split is not a clean style-topic separation."
+      },
+      {
+       "scope": "Topic-leakage study reading: the function-word verifier's smaller loss as evidence about subject information in function words",
+       "passage_ids": [
+        "P04",
+        "P05",
+        "P06"
+       ],
+       "answer_gist": "The function-word verifier lost less accuracy under matching than the character-trigram verifier. This fits a hypothesis that function words carry less subject information, but the study did not test it, so the split's fit is unresolved."
+      }
+     ],
+     "materially_different_answers": true,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Abstract reads the smaller function-word loss as a hypothesis-level signal; does not state the split claim with the 13.0 figure."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Gives the same study's figures (84.0 to 71.0, a 13-point loss); the approximation and inference need G4 and G5."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Notes the smaller function-word loss without the 13.0 figure or any claim that the split is approximate."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Offers an untested hypothesis that function words carry less subject information; a different reading from the gold's inference."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Conclusion treats the smaller function-word loss as an open hypothesis about subject information, not the split's approximation."
+      },
+      {
+       "passage_id": "P07",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Says masking may discard some style; overlaps the gold's content-word qualification (G3), so no new limit is added."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States the masked verifier may not measure style alone, a limit on how well the split tracks style that the gold lacks."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Restates that the function-word split is only approximate; the 13.0-point inference still comes from G5."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication on a municipal letter corpus, a different dataset from the forum study the question concerns."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The representation may also discard some style, and the function-word split is only approximate."
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and sourced from the masking study. P15 restates the approximate split in the same study, giving a second route to AP1 that still needs G5 for the 13-point inference."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

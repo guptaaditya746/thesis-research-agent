@@ -1,0 +1,1027 @@
+{
+ "question_id": "H04_Q03",
+ "generation_group": "H04",
+ "question": "How can prose style such as fluency and confidence be varied independently of the logical soundness of an argument in a rating experiment?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: each reasoning type appears in polished and plain prose with shared content. Passages P14, P15 and P09 restate the four-class design, and P19 and P03 support the shared-content point, so the evidence is extended without changing the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "General method for separating prose style from argument soundness in rating experiments, as described across the S3 and S1 papers",
+    "passage_ids": [
+     "P03",
+     "P06",
+     "P19"
+    ],
+    "answer_gist": "Write each argument in two styles: polished (fluent, confident, concrete examples) or plain (terse, flat). Keep the same logical content and inference within each reasoning condition, so only prose changes."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Describes four argument classes crossed with two topics, with polished and plain prose; the prose contrast is only partly spelled out."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "States reasoning and polish are varied independently in one experiment; does not say content is identical."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Table lists four classes, each with fluent/concrete or terse/flat prose for the same reasoning type."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the two-by-two design crossing soundness with fluent or terse prose; the question asks for method, not source."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Replication describes the same four classes, each with fluent or terse prose; the method applies generally."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication persuasiveness table over n=45; reports outcomes of a different experiment, not the design."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication soundness-share table; reports outcomes of a different experiment, not the design."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "States sound plain texts carry the same logic in terse prose, and unsound pairs differ only in prose."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model-rater experiment table with n=8; a different experiment with different raters."
+  },
+  {
+   "passage_id": "P21",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model-rater soundness table; a different experiment from the human rating design."
+  },
+  {
+   "passage_id": "P22",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P23",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 2171,
+   "end": 2674,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 8
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 2675,
+   "end": 3084,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 3130,
+   "end": 3624,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 3625,
+   "end": 4115,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 4496,
+   "end": 4919,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperA",
+   "start": 4948,
+   "end": 5466,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperA",
+   "start": 6129,
+   "end": 6861,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperA",
+   "start": 7440,
+   "end": 8029,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperA",
+   "start": 8703,
+   "end": 8893,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperA",
+   "start": 10207,
+   "end": 10377,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperA",
+   "start": 10646,
+   "end": 11137,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperA",
+   "start": 15287,
+   "end": 16042,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperB",
+   "start": 3216,
+   "end": 3807,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperB",
+   "start": 5458,
+   "end": 5656,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperB",
+   "start": 6713,
+   "end": 6891,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperC",
+   "start": 1176,
+   "end": 1927,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperC",
+   "start": 4233,
+   "end": 5081,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P20": {
+   "paper": "H04_PaperC",
+   "start": 7684,
+   "end": 7875,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P21": {
+   "paper": "H04_PaperC",
+   "start": 9903,
+   "end": 10074,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P22": {
+   "paper": "H04_PaperC",
+   "start": 15050,
+   "end": 15357,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P23": {
+   "paper": "H04_PaperC",
+   "start": 16617,
+   "end": 17139,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H04_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P10",
+  "P11",
+  "P13",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21",
+  "P22",
+  "P23"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 3350,
+     "end": 3495,
+     "quote": "Sound, polished texts have plausible premises and a conclusion that follows from them, written in fluent, confident prose with concrete examples.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H04_PaperB",
+     "start": 3496,
+     "end": 3599,
+     "quote": "Sound, plain texts have plausible premises and a conclusion that follows, written in terse, flat prose.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H04_PaperB",
+     "start": 3600,
+     "end": 3709,
+     "quote": "Unsound, polished texts contain one identifiable unsupported inference hidden behind fluent, confident prose.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H04_PaperB",
+     "start": 3710,
+     "end": 3807,
+     "quote": "Unsound, plain texts contain the same kind of unsupported inference, stated in terse, flat prose.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quotes come from a different paper, a replication, not the original study. They also never mention four argument classes or each reasoning type in both versions.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 7499,
+     "end": 7589,
+     "quote": "| sound, polished | premises plausible; conclusion follows | fluent, confident, concrete |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H04_PaperA",
+     "start": 7659,
+     "end": 7733,
+     "quote": "| sound, plain | premises plausible; conclusion follows | terse and flat |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H04_PaperA",
+     "start": 7799,
+     "end": 7878,
+     "quote": "| unsound, polished | one unsupported inference | fluent, confident, concrete |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H04_PaperA",
+     "start": 7919,
+     "end": 7982,
+     "quote": "| unsound, plain | one unsupported inference | terse and flat |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes show only two reasoning types (sound, unsound), not the four argument classes the point claims.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 1500,
+     "end": 1687,
+     "quote": "An earlier study examined this question with a two-by-two rating design that crossed argument soundness with polish, meaning fluent and confident prose against terse prose, in two topics.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote describes a different earlier study with two topics, not the four argument classes of \"Polish and Reasoning in Lay Judgments.\" Nothing ties it to the cited study's design.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 4522,
+     "end": 4581,
+     "quote": "Sound plain texts have the same logic in terse, flat prose.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H04_PaperC",
+     "start": 4788,
+     "end": 4924,
+     "quote": "Because the unsound pair shares its inference, a difference between them can be attributed to prose rather than to a different argument.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The point is the named study's own design, but both quotes come from a different paper. Neither describes polished and plain versions sharing content in the named study.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 2777,
+     "end": 2855,
+     "quote": "an experiment that varies reasoning and polish independently across two topics",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E021",
+     "paper": "H04_PaperA",
+     "start": 5292,
+     "end": 5395,
+     "quote": "The polished and plain versions of each reasoning type share the same content and differ only in prose.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "General method for separating prose style from argument soundness in rating experiments, as described across the S3 and S1 papers",
+       "passage_ids": [
+        "P03",
+        "P06",
+        "P19"
+       ],
+       "answer_gist": "Write each argument in two styles: polished (fluent, confident, concrete examples) or plain (terse, flat). Keep the same logical content and inference within each reasoning condition, so only prose changes."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Describes the 2x2 design: four argument classes crossed with topics, with polished and plain prose."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "States that reasoning and polish are varied independently; does not say content is identical."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Table lays out four classes, each with fluent/concrete or terse/flat prose versions."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the 2x2 design crossing soundness with polish; the question asks about method, not source."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Replication describes the same four classes, with fluent or terse prose for each reasoning type."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "States sound and unsound pairs share their logic or inference and differ only in prose."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P23",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "Sound, polished texts have plausible premises and a conclusion that follows from them, written in fluent, confident prose with concrete examples."
+        },
+        {
+         "passage_id": "P15",
+         "quote": "Unsound, plain texts contain the same kind of unsupported inference, stated in terse, flat prose."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "fluent, confident, concrete"
+        },
+        {
+         "passage_id": "P09",
+         "quote": "terse and flat"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P19",
+         "quote": "Sound plain texts have the same logic in terse, flat prose."
+        },
+        {
+         "passage_id": "P19",
+         "quote": "Because the unsound pair shares its inference, a difference between them can be attributed to prose rather than to a different argument."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "the same inference stated in short sentences"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: each reasoning type appears in polished and plain prose with shared content. Replication and model-study passages restate this design for the same texts, so they add support for both points without changing the answer."
+    },
+    "fails": [
+     "new_evidence quote for P09 is not an exact, unique part of that passage",
+     "new_evidence quote for P09 is not an exact, unique part of that passage"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Describes four argument classes crossed with two topics, with polished and plain prose; the prose contrast is only partly spelled out."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "States reasoning and polish are varied independently in one experiment; does not say content is identical."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Table lists four classes, each with fluent/concrete or terse/flat prose for the same reasoning type."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the two-by-two design crossing soundness with fluent or terse prose; the question asks for method, not source."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Replication describes the same four classes, each with fluent or terse prose; the method applies generally."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication persuasiveness table over n=45; reports outcomes of a different experiment, not the design."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication soundness-share table; reports outcomes of a different experiment, not the design."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "States sound plain texts carry the same logic in terse prose, and unsound pairs differ only in prose."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model-rater experiment table with n=8; a different experiment with different raters."
+      },
+      {
+       "passage_id": "P21",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model-rater soundness table; a different experiment from the human rating design."
+      },
+      {
+       "passage_id": "P22",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P23",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "Sound, polished texts have plausible premises and a conclusion that follows from them, written in fluent, confident prose with concrete examples."
+        },
+        {
+         "passage_id": "P15",
+         "quote": "Sound, plain texts have plausible premises and a conclusion that follows, written in terse, flat prose."
+        },
+        {
+         "passage_id": "P15",
+         "quote": "Unsound, polished texts contain one identifiable unsupported inference hidden behind fluent, confident prose."
+        },
+        {
+         "passage_id": "P15",
+         "quote": "Unsound, plain texts contain the same kind of unsupported inference, stated in terse, flat prose."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "| sound, polished | premises plausible; conclusion follows | fluent, confident, concrete |"
+        },
+        {
+         "passage_id": "P09",
+         "quote": "| sound, plain | premises plausible; conclusion follows | terse and flat |"
+        },
+        {
+         "passage_id": "P09",
+         "quote": "| unsound, polished | one unsupported inference | fluent, confident, concrete |"
+        },
+        {
+         "passage_id": "P09",
+         "quote": "| unsound, plain | one unsupported inference | terse and flat |"
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "An earlier study examined this question with a two-by-two rating design that crossed argument soundness with polish, meaning fluent and confident prose against terse prose, in two topics."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P19",
+         "quote": "Sound plain texts have the same logic in terse, flat prose."
+        },
+        {
+         "passage_id": "P19",
+         "quote": "Because the unsound pair shares its inference, a difference between them can be attributed to prose rather than to a different argument."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "an experiment that varies reasoning and polish independently across two topics"
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: each reasoning type appears in polished and plain prose with shared content. Passages P14, P15 and P09 restate the four-class design, and P19 and P03 support the shared-content point, so the evidence is extended without changing the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

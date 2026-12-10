@@ -1,0 +1,484 @@
+{
+ "question_id": "H09_Q09",
+ "generation_group": "H09",
+ "question": "Where do findings from a convenience sample of English-language website policy files fail to generalise, and what kind of sampling would extend them?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold's three points (other language groups, sample not designed to represent the web, extend beyond English sites) are all supported by the original S2 evidence. None of the new passages from S2 add a point; the rest come from other studies.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Limits of the convenience sample of sixty English-language policy files in the open web indexing study (S2)",
+    "passage_ids": [
+     "P04",
+     "P07",
+     "P09"
+    ],
+    "answer_gist": "Findings may not hold for other language groups or the wider web, since the sample was not designed to represent the web. Extending them requires sampling beyond English-language sites, via further sampling of other language communities."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "unclear",
+   "point": null,
+   "reason": "Same study; mentions the convenience sample and its limits but does not state what they are."
+  },
+  {
+   "passage_id": "P05",
+   "label": "unclear",
+   "point": null,
+   "reason": "Same study; restates the descriptive-method limit already in QL1, so adds nothing new."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study: a qualitative interview design with publishers and small-site operators."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study: a 900-site audit of machine-readable opt-outs across language groups."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Sampling design of the separate 900-site audit, not the S2 convenience sample."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Protocol of the separate 900-site audit study."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Protocol table of the separate 900-site audit study."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method steps of the separate 900-site audit study."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results of the separate audit; different study and different sites."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Opt-out shares from the separate audit study, not the S2 policy-file sample."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results of the separate audit study across language groups."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 9613,
+   "end": 10315,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperB",
+   "start": 10994,
+   "end": 11418,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperA",
+   "start": 6472,
+   "end": 6849,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperA",
+   "start": 6970,
+   "end": 7201,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperA",
+   "start": 7218,
+   "end": 7924,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperA",
+   "start": 9531,
+   "end": 10220,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperA",
+   "start": 10221,
+   "end": 10894,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperB",
+   "start": 4392,
+   "end": 4799,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperC",
+   "start": 106,
+   "end": 990,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperC",
+   "start": 4108,
+   "end": 4576,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperC",
+   "start": 5115,
+   "end": 5367,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperC",
+   "start": 5430,
+   "end": 5716,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 5717,
+   "end": 6108,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 6124,
+   "end": 6454,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 6528,
+   "end": 6728,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 6729,
+   "end": 7281,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperB": "S1",
+  "H09_PaperA": "S2",
+  "H09_PaperB": "S3",
+  "H05_PaperA": "S4",
+  "H09_PaperC": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Limits of the convenience sample of sixty English-language policy files in the open web indexing study (S2)",
+       "passage_ids": [
+        "P04",
+        "P07",
+        "P09"
+       ],
+       "answer_gist": "Findings may not hold for other language groups or the wider web, since the sample was not designed to represent the web. Extending them requires sampling beyond English-language sites, via further sampling of other language communities."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "unclear",
+       "point": null,
+       "reason": "Same study; mentions the convenience sample and its limits but does not state what they are."
+      },
+      {
+       "passage_id": "P05",
+       "label": "unclear",
+       "point": null,
+       "reason": "Same study; restates the descriptive-method limit already in QL1, so adds nothing new."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study: a qualitative interview design with publishers and small-site operators."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study: a 900-site audit of machine-readable opt-outs across language groups."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Sampling design of the separate 900-site audit, not the S2 convenience sample."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Protocol of the separate 900-site audit study."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Protocol table of the separate 900-site audit study."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method steps of the separate 900-site audit study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results of the separate audit; different study and different sites."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Opt-out shares from the separate audit study, not the S2 policy-file sample."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results of the separate audit study across language groups."
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold's three points (other language groups, sample not designed to represent the web, extend beyond English sites) are all supported by the original S2 evidence. None of the new passages from S2 add a point; the rest come from other studies."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

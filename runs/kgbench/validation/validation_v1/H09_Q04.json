@@ -1,0 +1,541 @@
+{
+ "question_id": "H09_Q04",
+ "generation_group": "H09",
+ "question": "How were website policy files coded against a classification of opt-out signals, and how were the coders' results combined?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: two coders worked separately and their codes were reconciled. The same study's abstract (P03) states both points. All other new passages are from different studies or lack coder details.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Four Interests in Open Web Indexing study's coding of sixty policy files against its three-category opt-out classification",
+    "passage_ids": [
+     "P03",
+     "P05",
+     "P07"
+    ],
+    "answer_gist": "Two coders coded each file against the three categories (blanket, path-scoped, purpose-scoped) working separately, then reconciled their codes into the final coding."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Two-coder procedure from a different study (reproducibility reruns), not the policy-file coding."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Diary-study episode coding with a shared codebook; different study and data."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study and corpus; states two coders coded working separately. Also states the reconciliation point (AP2)."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit of site size and language groups in a different study; not the policy-file coding."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of a different audit study; no coder procedure for the policy files."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Definitions for a different audit study; no coding by two coders."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Single-pass reading in a different audit study; not the two-coder procedure."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Protocol table for a different audit study."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Protocol steps of a different audit study; no coder reconciliation."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results table of a different audit study."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limitations of a different audit study; no policy-file coding."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 5185,
+   "end": 5591,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 5
+   }
+  },
+  "P02": {
+   "paper": "H08_PaperA",
+   "start": 4462,
+   "end": 4935,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperA",
+   "start": 1569,
+   "end": 1926,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperA",
+   "start": 1927,
+   "end": 2454,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperA",
+   "start": 6472,
+   "end": 6849,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperA",
+   "start": 6850,
+   "end": 6969,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperA",
+   "start": 6970,
+   "end": 7201,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperA",
+   "start": 7218,
+   "end": 7924,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperC",
+   "start": 106,
+   "end": 990,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperC",
+   "start": 1577,
+   "end": 1888,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperC",
+   "start": 4577,
+   "end": 5114,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperC",
+   "start": 5115,
+   "end": 5367,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 5430,
+   "end": 5716,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 5717,
+   "end": 6108,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 6729,
+   "end": 7281,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 8586,
+   "end": 9250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperA": "S1",
+  "H09_PaperA": "S2",
+  "H05_PaperA": "S3",
+  "H09_PaperC": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperA",
+     "start": 568,
+     "end": 710,
+     "quote": "We apply the scheme to a corpus of sixty policy files from English-language sites, coded by two coders working separately and then reconciled.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not state the scheme has three categories, nor explicitly that each coder coded every file.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperA",
+     "start": 568,
+     "end": 710,
+     "quote": "We apply the scheme to a corpus of sixty policy files from English-language sites, coded by two coders working separately and then reconciled.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Four Interests in Open Web Indexing study's coding of sixty policy files against its three-category opt-out classification",
+       "passage_ids": [
+        "P03",
+        "P05",
+        "P07"
+       ],
+       "answer_gist": "Two coders coded each file against the three categories (blanket, path-scoped, purpose-scoped) working separately, then reconciled their codes into the final coding."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Two-coder procedure from a different study (reproducibility reruns), not the policy-file coding."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Diary-study episode coding with a shared codebook; different study and data."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study and corpus; states two coders coded working separately. Also states the reconciliation point (AP2)."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit of site size and language groups in a different study; not the policy-file coding."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of a different audit study; no coder procedure for the policy files."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Definitions for a different audit study; no coding by two coders."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Single-pass reading in a different audit study; not the two-coder procedure."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Protocol table for a different audit study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Protocol steps of a different audit study; no coder reconciliation."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results table of a different audit study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limitations of a different audit study; no policy-file coding."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "We apply the scheme to a corpus of sixty policy files from English-language sites, coded by two coders working separately and then reconciled."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "We apply the scheme to a corpus of sixty policy files from English-language sites, coded by two coders working separately and then reconciled."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: two coders worked separately and their codes were reconciled. The same study's abstract (P03) states both points. All other new passages are from different studies or lack coder details."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

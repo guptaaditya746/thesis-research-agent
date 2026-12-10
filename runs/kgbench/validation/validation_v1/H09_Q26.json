@@ -1,0 +1,562 @@
+{
+ "question_id": "H09_Q26",
+ "generation_group": "H09",
+ "question": "Does 'Who Is Left Out by Opt-Out: Machine-Readable Consent Signals Across Site Size and Language' describe the reasoning and stated limits of 'Indexing Without Asking: How Operators Learn Who Crawls Them' fairly?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the audit paper fairly states the interview study's reasoning and limits. The interview study's own abstract (P03), not cited by the gold, states both points on its own, so the evidence can be extended.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "comparison",
+  "interpretations": [
+   {
+    "scope": "Whether the audit study (S3) fairly restates the reasoning and stated limits of the interview study (S2)",
+    "passage_ids": [
+     "P12",
+     "P14",
+     "P03",
+     "P10"
+    ],
+    "answer_gist": "Yes. S3 matches S2's reasoning that small operators rarely opt out because they cannot identify crawlers, and its limits: one sample, no population rates, and indifference not excluded."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same interview study (S2); states the small-site reasoning and the indifference and one-sample limits, so it supports both points alone."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study: disclaims measuring how common practices are across the web, which partly states the no-population-rates limit."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Audit paper restates the interview limit that interviews cannot show how common the pattern is; needs the gold's limit passages."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Audit paper accurately states the interview study's sample limit: volunteers, qualitative, no population frequency."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Audit paper restates the interview account that small sites lack crawler identification, and says the audit cannot decide it; joins with G9."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limits of the audit's own size classification and public-file reading, not the interview study's limits."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Practical implication about platform defaults drawn from the audit, not a claim about the interview study."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperA",
+   "start": 946,
+   "end": 1568,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperB",
+   "start": 76,
+   "end": 1267,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 3
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperB",
+   "start": 1288,
+   "end": 1974,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperB",
+   "start": 1975,
+   "end": 2653,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperB",
+   "start": 2685,
+   "end": 3524,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperB",
+   "start": 8234,
+   "end": 8842,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperB",
+   "start": 8843,
+   "end": 9570,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperB",
+   "start": 9982,
+   "end": 10779,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperB",
+   "start": 11269,
+   "end": 12057,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperC",
+   "start": 106,
+   "end": 990,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 7
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperC",
+   "start": 1011,
+   "end": 1576,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperC",
+   "start": 1577,
+   "end": 1888,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperC",
+   "start": 3245,
+   "end": 4093,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 5717,
+   "end": 6108,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 6124,
+   "end": 6454,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 8586,
+   "end": 9250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P19": {
+   "paper": "H09_PaperC",
+   "start": 9251,
+   "end": 9678,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P20": {
+   "paper": "H09_PaperC",
+   "start": 10299,
+   "end": 10370,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperB",
+     "start": 958,
+     "end": 1190,
+     "quote": "We read this as suggesting that small-site operators seldom use opt-outs mainly because they cannot identify the crawlers they would need to address, although the interviews cannot exclude indifference to indexing as an alternative.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperB",
+     "start": 1108,
+     "end": 1267,
+     "quote": "although the interviews cannot exclude indifference to indexing as an alternative. The findings describe one sample and give no rates for the wider population.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not say the indifference alternative explains low opt-out use among small-site operators. It also does not mention the other paper.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "comparison",
+     "interpretations": [
+      {
+       "scope": "Whether the audit study (S3) fairly restates the reasoning and stated limits of the interview study (S2)",
+       "passage_ids": [
+        "P12",
+        "P14",
+        "P03",
+        "P10"
+       ],
+       "answer_gist": "Yes. S3 matches S2's reasoning that small operators rarely opt out because they cannot identify crawlers, and its limits: one sample, no population rates, and indifference not excluded."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same interview study (S2); states the small-site reasoning and the indifference and one-sample limits, so it supports both points alone."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study: disclaims measuring how common practices are across the web, which partly states the no-population-rates limit."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Audit paper restates the interview limit that interviews cannot show how common the pattern is; needs the gold's limit passages."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Audit paper accurately states the interview study's sample limit: volunteers, qualitative, no population frequency."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Audit paper restates the interview account that small sites lack crawler identification, and says the audit cannot decide it; joins with G9."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limits of the audit's own size classification and public-file reading, not the interview study's limits."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Practical implication about platform defaults drawn from the audit, not a claim about the interview study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "We read this as suggesting that small-site operators seldom use opt-outs mainly because they cannot identify the crawlers they would need to address, although the interviews cannot exclude indifference to indexing as an alternative."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "although the interviews cannot exclude indifference to indexing as an alternative. The findings describe one sample and give no rates for the wider population."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the audit paper fairly states the interview study's reasoning and limits. The interview study's own abstract (P03), not cited by the gold, states both points on its own, so the evidence can be extended."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

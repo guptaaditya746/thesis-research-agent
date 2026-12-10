@@ -1,0 +1,848 @@
+{
+ "question_id": "H09_Q03",
+ "generation_group": "H09",
+ "question": "What three kinds of web opt-out signal are distinguished by how much of a site they ask to be skipped, and what criterion defines each?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the three categories and their criteria match the source study. P06 (the same study's table) states all three criteria, and P15 restates the blanket and purpose-scoped criteria, so both add support. No qualification is missed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The three categories of published web opt-out signal, classified by how much of a site they ask to be skipped, as set out in the Four Interests framework",
+    "passage_ids": [
+     "P04",
+     "P06",
+     "P15"
+    ],
+    "answer_gist": "Blanket refusal: a whole site is skipped. Path-scoped refusal: named parts, such as a directory, are skipped and the rest stays open. Purpose-scoped refusal: collection is allowed for some uses and refused for others."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's table states the blanket-refusal criterion; its rows also state the AP2 and AP3 criteria, given in new_evidence."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Gives a headlines-allowed, article-text-refused example classed as purpose-scoped; the criterion itself comes from G5."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same study restates that a purpose-scoped refusal allows some collection and refuses other uses."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Later paper restates the earlier study's blanket and purpose-scoped criteria; it also supports AP3 via new_evidence."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit study of opt-out rates by site size and language; not the opt-out categories."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Table of opt-out shares from the audit study; not the category criteria."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit study discussion of small-site opt-out rates; not the category criteria."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperA",
+   "start": 1569,
+   "end": 1926,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperA",
+   "start": 2507,
+   "end": 2925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 8
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperA",
+   "start": 4429,
+   "end": 4873,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperA",
+   "start": 4874,
+   "end": 4970,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperA",
+   "start": 4971,
+   "end": 5342,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperA",
+   "start": 5343,
+   "end": 6049,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperA",
+   "start": 6050,
+   "end": 6438,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperA",
+   "start": 7218,
+   "end": 7924,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperA",
+   "start": 7925,
+   "end": 8425,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperA",
+   "start": 10221,
+   "end": 10894,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperB",
+   "start": 1288,
+   "end": 1974,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperB",
+   "start": 1975,
+   "end": 2653,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperB",
+   "start": 2685,
+   "end": 3524,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperB",
+   "start": 3525,
+   "end": 3919,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperB",
+   "start": 4392,
+   "end": 4799,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 6124,
+   "end": 6454,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P19": {
+   "paper": "H09_PaperC",
+   "start": 6455,
+   "end": 6527,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P20": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P09",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperA",
+     "start": 5041,
+     "end": 5075,
+     "quote": "asks that all of a site be skipped",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperA",
+     "start": 5138,
+     "end": 5173,
+     "quote": "names parts of a site to be skipped",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That a path-scoped refusal is defined as one that skips only parts of a site while leaving the rest open. The quote says only that it names parts to skip; it does not state the rest stays open.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperA",
+     "start": 5243,
+     "end": 5293,
+     "quote": "allows collection for some uses and refuses others",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperB",
+     "start": 3042,
+     "end": 3124,
+     "quote": "The earlier study reports that a blanket refusal asks that a whole site be skipped",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperB",
+     "start": 3135,
+     "end": 3213,
+     "quote": "a purpose-scoped refusal allows collection for some uses while refusing others",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The three categories of published web opt-out signal, classified by how much of a site they ask to be skipped, as set out in the Four Interests framework",
+       "passage_ids": [
+        "P04",
+        "P06",
+        "P15"
+       ],
+       "answer_gist": "Blanket refusal: a whole site is skipped. Path-scoped refusal: named parts, such as a directory, are skipped and the rest stays open. Purpose-scoped refusal: collection is allowed for some uses and refused for others."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1, AP2, AP3",
+       "reason": "Same study's table states the criterion for each of the three categories."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Gives a headlines-allowed, article-text-refused example; the criterion is stated only together with G5."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study restates that a purpose-scoped refusal allows some collection and refuses other uses."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1, AP2, AP3",
+       "reason": "Later paper restates the earlier study's blanket, purpose-scoped and path-scoped definitions; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit study of opt-out rates by site size and language; not the opt-out categories."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Table of opt-out shares from the audit study; not the category criteria."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit study discussion of small-site opt-out rates; not the category criteria."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "asks that all of a site be skipped"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "names parts of a site to be skipped"
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "allows collection for some uses and refuses others"
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The earlier study reports that a blanket refusal asks that a whole site be skipped"
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "a purpose-scoped refusal allows collection for some uses while refusing others"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the three categories and criteria match the source study. P06 (same study's table) and P15 (a later paper restating them) add further support for the points. No qualification or reading is missed."
+    },
+    "fails": [
+     "P06: label supports_point needs a gold point id, got 'AP1, AP2, AP3'",
+     "P15: label supports_point needs a gold point id, got 'AP1, AP2, AP3'"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's table states the blanket-refusal criterion; its rows also state the AP2 and AP3 criteria, given in new_evidence."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Gives a headlines-allowed, article-text-refused example classed as purpose-scoped; the criterion itself comes from G5."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study restates that a purpose-scoped refusal allows some collection and refuses other uses."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Later paper restates the earlier study's blanket and purpose-scoped criteria; it also supports AP3 via new_evidence."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit study of opt-out rates by site size and language; not the opt-out categories."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Table of opt-out shares from the audit study; not the category criteria."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit study discussion of small-site opt-out rates; not the category criteria."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "asks that all of a site be skipped"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "names parts of a site to be skipped"
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "allows collection for some uses and refuses others"
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The earlier study reports that a blanket refusal asks that a whole site be skipped"
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "a purpose-scoped refusal allows collection for some uses while refusing others"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the three categories and their criteria match the source study. P06 (the same study's table) states all three criteria, and P15 restates the blanket and purpose-scoped criteria, so both add support. No qualification is missed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

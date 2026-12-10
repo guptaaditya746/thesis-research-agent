@@ -1,0 +1,489 @@
+{
+ "question_id": "H06_Q16",
+ "generation_group": "H06",
+ "question": "When findings are classified as replicated or contested during a multi-year observation window, should the classification be updated when a later reproduction or dispute appears?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "UNRESOLVED",
+ "decision_reason": "The gold is backed by explicit fixed-at-opening statements (G1–G3). But P02, same study, defines replicated as reproduced before the window closes, which conflicts with those statements. The source's own criteria are inconsistent, so the gold cannot be cleanly confirmed or revised.",
+ "review_required": true,
+ "primary_evaluation_eligible": false,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Practice for updating replicated or contested classifications within the multi-year window, as set out in the first revision-lag study's method",
+    "passage_ids": [
+     "P03"
+    ],
+    "answer_gist": "No update: group membership was fixed when the window opened, so a later reproduction or dispute did not move a finding into another group."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "contradicts",
+   "point": "AP1",
+   "reason": "Same study defines replicated as reproduced before the window closes, which conflicts with membership fixed at window opening."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study with a different sample and window; the question concerns the first study's method."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study's method on a new sample; it restates the fixed-grouping practice but for a different study."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second study's group definitions, using the before-window-closes criterion; a different study and sample."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperB",
+   "start": 101,
+   "end": 1193,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 10
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperB",
+   "start": 3765,
+   "end": 4088,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperB",
+   "start": 5795,
+   "end": 6228,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperB",
+   "start": 6792,
+   "end": 7541,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperB",
+   "start": 9353,
+   "end": 9804,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperB",
+   "start": 10144,
+   "end": 10589,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperB",
+   "start": 10590,
+   "end": 10872,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 7
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperB",
+   "start": 10888,
+   "end": 11589,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperB",
+   "start": 12270,
+   "end": 12785,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 13736,
+   "end": 14478,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperC",
+   "start": 2456,
+   "end": 2909,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperC",
+   "start": 2910,
+   "end": 3205,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperC",
+   "start": 4019,
+   "end": 4433,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperC",
+   "start": 4627,
+   "end": 4819,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperC",
+   "start": 4820,
+   "end": 5112,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 5113,
+   "end": 5359,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperC",
+   "start": 5548,
+   "end": 5733,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperC": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Practice for updating replicated or contested classifications within the multi-year window, as set out in the first revision-lag study's method",
+       "passage_ids": [
+        "P03"
+       ],
+       "answer_gist": "No update: group membership was fixed when the window opened, so a later reproduction or dispute did not move a finding into another group."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "contradicts",
+       "point": "AP1",
+       "reason": "Same study defines replicated as reproduced before the window closes, which conflicts with membership fixed at window opening."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study with a different sample and window; the question concerns the first study's method."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study's method on a new sample; it restates the fixed-grouping practice but for a different study."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second study's group definitions, using the before-window-closes criterion; a different study and sample."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "UNRESOLVED",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold is backed by explicit fixed-at-opening statements (G1–G3). But P02, same study, defines replicated as reproduced before the window closes, which conflicts with those statements. The source's own criteria are inconsistent, so the gold cannot be cleanly confirmed or revised."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

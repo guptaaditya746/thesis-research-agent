@@ -1,0 +1,615 @@
+{
+ "question_id": "H04_Q15",
+ "generation_group": "H04",
+ "question": "Do trained annotators' counts of unsupported inferences differ between polished and plain unsound arguments, and what do those counts show about the polish effect on ratings?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the S2 study's counts for polished and plain unsound texts are nearly identical (1.9 vs 2.0; 1.7 vs 1.8). New S2 passages add support for both points. Other passages come from the S1 and S3 studies and are out of scope.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Annotator counts of unsupported inferences in the debate-student replication study (S2), comparing polished and plain unsound texts",
+    "passage_ids": [
+     "P15",
+     "P16",
+     "P17",
+     "P07"
+    ],
+    "answer_gist": "No meaningful difference: polished unsound policy texts averaged 1.9 inferences versus 2.0 for plain (Δ −0.1). Polish did not reduce the counts, so the polish effect sits on top of lay sensitivity to defects rather than replacing it."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method description of the earlier S3 study, not the S2 replication's counts."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Persuasiveness results from the earlier S3 study, not the S2 annotator counts."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Rating ordering from the earlier S3 study, not the S2 annotator counts."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Judged-soundness shares from the earlier S3 study."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Science-topic ratings from the earlier S3 study, not S2 counts."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discussion of the earlier S3 study's soundness shares."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same S2 study states annotator counts were not reduced by polish, so polish left content counts unchanged."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier S3 study's findings, not the S2 annotator counts."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same S2 study's ratings show polish raised ratings; combined with the counts it supports AP2."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same S2 study gives the count range 1.7–2.0 for unsound texts; pairing with G4/G5 gives the polished vs plain values."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same S2 study reads the counts as polish sitting on top of defect sensitivity; combined with G8 it supports AP2."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the S1 language-model study's text classes, not the S2 study."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model soundness shares from the S1 language-model study."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model ablation from the S1 language-model study."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 4948,
+   "end": 5466,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 8082,
+   "end": 8387,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 9178,
+   "end": 9704,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 9747,
+   "end": 10206,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 11161,
+   "end": 11527,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 9
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 14143,
+   "end": 14729,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperB",
+   "start": 109,
+   "end": 1114,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperB",
+   "start": 2337,
+   "end": 2916,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperB",
+   "start": 2917,
+   "end": 3186,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperB",
+   "start": 4607,
+   "end": 4878,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperB",
+   "start": 5657,
+   "end": 5940,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperB",
+   "start": 7496,
+   "end": 7818,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperB",
+   "start": 7993,
+   "end": 8276,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperB",
+   "start": 8277,
+   "end": 8618,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperB",
+   "start": 8672,
+   "end": 9097,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperB",
+   "start": 9098,
+   "end": 9403,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperC",
+   "start": 4233,
+   "end": 5081,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperC",
+   "start": 11596,
+   "end": 12111,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 5
+   }
+  },
+  "P20": {
+   "paper": "H04_PaperC",
+   "start": 15400,
+   "end": 15798,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H04_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P05",
+  "P06",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 7497,
+     "end": 7624,
+     "quote": "Annotators counted between 1.7 and 2.0 unsupported inferences per unsound text, and at most 0.1 per sound text, in both topics.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E073",
+     "paper": "H04_PaperB",
+     "start": 8190,
+     "end": 8237,
+     "quote": "| unsound, polished | 1.9 | -0.1 | 1.7 | -0.1 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E074",
+     "paper": "H04_PaperB",
+     "start": 8238,
+     "end": 8276,
+     "quote": "| unsound, plain | 2.0 | – | 1.8 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 838,
+     "end": 928,
+     "quote": "The annotators' counts separated sound from unsound texts, but polish did not reduce them.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote says polish did not reduce the counts, not that the counts were the same. It does not say polish raised ratings, or that the content was unchanged.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Annotator counts of unsupported inferences in the debate-student replication study (S2), comparing polished and plain unsound texts",
+       "passage_ids": [
+        "P15",
+        "P16",
+        "P17",
+        "P07"
+       ],
+       "answer_gist": "No meaningful difference: polished unsound policy texts averaged 1.9 inferences versus 2.0 for plain (Δ −0.1). Polish did not reduce the counts, so the polish effect sits on top of lay sensitivity to defects rather than replacing it."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method description of the earlier S3 study, not the S2 replication's counts."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Persuasiveness results from the earlier S3 study, not the S2 annotator counts."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Rating ordering from the earlier S3 study, not the S2 annotator counts."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Judged-soundness shares from the earlier S3 study."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Science-topic ratings from the earlier S3 study, not S2 counts."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discussion of the earlier S3 study's soundness shares."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same S2 study states annotator counts were not reduced by polish, so polish left content counts unchanged."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier S3 study's findings, not the S2 annotator counts."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same S2 study's ratings show polish raised ratings; combined with the counts it supports AP2."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same S2 study gives the count range 1.7–2.0 for unsound texts; pairing with G4/G5 gives the polished vs plain values."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same S2 study reads the counts as polish sitting on top of defect sensitivity; combined with G8 it supports AP2."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the S1 language-model study's text classes, not the S2 study."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model soundness shares from the S1 language-model study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model ablation from the S1 language-model study."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "Annotators counted between 1.7 and 2.0 unsupported inferences per unsound text, and at most 0.1 per sound text, in both topics."
+        },
+        {
+         "passage_id": "G4",
+         "quote": ""
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "The annotators' counts separated sound from unsound texts, but polish did not reduce them."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the S2 study's counts for polished and plain unsound texts are nearly identical (1.9 vs 2.0; 1.7 vs 1.8). New S2 passages add support for both points. Other passages come from the S1 and S3 studies and are out of scope."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

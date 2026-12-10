@@ -1,0 +1,496 @@
+{
+ "question_id": "H08_Q01",
+ "generation_group": "H08",
+ "question": "How does inspirational search differ from fact-finding in when the searcher's goal is set?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold is correct: G3 and G4 state both points directly. New passages are either off topic, from other studies, or only restate the same distinction in general terms, so no addition is needed.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The concept of inspirational search versus fact-finding, as defined in the Episodes of Inspiration diary study",
+    "passage_ids": [
+     "P03",
+     "P07",
+     "P11"
+    ],
+    "answer_gist": "In fact-finding the goal is fixed before the search and success means meeting it. In inspirational search the goal is open at the start and is refined by what the search returns."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study's abstract contrasts a goal fixed before the search with one refined by results; it restates the gold's distinction only in general terms."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S4) on evaluating inspiration; it does not address when the searcher's goal is set."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "A later paper restating the earlier definition of inspirational search; it says nothing about goal timing."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Restates the earlier study's definition of inspirational search; does not address when the goal is fixed or open."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) applying the scheme; discusses purpose and results, not how the goal is set over the search."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperB",
+   "start": 5795,
+   "end": 6228,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1266,
+   "end": 1800,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P03": {
+   "paper": "H08_PaperA",
+   "start": 77,
+   "end": 1028,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P04": {
+   "paper": "H08_PaperA",
+   "start": 1049,
+   "end": 1562,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P05": {
+   "paper": "H08_PaperA",
+   "start": 1563,
+   "end": 2048,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P06": {
+   "paper": "H08_PaperA",
+   "start": 2464,
+   "end": 2832,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H08_PaperA",
+   "start": 2833,
+   "end": 3263,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H08_PaperA",
+   "start": 3264,
+   "end": 4064,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperA",
+   "start": 9306,
+   "end": 10029,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperA",
+   "start": 10657,
+   "end": 11095,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperA",
+   "start": 12120,
+   "end": 12734,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperB",
+   "start": 1132,
+   "end": 1750,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperB",
+   "start": 1751,
+   "end": 2302,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperB",
+   "start": 3571,
+   "end": 3726,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperC",
+   "start": 2603,
+   "end": 3278,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperC",
+   "start": 6080,
+   "end": 6494,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperC",
+   "start": 6727,
+   "end": 7031,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P18": {
+   "paper": "H08_PaperC",
+   "start": 11308,
+   "end": 11650,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperC": "S1",
+  "H08_PaperA": "S2",
+  "H06_PaperB": "S3",
+  "H08_PaperB": "S4",
+  "H07_PaperA": "S5"
+ },
+ "shown_to_interpret": [
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The concept of inspirational search versus fact-finding, as defined in the Episodes of Inspiration diary study",
+       "passage_ids": [
+        "P03",
+        "P07",
+        "P11"
+       ],
+       "answer_gist": "In fact-finding the goal is fixed before the search and success means meeting it. In inspirational search the goal is open at the start and is refined by what the search returns."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study's abstract contrasts a goal fixed before the search with one refined by results; it restates the gold's distinction only in general terms."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S4) on evaluating inspiration; it does not address when the searcher's goal is set."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "A later paper restating the earlier definition of inspirational search; it says nothing about goal timing."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the earlier study's definition of inspirational search; does not address when the goal is fixed or open."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) applying the scheme; discusses purpose and results, not how the goal is set over the search."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold is correct: G3 and G4 state both points directly. New passages are either off topic, from other studies, or only restate the same distinction in general terms, so no addition is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

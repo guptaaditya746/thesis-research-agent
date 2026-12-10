@@ -1,0 +1,605 @@
+{
+ "question_id": "H05_Q28",
+ "generation_group": "H05",
+ "question": "Do missing parameter settings and processing order or software versions better explain failed reconstructions, and can a reporting count separate the two?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its reading is supported. P15 (same study) directly supports AP1 on low-band gaps, and P10 (same study) restates that the checklist could not separate parameter reporting from software versions (AP3). No new passage addresses AP2 within this study; the other-study passages are out of scope.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "comparison",
+  "interpretations": [
+   {
+    "scope": "Which explanation better accounts for failed reruns: omitted parameter settings and processing order (the rerun audit's reading)",
+    "passage_ids": [
+     "P03",
+     "P05",
+     "P06",
+     "P15",
+     "P16"
+    ],
+    "answer_gist": "Omitted parameter settings and processing order best explain failures in the sample, per the authors' inference. This is not demonstrated, and most failures were traced to text gaps rather than missing code."
+   },
+   {
+    "scope": "Which explanation better accounts for failed reruns: software drift or version differences (the competing account)",
+    "passage_ids": [
+     "P04",
+     "P09",
+     "P17"
+    ],
+    "answer_gist": "Software drift may account for much of the failure, since version fallbacks could introduce drift. Lock-file failures occurred with matching library versions, pointing to system-layer factors. The question is left open."
+   },
+   {
+    "scope": "Whether a reporting count (checklist score or shared-data tally) can separate parameter omissions from software versions",
+    "passage_ids": [
+     "P16",
+     "P17",
+     "P19",
+     "P08",
+     "P04"
+    ],
+    "answer_gist": "No. The checklist scores all twelve items together, so it cannot isolate parameter items from software versions. Designs varying whole methods sections or fixing versions are needed to separate them."
+   }
+  ],
+  "materially_different_answers": true,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Rerun audit of different articles (S3), not the checklist study in the gold."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines description completeness for the S3 rerun audit, a different study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses the S3 rerun audit's inference, not the S1 checklist study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Software-drift account from the S3 audit; a different study and sample."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Practice recommendations from the S3 audit, not this study's reconstruction data."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusions of the S3 rerun audit with its own reproduction rates."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Secondary description of the S3 audit in a different paper (S2)."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lock-file study (S2) discussing the gap in the S3 audit; not the S1 checklist."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lock-file rerun failures in S2 pipelines; different study and conditions."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same S1 study states the checklist was not built to separate parameter reporting from software versions."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Names parameter setting and processing order as the key rows; only with the band results does it state the point."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "QL1",
+   "reason": "Same S1 study: nine of thirty high-band reconstructions failed, corroborating the qualification with G4."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same S1 study: the low band most often lacked the parameter setting, then processing order."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 2073,
+   "end": 2613,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 9106,
+   "end": 9612,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 9613,
+   "end": 10315,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 11589,
+   "end": 12240,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperB",
+   "start": 1277,
+   "end": 1973,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperB",
+   "start": 1974,
+   "end": 2506,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperB",
+   "start": 8501,
+   "end": 9157,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperC",
+   "start": 5094,
+   "end": 6026,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 6027,
+   "end": 6332,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 8831,
+   "end": 9006,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 9556,
+   "end": 10281,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 4
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 10343,
+   "end": 11179,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 1
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 11180,
+   "end": 11941,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P18": {
+   "paper": "H05_PaperC",
+   "start": 12657,
+   "end": 13364,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P19": {
+   "paper": "H05_PaperC",
+   "start": 13383,
+   "end": 14049,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H05_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 9557,
+     "end": 9706,
+     "quote": "In the low checklist band, the item most often missing was the parameter setting behind the main estimate, followed by the order of processing steps.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not say the checklist score predicts reconstruction success or failure. It does not establish the causal \"mainly through\" link, or address software versions.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 1083,
+     "end": 1165,
+     "quote": "the checklist was not built to separate parameter reporting from software versions",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "comparison",
+     "interpretations": [
+      {
+       "scope": "Which explanation better accounts for failed reruns: omitted parameter settings and processing order (the rerun audit's reading)",
+       "passage_ids": [
+        "P03",
+        "P05",
+        "P06",
+        "P15",
+        "P16"
+       ],
+       "answer_gist": "Omitted parameter settings and processing order best explain failures in the sample, per the authors' inference. This is not demonstrated, and most failures were traced to text gaps rather than missing code."
+      },
+      {
+       "scope": "Which explanation better accounts for failed reruns: software drift or version differences (the competing account)",
+       "passage_ids": [
+        "P04",
+        "P09",
+        "P17"
+       ],
+       "answer_gist": "Software drift may account for much of the failure, since version fallbacks could introduce drift. Lock-file failures occurred with matching library versions, pointing to system-layer factors. The question is left open."
+      },
+      {
+       "scope": "Whether a reporting count (checklist score or shared-data tally) can separate parameter omissions from software versions",
+       "passage_ids": [
+        "P16",
+        "P17",
+        "P19",
+        "P08",
+        "P04"
+       ],
+       "answer_gist": "No. The checklist scores all twelve items together, so it cannot isolate parameter items from software versions. Designs varying whole methods sections or fixing versions are needed to separate them."
+      }
+     ],
+     "materially_different_answers": true,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Rerun audit of different articles (S3), not the checklist study in the gold."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines description completeness for the S3 rerun audit, a different study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses the S3 rerun audit's inference, not the S1 checklist study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Software-drift account from the S3 audit; a different study and sample."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Practice recommendations from the S3 audit, not this study's reconstruction data."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusions of the S3 rerun audit with its own reproduction rates."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Secondary description of the S3 audit in a different paper (S2)."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lock-file study (S2) discussing the gap in the S3 audit; not the S1 checklist."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lock-file rerun failures in S2 pipelines; different study and conditions."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same S1 study states the checklist was not built to separate parameter reporting from software versions."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Names parameter setting and processing order as the key rows; only with the band results does it state the point."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "QL1",
+       "reason": "Same S1 study: nine of thirty high-band reconstructions failed, corroborating the qualification with G4."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same S1 study: the low band most often lacked the parameter setting, then processing order."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "In the low checklist band, the item most often missing was the parameter setting behind the main estimate, followed by the order of processing steps."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "the checklist was not built to separate parameter reporting from software versions"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its reading is supported. P15 (same study) directly supports AP1 on low-band gaps, and P10 (same study) restates that the checklist could not separate parameter reporting from software versions (AP3). No new passage addresses AP2 within this study; the other-study passages are out of scope."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

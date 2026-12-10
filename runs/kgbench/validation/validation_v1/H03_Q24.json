@@ -1,0 +1,558 @@
+{
+ "question_id": "H03_Q24",
+ "generation_group": "H03",
+ "question": "What can lead two letters from different writers on the same subject to be linked by a masked-text verifier even after content words are removed?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the letters study's error case shows a shared closing with no content words survives masking and links two letters. P08 restates this in its abstract, supporting the point jointly with G3. Other passages are forum-study material or results unrelated to the mechanism.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Error case in the municipal letters study (Letters Across Subjects): two letters from different clerks on the same permit subject",
+    "passage_ids": [
+     "P15",
+     "P08"
+    ],
+    "answer_gist": "A shared standard closing. It contains no content words, so masking leaves it in place, and its features link the two letters as same-author."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Forum-corpus study abstract; the question asks about the municipal letters study."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of the forum-corpus masking study, not the letters error case."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the masking method in the forum study; no closing or letter-link case."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Feature-group assumption from the forum study; does not address the letters error case."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Verifier method description from the forum study; not the letters error case."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Worked example from the forum study about two different authors on a school board vote."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Forum-study conclusion; does not describe a shared closing linking letters."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same letters study; states a shared formal closing can survive masking, but only as a summary of the error case."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the forum study's accuracy drops; not the letters error case."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperB",
+   "start": 2597,
+   "end": 3158,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperB",
+   "start": 3196,
+   "end": 3660,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperB",
+   "start": 3661,
+   "end": 4498,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperB",
+   "start": 5732,
+   "end": 6421,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 10
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperB",
+   "start": 8192,
+   "end": 8727,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 2
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperC",
+   "start": 2013,
+   "end": 2597,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperC",
+   "start": 3639,
+   "end": 3867,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 5
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperC",
+   "start": 5483,
+   "end": 5739,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperC",
+   "start": 5740,
+   "end": 6187,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperC",
+   "start": 6394,
+   "end": 6663,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 9
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 7219,
+   "end": 7627,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 7628,
+   "end": 7986,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 8002,
+   "end": 8477,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 8478,
+   "end": 8863,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P19": {
+   "paper": "H03_PaperC",
+   "start": 10173,
+   "end": 10638,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P17",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperC",
+     "start": 926,
+     "end": 994,
+     "quote": "an error case shows how a shared formal closing can survive masking.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H03:E079",
+     "paper": "H03_PaperC",
+     "start": 7501,
+     "end": 7627,
+     "quote": "That closing contains no content words, so masking left it in place, and it supplied the features that linked the two letters.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Error case in the municipal letters study (Letters Across Subjects): two letters from different clerks on the same permit subject",
+       "passage_ids": [
+        "P15",
+        "P08"
+       ],
+       "answer_gist": "A shared standard closing. It contains no content words, so masking leaves it in place, and its features link the two letters as same-author."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Forum-corpus study abstract; the question asks about the municipal letters study."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of the forum-corpus masking study, not the letters error case."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the masking method in the forum study; no closing or letter-link case."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Feature-group assumption from the forum study; does not address the letters error case."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Verifier method description from the forum study; not the letters error case."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Worked example from the forum study about two different authors on a school board vote."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Forum-study conclusion; does not describe a shared closing linking letters."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same letters study; states a shared formal closing can survive masking, but only as a summary of the error case."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the forum study's accuracy drops; not the letters error case."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "an error case shows how a shared formal closing can survive masking."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the letters study's error case shows a shared closing with no content words survives masking and links two letters. P08 restates this in its abstract, supporting the point jointly with G3. Other passages are forum-study material or results unrelated to the mechanism."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

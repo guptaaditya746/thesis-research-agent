@@ -1,0 +1,739 @@
+{
+ "question_id": "H10_Q09",
+ "generation_group": "H10",
+ "question": "Across which document collections and generator systems have comparisons of citation support by question type been examined, and what does that range restrict about generalising such findings?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: one municipal corpus and two generators (single-pass and iterative). Several same-study passages restate this only jointly with gold evidence, so they add support. No revision needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Checking Where Answers Come From study (S3), the only study that compares citation support by question type",
+    "passage_ids": [
+     "P05",
+     "P16"
+    ],
+    "answer_gist": "One municipal report corpus and two generator systems. So the comparisons cannot be generalised to other document collections, domains or generators, and the study cannot confirm the same ordering would hold elsewhere."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S7) on interface comparison by question type; not the citation-support comparison."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study: names the municipal report corpus; the Valdor name comes from G1."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study: two generator systems sharing passages; their designs are described in G2 and G3."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study: names the municipal report corpus and both generators; the Valdor name and generator designs come from G1-G3."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "QL1",
+   "reason": "Same study: restates that the comparison is limited to one corpus and two systems, already covered by G5."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "QL1",
+   "reason": "Same study: says generalising needs studies on other corpora and systems, matching the gold limit."
+  },
+  {
+   "passage_id": "P18",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study conclusion: one municipal report corpus and two generators; also notes future work on other corpora and generators."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S4) restating S3's comparative finding but not its corpus or generator design."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P22",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P23",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 1049,
+   "end": 1725,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperC",
+   "start": 1068,
+   "end": 1662,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 7911,
+   "end": 8279,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H10_PaperA",
+   "start": 110,
+   "end": 1115,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 9
+   }
+  },
+  "P06": {
+   "paper": "H10_PaperA",
+   "start": 1650,
+   "end": 2235,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P07": {
+   "paper": "H10_PaperA",
+   "start": 2236,
+   "end": 2732,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P08": {
+   "paper": "H10_PaperA",
+   "start": 4918,
+   "end": 5510,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P09": {
+   "paper": "H10_PaperA",
+   "start": 5525,
+   "end": 5941,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H10_PaperA",
+   "start": 5942,
+   "end": 6254,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P11": {
+   "paper": "H10_PaperA",
+   "start": 7558,
+   "end": 7840,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P12": {
+   "paper": "H10_PaperA",
+   "start": 7841,
+   "end": 8141,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P13": {
+   "paper": "H10_PaperA",
+   "start": 8142,
+   "end": 8534,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P14": {
+   "paper": "H10_PaperA",
+   "start": 8799,
+   "end": 9108,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H10_PaperA",
+   "start": 9109,
+   "end": 9756,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H10_PaperA",
+   "start": 11306,
+   "end": 11847,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P17": {
+   "paper": "H10_PaperA",
+   "start": 11848,
+   "end": 12457,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperA",
+   "start": 12476,
+   "end": 13115,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperB",
+   "start": 1771,
+   "end": 2601,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperB",
+   "start": 2602,
+   "end": 2886,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P21": {
+   "paper": "H10_PaperB",
+   "start": 2922,
+   "end": 3226,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P22": {
+   "paper": "H10_PaperB",
+   "start": 3227,
+   "end": 3836,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P23": {
+   "paper": "H10_PaperB",
+   "start": 8475,
+   "end": 9078,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H10_PaperA": "S3",
+  "H10_PaperB": "S4",
+  "H10_PaperC": "S5",
+  "H06_PaperC": "S6",
+  "H07_PaperA": "S7"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P11",
+  "P14",
+  "P16",
+  "P17",
+  "P19",
+  "P20",
+  "P21",
+  "P22",
+  "P23"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperA",
+     "start": 12604,
+     "end": 12752,
+     "quote": "In an annotation study over one municipal report corpus, citation support varied by question type for two generators that received the same passages",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E005",
+     "paper": "H10_PaperA",
+     "start": 5526,
+     "end": 5673,
+     "quote": "The study used the Valdor Municipal Reports corpus, a set of municipal permit, fee and deadline reports split into passages of about one paragraph.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperA",
+     "start": 502,
+     "end": 650,
+     "quote": "We propose a category scheme for citation failures and apply both properties in an annotation study of 200 questions over a municipal report corpus.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E005",
+     "paper": "H10_PaperA",
+     "start": 5526,
+     "end": 5673,
+     "quote": "The study used the Valdor Municipal Reports corpus, a set of municipal permit, fee and deadline reports split into passages of about one paragraph.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes do not mention a comparison by question type, and they do not say that only one collection was used.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperA",
+     "start": 2507,
+     "end": 2585,
+     "quote": "for answers from two generator systems that share the same retrieved passages.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E008",
+     "paper": "H10_PaperA",
+     "start": 5943,
+     "end": 6063,
+     "quote": "The single-pass generator writes its answer in one pass from the top three passages, attaching each citation to a claim.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E009",
+     "paper": "H10_PaperA",
+     "start": 6064,
+     "end": 6165,
+     "quote": "The iterative generator drafts an answer, rereads the passages, and revises the answer before output.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Checking Where Answers Come From study (S3), the only study that compares citation support by question type",
+       "passage_ids": [
+        "P05",
+        "P16"
+       ],
+       "answer_gist": "One municipal report corpus and two generator systems. So the comparisons cannot be generalised to other document collections, domains or generators, and the study cannot confirm the same ordering would hold elsewhere."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S7) on interface comparison by question type; not the citation-support comparison."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study: names the municipal report corpus; the Valdor name comes from G1."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study: two generator systems sharing passages; their designs are described in G2 and G3."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study: names the municipal report corpus and both generators; the Valdor name and generator designs come from G1-G3."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "QL1",
+       "reason": "Same study: restates that the comparison is limited to one corpus and two systems, already covered by G5."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "QL1",
+       "reason": "Same study: says generalising needs studies on other corpora and systems, matching the gold limit."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study conclusion: one municipal report corpus and two generators; also notes future work on other corpora and generators."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S4) restating S3's comparative finding but not its corpus or generator design."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P23",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P18",
+         "quote": "In an annotation study over one municipal report corpus, citation support varied by question type for two generators that received the same passages"
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P05",
+         "quote": "We propose a category scheme for citation failures and apply both properties in an annotation study of 200 questions over a municipal report corpus."
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "for answers from two generator systems that share the same retrieved passages."
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: one municipal corpus and two generators (single-pass and iterative). Several same-study passages restate this only jointly with gold evidence, so they add support. No revision needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

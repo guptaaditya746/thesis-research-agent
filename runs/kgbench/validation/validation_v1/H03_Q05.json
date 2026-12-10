@@ -1,0 +1,551 @@
+{
+ "question_id": "H03_Q05",
+ "generation_group": "H03",
+ "question": "In a case where two different authors write about the same flood event, what can lead a character-trigram verifier to decide that they share an author?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and matches the Topic Leakage study's flood-thread example. P09 adds that shared subject vocabulary led to the wrong same-author decision, jointly with G1. Other passages are background or from different studies.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Topic Leakage study (S3), its river-flood thread example of a wrong same-author decision by the character-trigram verifier",
+    "passage_ids": [
+     "P08",
+     "P02",
+     "P01"
+    ],
+    "answer_gist": "Shared surface vocabulary: both texts used the same place names and river terms, so the character-trigram verifier, which responds to vocabulary shaped by topic, judged them same-author."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Links the example pair to shared subject vocabulary causing a wrong same-author decision; needs G1 to identify the pair."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2); general claim about topic vocabulary, not the flood-thread pair."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study restating the aggregate accuracy drop; does not mention the flood-thread example."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's method with a masked verifier; not the character-trigram example."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's results on masked verifier; no flood-thread pair discussed."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study and verifier; worked example is a school board pair, not the flood thread."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) method; no flood-thread pair discussed."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) and masked verifier; permit-letter error case, not the flood-thread pair."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) discussing register; no flood-thread pair discussed."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 10
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 1003,
+   "end": 1550,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 1551,
+   "end": 2136,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 2137,
+   "end": 2579,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperA",
+   "start": 2922,
+   "end": 3445,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperA",
+   "start": 4556,
+   "end": 5220,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperA",
+   "start": 5221,
+   "end": 5574,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperA",
+   "start": 5575,
+   "end": 5973,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperA",
+   "start": 5989,
+   "end": 6670,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperA",
+   "start": 8180,
+   "end": 8870,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 1194,
+   "end": 1579,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 8
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperB",
+   "start": 5732,
+   "end": 6421,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperB",
+   "start": 7662,
+   "end": 8191,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperB",
+   "start": 8192,
+   "end": 8727,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 7219,
+   "end": 7627,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 7
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 8864,
+   "end": 9522,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "gold_evidence": "H03:E020",
+     "paper": "H03_PaperA",
+     "start": 5644,
+     "end": 5747,
+     "quote": "A different-author pair from that thread was accepted as same-author by the character-trigram verifier.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H03_PaperA",
+     "start": 6180,
+     "end": 6276,
+     "quote": "the example pair shows how shared subject vocabulary can lead it to a wrong same-author decision",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes say only \"shared subject vocabulary,\" not that the shared features were specifically place names and river terms.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Topic Leakage study (S3), its river-flood thread example of a wrong same-author decision by the character-trigram verifier",
+       "passage_ids": [
+        "P08",
+        "P02",
+        "P01"
+       ],
+       "answer_gist": "Shared surface vocabulary: both texts used the same place names and river terms, so the character-trigram verifier, which responds to vocabulary shaped by topic, judged them same-author."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Links the example pair to shared subject vocabulary causing a wrong same-author decision; needs G1 to identify the pair."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2); general claim about topic vocabulary, not the flood-thread pair."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study restating the aggregate accuracy drop; does not mention the flood-thread example."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's method with a masked verifier; not the character-trigram example."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's results on masked verifier; no flood-thread pair discussed."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study and verifier; worked example is a school board pair, not the flood thread."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) method; no flood-thread pair discussed."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) and masked verifier; permit-letter error case, not the flood-thread pair."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) discussing register; no flood-thread pair discussed."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "G1",
+         "quote": ""
+        },
+        {
+         "passage_id": "P09",
+         "quote": "the example pair shows how shared subject vocabulary can lead it to a wrong same-author decision"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and matches the Topic Leakage study's flood-thread example. P09 adds that shared subject vocabulary led to the wrong same-author decision, jointly with G1. Other passages are background or from different studies."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

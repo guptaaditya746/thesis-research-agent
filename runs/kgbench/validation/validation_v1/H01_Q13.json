@@ -1,0 +1,593 @@
+{
+ "question_id": "H01_Q13",
+ "generation_group": "H01",
+ "question": "How were clinical guideline sections grouped by topic count for a retrieval comparison, and how was the design arranged so that differences between scorers reflect scoring rather than training?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "UNRESOLVED",
+ "decision_reason": "validator output failed the checks twice",
+ "review_required": true,
+ "primary_evaluation_eligible": false,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Design of the Topic Count and Pooled Retrieval study (S4) on the Regional Clinic Guideline Set",
+    "passage_ids": [
+     "P05",
+     "P06",
+     "P03"
+    ],
+    "answer_gist": "Sections were grouped by the number of topic labels both annotators agreed on (two, three, four or more), with 200, 150 and 100 queries sampled. Both scorers share one pretrained encoder and neither is retrained, so differences come from scoring."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": null,
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 3858,
+   "end": 4186,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperB",
+   "start": 79,
+   "end": 980,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 1
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperB",
+   "start": 2001,
+   "end": 2346,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 8
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperB",
+   "start": 2369,
+   "end": 2766,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperB",
+   "start": 2767,
+   "end": 3391,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 3
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperB",
+   "start": 3968,
+   "end": 4323,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperB",
+   "start": 4324,
+   "end": 4834,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperB",
+   "start": 4981,
+   "end": 5335,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 5927,
+   "end": 6240,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 6974,
+   "end": 7529,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperB",
+   "start": 7548,
+   "end": 8098,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 4
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 1954,
+   "end": 2356,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 3060,
+   "end": 3616,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 10705,
+   "end": 10776,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 10
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperB",
+   "start": 4516,
+   "end": 5037,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperB": "S1",
+  "H01_PaperC": "S2",
+  "H01_PaperA": "S3",
+  "H01_PaperB": "S4"
+ },
+ "shown_to_interpret": [
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Design of the Topic Count and Pooled Retrieval study (S4) on the Regional Clinic Guideline Set",
+       "passage_ids": [
+        "P05",
+        "P06",
+        "P03"
+       ],
+       "answer_gist": "Sections were grouped by the number of topic labels both annotators agreed on (two, three, four or more), with 200, 150 and 100 queries sampled. Both scorers share one pretrained encoder and neither is retrained, so differences come from scoring."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S3) on the Harbor Passage Set with different subsets; not the S4 clinical design."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same shared-encoder wording, but from a different study (S3), not S4."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study says queries are stratified by agreed topic labels; the 2/3/4+ groups come from G1."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study states shared encoder and no retraining; the scoring-attribution step comes from G6."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study but different subset sizes (120/90/60), not the 200/150/100 design asked about."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Caveat that the agreed topic labels lack a reported agreement score; a reliability limit the gold omits."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study states shared encoder without retraining, so the difference reflects scoring."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) on policy briefings with a cluster-pooled scorer."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the earlier S3 study's vector counts and findings, not the S4 design."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Shared-encoder design statement belongs to study S2, not the S4 clinical comparison."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G1",
+         "quote": ""
+        },
+        {
+         "passage_id": "P03",
+         "quote": "Queries are stratified by the number of topic labels that both annotators agreed on, and a minor-topic recall measure is added."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "The comparison used a shared encoder without retraining, so the difference reflects scoring."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct on grouping (agreed-label counts of two, three, four-or-more) and on the shared encoder with no retraining. New passages add support for both points, including a direct statement of the scoring attribution. No revision needed."
+    },
+    "fails": [
+     "label every passage exactly once; missing [], unknown [], repeated ['P03']"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S3) on the Harbor Passage Set with different subsets; not the S4 clinical design."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Shared-encoder wording from a different study (S3); not the S4 clinical design."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study states shared encoder and no retraining; the scoring attribution needs G6."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study says the comparison is stratified by agreed topic count; the 2/3/4+ groups come from G1."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study table shows the three topic-count groups; the agreed-label basis comes from G1."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study but different subset sizes (120/90/60), not the 200/150/100 design asked about."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Notes no agreement score is reported for the topic labels; a reliability limit the gold omits."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study states shared encoder without retraining, so the difference reflects scoring."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) on policy briefings with a cluster-pooled scorer."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the earlier S3 study's vector counts and findings, not the S4 design."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Shared-encoder design belongs to study S2, not the S4 clinical comparison."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G1",
+         "quote": ""
+        },
+        {
+         "passage_id": "P04",
+         "quote": "Its contribution is a replication of the scorer comparison, stratified by agreed topic count, together with a minor-topic recall measure."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G1",
+         "quote": ""
+        },
+        {
+         "passage_id": "P07",
+         "quote": "| Method | two-topic sections (n = 200) | Δ two-topic sections | three-topic sections (n = 150) | Δ three-topic sections | four-or-more-topic sections (n = 100) | Δ four-or-more-topic sections |"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "Both scorers share one encoder and neither is retrained."
+        },
+        {
+         "passage_id": "G6",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "The comparison used a shared encoder without retraining, so the difference reflects scoring."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold lists no qualifications, but the grouping rests on topic labels from two annotators whose agreement is not reported (P11), so the reliability of the groups is unverified.",
+       "proposed_text": "Qualification: the topic counts use labels that both annotators agreed on, but no agreement score is reported for the annotators, so the reliability of the groupings is not established."
+      }
+     ],
+     "decision_reason": "Gold is correct on the agreed-label grouping and the shared, non-retrained encoder. New passages add support for both points. P11 adds a reliability caveat on the topic counts, so the gold needs that qualification added."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

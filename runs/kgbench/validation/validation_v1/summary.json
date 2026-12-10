@@ -1,0 +1,56 @@
+{
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "questions": 181,
+ "corpus_sha256": "0a88264c2b073f85c934ebed35f3117461aea02a16fec72c46bb82706067b3bf",
+ "gold_sha256": {
+  "H01": "8ca55ca72e217a79eb678d7b6201d0bcbcd955a644282763bbb7c744298fa704",
+  "H02": "1dda0dfa12f8d50271803e6c06fb031484ebf3030f1dcca6a4e3d5cab28bb7ec",
+  "H03": "1388a4c674ceb070d219e47a9faba140bb5a8f5ac334b2e88eed5abdc88bdf84",
+  "H04": "6f6f984880ad7614253cafb050718b0c711f053e8a4174873df4f9194c1a42d5",
+  "H05": "7b91f0b733151ae3380b3dc47fb5e18c47872056baab85312d88797ea6ccc172",
+  "H06": "1fc3633f9523f853aac2b74fbd1663b9d0054ef98788b5593468119f0fbac6e9",
+  "H07": "8bd417bad38cd19b8f15e789973cab02755b4824e6568d182287a72ef9757359",
+  "H08": "36dbb7282c15b03ab1bd2fcd551e26ded7288e46999bffd2ab835bb794b77b58",
+  "H09": "601ebd34d0cbd889cb38232b377258e290604ef01258e2d6098e4f294a087c0c",
+  "H10": "67faec33009ed9be6f9b4dcd43d74e94c39e9bed1082fab8085fb84a0ce032c6"
+ },
+ "gold_fixes_sha256": "ab079ba484493f215c9aca0190abcb76c07c6f1889d50624dceef0d8f1ae0f44",
+ "candidates_file": "runs/kgbench/validation/candidates_v2/all.json",
+ "candidates_sha256": "2325a0be466d72f8d6a2ff1f2b6b16d99022267830bd56728be23e498a749587",
+ "candidate_search": "BM25 paragraphs, blind + gold_aware + system_cited, pooled",
+ "prompt_sha256": {
+  "interpret": "96d17c06a8c5815b62d636a4417bfd7cf213faa7340814dc386788db77207e2f",
+  "compare": "df46830c4ca51782f799207055d2b3f6de8239a8fcadcdfb55a5f7e175c8d5cb",
+  "verify": "44a58de4df7acc4b0de7b10e220da7ae4a597146fddf6d0c49c64dcd82a50a25"
+ },
+ "decisions": {
+  "EXTEND_EVIDENCE": 126,
+  "AMBIGUOUS": 3,
+  "KEEP": 27,
+  "UNRESOLVED": 2,
+  "REVISE_GOLD": 23
+ },
+ "label_counts": {
+  "supports_point": 262,
+  "irrelevant": 1362,
+  "other_scope": 975,
+  "adds_qualification": 110,
+  "supports_point_jointly": 278,
+  "unclear": 18,
+  "other_reading": 16,
+  "shows_gold_incomplete": 14,
+  "contradicts": 2
+ },
+ "proposed_evidence_sets": 291,
+ "sets_passing_verify": 154,
+ "verify_verdicts": {
+  "full": 154,
+  "partial": 108,
+  "no": 29
+ },
+ "proposed_cross_group_sets": 0,
+ "proposed_revisions": 36,
+ "repairs": 29,
+ "failed_checks_twice": 1
+}

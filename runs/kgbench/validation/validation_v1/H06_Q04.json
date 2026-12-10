@@ -1,0 +1,586 @@
+{
+ "question_id": "H06_Q04",
+ "generation_group": "H06",
+ "question": "How can the first citing edit for a finding in a reference article's revision history be located and coded by route, over what window, and how are reverted edits treated?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct on the procedure, window and uptake definition. P01 restates the method, and the route criteria in P03–P05 support the coding point. AP4 on reverted edits rests only on G4, so no new evidence there.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The procedure in the Pathways typology for locating and coding the first citing edit of a finding in general reference articles",
+    "passage_ids": [
+     "P02",
+     "P03",
+     "P04",
+     "P06",
+     "P07"
+    ],
+    "answer_gist": "Read each covering article's five-year edit log; code the first edit citing the finding, its paper, or a built-on source by Table 1 route. Reverted edits don't count."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study: each finding followed through every covering general article's revision history over five years."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Gives late and absent route criteria for coding the first citing edit; needs G1/G3 for the full coding procedure."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Route criteria table for coding the first citing edit; needs G1/G3 to state the coding rule."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "States that the route criteria are the means of assigning each case to a route; combines with G1/G3."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on revision lag and finding groups; not the Pathways procedure."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines lag in a separate lag study; not the route-coding procedure of the Pathways study."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second-coder check and coding in the separate lag study; not this study's coding."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lag table from a different study."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Incorporation table from a different study."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Individual case from the separate lag study."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication on a second chemistry sample; different study and window."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Summarises the typology's routes by source cited and timing; restates criteria but not the full coding procedure."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Measure definitions from the replication study, not this study's coding."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lag table from the replication study."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperA",
+   "start": 82,
+   "end": 994,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperA",
+   "start": 2322,
+   "end": 2832,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 3
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperA",
+   "start": 3362,
+   "end": 3727,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 5
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperA",
+   "start": 3803,
+   "end": 4381,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperA",
+   "start": 4382,
+   "end": 4945,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperA",
+   "start": 4957,
+   "end": 5502,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperA",
+   "start": 5503,
+   "end": 5941,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperA",
+   "start": 8748,
+   "end": 9253,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperB",
+   "start": 2879,
+   "end": 3174,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 3202,
+   "end": 3764,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperB",
+   "start": 6229,
+   "end": 6779,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperB",
+   "start": 7542,
+   "end": 7739,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperB",
+   "start": 8824,
+   "end": 9016,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperB",
+   "start": 10144,
+   "end": 10589,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperC",
+   "start": 1663,
+   "end": 2035,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 3206,
+   "end": 3552,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperC",
+   "start": 4434,
+   "end": 4626,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperA": "S2",
+  "H06_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperA",
+     "start": 480,
+     "end": 651,
+     "quote": "Each finding was followed through the revision history of every general reference article covering its topic over five years, and the first citing edit was coded by route.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the full edit log was read in each article. The quote says only that the revision history was followed, not that every edit was read.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H06_PaperA",
+     "start": 480,
+     "end": 651,
+     "quote": "Each finding was followed through the revision history of every general reference article covering its topic over five years, and the first citing edit was coded by route.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "gold_evidence": "H06:E002",
+     "paper": "H06_PaperA",
+     "start": 2509,
+     "end": 2650,
+     "quote": "Uptake of a finding is the first edit that cites the finding, its paper, or a source built on it, in an article covering the finding's topic.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H06_PaperA",
+     "start": 4818,
+     "end": 4945,
+     "quote": "The four routes are the contribution of this paper, and their criteria are the means by which each case is assigned to a route.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The procedure in the Pathways typology for locating and coding the first citing edit of a finding in general reference articles",
+       "passage_ids": [
+        "P02",
+        "P03",
+        "P04",
+        "P06",
+        "P07"
+       ],
+       "answer_gist": "Read each covering article's five-year edit log; code the first edit citing the finding, its paper, or a built-on source by Table 1 route. Reverted edits don't count."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study: each finding followed through every covering general article's revision history over five years."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Gives late and absent route criteria for coding the first citing edit; needs G1/G3 for the full coding procedure."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Route criteria table for coding the first citing edit; needs G1/G3 to state the coding rule."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "States that the route criteria are the means of assigning each case to a route; combines with G1/G3."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on revision lag and finding groups; not the Pathways procedure."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines lag in a separate lag study; not the route-coding procedure of the Pathways study."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second-coder check and coding in the separate lag study; not this study's coding."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lag table from a different study."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Incorporation table from a different study."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Individual case from the separate lag study."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication on a second chemistry sample; different study and window."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Summarises the typology's routes by source cited and timing; restates criteria but not the full coding procedure."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Measure definitions from the replication study, not this study's coding."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lag table from the replication study."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Each finding was followed through the revision history of every general reference article covering its topic over five years, and the first citing edit was coded by route."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Each finding was followed through the revision history of every general reference article covering its topic over five years, and the first citing edit was coded by route."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "G1",
+         "quote": ""
+        },
+        {
+         "passage_id": "P05",
+         "quote": "The four routes are the contribution of this paper, and their criteria are the means by which each case is assigned to a route."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct on the procedure, window and uptake definition. P01 restates the method, and the route criteria in P03–P05 support the coding point. AP4 on reverted edits rests only on G4, so no new evidence there."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

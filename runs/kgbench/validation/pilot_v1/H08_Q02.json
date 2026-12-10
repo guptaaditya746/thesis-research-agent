@@ -1,0 +1,556 @@
+{
+ "question_id": "H08_Q02",
+ "generation_group": "H08",
+ "question": "What counts as an inspiration episode in a diary study of searching, and is surprise on its own enough to count?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct on both points. P10 in the same study says the surprised engineer's episode counts as fact-finding because no change was reported, supporting the surprise point. Other passages are off-scope or structural.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Episodes of Inspiration diary study (S2): its definition of an inspiration episode and whether surprise alone qualifies",
+    "passage_ids": [
+     "P03",
+     "P10"
+    ],
+    "answer_gist": "An episode is a search followed on the same day by a reported change in idea or approach, or in mood or energy. Surprise alone is not enough; the bracket example counts as fact-finding."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study; says the surprised engineer's episode counts as fact-finding because surprise produced no reported change."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Restates the earlier study's definition of inspirational search, not the episode definition asked about."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cites the earlier study's four kinds; not the episode definition or the surprise point."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines inspirational search generally, not an inspiration episode or the surprise criterion."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "A different study (S1) applying the earlier scheme; not the episode definition."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's method table on result pages and sessions."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's note-sorting method; not the diary study's episode definition."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H08_PaperA",
+   "start": 1563,
+   "end": 2048,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P02": {
+   "paper": "H08_PaperA",
+   "start": 2049,
+   "end": 2418,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P03": {
+   "paper": "H08_PaperA",
+   "start": 3264,
+   "end": 4064,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P04": {
+   "paper": "H08_PaperA",
+   "start": 4079,
+   "end": 4461,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H08_PaperA",
+   "start": 4462,
+   "end": 4935,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P06": {
+   "paper": "H08_PaperA",
+   "start": 5188,
+   "end": 5634,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P07": {
+   "paper": "H08_PaperA",
+   "start": 6282,
+   "end": 6378,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H08_PaperA",
+   "start": 6379,
+   "end": 6978,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperA",
+   "start": 7896,
+   "end": 8039,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperA",
+   "start": 11541,
+   "end": 12101,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperA",
+   "start": 12120,
+   "end": 12734,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperB",
+   "start": 1751,
+   "end": 2302,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperB",
+   "start": 2883,
+   "end": 3570,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperB",
+   "start": 3571,
+   "end": 3726,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperB",
+   "start": 13968,
+   "end": 14038,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperC",
+   "start": 2603,
+   "end": 3278,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 4
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperC",
+   "start": 6080,
+   "end": 6494,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P18": {
+   "paper": "H08_PaperC",
+   "start": 6727,
+   "end": 7031,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P19": {
+   "paper": "H08_PaperC",
+   "start": 12272,
+   "end": 12342,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperC": "S1",
+  "H08_PaperA": "S2",
+  "H08_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H08_PaperA",
+     "start": 11889,
+     "end": 12002,
+     "quote": "The definition treats that episode as fact-finding because the surprise did not translate into a reported change.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote gives one episode classed as fact-finding, not a general statement that surprise alone never makes an inspiration episode.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Episodes of Inspiration diary study (S2): its definition of an inspiration episode and whether surprise alone qualifies",
+       "passage_ids": [
+        "P03",
+        "P10"
+       ],
+       "answer_gist": "An episode is a search followed on the same day by a reported change in idea or approach, or in mood or energy. Surprise alone is not enough; the bracket example counts as fact-finding."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study; says the surprised engineer's episode counts as fact-finding because surprise produced no reported change."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the earlier study's definition of inspirational search, not the episode definition asked about."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cites the earlier study's four kinds; not the episode definition or the surprise point."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines inspirational search generally, not an inspiration episode or the surprise criterion."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "A different study (S1) applying the earlier scheme; not the episode definition."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's method table on result pages and sessions."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's note-sorting method; not the diary study's episode definition."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "The definition treats that episode as fact-finding because the surprise did not translate into a reported change."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct on both points. P10 in the same study says the surprised engineer's episode counts as fact-finding because no change was reported, supporting the surprise point. Other passages are off-scope or structural."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

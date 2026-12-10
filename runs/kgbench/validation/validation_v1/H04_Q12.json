@@ -1,0 +1,692 @@
+{
+ "question_id": "H04_Q12",
+ "generation_group": "H04",
+ "question": "Under what conditions have rating effects of prose polish on argument judgments been tested, in terms of text length, subject matter, and reader expertise?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct on text length, topics, and reader expertise. New passages add direct support for AP1 through AP4, and P18 adds a limit on generalising the debate-society replication to the public, which the gold does not state.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Conditions across the polish-rating studies: text length, subject matter and reader expertise",
+    "passage_ids": [
+     "P01",
+     "P11",
+     "P12",
+     "P14"
+    ],
+    "answer_gist": "Tested on 64 short argument texts in two topics (policy, science). Readers were lay adults in the original study and debate-society members in the replication. Text length was not varied."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study states the texts were short and rated by lay adults; also supports AP3."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Describes the earlier study as using two topics, naming only policy; topic descriptions come from other passages."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point",
+   "point": "AP4",
+   "reason": "Replication used debate-society members not formally trained, repeating the design on the same 64 texts."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "States the replication uses the same sixty-four texts; the debate-society sample comes from other passages."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same replication study names the policy and science topics with their full descriptions."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Debate-society sample may not match the general public; a limit on reader-expertise generalisation the gold omits."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language-model scoring study, not a polish rating study with human readers."
+  },
+  {
+   "passage_id": "P23",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language-model soundness scoring analysis, a different study from the human polish ratings."
+  },
+  {
+   "passage_id": "P24",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses automatic scorers from the language-model study, not the human rating conditions asked about."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 8
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 1463,
+   "end": 2170,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 3130,
+   "end": 3624,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 3625,
+   "end": 4115,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 4496,
+   "end": 4919,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 5775,
+   "end": 6128,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperA",
+   "start": 12390,
+   "end": 13096,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperA",
+   "start": 13414,
+   "end": 14110,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperA",
+   "start": 14730,
+   "end": 15249,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperA",
+   "start": 15287,
+   "end": 16042,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperB",
+   "start": 109,
+   "end": 1114,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperB",
+   "start": 2337,
+   "end": 2916,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperB",
+   "start": 3216,
+   "end": 3807,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperB",
+   "start": 3808,
+   "end": 4059,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperB",
+   "start": 4087,
+   "end": 4586,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperB",
+   "start": 9790,
+   "end": 10213,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperB",
+   "start": 10235,
+   "end": 10651,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperB",
+   "start": 10670,
+   "end": 11144,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1
+   }
+  },
+  "P20": {
+   "paper": "H04_PaperC",
+   "start": 119,
+   "end": 1155,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P21": {
+   "paper": "H04_PaperC",
+   "start": 1176,
+   "end": 1927,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P22": {
+   "paper": "H04_PaperC",
+   "start": 3857,
+   "end": 4232,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P23": {
+   "paper": "H04_PaperC",
+   "start": 15050,
+   "end": 15357,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P24": {
+   "paper": "H04_PaperC",
+   "start": 16617,
+   "end": 17139,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H04_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P17",
+  "P19",
+  "P21",
+  "P23",
+  "P24"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 690,
+     "end": 883,
+     "quote": "In a 2x2 rating experiment, sixty-four short argument texts in four classes, crossed with two topics, were rated by lay adults on a 7-point persuasiveness scale and a yes/no soundness question.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 3809,
+     "end": 3970,
+     "quote": "The policy topic concerns a bus fare reform in a mid-sized city. The science topic concerns whether coastal erosion rates have changed over the last fifty years.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different replication study, and it does not refer to \"Polish and Reasoning in Lay Judgments of Written Arguments.\" Its topics are not shown for the original study.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 690,
+     "end": 883,
+     "quote": "In a 2x2 rating experiment, sixty-four short argument texts in four classes, crossed with two topics, were rated by lay adults on a 7-point persuasiveness scale and a yes/no soundness question.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not say the raters were drawn from a panel; it only says they were lay adults.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP4",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 2612,
+     "end": 2916,
+     "quote": "It repeats the rating design on the same sixty-four texts with debate-society members, and it adds a coding of unsupported inferences in every text. The debate-society members were not formally trained in argument analysis, so the sample differs from the lay adults in population rather than in training.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Conditions across the polish-rating studies: text length, subject matter and reader expertise",
+       "passage_ids": [
+        "P01",
+        "P11",
+        "P12",
+        "P14"
+       ],
+       "answer_gist": "Tested on 64 short argument texts in two topics (policy, science). Readers were lay adults in the original study and debate-society members in the replication. Text length was not varied."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study states the texts were short and rated by lay adults; also supports AP3."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Describes the earlier study as using two topics, naming only policy; topic descriptions come from other passages."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point",
+       "point": "AP4",
+       "reason": "Replication used debate-society members not formally trained, repeating the design on the same 64 texts."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "States the replication uses the same sixty-four texts; the debate-society sample comes from other passages."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same replication study names the policy and science topics with their full descriptions."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Debate-society sample may not match the general public; a limit on reader-expertise generalisation the gold omits."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model scoring study, not a polish rating study with human readers."
+      },
+      {
+       "passage_id": "P23",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model soundness scoring analysis, a different study from the human polish ratings."
+      },
+      {
+       "passage_id": "P24",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses automatic scorers from the language-model study, not the human rating conditions asked about."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "In a 2x2 rating experiment, sixty-four short argument texts in four classes, crossed with two topics, were rated by lay adults on a 7-point persuasiveness scale and a yes/no soundness question."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The policy topic concerns a bus fare reform in a mid-sized city. The science topic concerns whether coastal erosion rates have changed over the last fifty years."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "In a 2x2 rating experiment, sixty-four short argument texts in four classes, crossed with two topics, were rated by lay adults on a 7-point persuasiveness scale and a yes/no soundness question."
+        }
+       ]
+      },
+      {
+       "point": "AP4",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "It repeats the rating design on the same sixty-four texts with debate-society members, and it adds a coding of unsupported inferences in every text. The debate-society members were not formally trained in argument analysis, so the sample differs from the lay adults in population rather than in training."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct on text length, topics, and reader expertise. New passages add direct support for AP1 through AP4, and P18 adds a limit on generalising the debate-society replication to the public, which the gold does not state."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

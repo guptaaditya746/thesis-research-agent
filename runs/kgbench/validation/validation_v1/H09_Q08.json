@@ -1,0 +1,561 @@
+{
+ "question_id": "H09_Q08",
+ "generation_group": "H09",
+ "question": "Does the dominance of one kind of opt-out in policy files reflect operator choice or the options that publishing tools offer, and what evidence would separate these readings?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its reading of the study's two hypotheses and sample limits holds. Same-study passages restate the blanket-refusal dominance and the convenience-sample limit, adding redundant support. No other-study passage changes the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Four Interests in Open Web Indexing study's account of why blanket refusals dominate the explicit opt-outs in its 60 policy files",
+    "passage_ids": [
+     "P07",
+     "P08",
+     "P10"
+    ],
+    "answer_gist": "The study does not decide. It offers two readings: tools offering only a blanket option, or operators considered preference. Telling them apart needs evidence on what tools offer and why operators choose."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (typed graph browsing vs. keyword search), not about opt-out categories."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract states that blanket refusals outnumbered the other two opt-out categories."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "QL1",
+   "reason": "Same study states the sample is a convenience sample of English-language sites, not representative of the web."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's conclusion reports that blanket refusals dominated among explicit opt-outs; also notes the two readings and sample limits."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) on how operators learn crawler identities; not the policy-file analysis."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines crawler names in a different study (S2); not about opt-out categories."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Interview-based finding in S2 about small-site operators; a different study and population."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Alternative hypotheses about small-site opt-out use in S2; different study and question."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit of 900 sites in a different study (S4) measuring site-size gaps, not the 60-file category mix."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method section of the S4 audit; different study and protocol."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Protocol description of the S4 audit; different study."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S4 audit discussion of the interview account; a different study and question."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S4 audit's tool-default hypothesis about small-site opt-outs; different study and population, not this question's files."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 11172,
+   "end": 12023,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperA",
+   "start": 1569,
+   "end": 1926,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperA",
+   "start": 1927,
+   "end": 2454,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperA",
+   "start": 2507,
+   "end": 2925,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperA",
+   "start": 6472,
+   "end": 6849,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperA",
+   "start": 7218,
+   "end": 7924,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperA",
+   "start": 8444,
+   "end": 9530,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperA",
+   "start": 9531,
+   "end": 10220,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 6
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperA",
+   "start": 10913,
+   "end": 11690,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperB",
+   "start": 1288,
+   "end": 1974,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperB",
+   "start": 3525,
+   "end": 3919,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperB",
+   "start": 8234,
+   "end": 8842,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperB",
+   "start": 8843,
+   "end": 9570,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 106,
+   "end": 990,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 5115,
+   "end": 5367,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 5717,
+   "end": 6108,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 8
+   }
+  },
+  "P19": {
+   "paper": "H09_PaperC",
+   "start": 8038,
+   "end": 8585,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H07_PaperA": "S3",
+  "H09_PaperC": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperA",
+     "start": 755,
+     "end": 837,
+     "quote": "among the explicit opt-outs blanket refusals outnumbered the other two categories.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "QL1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperA",
+     "start": 6473,
+     "end": 6585,
+     "quote": "The corpus consists of sixty website policy files collected from a convenience sample of English-language sites.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the observed dominance should be read as sample-specific and cannot be assumed across the web.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Four Interests in Open Web Indexing study's account of why blanket refusals dominate the explicit opt-outs in its 60 policy files",
+       "passage_ids": [
+        "P07",
+        "P08",
+        "P10"
+       ],
+       "answer_gist": "The study does not decide. It offers two readings: tools offering only a blanket option, or operators considered preference. Telling them apart needs evidence on what tools offer and why operators choose."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (typed graph browsing vs. keyword search), not about opt-out categories."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract states that blanket refusals outnumbered the other two opt-out categories."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "QL1",
+       "reason": "Same study states the sample is a convenience sample of English-language sites, not representative of the web."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's conclusion reports that blanket refusals dominated among explicit opt-outs; also notes the two readings and sample limits."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) on how operators learn crawler identities; not the policy-file analysis."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines crawler names in a different study (S2); not about opt-out categories."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Interview-based finding in S2 about small-site operators; a different study and population."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Alternative hypotheses about small-site opt-out use in S2; different study and question."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit of 900 sites in a different study (S4) measuring site-size gaps, not the 60-file category mix."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method section of the S4 audit; different study and protocol."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Protocol description of the S4 audit; different study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S4 audit discussion of the interview account; a different study and question."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S4 audit's tool-default hypothesis about small-site opt-outs; different study and population, not this question's files."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "among the explicit opt-outs blanket refusals outnumbered the other two categories."
+        }
+       ]
+      },
+      {
+       "point": "QL1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "The corpus consists of sixty website policy files collected from a convenience sample of English-language sites."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its reading of the study's two hypotheses and sample limits holds. Same-study passages restate the blanket-refusal dominance and the convenience-sample limit, adding redundant support. No other-study passage changes the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

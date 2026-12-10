@@ -1,0 +1,655 @@
+{
+ "question_id": "H01_Q25",
+ "generation_group": "H01",
+ "question": "How does cluster-pooled late-interaction retrieval compare with full per-token retrieval and single-vector retrieval in recall on multi-topic and single-topic collections?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold's numbers match the cited table and discussion, and the new passages confirm them. The pooled result depends on the four-vector cap and single encoder/corpus, which the gold omits, so it needs a qualification. No new evidence is added because REVISE_GOLD is used.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "comparison",
+  "interpretations": [
+   {
+    "scope": "Cluster Pooling for Multi-Topic Late-Interaction Retrieval study: recall at 10 for the three scorers on single-topic and multi-topic briefing subsets",
+    "passage_ids": [
+     "P07",
+     "P11",
+     "P12",
+     "P13"
+    ],
+    "answer_gist": "Single-topic: all three close (full 70.5, pooled 70.1, single-vector 69.8). Multi-topic: full 66.0, pooled 62.7 (-3.3), single-vector 47.5 (-18.5). Pooled keeps most of the advantage."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (Harbor Passage Set, 2020); its 16.2-point gap is not this study's result."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Methods of the separate Token Matching study, not the cluster-pooling study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Recall figures 64.5% and 48.3% come from the other study, not the cluster-pooling study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Storage counts from the separate Token Matching study; the question concerns recall."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discussion of the separate Token Matching study's results and mechanism."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on clinical guideline sections; no recall figures for this study's scorers."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study says single-topic scorers are close in recall; the specific figures are in G2."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Restates the 2020 Token Matching study's findings and storage counts, not this study's recall results."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States the four-vector-per-document cap binds the pooled variant; the gold's pooled results depend on this design limit."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same study table gives all single-topic recall figures (70.5, 69.8, 70.1) alongside the multi-topic values."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study states pooled 62.7% against full late interaction 66.0% on multi-topic briefings."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study states pooled 62.7% is 15.2 points above single-vector and 3.3 points below full late interaction."
+  },
+  {
+   "passage_id": "P18",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study says the three scorers are close on single-topic briefings; exact figures are in G2."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 4737,
+   "end": 5009,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 5784,
+   "end": 5948,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 7530,
+   "end": 8340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperB",
+   "start": 1001,
+   "end": 1386,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperC",
+   "start": 2742,
+   "end": 3033,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperC",
+   "start": 3617,
+   "end": 4168,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperC",
+   "start": 5295,
+   "end": 5578,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperC",
+   "start": 5579,
+   "end": 6004,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 2
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 6181,
+   "end": 6491,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 1
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 6492,
+   "end": 7120,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 7309,
+   "end": 7620,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 7638,
+   "end": 8147,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 8148,
+   "end": 8549,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 10099,
+   "end": 10620,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "qualifications",
+   "problem": "The gold has no qualifications, but the pooled-scorer figures hold only for the design that keeps at most four vectors per document (P10), with one encoder and one labelled corpus (P18). The gold omits this limit.",
+   "proposed_text": "The pooled-scorer figures apply to the design that keeps at most four vectors per document, with one encoder and one labelled briefing corpus; reach to other caps, models or collections is not established."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "comparison",
+     "interpretations": [
+      {
+       "scope": "Cluster Pooling for Multi-Topic Late-Interaction Retrieval study: recall at 10 for the three scorers on single-topic and multi-topic briefing subsets",
+       "passage_ids": [
+        "P07",
+        "P11",
+        "P12",
+        "P13"
+       ],
+       "answer_gist": "Single-topic: all three close (full 70.5, pooled 70.1, single-vector 69.8). Multi-topic: full 66.0, pooled 62.7 (-3.3), single-vector 47.5 (-18.5). Pooled keeps most of the advantage."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (Harbor Passage Set, 2020); its 16.2-point gap is not this study's result."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Methods of the separate Token Matching study, not the cluster-pooling study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Recall figures 64.5% and 48.3% come from the other study, not the cluster-pooling study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Storage counts from the separate Token Matching study; the question concerns recall."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discussion of the separate Token Matching study's results and mechanism."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on clinical guideline sections; no recall figures for this study's scorers."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study states single-topic scorers are close in recall, but the specific 70.5/70.1/69.8 figures are in G2."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the 2020 Token Matching study's findings and storage counts, not this study's recall results."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States the four-vector-per-document cap binds the pooled variant; the gold's pooled results depend on this design limit."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study table gives all single-topic recall figures (70.5, 69.8, 70.1) alongside the multi-topic values."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study states pooled 62.7% against full late interaction 66.0% on multi-topic briefings."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study states pooled 62.7% is 3.3 points below full late interaction; also gives AP2's 15.2-point gap."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study says the three scorers are close on single-topic briefings; the exact figures are in G2."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "The pooled variant keeps 62.7 % recall against 66.0 % for full late interaction and 47.5 % for the single-vector scorer."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "On multi-topic briefings the cluster-pooled scorer kept 62.7 % recall at 10, 15.2 points above the single-vector scorer and 3.3 points below full late interaction."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "On single-topic briefings the three scorers are close in recall."
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold has no qualifications, but the pooled-scorer results hold only under one cap (four vectors per document), one encoder and one corpus, as the paper states.",
+       "proposed_text": "The pooled-scorer figures apply to the design with at most four vectors per document, one encoder and one labelled briefing corpus; reach to other caps, models or collections is not established."
+      }
+     ],
+     "decision_reason": "The gold's numbers match the cited table and discussion. New passages add support for all three points, but the cluster cap and single encoder/corpus limit the pooled result and the gold omits that, so a qualification should be added."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (Harbor Passage Set, 2020); its 16.2-point gap is not this study's result."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Methods of the separate Token Matching study, not the cluster-pooling study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Recall figures 64.5% and 48.3% come from the other study, not the cluster-pooling study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Storage counts from the separate Token Matching study; the question concerns recall."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discussion of the separate Token Matching study's results and mechanism."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on clinical guideline sections; no recall figures for this study's scorers."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study says single-topic scorers are close in recall; the specific figures are in G2."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the 2020 Token Matching study's findings and storage counts, not this study's recall results."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States the four-vector-per-document cap binds the pooled variant; the gold's pooled results depend on this design limit."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study table gives all single-topic recall figures (70.5, 69.8, 70.1) alongside the multi-topic values."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study states pooled 62.7% against full late interaction 66.0% on multi-topic briefings."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study states pooled 62.7% is 15.2 points above single-vector and 3.3 points below full late interaction."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study says the three scorers are close on single-topic briefings; exact figures are in G2."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold has no qualifications, but the pooled-scorer figures hold only for the design that keeps at most four vectors per document (P10), with one encoder and one labelled corpus (P18). The gold omits this limit.",
+       "proposed_text": "The pooled-scorer figures apply to the design that keeps at most four vectors per document, with one encoder and one labelled briefing corpus; reach to other caps, models or collections is not established."
+      }
+     ],
+     "decision_reason": "The gold's numbers match the cited table and discussion, and the new passages confirm them. The pooled result depends on the four-vector cap and single encoder/corpus, which the gold omits, so it needs a qualification. No new evidence is added because REVISE_GOLD is used."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

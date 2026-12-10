@@ -1,0 +1,588 @@
+{
+ "question_id": "H10_Q14",
+ "generation_group": "H10",
+ "question": "Suppose a water-permit conclusion depends on one passage giving the permit term and another giving the renewal date. How would a check that judges each citation alone treat each passage, and how does that differ from a case where a single passage states the conclusion outright?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: each passage alone fails a per-citation check, while a single passage containing the conclusion is credited. New passages restate both points, so they can be added as extra support.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Per-citation judging of a conclusion split across a permit-term passage and a renewal-date passage, compared with a conclusion one passage states outright",
+    "passage_ids": [
+     "P06",
+     "P07",
+     "P09",
+     "P10",
+     "P12",
+     "P14"
+    ],
+    "answer_gist": "Each passage alone is judged as not supporting the conclusion, so the answer is marked partly unsupported though correct. A single passage stating it outright is credited as supported."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Defines citation faithfulness as the claim being contained in the passage read alone, which is the per-citation check credited in AP2."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier study's per-citation view and its question-type results, not the single-passage or split-passage case."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "States that when no single passage contains a jointly entailed conclusion, per-citation judging has nothing to credit."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the corpus and answer construction for the joint-support study, not how a per-citation check treats the passages."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Evaluation recommendation about judging cited sets jointly; does not state how the per-citation check treats the permit case."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "States per-citation judging underestimates conclusions established only by several passages together, the case of AP1."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports a second-corpus study on Tidewater clinic guidelines, a different dataset from the question's setting."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "General statement that a per-citation check rejects a two-source conclusion even when the cited set fully supports it."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports magnitudes of the gap on the clinic corpus; concerns a different corpus and experiment."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H10_PaperA",
+   "start": 1136,
+   "end": 1649,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P02": {
+   "paper": "H10_PaperA",
+   "start": 2768,
+   "end": 3339,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P03": {
+   "paper": "H10_PaperA",
+   "start": 3948,
+   "end": 4808,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P04": {
+   "paper": "H10_PaperA",
+   "start": 4918,
+   "end": 5510,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P05": {
+   "paper": "H10_PaperA",
+   "start": 9775,
+   "end": 10455,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H10_PaperB",
+   "start": 75,
+   "end": 1282,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H10_PaperB",
+   "start": 1302,
+   "end": 1770,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P08": {
+   "paper": "H10_PaperB",
+   "start": 1771,
+   "end": 2601,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H10_PaperB",
+   "start": 2922,
+   "end": 3226,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 8
+   }
+  },
+  "P10": {
+   "paper": "H10_PaperB",
+   "start": 3227,
+   "end": 3836,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H10_PaperB",
+   "start": 3850,
+   "end": 4312,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 10
+   }
+  },
+  "P12": {
+   "paper": "H10_PaperB",
+   "start": 6296,
+   "end": 6831,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P13": {
+   "paper": "H10_PaperB",
+   "start": 8110,
+   "end": 8457,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P14": {
+   "paper": "H10_PaperB",
+   "start": 8475,
+   "end": 9078,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P15": {
+   "paper": "H10_PaperC",
+   "start": 84,
+   "end": 1171,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H10_PaperC",
+   "start": 1189,
+   "end": 1578,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P17": {
+   "paper": "H10_PaperC",
+   "start": 5909,
+   "end": 6463,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperC",
+   "start": 7044,
+   "end": 7523,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H10_PaperB": "S2",
+  "H10_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 3156,
+     "end": 3226,
+     "quote": "which is why per-citation judging has nothing to credit in such cases.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not say that each passage, judged alone, fails to support the conclusion. It only says per-citation judging gives no credit in such cases.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 8476,
+     "end": 8645,
+     "quote": "Per-citation judging is a reasonable check for single-passage support, but it underestimates answers whose conclusions are established only by several passages together.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That each passage, judged alone, fails to support the conclusion, so a per-citation check marks both as not supporting it.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperC",
+     "start": 1419,
+     "end": 1578,
+     "quote": "A two-source conclusion is correct only when two passages are read together, and a per-citation check will reject it even when the cited set supports it fully.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That each passage, judged alone, fails to support the conclusion; the quote says only that a per-citation check rejects it.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperA",
+     "start": 3073,
+     "end": 3169,
+     "quote": "Citation faithfulness means that a cited passage, read alone, contains the claim attached to it.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Per-citation judging of a conclusion split across a permit-term passage and a renewal-date passage, compared with a conclusion one passage states outright",
+       "passage_ids": [
+        "P06",
+        "P07",
+        "P09",
+        "P10",
+        "P12",
+        "P14"
+       ],
+       "answer_gist": "Each passage alone is judged as not supporting the conclusion, so the answer is marked partly unsupported though correct. A single passage stating it outright is credited as supported."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Defines citation faithfulness as the claim being contained in the passage read alone, which is the per-citation check credited in AP2."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier study's per-citation view and its question-type results, not the single-passage or split-passage case."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States that when no single passage contains a jointly entailed conclusion, per-citation judging has nothing to credit."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the corpus and answer construction for the joint-support study, not how a per-citation check treats the passages."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Evaluation recommendation about judging cited sets jointly; does not state how the per-citation check treats the permit case."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States per-citation judging underestimates conclusions established only by several passages together, the case of AP1."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports a second-corpus study on Tidewater clinic guidelines, a different dataset from the question's setting."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "General statement that a per-citation check rejects a two-source conclusion even when the cited set fully supports it."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports magnitudes of the gap on the clinic corpus; concerns a different corpus and experiment."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "which is why per-citation judging has nothing to credit in such cases."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "Per-citation judging is a reasonable check for single-passage support, but it underestimates answers whose conclusions are established only by several passages together."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "A two-source conclusion is correct only when two passages are read together, and a per-citation check will reject it even when the cited set supports it fully."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "Citation faithfulness means that a cited passage, read alone, contains the claim attached to it."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: each passage alone fails a per-citation check, while a single passage containing the conclusion is credited. New passages restate both points, so they can be added as extra support."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

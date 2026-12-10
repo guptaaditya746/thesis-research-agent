@@ -1,0 +1,14 @@
+{
+ "frozen": "2026-12-10",
+ "decided_by": "Aditya",
+ "judge": "sentence-windows-v3",
+ "nli_model": "cross-encoder/nli-MiniLM2-L6-H768",
+ "nli_revision": "9aa22b250d25a10ac39ab4a6b2bc28213507cb0c",
+ "scorer_commit": "8dae2ac8219d51c0b88fa9eb5cb72c285959c381",
+ "repo_commit_pointing_to_scorer": "cc2b0999b",
+ "gold_fixes_sha256_prefix": "ab079ba48449",
+ "table_label": "judge v3, scorer 8dae2ac, gold fixes ab079ba",
+ "scope": "Full 181-question comparison of System N and PaperQA2; both scored with this same judge.",
+ "known_weakness": "Misses some points that answers do cover. Same for both systems. Saved answers can be rescored if the judge improves; any rescore is a new judge version, reported separately.",
+ "cross_group_list": "Questions with other-group candidate passages are reported as their own list (from validation/candidates_v1); citing another group's paper there may be correct."
+}

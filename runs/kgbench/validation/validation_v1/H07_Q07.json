@@ -1,0 +1,537 @@
+{
+ "question_id": "H07_Q07",
+ "generation_group": "H07",
+ "question": "In a case where the answer lies two typed edges from the named entity, how does a user exploring a literature graph reach it, compared with what a keyword search presents?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold correctly describes the two-hop graph browsing and keyword search's ranked abstracts without third-entity links. A new passage restates the missing-link point and can jointly support AP2. Causal and precision caveats are not required by the question.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "comparison",
+  "interpretations": [
+   {
+    "scope": "Typed Graph Browsing study (S3): graph browser versus keyword search for indirect questions whose answer is two typed edges from the named entity",
+    "passage_ids": [
+     "P05",
+     "P07",
+     "P08"
+    ],
+    "answer_gist": "The graph user selects the named entity and expands neighbours by edge type up to two hops, following the chain to the answer. Keyword search returns ranked abstracts with terms highlighted, shows no second hop, and users often stopped at one candidate."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "States keyword search finds documents with named terms but does not show third-entity links; pair with G3 for ranked abstracts."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Caveats generalisation to other fields and tools; not about the browsing or search presentation the question asks about."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Defines indirect questions by edge count, not relation strength; a correct answer about the two-edge case should keep this boundary."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Study did not isolate edge-following from other graph features; the answer should not present the mechanism as established."
+  },
+  {
+   "passage_id": "P11",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Graph path can break when entity resolution splits an author; keyword search does not share this failure mode."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "States keyword search does not show answers that following typed edges gives access to; combine with G1 or G5."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "A different paper's general claim about literature graphs; not the browser-versus-search study."
+  },
+  {
+   "passage_id": "P14",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Notes the study's edges were never checked for precision, so graph answers to indirect questions rest on unmeasured edges."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes a different study's language-model system and path retrieval, not the graph browser."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Evaluation design of a different study's question set and systems."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1266,
+   "end": 1800,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 1801,
+   "end": 2200,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 2776,
+   "end": 3012,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 3013,
+   "end": 3598,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 3599,
+   "end": 3997,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperA",
+   "start": 5023,
+   "end": 5443,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperA",
+   "start": 9327,
+   "end": 9951,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperA",
+   "start": 9952,
+   "end": 10547,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperA",
+   "start": 10548,
+   "end": 11171,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperA",
+   "start": 13315,
+   "end": 14016,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperA",
+   "start": 14283,
+   "end": 14963,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 1166,
+   "end": 1694,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperB",
+   "start": 16416,
+   "end": 16502,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 10
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 3118,
+   "end": 3678,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 5
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 4456,
+   "end": 4824,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 11615,
+   "end": 11702,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 284,
+     "end": 465,
+     "quote": "Keyword search is effective at finding documents that contain named terms, but it does not show how a method, finding, author or concept is linked to another through a third entity.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H07:E018",
+     "paper": "H07_PaperA",
+     "start": 5196,
+     "end": 5331,
+     "quote": "In the keyword search interface, a user enters query terms and receives ranked abstracts that contain them, with the terms highlighted.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "\"\"",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "comparison",
+     "interpretations": [
+      {
+       "scope": "Typed Graph Browsing study (S3): graph browser versus keyword search for indirect questions whose answer is two typed edges from the named entity",
+       "passage_ids": [
+        "P05",
+        "P07",
+        "P08"
+       ],
+       "answer_gist": "The graph user selects the named entity and expands neighbours by edge type up to two hops, following the chain to the answer. Keyword search returns ranked abstracts with terms highlighted, shows no second hop, and users often stopped at one candidate."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "States keyword search finds documents with named terms but does not show third-entity links; pair with G3 for ranked abstracts."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Caveats generalisation to other fields and tools; not about the browsing or search presentation the question asks about."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Defines indirect questions by edge count, not relation strength; a correct answer about the two-edge case should keep this boundary."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Study did not isolate edge-following from other graph features; the answer should not present the mechanism as established."
+      },
+      {
+       "passage_id": "P11",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Graph path can break when entity resolution splits an author; keyword search does not share this failure mode."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "States keyword search does not show answers that following typed edges gives access to; combine with G1 or G5."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "A different paper's general claim about literature graphs; not the browser-versus-search study."
+      },
+      {
+       "passage_id": "P14",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Notes the study's edges were never checked for precision, so graph answers to indirect questions rest on unmeasured edges."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes a different study's language-model system and path retrieval, not the graph browser."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Evaluation design of a different study's question set and systems."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Keyword search is effective at finding documents that contain named terms, but it does not show how a method, finding, author or concept is linked to another through a third entity."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold correctly describes the two-hop graph browsing and keyword search's ranked abstracts without third-entity links. A new passage restates the missing-link point and can jointly support AP2. Causal and precision caveats are not required by the question."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

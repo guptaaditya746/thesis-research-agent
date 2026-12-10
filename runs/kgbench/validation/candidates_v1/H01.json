@@ -1,0 +1,3331 @@
+{
+ "step": "candidates-v1",
+ "search": "BM25 paragraphs, blind + gold_aware, pooled",
+ "corpus": {
+  "collections": [
+   "heldout_H01",
+   "heldout_H02",
+   "heldout_H03",
+   "heldout_H04",
+   "heldout_H05",
+   "heldout_H06",
+   "heldout_H07",
+   "heldout_H08",
+   "heldout_H09",
+   "heldout_H10"
+  ],
+  "papers": {
+   "H01_PaperA": "f6a97b98234504d5910d860dd251584be3479b24ce674642fb39306ee36a4797",
+   "H01_PaperB": "4200d302a48f1261ad5acb099c066efb3c04eb4540d45e6a0f60fa1c8778163e",
+   "H01_PaperC": "0e0781db7bd562c10478917da7120c4e2153eb9256941b80a9827b1c8858394c",
+   "H02_PaperA": "a6f10d1d7709e546fbd87e808f1d116ec0258419fc1bd3be401aecd9956765bc",
+   "H02_PaperB": "0ae0870fafb2479a4cc4e4f0ed357ae7ef39217af5645e636abe5b9498e1e5ac",
+   "H02_PaperC": "f59b1d7fdf1be0bee916e8cc6e0886b7b2f088549aecdf9323071d6e183b8c28",
+   "H03_PaperA": "d65c23814da3a05e9104795214da64c0138305d126f5aec0649545a35ff478ba",
+   "H03_PaperB": "5f64607a5f78f6b60146f54d2ad94f8c5445eaafe77377ee7f3ff41ccdf9d0cb",
+   "H03_PaperC": "1ac015b6fdc22d24d0c780c1e7b6236553251d5f8c933e01abc189de5cb592b1",
+   "H04_PaperA": "666f509d7666e39c18bae7669c3d3a38f5b7d8710725868d6cc334e761b572fa",
+   "H04_PaperB": "8fee2534b1cff0ede131c263e8bb54321c840dac6af070ce0ba71086445890f6",
+   "H04_PaperC": "ef172d05fc8dfb6f9caa1a98a565f83112f416d5cd3b5a100b25c37bf3a7b0f7",
+   "H05_PaperA": "d02dba53697ba8af55a91d04394f3783dd7ed2bce761e47f93c8f220df4fc107",
+   "H05_PaperB": "e26ccd1255af29d8c93a4ebe5e453ec41440c1a4c937816d22196f347c302850",
+   "H05_PaperC": "aa3309f8c37afb1c6279c7c6a9e84ef68111a69a8082a6e609aca64ddeb0cbf1",
+   "H06_PaperA": "fd823cbbb4950cbf510edc1d1b65a4bd72ff4aa744331ff2a0d5a094962af2be",
+   "H06_PaperB": "2fd55c3fc992d4100561f8ca40b22ede81297bdd13aade62b68fb88f3b175b7c",
+   "H06_PaperC": "f0fbd0d3a41e0b6d46674f8522d720f6ad943d6f8042e15c939a37638ef4cd2d",
+   "H07_PaperA": "8e16fa45a3ef0f9f8a372d0427d335f1fa0f18f13796c9c066dd68ddbafd7bb2",
+   "H07_PaperB": "8bfbc303cbefb8240f734e493e7d0865c463b99121a2da8ca299218791ec5dd8",
+   "H07_PaperC": "cd8fc885f0b667b0f90a932653ce4c92c606601214b55c0decddbeec834d5a81",
+   "H08_PaperA": "3b4f3eff8d1ee18b80858932e78b688a9e8535fcfdcecad569faa047bbc865f2",
+   "H08_PaperB": "dbbdfdb6400f4d19cef6ce41b12520022d46a84eb4779ed4ffded07f63a9bf6a",
+   "H08_PaperC": "bcc1cf2901a8abc6b1d1754be11f5f8c7f0270de9d986be5a84c61a3ed48766b",
+   "H09_PaperA": "a7ff3d24fb291583043d5bb5121d66c2751cac5fd2c46995ef6cd22b9f48e155",
+   "H09_PaperB": "3b8ca90b7bebfc1dbb8ad7caba2820269071cab4ddf43cd860c18de31aaef101",
+   "H09_PaperC": "26c5d330b35406b4cd87336c8814fb9194930a43565d8a4a347b07efa1a03439",
+   "H10_PaperA": "93330c544910ef890c6a2fd3cf3fdbd55b2b3d5cde013d144a319f32e8dc6423",
+   "H10_PaperB": "c56b2d6507017bb364bde71c49f6cb976a686dd5715a7940fcae119c564a55ed",
+   "H10_PaperC": "38922feacaa1437e8d3bbe292f09f91915ece051b250cfcc852d1e6e92dc60cf"
+  },
+  "sha256": "0a88264c2b073f85c934ebed35f3117461aea02a16fec72c46bb82706067b3bf",
+  "gold": {
+   "H01": "8ca55ca72e217a79eb678d7b6201d0bcbcd955a644282763bbb7c744298fa704",
+   "H02": "1dda0dfa12f8d50271803e6c06fb031484ebf3030f1dcca6a4e3d5cab28bb7ec",
+   "H03": "1388a4c674ceb070d219e47a9faba140bb5a8f5ac334b2e88eed5abdc88bdf84",
+   "H04": "6f6f984880ad7614253cafb050718b0c711f053e8a4174873df4f9194c1a42d5",
+   "H05": "7b91f0b733151ae3380b3dc47fb5e18c47872056baab85312d88797ea6ccc172",
+   "H06": "1fc3633f9523f853aac2b74fbd1663b9d0054ef98788b5593468119f0fbac6e9",
+   "H07": "8bd417bad38cd19b8f15e789973cab02755b4824e6568d182287a72ef9757359",
+   "H08": "36dbb7282c15b03ab1bd2fcd551e26ded7288e46999bffd2ab835bb794b77b58",
+   "H09": "601ebd34d0cbd889cb38232b377258e290604ef01258e2d6098e4f294a087c0c",
+   "H10": "67faec33009ed9be6f9b4dcd43d74e94c39e9bed1082fab8085fb84a0ce032c6"
+  },
+  "gold_fixes": null
+ },
+ "summary": {
+  "questions": 16,
+  "passages_indexed": 846,
+  "k": 10,
+  "gold_evidence_recall": {
+   "blind": 0.547,
+   "gold_aware": 0.811
+  },
+  "not_in_gold_candidates": 177,
+  "other_group_candidates": 6,
+  "questions_with_other_group_candidate": 2
+ },
+ "questions": {
+  "H01_Q02": {
+   "group": "H01",
+   "question": "How do single-vector retrieval scorers and late-interaction scorers differ in how they compare a query with a document, and what must be held fixed before differences in their results can be attributed to the scorer?",
+   "gold_evidence": [
+    "H01:E001",
+    "H01:E005",
+    "H01:E006",
+    "H01:E007",
+    "H01:E008",
+    "H01:E009",
+    "H01:E010",
+    "H01:E011"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E001",
+     "H01:E005",
+     "H01:E006",
+     "H01:E007",
+     "H01:E008"
+    ],
+    "gold_aware": [
+     "H01:E001",
+     "H01:E005",
+     "H01:E006",
+     "H01:E007",
+     "H01:E008",
+     "H01:E009",
+     "H01:E010",
+     "H01:E011"
+    ]
+   },
+   "gold_evidence_missed": [],
+   "candidates": [
+    {
+     "paper": "H01_PaperA",
+     "start": 3352,
+     "end": 3857,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E005",
+      "H01:E006",
+      "H01:E007",
+      "H01:E008"
+     ],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 3060,
+     "end": 3616,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 1
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2767,
+     "end": 3391,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 3858,
+     "end": 4186,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E009",
+      "H01:E010",
+      "H01:E011"
+     ],
+     "ranks": {
+      "gold_aware": 4
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E001"
+     ],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 6
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5784,
+     "end": 5948,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 1024,
+     "end": 1626,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 5295,
+     "end": 5578,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 4324,
+     "end": 4834,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1001,
+     "end": 1386,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 6492,
+     "end": 7120,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q03": {
+   "group": "H01",
+   "question": "How were queries sampled and how many relevant documents did each query have in a comparison of retrieval scorers across topic-count subsets?",
+   "gold_evidence": [
+    "H01:E003",
+    "H01:E004"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E003",
+     "H01:E004"
+    ],
+    "gold_aware": [
+     "H01:E003",
+     "H01:E004"
+    ]
+   },
+   "gold_evidence_missed": [],
+   "candidates": [
+    {
+     "paper": "H01_PaperA",
+     "start": 3064,
+     "end": 3319,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 2317,
+     "end": 2797,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E003",
+      "H01:E004"
+     ],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 4871,
+     "end": 5280,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 2877,
+     "end": 3063,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8,
+      "gold_aware": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2369,
+     "end": 2766,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 3392,
+     "end": 3812,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 1627,
+     "end": 2272,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 4482,
+     "end": 4870,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5949,
+     "end": 6131,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 4324,
+     "end": 4834,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q04": {
+   "group": "H01",
+   "question": "How does the recall gap between late-interaction scoring (one vector per token, matched at query time) and single-vector scoring change between passages with one topic and passages with several topics?",
+   "gold_evidence": [
+    "H01:E001",
+    "H01:E012",
+    "H01:E013",
+    "H01:E015",
+    "H01:E016"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E001",
+     "H01:E012",
+     "H01:E013"
+    ],
+    "gold_aware": [
+     "H01:E001",
+     "H01:E012",
+     "H01:E013",
+     "H01:E015",
+     "H01:E016"
+    ]
+   },
+   "gold_evidence_missed": [],
+   "candidates": [
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5189,
+     "end": 5428,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 1
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4440,
+     "end": 4736,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E012",
+      "H01:E013"
+     ],
+     "ranks": {
+      "blind": 8,
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 7530,
+     "end": 8340,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4737,
+     "end": 5009,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E015",
+      "H01:E016"
+     ],
+     "ranks": {
+      "gold_aware": 3
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E001"
+     ],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 5
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1387,
+     "end": 2000,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 3352,
+     "end": 3857,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 6259,
+     "end": 6973,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1001,
+     "end": 1386,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2767,
+     "end": 3391,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 5336,
+     "end": 5926,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q05": {
+   "group": "H01",
+   "question": "On single-topic passages, does late-interaction scoring offer a meaningful recall advantage that would justify its additional storage?",
+   "gold_evidence": [
+    "H01:E012",
+    "H01:E013",
+    "H01:E020",
+    "H01:E028",
+    "H01:E032"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E012",
+     "H01:E013",
+     "H01:E032"
+    ],
+    "gold_aware": [
+     "H01:E012",
+     "H01:E013",
+     "H01:E032"
+    ]
+   },
+   "gold_evidence_missed": [
+    "H01:E020",
+    "H01:E028"
+   ],
+   "candidates": [
+    {
+     "paper": "H01_PaperA",
+     "start": 8913,
+     "end": 9340,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E032"
+     ],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4440,
+     "end": 4736,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E012",
+      "H01:E013"
+     ],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 7638,
+     "end": 8147,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5189,
+     "end": 5428,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 9356,
+     "end": 9805,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4737,
+     "end": 5009,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 8148,
+     "end": 8549,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 6361,
+     "end": 6679,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 4324,
+     "end": 4834,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1387,
+     "end": 2000,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2357,
+     "end": 2741,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 1627,
+     "end": 2272,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 5336,
+     "end": 5926,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q06": {
+   "group": "H01",
+   "question": "Where documents routinely cover several topics, what storage cost does per-token indexing carry, and under what conditions might that cost be worth paying?",
+   "gold_evidence": [
+    "H01:E015",
+    "H01:E020",
+    "H01:E029",
+    "H01:E030",
+    "H01:E031"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E030",
+     "H01:E031"
+    ],
+    "gold_aware": [
+     "H01:E020",
+     "H01:E030",
+     "H01:E031"
+    ]
+   },
+   "gold_evidence_missed": [
+    "H01:E015",
+    "H01:E029"
+   ],
+   "candidates": [
+    {
+     "paper": "H01_PaperA",
+     "start": 8913,
+     "end": 9340,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E030",
+      "H01:E031"
+     ],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2357,
+     "end": 2741,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5784,
+     "end": 5948,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E020"
+     ],
+     "ranks": {
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 1627,
+     "end": 2272,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H10_PaperB",
+     "start": 8475,
+     "end": 9078,
+     "group": "H10",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5
+     },
+     "in_gold": false,
+     "other_group": true
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 6361,
+     "end": 6679,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1387,
+     "end": 2000,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 7530,
+     "end": 8340,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10,
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 9635,
+     "end": 10081,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1001,
+     "end": 1386,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9,
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q07": {
+   "group": "H01",
+   "question": "What explanations have been offered for why a single pooled vector loses recall on documents with many topics, and what evidence supports them?",
+   "gold_evidence": [
+    "H01:E016",
+    "H01:E021",
+    "H01:E022",
+    "H01:E023",
+    "H01:E024",
+    "H01:E025",
+    "H01:E026",
+    "H01:E027",
+    "H01:E051",
+    "H01:E052"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E016",
+     "H01:E023",
+     "H01:E024",
+     "H01:E051",
+     "H01:E052"
+    ],
+    "gold_aware": [
+     "H01:E016",
+     "H01:E023",
+     "H01:E024",
+     "H01:E025",
+     "H01:E026",
+     "H01:E027",
+     "H01:E051",
+     "H01:E052"
+    ]
+   },
+   "gold_evidence_missed": [
+    "H01:E021",
+    "H01:E022"
+   ],
+   "candidates": [
+    {
+     "paper": "H01_PaperA",
+     "start": 7530,
+     "end": 8340,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E023",
+      "H01:E024"
+     ],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1387,
+     "end": 2000,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4737,
+     "end": 5009,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E016"
+     ],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 8341,
+     "end": 8625,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E025",
+      "H01:E026",
+      "H01:E027"
+     ],
+     "ranks": {
+      "gold_aware": 3
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 6259,
+     "end": 6973,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E051",
+      "H01:E052"
+     ],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 4
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 79,
+     "end": 980,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 7638,
+     "end": 8147,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 7548,
+     "end": 8098,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 1627,
+     "end": 2272,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2742,
+     "end": 3033,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q09": {
+   "group": "H01",
+   "question": "On which languages, encoder models, and query set sizes has the comparison of per-token and pooled retrieval recall been tested, and what remains unknown outside those settings?",
+   "gold_evidence": [
+    "H01:E028",
+    "H01:E029",
+    "H01:E038",
+    "H01:E040",
+    "H01:E053",
+    "H01:E055",
+    "H01:E066",
+    "H01:E070",
+    "H01:E088",
+    "H01:E094"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E028",
+     "H01:E029"
+    ],
+    "gold_aware": [
+     "H01:E028",
+     "H01:E029",
+     "H01:E038",
+     "H01:E066",
+     "H01:E070"
+    ]
+   },
+   "gold_evidence_missed": [
+    "H01:E040",
+    "H01:E053",
+    "H01:E055",
+    "H01:E088",
+    "H01:E094"
+   ],
+   "candidates": [
+    {
+     "paper": "H01_PaperA",
+     "start": 8626,
+     "end": 8912,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E028",
+      "H01:E029"
+     ],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 4482,
+     "end": 4870,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E066",
+      "H01:E070"
+     ],
+     "ranks": {
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2742,
+     "end": 3033,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2369,
+     "end": 2766,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E038"
+     ],
+     "ranks": {
+      "gold_aware": 3
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 9356,
+     "end": 9805,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 8148,
+     "end": 8549,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 2317,
+     "end": 2797,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1001,
+     "end": 1386,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1954,
+     "end": 2356,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 79,
+     "end": 980,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 3060,
+     "end": 3616,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 7530,
+     "end": 8340,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 2877,
+     "end": 3063,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q12": {
+   "group": "H01",
+   "question": "How can one tell whether a retrieval query targets a minor topic within its relevant document?",
+   "gold_evidence": [
+    "H01:E043",
+    "H01:E044"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E043",
+     "H01:E044"
+    ],
+    "gold_aware": [
+     "H01:E043",
+     "H01:E044"
+    ]
+   },
+   "gold_evidence_missed": [],
+   "candidates": [
+    {
+     "paper": "H01_PaperA",
+     "start": 2317,
+     "end": 2797,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 3392,
+     "end": 3812,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E043",
+      "H01:E044"
+     ],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1001,
+     "end": 1386,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 79,
+     "end": 980,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H02_PaperB",
+     "start": 3446,
+     "end": 4062,
+     "group": "H02",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": true
+    },
+    {
+     "paper": "H02_PaperA",
+     "start": 3238,
+     "end": 3432,
+     "group": "H02",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": true
+    },
+    {
+     "paper": "H02_PaperC",
+     "start": 4876,
+     "end": 5487,
+     "group": "H02",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": true
+    },
+    {
+     "paper": "H02_PaperC",
+     "start": 7173,
+     "end": 7754,
+     "group": "H02",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8
+     },
+     "in_gold": false,
+     "other_group": true
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 2877,
+     "end": 3063,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 1024,
+     "end": 1626,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H02_PaperB",
+     "start": 1144,
+     "end": 1852,
+     "group": "H02",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": true
+    }
+   ]
+  },
+  "H01_Q13": {
+   "group": "H01",
+   "question": "How were clinical guideline sections grouped by topic count for a retrieval comparison, and how was the design arranged so that differences between scorers reflect scoring rather than training?",
+   "gold_evidence": [
+    "H01:E037",
+    "H01:E038",
+    "H01:E039",
+    "H01:E040",
+    "H01:E041",
+    "H01:E042"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E037",
+     "H01:E038",
+     "H01:E039",
+     "H01:E040",
+     "H01:E041",
+     "H01:E042"
+    ],
+    "gold_aware": [
+     "H01:E037",
+     "H01:E038",
+     "H01:E039",
+     "H01:E040",
+     "H01:E041",
+     "H01:E042"
+    ]
+   },
+   "gold_evidence_missed": [],
+   "candidates": [
+    {
+     "paper": "H01_PaperC",
+     "start": 10705,
+     "end": 10776,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 79,
+     "end": 980,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 1
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1954,
+     "end": 2356,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2369,
+     "end": 2766,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E037",
+      "H01:E038",
+      "H01:E039"
+     ],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2001,
+     "end": 2346,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2767,
+     "end": 3391,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E040",
+      "H01:E041",
+      "H01:E042"
+     ],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 3
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 7548,
+     "end": 8098,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 3858,
+     "end": 4186,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 3060,
+     "end": 3616,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 6974,
+     "end": 7529,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 3968,
+     "end": 4323,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q15": {
+   "group": "H01",
+   "question": "On clinical guideline sections with four or more topics, how does recall on minor-topic queries compare between late-interaction and single-vector retrieval?",
+   "gold_evidence": [
+    "H01:E043",
+    "H01:E044",
+    "H01:E046",
+    "H01:E047",
+    "H01:E048",
+    "H01:E049",
+    "H01:E050"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E047",
+     "H01:E048",
+     "H01:E049",
+     "H01:E050"
+    ],
+    "gold_aware": [
+     "H01:E047",
+     "H01:E048",
+     "H01:E049",
+     "H01:E050"
+    ]
+   },
+   "gold_evidence_missed": [
+    "H01:E043",
+    "H01:E044",
+    "H01:E046"
+   ],
+   "candidates": [
+    {
+     "paper": "H01_PaperB",
+     "start": 5336,
+     "end": 5926,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E049",
+      "H01:E050"
+     ],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1954,
+     "end": 2356,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 4981,
+     "end": 5335,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E047",
+      "H01:E048"
+     ],
+     "ranks": {
+      "blind": 8,
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 79,
+     "end": 980,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 7548,
+     "end": 8098,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 7530,
+     "end": 8340,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 4324,
+     "end": 4834,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 3968,
+     "end": 4323,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 10705,
+     "end": 10776,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 6259,
+     "end": 6973,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2001,
+     "end": 2346,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4440,
+     "end": 4736,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q18": {
+   "group": "H01",
+   "question": "Does 'Topic Count and Pooled Retrieval on Clinical Guideline Sections' report the multi-topic recall figures from 'Token Matching Versus Pooled Vectors on Multi-Topic Passages' accurately?",
+   "gold_evidence": [
+    "H01:E001",
+    "H01:E002",
+    "H01:E014",
+    "H01:E015",
+    "H01:E017",
+    "H01:E018",
+    "H01:E019",
+    "H01:E034"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E034"
+    ],
+    "gold_aware": [
+     "H01:E001",
+     "H01:E014",
+     "H01:E015",
+     "H01:E018",
+     "H01:E019",
+     "H01:E034"
+    ]
+   },
+   "gold_evidence_missed": [
+    "H01:E002",
+    "H01:E017"
+   ],
+   "candidates": [
+    {
+     "paper": "H01_PaperB",
+     "start": 8114,
+     "end": 8183,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 1
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1387,
+     "end": 2000,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E034"
+     ],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 10636,
+     "end": 10704,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 6259,
+     "end": 6973,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 10705,
+     "end": 10776,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1954,
+     "end": 2356,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4737,
+     "end": 5009,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E014",
+      "H01:E015"
+     ],
+     "ranks": {
+      "gold_aware": 4
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5189,
+     "end": 5428,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E018",
+      "H01:E019"
+     ],
+     "ranks": {
+      "gold_aware": 7
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2001,
+     "end": 2346,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E001"
+     ],
+     "ranks": {
+      "gold_aware": 8
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 79,
+     "end": 980,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 5927,
+     "end": 6240,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q22": {
+   "group": "H01",
+   "question": "What is cluster-pooled late-interaction retrieval, and how does it bound the number of vectors stored per document?",
+   "gold_evidence": [
+    "H01:E059",
+    "H01:E060",
+    "H01:E061",
+    "H01:E062",
+    "H01:E063"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E059",
+     "H01:E060",
+     "H01:E061",
+     "H01:E062"
+    ],
+    "gold_aware": [
+     "H01:E059",
+     "H01:E060",
+     "H01:E061",
+     "H01:E062"
+    ]
+   },
+   "gold_evidence_missed": [
+    "H01:E063"
+   ],
+   "candidates": [
+    {
+     "paper": "H01_PaperC",
+     "start": 3617,
+     "end": 4168,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E059",
+      "H01:E060",
+      "H01:E061",
+      "H01:E062"
+     ],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4187,
+     "end": 4409,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 7638,
+     "end": 8147,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9,
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 3060,
+     "end": 3616,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5784,
+     "end": 5948,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2742,
+     "end": 3033,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 3352,
+     "end": 3857,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 8148,
+     "end": 8549,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1001,
+     "end": 1386,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10,
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 2767,
+     "end": 3391,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q23": {
+   "group": "H01",
+   "question": "How was the cap on vectors per document chosen for cluster-pooled late-interaction retrieval, and could that choice have affected the reported recall?",
+   "gold_evidence": [
+    "H01:E060",
+    "H01:E061",
+    "H01:E063",
+    "H01:E064",
+    "H01:E065"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E060",
+     "H01:E061"
+    ],
+    "gold_aware": [
+     "H01:E060",
+     "H01:E061",
+     "H01:E063",
+     "H01:E064",
+     "H01:E065"
+    ]
+   },
+   "gold_evidence_missed": [],
+   "candidates": [
+    {
+     "paper": "H01_PaperC",
+     "start": 3617,
+     "end": 4168,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E060",
+      "H01:E061"
+     ],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 4169,
+     "end": 4458,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E063",
+      "H01:E064",
+      "H01:E065"
+     ],
+     "ranks": {
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 8148,
+     "end": 8549,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 7638,
+     "end": 8147,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2742,
+     "end": 3033,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 5784,
+     "end": 5948,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4187,
+     "end": 4409,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8,
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 5295,
+     "end": 5578,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 10099,
+     "end": 10620,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q24": {
+   "group": "H01",
+   "question": "How were recall and query latency measured when comparing late-interaction, cluster-pooled late-interaction and single-vector retrieval scorers, including the machine and index conditions used for timing?",
+   "gold_evidence": [
+    "H01:E071",
+    "H01:E072",
+    "H01:E073",
+    "H01:E074",
+    "H01:E075",
+    "H01:E092"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E071",
+     "H01:E072",
+     "H01:E073",
+     "H01:E074",
+     "H01:E075",
+     "H01:E092"
+    ],
+    "gold_aware": [
+     "H01:E071",
+     "H01:E072",
+     "H01:E073",
+     "H01:E074",
+     "H01:E075",
+     "H01:E092"
+    ]
+   },
+   "gold_evidence_missed": [],
+   "candidates": [
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 4871,
+     "end": 5280,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E071",
+      "H01:E072",
+      "H01:E073",
+      "H01:E074",
+      "H01:E075"
+     ],
+     "ranks": {
+      "blind": 8,
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2742,
+     "end": 3033,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 5295,
+     "end": 5578,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4187,
+     "end": 4409,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 6492,
+     "end": 7120,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 3392,
+     "end": 3812,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2357,
+     "end": 2741,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 9635,
+     "end": 10081,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E092"
+     ],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 7
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 79,
+     "end": 980,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 7530,
+     "end": 8340,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 4482,
+     "end": 4870,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 8148,
+     "end": 8549,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 2317,
+     "end": 2797,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q25": {
+   "group": "H01",
+   "question": "How does cluster-pooled late-interaction retrieval compare with full per-token retrieval and single-vector retrieval in recall on multi-topic and single-topic collections?",
+   "gold_evidence": [
+    "H01:E076",
+    "H01:E077",
+    "H01:E078",
+    "H01:E079",
+    "H01:E080"
+   ],
+   "gold_evidence_found": {
+    "blind": [
+     "H01:E076",
+     "H01:E077",
+     "H01:E078",
+     "H01:E079",
+     "H01:E080"
+    ],
+    "gold_aware": [
+     "H01:E076",
+     "H01:E077",
+     "H01:E078",
+     "H01:E079",
+     "H01:E080"
+    ]
+   },
+   "gold_evidence_missed": [],
+   "candidates": [
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 6181,
+     "end": 6491,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9,
+      "gold_aware": 1
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 8148,
+     "end": 8549,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 5579,
+     "end": 6004,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E079",
+      "H01:E080"
+     ],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 2
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 2742,
+     "end": 3033,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 5295,
+     "end": 5578,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E076",
+      "H01:E077",
+      "H01:E078"
+     ],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 3
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 7638,
+     "end": 8147,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 7309,
+     "end": 7620,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10,
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 7530,
+     "end": 8340,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 6492,
+     "end": 7120,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4737,
+     "end": 5009,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  },
+  "H01_Q27": {
+   "group": "H01",
+   "question": "Can pooling a multi-topic document's token vectors into clusters make queries about one of its topics fail, and would aggregate recall show that?",
+   "gold_evidence": [
+    "H01:E079",
+    "H01:E083",
+    "H01:E084",
+    "H01:E085",
+    "H01:E086",
+    "H01:E087"
+   ],
+   "gold_evidence_found": {
+    "blind": [],
+    "gold_aware": [
+     "H01:E083",
+     "H01:E084",
+     "H01:E085",
+     "H01:E086",
+     "H01:E087"
+    ]
+   },
+   "gold_evidence_missed": [
+    "H01:E079"
+   ],
+   "candidates": [
+    {
+     "paper": "H01_PaperC",
+     "start": 1147,
+     "end": 1953,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 1,
+      "gold_aware": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 8550,
+     "end": 9173,
+     "group": "H01",
+     "gold_evidence": [
+      "H01:E083",
+      "H01:E084",
+      "H01:E085",
+      "H01:E086",
+      "H01:E087"
+     ],
+     "ranks": {
+      "gold_aware": 1
+     },
+     "in_gold": true,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 6259,
+     "end": 6973,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 2,
+      "gold_aware": 4
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 94,
+     "end": 1127,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 4,
+      "gold_aware": 2
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 7530,
+     "end": 8340,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 3,
+      "gold_aware": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 10099,
+     "end": 10620,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 7,
+      "gold_aware": 3
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 3617,
+     "end": 4168,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 5,
+      "gold_aware": 5
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 76,
+     "end": 1006,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 6
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 6702,
+     "end": 7205,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 7
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 7638,
+     "end": 8147,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperA",
+     "start": 4187,
+     "end": 4409,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 8
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 9635,
+     "end": 10081,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 9
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 1387,
+     "end": 2000,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "blind": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 3392,
+     "end": 3812,
+     "group": "H01",
+     "gold_evidence": [],
+     "ranks": {
+      "gold_aware": 10
+     },
+     "in_gold": false,
+     "other_group": false
+    }
+   ]
+  }
+ }
+}

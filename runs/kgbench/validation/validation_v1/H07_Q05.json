@@ -1,0 +1,683 @@
+{
+ "question_id": "H07_Q05",
+ "generation_group": "H07",
+ "question": "How does a graph browser compare with keyword search on multi-step literature questions, and could faster answering alone account for any difference?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "Core answer and points are correct; passages confirm the scores and medians. The gold omits the study's stated limits (one corpus, unchecked edge precision, small groups, competing stopping explanation), so add QL2. No new evidence needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The 2019 controlled user study comparing a typed graph browser with keyword search (S3).",
+    "passage_ids": [
+     "P01",
+     "P04",
+     "P05",
+     "P07",
+     "P09",
+     "P10",
+     "P11"
+    ],
+    "answer_gist": "Graph browser scored 72.5% vs 37.5% on indirect questions, and no clear gap on direct ones. It was also faster, but the timing gap alone does not separate the explanations."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Same-study abstract states the limits: one corpus, unchecked edge precision, small groups; also the competing explanation."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's results table gives the 37.5% keyword and 72.5% graph-browser indirect-question scores."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study's results table gives indirect-question medians of 412 s keyword and 298 s graph browser."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study states the time gap is not the main story and that faster reading is not the most plausible account; needs G6."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study's conclusion favours typed edges over other accounts, while noting the competing stopping explanation is not excluded; needs G6."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Restates the 2019 study: edges added by verb matching with no measured precision, a limit the gold omits."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Later paper restates the 2019 study's 72.5% versus 37.5% indirect-question result; the question asks about that study."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language-model answering study with different systems and figures; not the 2019 browser comparison."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Unsupported-claim rates for language-model systems; a different study and measure."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Later paper only describes the earlier result qualitatively, without figures, and disclaims replication."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 7
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1266,
+   "end": 1800,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 2201,
+   "end": 2739,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 6779,
+   "end": 7147,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 8
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 7148,
+   "end": 7500,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 7699,
+   "end": 7910,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperA",
+   "start": 8280,
+   "end": 8626,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperA",
+   "start": 8825,
+   "end": 9027,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperA",
+   "start": 9028,
+   "end": 9309,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperA",
+   "start": 10548,
+   "end": 11171,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 5
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperA",
+   "start": 14283,
+   "end": 14963,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 1166,
+   "end": 1694,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 16416,
+   "end": 16502,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 6155,
+   "end": 6662,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 6663,
+   "end": 7096,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 9057,
+   "end": 9340,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 11615,
+   "end": 11702,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "qualifications (add QL2)",
+   "problem": "The gold omits limits the 2019 study itself states: a single corpus, typed edges added without a precision check, small participant groups, and a competing stopping-behaviour explanation that is not excluded (P01, P11, P13).",
+   "proposed_text": "QL2: The result rests on one corpus, on typed edges added without a precision check, and on small groups of participants. A competing explanation, that keyword users stopped searching, is not excluded."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The 2019 controlled user study comparing a typed graph browser with keyword search (S3).",
+       "passage_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P07",
+        "P09",
+        "P10",
+        "P11"
+       ],
+       "answer_gist": "Graph browser scored 72.5% vs 37.5% on indirect questions, and no clear gap on direct ones. It was also faster, but the timing gap alone does not separate the explanations."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same-study abstract says the indirect gain is most plausibly tied to typed edges, with a competing explanation; needs G6 for the rejection of faster reading."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's results table gives the 37.5% keyword and 72.5% graph-browser indirect-question scores."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's results table gives indirect-question medians of 412 s keyword and 298 s graph browser."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study states the time gap is not the main story and that faster reading is not the most plausible account; needs G6."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study's conclusion favours typed edges over other accounts, while noting the competing stopping explanation is not excluded; needs G6."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Restates the 2019 study: its edges were added by verb matching with no measured precision, a limit the gold omits."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Later paper restates the 2019 study's 72.5% versus 37.5% indirect-question result; the question asks about that study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model answering study with different systems and figures; not the 2019 browser comparison."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Unsupported-claim rates for language-model systems; a different study and measure."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Later paper only describes the earlier result qualitatively, without figures, and disclaims replication."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "| keyword search interface | 92.5 | – | 37.5 | – |"
+        },
+        {
+         "passage_id": "P06",
+         "quote": "| graph browser | 90.0 | -2.5 | 72.5 | +35.0 |"
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "It reported that its graph browser gave correct answers to indirect questions in 72.5 % of cases, against 37.5 % with keyword search."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "| keyword search interface | 84 | – | 412 | – |"
+        },
+        {
+         "passage_id": "P08",
+         "quote": "| graph browser | 76 | -8 | 298 | -114 |"
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "G6",
+         "quote": ""
+        },
+        {
+         "passage_id": "P09",
+         "quote": "A reader might take the faster medians as evidence that the graph simply made reading quicker, and the discussion below argues that this reading is not the most plausible account of the indirect-question gain."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "G6",
+         "quote": ""
+        },
+        {
+         "passage_id": "P11",
+         "quote": "The most plausible account of the indirect-question gain is that following typed edges gives access to answers that keyword search does not show, although a competing explanation about stopping behaviour is not excluded."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "qualifications (add QL2)",
+       "problem": "The gold omits limits the study itself states: a single corpus, typed edges added without a precision check, small participant groups, and a competing stopping-behaviour explanation that is not excluded.",
+       "proposed_text": "QL2: The result rests on one corpus, on typed edges added without a precision check, and on small groups of participants. A competing explanation, that keyword users stopped searching sooner, is not excluded."
+      }
+     ],
+     "decision_reason": "The core answer is correct and extra passages confirm the 72.5/37.5 scores and the 298/412 s medians. The gold omits the study's stated limits (single corpus, unchecked edge precision, competing stopping explanation), so a qualification should be added."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Same-study abstract states the limits: one corpus, unchecked edge precision, small groups; also the competing explanation."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's results table gives the 37.5% keyword and 72.5% graph-browser indirect-question scores."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's results table gives indirect-question medians of 412 s keyword and 298 s graph browser."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study states the time gap is not the main story and that faster reading is not the most plausible account; needs G6."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study's conclusion favours typed edges over other accounts, while noting the competing stopping explanation is not excluded; needs G6."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Restates the 2019 study: edges added by verb matching with no measured precision, a limit the gold omits."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Later paper restates the 2019 study's 72.5% versus 37.5% indirect-question result; the question asks about that study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model answering study with different systems and figures; not the 2019 browser comparison."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Unsupported-claim rates for language-model systems; a different study and measure."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Later paper only describes the earlier result qualitatively, without figures, and disclaims replication."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "qualifications (add QL2)",
+       "problem": "The gold omits limits the 2019 study itself states: a single corpus, typed edges added without a precision check, small participant groups, and a competing stopping-behaviour explanation that is not excluded (P01, P11, P13).",
+       "proposed_text": "QL2: The result rests on one corpus, on typed edges added without a precision check, and on small groups of participants. A competing explanation, that keyword users stopped searching, is not excluded."
+      }
+     ],
+     "decision_reason": "Core answer and points are correct; passages confirm the scores and medians. The gold omits the study's stated limits (one corpus, unchecked edge precision, small groups, competing stopping explanation), so add QL2. No new evidence needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

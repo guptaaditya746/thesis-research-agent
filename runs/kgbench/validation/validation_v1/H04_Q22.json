@@ -1,0 +1,642 @@
+{
+ "question_id": "H04_Q22",
+ "generation_group": "H04",
+ "question": "When a language model is first asked to state and check each inference before judging soundness, how does its acceptance of polished unsound arguments change, and what could account for that change?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's core numbers and caveats are supported by the same study. New passages add a prompt-wording explanation and a single-model limit, and P12 shows the polish gap narrowing, which the reference answer omits.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The language model study (S1) and its check-first ablation on polished unsound texts",
+    "passage_ids": [
+     "P04",
+     "P11",
+     "P13",
+     "P15",
+     "P19"
+    ],
+    "answer_gist": "Judged-sound share for polished unsound texts fell sharply: 66% to 39% on policy and 64% to 37% on science, while polished sound texts held near 90%. Likely cause: a default reading of fluent prose, though instruction wording may also explain it."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Human lay-rater study (S3) on polish effects; not the language model's check-first ablation."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Human rating study (S3) on sound versus unsound polished texts; a different study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the human lay-rater study (S3); not about the language model."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study states the drop may be due to a change in wording, as the gold's AP2 says."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes earlier human studies that the paper builds on, not the model's ablation result."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study, but reports full-condition shares (66%), not the check-first ablation."
+  },
+  {
+   "passage_id": "P12",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Same study and ablation: the polish gap on soundness shrank from 48 to 22 points; the gold omits this."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Attributes the default soundness answer to fluent prose as settled fact, beyond what the gold licenses."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Presents a default-reading explanation as the inference from the ablation, which the gold's qualification says cannot be separated from prompt effects."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study says the drop could come from the instruction's wording rather than the check itself."
+  },
+  {
+   "passage_id": "P18",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Limits the result to one model, one sampling level and one wording; the gold lacks this limit."
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Conclusion says soundness judgments changed under check-first; needs the 66-to-39 figures from the gold for the magnitude."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) on joint support and automated judging; not this ablation."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 9747,
+   "end": 10206,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 14143,
+   "end": 14729,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 16058,
+   "end": 16699,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperC",
+   "start": 119,
+   "end": 1155,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperC",
+   "start": 1928,
+   "end": 2687,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperC",
+   "start": 2688,
+   "end": 3102,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperC",
+   "start": 3103,
+   "end": 3827,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperC",
+   "start": 6088,
+   "end": 6642,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperC",
+   "start": 6643,
+   "end": 7081,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperC",
+   "start": 10345,
+   "end": 10851,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperC",
+   "start": 12648,
+   "end": 13145,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperC",
+   "start": 13146,
+   "end": 13593,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperC",
+   "start": 13594,
+   "end": 14178,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 4
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperC",
+   "start": 15050,
+   "end": 15357,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperC",
+   "start": 15400,
+   "end": 15798,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperC",
+   "start": 15799,
+   "end": 16572,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperC",
+   "start": 16617,
+   "end": 17139,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperC",
+   "start": 17657,
+   "end": 18116,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperC",
+   "start": 18533,
+   "end": 19140,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 6
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperC",
+   "start": 6518,
+   "end": 7043,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H10_PaperC": "S2",
+  "H04_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P17",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 16960,
+     "end": 17139,
+     "quote": "The ablation is one candidate check, but it has not been shown to be a reliable one, because its effect could come from the instruction's wording as well as from the check itself.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the instruction's wording directs the model's attention to individual inference steps is not stated.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 1093,
+     "end": 1155,
+     "quote": "although a change in wording may account for the drop as well.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote says a wording change may account for the drop, but not that the check-first instruction directs attention to steps.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperC",
+     "start": 18760,
+     "end": 18842,
+     "quote": "and they changed when the model was asked to state and check each inference first.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E100",
+     "paper": "H04_PaperC",
+     "start": 12763,
+     "end": 12866,
+     "quote": "On the policy topic the judged-sound share for that class fell from 66 % in the full condition to 39 %.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [
+  {
+   "target": "reference_answer",
+   "problem": "The reference answer omits the narrowing of the polish gap on soundness under check-first (P12), which bears on how acceptance of polished unsound texts changes relative to plain unsound ones.",
+   "proposed_text": "Under the check-first instruction the model's judged-sound share for polished unsound policy texts fell from 66% to 39%, while polished sound texts stayed near 90%. The polished-versus-plain unsound gap on soundness also shrank (policy 48 to 22 points; science 44 to 18 points). The drop may come from the wording of the check-first instruction, which directs attention to steps. The design cannot tell a prompt effect from a genuine improvement in reasoning, because the wording and the explicit check come together."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The language model study (S1) and its check-first ablation on polished unsound texts",
+       "passage_ids": [
+        "P04",
+        "P11",
+        "P13",
+        "P15",
+        "P19"
+       ],
+       "answer_gist": "Judged-sound share for polished unsound texts fell sharply: 66% to 39% on policy and 64% to 37% on science, while polished sound texts held near 90%. Likely cause: a default reading of fluent prose, though instruction wording may also explain it."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Human lay-rater study (S3) on polish effects; not the language model's check-first ablation."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Human rating study (S3) on sound versus unsound polished texts; a different study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the human lay-rater study (S3); not about the language model."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study states the drop may be due to a change in wording, as the gold's AP2 says."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes earlier human studies that the paper builds on, not the model's ablation result."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study, but reports full-condition shares (66%), not the check-first ablation."
+      },
+      {
+       "passage_id": "P12",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Same study and ablation: the polish gap on soundness shrank from 48 to 22 points; the gold omits this."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Attributes the default soundness answer to fluent prose as settled fact, beyond what the gold licenses."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Presents a default-reading explanation as the inference from the ablation, which the gold's qualification says cannot be separated from prompt effects."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study says the drop could come from the instruction's wording rather than the check itself."
+      },
+      {
+       "passage_id": "P18",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Limits the result to one model, one sampling level and one wording; the gold lacks this limit."
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Conclusion says soundness judgments changed under check-first; needs the 66-to-39 figures from the gold for the magnitude."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) on joint support and automated judging; not this ablation."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "The ablation is one candidate check, but it has not been shown to be a reliable one, because its effect could come from the instruction's wording as well as from the check itself."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "although a change in wording may account for the drop as well."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P19",
+         "quote": "and they changed when the model was asked to state and check each inference first."
+        },
+        {
+         "passage_id": "G2",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "reference_answer",
+       "problem": "The reference answer omits the narrowing of the polish gap on soundness under check-first (P12), which bears on how acceptance of polished unsound texts changes relative to plain unsound ones.",
+       "proposed_text": "Under the check-first instruction the model's judged-sound share for polished unsound policy texts fell from 66% to 39%, while polished sound texts stayed near 90%. The polished-versus-plain unsound gap on soundness also shrank (policy 48 to 22 points; science 44 to 18 points). The drop may come from the wording of the check-first instruction, which directs attention to steps. The design cannot tell a prompt effect from a genuine improvement in reasoning, because the wording and the explicit check come together."
+      }
+     ],
+     "decision_reason": "The gold's core numbers and caveats are supported by the same study. New passages add a prompt-wording explanation and a single-model limit, and P12 shows the polish gap narrowing, which the reference answer omits."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,724 @@
+{
+ "question_id": "H04_Q02",
+ "generation_group": "H04",
+ "question": "Can an argument be persuasive without being sound, or sound without being persuasive, and how should rating questions be designed to capture each property separately?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold's core claims are correct and supported by this study and general passages. It omits a needed limit: lay soundness answers indicate reasoning judgments rather than verify them, and may miss flaws. Add that qualification. No new evidence is needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "General concepts of persuasiveness and soundness, and how rating questions should separate them",
+    "passage_ids": [
+     "P04",
+     "P05",
+     "P08",
+     "P16",
+     "P09",
+     "P15"
+    ],
+    "answer_gist": "Yes, the two can come apart both ways: fluent text can persuade without sound reasoning, and sound text can leave readers unmoved. Ask a graded persuasiveness question and a separate soundness question, and report them apart."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's introduction: a persuasive text can rest on a broken step."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study: polish can make poorly reasoned text persuasive when only style changed."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Defines both properties and a graded persuasiveness scale; the separate-question claim needs G6."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "States the 7-point persuasiveness and yes/no soundness questions; the separation claim needs G6."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Recommends separate persuasion and reasoning questions; the study's actual questions come from G1."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study: polished unsound texts were more persuasive than plain sound ones on the policy topic."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication with debate students and annotator coding; a different study and sample."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP0",
+   "reason": "General framing from another paper: plain sound text may seem dull, fluent gapped text may convince. Both directions; question is general."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier study's finding that polish raised persuasiveness more for unsound arguments; question is not asking for the original source."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication's debate-society rater design; a different sample from the earlier lay study."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication table with n=45 debate raters; a different experiment."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication conclusions on debate students; the defect-counting advice is not a gold point."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "General framing from a model study: a text can be persuasive without being sound when prose is fluent."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the model study's texts and questions, a different rating study."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model rating procedure in a different study, not lay raters."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model rating table with n=8; a different experiment."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model ablation table with n=8; a different experiment."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 1463,
+   "end": 2170,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 2171,
+   "end": 2674,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 3130,
+   "end": 3624,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 3625,
+   "end": 4115,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 6862,
+   "end": 7339,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperA",
+   "start": 10207,
+   "end": 10377,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperA",
+   "start": 15287,
+   "end": 16042,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 10
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperA",
+   "start": 16058,
+   "end": 16699,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 7
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperB",
+   "start": 109,
+   "end": 1114,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperB",
+   "start": 1135,
+   "end": 1498,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 9
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperB",
+   "start": 4087,
+   "end": 4586,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperB",
+   "start": 6713,
+   "end": 6891,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperB",
+   "start": 10670,
+   "end": 11144,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperC",
+   "start": 1176,
+   "end": 1927,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperC",
+   "start": 3857,
+   "end": 4232,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperC",
+   "start": 5108,
+   "end": 5760,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperC",
+   "start": 9903,
+   "end": 10074,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P20": {
+   "paper": "H04_PaperC",
+   "start": 12195,
+   "end": 12377,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H04_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "qualifications",
+   "problem": "The gold has no qualifications, yet it cites G7 and G8, which limit what the yes/no soundness answer shows. A correct answer on rating design must keep this limit: lay soundness answers are indications, not verified checks, and lay raters may miss flaws.",
+   "proposed_text": "Add qualification AQ1: A lay rater's yes or no soundness answer indicates their judgment of the reasoning; it is not a verified check, and lay raters may miss flaws a careful reader would find (evidence G7, G8)."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "General concepts of persuasiveness and soundness, and how rating questions should separate them",
+       "passage_ids": [
+        "P04",
+        "P05",
+        "P08",
+        "P16",
+        "P09",
+        "P15"
+       ],
+       "answer_gist": "Yes, the two can come apart both ways: fluent text can persuade without sound reasoning, and sound text can leave readers unmoved. Ask a graded persuasiveness question and a separate soundness question, and report them apart."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States that a persuasive text can rest on a broken step, from the same study's introduction."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Says polish may make poorly reasoned text persuasive when only style changed."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Defines the two properties and a graded persuasiveness scale; the separate-question claim needs G6."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "States the 7-point persuasiveness and yes/no soundness questions; the separation claim needs G6."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Recommends separate persuasion and reasoning questions; the study's actual questions come from G1."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Reports that polished unsound texts were more persuasive than plain sound ones in this study."
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Says the earlier study did not count reasoning defects, so its soundness ratings were not checked against them."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP0",
+       "reason": "General framing that sound plain text may seem dull and gapped fluent text may convince; both directions."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier finding that polish raised persuasiveness more for unsound than sound arguments."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication's debate-society rater design; a different sample from the earlier lay study."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication table with n=45 debate raters; a different experiment."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication conclusions on debate students; the defect-counting advice is not a gold point."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States a text can be persuasive without being sound when prose is fluent; general framing."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the model study's texts and questions, a different rating study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model rating procedure in a different study, not lay raters."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model rating table with n=8; a different experiment."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model ablation table with n=8; a different experiment."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP0",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "A plain argument with sound reasoning may be dismissed as dull, while a fluent argument with a hidden gap may pass as convincing."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "A text can be persuasive without being sound, and the two can come apart when prose is fluent and confident."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "Polished unsound arguments were more persuasive than plain sound ones on the policy topic, though only marginally so on the science topic."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "This suggests that persuasion studies should ask at least two questions, one about how persuasive a text is and one about whether its reasoning holds, and should report them apart."
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold omits a limit a correct answer needs: the yes/no soundness answers are lay judgments that indicate, not verify, the reasoning, and lay raters may miss flaws. G7 and G8 are cited in the gold evidence but not used as a qualification.",
+       "proposed_text": "Add qualification AQ1: A yes or no soundness answer from lay raters is an indication of their judgment of the reasoning, not a verified check of it, and lay raters may miss flaws a careful reader would find (evidence G7, G8)."
+      }
+     ],
+     "decision_reason": "The gold's core claims are correct and well supported by this study and general passages. It omits a needed limit: lay soundness answers are indications, not verified checks, and may miss flaws. Add that qualification."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's introduction: a persuasive text can rest on a broken step."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study: polish can make poorly reasoned text persuasive when only style changed."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Defines both properties and a graded persuasiveness scale; the separate-question claim needs G6."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "States the 7-point persuasiveness and yes/no soundness questions; the separation claim needs G6."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Recommends separate persuasion and reasoning questions; the study's actual questions come from G1."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study: polished unsound texts were more persuasive than plain sound ones on the policy topic."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication with debate students and annotator coding; a different study and sample."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP0",
+       "reason": "General framing from another paper: plain sound text may seem dull, fluent gapped text may convince. Both directions; question is general."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier study's finding that polish raised persuasiveness more for unsound arguments; question is not asking for the original source."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication's debate-society rater design; a different sample from the earlier lay study."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication table with n=45 debate raters; a different experiment."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication conclusions on debate students; the defect-counting advice is not a gold point."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "General framing from a model study: a text can be persuasive without being sound when prose is fluent."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the model study's texts and questions, a different rating study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model rating procedure in a different study, not lay raters."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model rating table with n=8; a different experiment."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model ablation table with n=8; a different experiment."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold has no qualifications, yet it cites G7 and G8, which limit what the yes/no soundness answer shows. A correct answer on rating design must keep this limit: lay soundness answers are indications, not verified checks, and lay raters may miss flaws.",
+       "proposed_text": "Add qualification AQ1: A lay rater's yes or no soundness answer indicates their judgment of the reasoning; it is not a verified check, and lay raters may miss flaws a careful reader would find (evidence G7, G8)."
+      }
+     ],
+     "decision_reason": "The gold's core claims are correct and supported by this study and general passages. It omits a needed limit: lay soundness answers indicate reasoning judgments rather than verify them, and may miss flaws. Add that qualification. No new evidence is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

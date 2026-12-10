@@ -1,0 +1,599 @@
+{
+ "question_id": "H01_Q06",
+ "generation_group": "H01",
+ "question": "Where documents routinely cover several topics, what storage cost does per-token indexing carry, and under what conditions might that cost be worth paying?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: 210 vectors per multi-topic document against one, and the justification point rests on the study's own claim. Three new passages, including the same study's Table 3 and a restatement, add support for the storage point. The qualification is already covered.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Storage cost of per-token late interaction and when it may be justified, per the token-matching vs pooled-vectors study on multi-topic passages",
+    "passage_ids": [
+     "P06",
+     "P08"
+    ],
+    "answer_gist": "Per-token storage rises from 96 to 210 vectors, far above one vector per document. It may be worth paying where documents routinely cover several topics, since recall gains there; not for single-topic documents."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; states 210 vectors per multi-topic document against one vector."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's Table 3: late interaction rises to 210 while the single-vector row stays at one."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on clinical guideline sections; no storage figures for the gold study."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study that restates only recall figures, with no vector counts."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study; restates the recall gap, not the storage figures."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different cluster-pooling study with its own encoder, corpus and scorer."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier study's 96/210 per-document vector counts against one vector."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's framing about latency; no storage figures for the gold study."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes another study's scorers and shared encoder setup."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooled variant from a different study."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooled scorer result from a different study and corpus."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Practice advice about cluster pooling, from a different study."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 1627,
+   "end": 2272,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 3064,
+   "end": 3319,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 5784,
+   "end": 5948,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperA",
+   "start": 6361,
+   "end": 6679,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperA",
+   "start": 7530,
+   "end": 8340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 7
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperA",
+   "start": 8913,
+   "end": 9340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperB",
+   "start": 1001,
+   "end": 1386,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 1387,
+   "end": 2000,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 6259,
+   "end": 6973,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 2357,
+   "end": 2741,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 9
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 3060,
+   "end": 3616,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 3617,
+   "end": 4168,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 8148,
+   "end": 8549,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 9635,
+   "end": 10081,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperB",
+   "start": 8475,
+   "end": 9078,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H10_PaperB": "S2",
+  "H01_PaperA": "S3",
+  "H01_PaperB": "S4"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P03",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperA",
+     "start": 733,
+     "end": 878,
+     "quote": "On multi-topic documents the late-interaction scorer is ahead by 16.2 points at recall at 10, and it stores 210 vectors per document against one.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperA",
+     "start": 6362,
+     "end": 6492,
+     "quote": "Table 3 shows that the single-vector row stays at one vector in both subsets, while the late-interaction row rises from 96 to 210.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not explicitly say the 210 figure is per multi-topic document; it only says the late-interaction row rises to 210 in one of two unnamed subsets.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperC",
+     "start": 1455,
+     "end": 1693,
+     "quote": "In *Token Matching Versus Pooled Vectors on Multi-Topic Passages* (2020), the late-interaction scorer held 96 vectors per single-topic document and 210 per multi-topic document, against one vector per document for the single-vector index.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Storage cost of per-token late interaction and when it may be justified, per the token-matching vs pooled-vectors study on multi-topic passages",
+       "passage_ids": [
+        "P06",
+        "P08"
+       ],
+       "answer_gist": "Per-token storage rises from 96 to 210 vectors, far above one vector per document. It may be worth paying where documents routinely cover several topics, since recall gains there; not for single-topic documents."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; states 210 vectors per multi-topic document against one vector."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's Table 3: late interaction rises to 210 while the single-vector row stays at one."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on clinical guideline sections; no storage figures for the gold study."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study that restates only recall figures, with no vector counts."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study; restates the recall gap, not the storage figures."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different cluster-pooling study with its own encoder, corpus and scorer."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier study's 96/210 per-document vector counts against one vector."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's framing about latency; no storage figures for the gold study."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes another study's scorers and shared encoder setup."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooled variant from a different study."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooled scorer result from a different study and corpus."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Practice advice about cluster pooling, from a different study."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "On multi-topic documents the late-interaction scorer is ahead by 16.2 points at recall at 10, and it stores 210 vectors per document against one."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "Table 3 shows that the single-vector row stays at one vector in both subsets, while the late-interaction row rises from 96 to 210."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "In *Token Matching Versus Pooled Vectors on Multi-Topic Passages* (2020), the late-interaction scorer held 96 vectors per single-topic document and 210 per multi-topic document, against one vector per document for the single-vector index."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: 210 vectors per multi-topic document against one, and the justification point rests on the study's own claim. Three new passages, including the same study's Table 3 and a restatement, add support for the storage point. The qualification is already covered."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

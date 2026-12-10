@@ -1,0 +1,668 @@
+{
+ "question_id": "H02_Q21",
+ "generation_group": "H02",
+ "question": "Can the categories of assessor disagreement be placed on one ordered scale, such as the levels of a graded relevance scheme?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its inference is properly hedged. The new passages from the same think-aloud study restate that the categories do not form an order, so they extend AP1 without changing the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Why Assessors Disagree: Coded Reasons from Think-Aloud Judging, section 4.3 on the disagreement categories",
+    "passage_ids": [
+     "P18"
+    ],
+    "answer_gist": "No, apparently not. Its four categories (topicality, completeness, credibility, currency) are not ranked against one another, so they may not fit an ordered grade. This is an untested inference."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Graded-versus-binary study on the Lantern collection; the question concerns the Harbourline disagreement categories."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of the Lantern labelling study; a different study from the one the question asks about."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern paper's introduction on assessor agreement; not the disagreement-reasons study."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the four-level scheme of the Lantern study, not the disagreement categories."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines marginal and relevant levels in the Lantern study; a different scale."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern results on marginal documents; a different study and conditions."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern discussion of a mechanism for marginal documents; not the disagreement-reason categories."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limits of the Lantern graded-versus-binary study; a different study."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Recommendation about grading scales from the Lantern study; a different study."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the Lantern study comparing binary and graded practice; a different study."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Defines four distinct failure types; with G3's no-ranking statement it supports AP1."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Calls the criteria several distinct ones; with G3's no-ranking statement it supports AP1."
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Conclusion says categories that do not form an order; same study, same categories."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperB",
+   "start": 94,
+   "end": 1123,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperB",
+   "start": 2256,
+   "end": 2710,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperB",
+   "start": 3115,
+   "end": 3445,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 6
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperB",
+   "start": 3446,
+   "end": 4062,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperB",
+   "start": 4063,
+   "end": 4501,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperB",
+   "start": 9269,
+   "end": 9536,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperB",
+   "start": 10207,
+   "end": 10672,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperB",
+   "start": 11606,
+   "end": 12278,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperB",
+   "start": 12279,
+   "end": 12763,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperB",
+   "start": 12782,
+   "end": 13664,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperB",
+   "start": 13680,
+   "end": 13770,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperC",
+   "start": 78,
+   "end": 1199,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperC",
+   "start": 1220,
+   "end": 1680,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperC",
+   "start": 3926,
+   "end": 4450,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperC",
+   "start": 5833,
+   "end": 6050,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperC",
+   "start": 8222,
+   "end": 8762,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperC",
+   "start": 10012,
+   "end": 10779,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 11654,
+   "end": 12308,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P20": {
+   "paper": "H02_PaperC",
+   "start": 12324,
+   "end": 12415,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P21": {
+   "paper": "H02_PaperC",
+   "start": 12416,
+   "end": 12503,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperB": "S1",
+  "H02_PaperC": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P18",
+  "P20",
+  "P21"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 12034,
+     "end": 12191,
+     "quote": "The findings suggest that consensus labels can hide distinct criteria, and that graded practice may need to account for categories that do not form an order.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote only hints that some categories lack an order. It does not name the four categories (topicality, completeness, credibility, currency), give the reason, or say the failures are unranked.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 8223,
+     "end": 8344,
+     "quote": "The coded reasons suggest that disagreement is better read as several distinct criteria, of which topicality is only one.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H02:E120",
+     "paper": "H02_PaperC",
+     "start": 10410,
+     "end": 10548,
+     "quote": "A document can fail on topicality, on completeness, on credibility, or on currency, and these failures are not ranked against one another.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 3966,
+     "end": 4041,
+     "quote": "Two of them concern the match between the document and the query's content.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H02:E120",
+     "paper": "H02_PaperC",
+     "start": 10410,
+     "end": 10548,
+     "quote": "A document can fail on topicality, on completeness, on credibility, or on currency, and these failures are not ranked against one another.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Why Assessors Disagree: Coded Reasons from Think-Aloud Judging, section 4.3 on the disagreement categories",
+       "passage_ids": [
+        "P18"
+       ],
+       "answer_gist": "No, apparently not. Its four categories (topicality, completeness, credibility, currency) are not ranked against one another, so they may not fit an ordered grade. This is an untested inference."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Graded-versus-binary study on the Lantern collection; the question concerns the Harbourline disagreement categories."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of the Lantern labelling study; a different study from the one the question asks about."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern paper's introduction on assessor agreement; not the disagreement-reasons study."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the four-level scheme of the Lantern study, not the disagreement categories."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines marginal and relevant levels in the Lantern study; a different scale."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern results on marginal documents; a different study and conditions."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern discussion of a mechanism for marginal documents; not the disagreement-reason categories."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limits of the Lantern graded-versus-binary study; a different study."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Recommendation about grading scales from the Lantern study; a different study."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the Lantern study comparing binary and graded practice; a different study."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Defines four distinct failure types; with G3's no-ranking statement it supports AP1."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Calls the criteria several distinct ones; with G3's no-ranking statement it supports AP1."
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Conclusion says categories that do not form an order; same study, same categories."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P19",
+         "quote": "The findings suggest that consensus labels can hide distinct criteria, and that graded practice may need to account for categories that do not form an order."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "The coded reasons suggest that disagreement is better read as several distinct criteria, of which topicality is only one."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "Two of them concern the match between the document and the query's content."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its inference is properly hedged. The new passages from the same think-aloud study restate that the categories do not form an order, so they extend AP1 without changing the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

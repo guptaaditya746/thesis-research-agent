@@ -1,0 +1,667 @@
+{
+ "question_id": "H08_Q07",
+ "generation_group": "H08",
+ "question": "What should evaluations of inspirational search record beyond the results judged, and why?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "AMBIGUOUS",
+ "decision_reason": "Gold is correct for the diary study. The logged-sessions study (P19, P20) recommends different records for the same general question, so two materially different answers fit; the gold covers one.",
+ "review_required": true,
+ "primary_evaluation_eligible": false,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Recommendation from the diary study on inspirational search: what evaluations should record and why",
+    "passage_ids": [
+     "P03",
+     "P08",
+     "P09"
+    ],
+    "answer_gist": "They should record the user's goal state at the time of the search, because the same result may inspire a user open to change but not one who is not, and relevance labels cannot tell these apart."
+   },
+   {
+    "scope": "Recommendation from the logged-sessions study on inspiration in clicks: post-session reports added to engine evaluations",
+    "passage_ids": [
+     "P19"
+    ],
+    "answer_gist": "They should add post-session reports of the kind of search, because lab inspiration scores and clicks do not show whether a user took something from the results beyond the click."
+   }
+  ],
+  "materially_different_answers": true,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Assessor-group recording on a news collection; different study and topic from inspirational search."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Recording assessor reasons for consensus labels; different study, not inspiration or goal state."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same diary study; restates the readiness reasoning and recommends recording the user's goal state."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Separate lab judging study of inspiration value; does not address what evaluations should record about goal state."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Judging Inspiration paper's motivation; different study with no goal-state recording recommendation."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Judging Inspiration background restating the earlier definition; no recording recommendation."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Restates the diary study's definition only; no recording recommendation."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limitations of the lab judging study; not about what evaluations should record."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Logged-sessions study abstract; a different study from the diary source of the gold."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Logged-sessions introduction; no goal-state or recording recommendation."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Logged-sessions background restating the definition; no evaluation recording recommendation."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Engine-comparison figures from another study; not about what to record."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Logged-sessions study recommends post-session reports of search kind, a different answer about what to record."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Logged-sessions conclusion suggests post-session notes alongside clicks, a different recording recommendation."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 10404,
+   "end": 10909,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 8
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperC",
+   "start": 11239,
+   "end": 11635,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P03": {
+   "paper": "H08_PaperA",
+   "start": 77,
+   "end": 1028,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P04": {
+   "paper": "H08_PaperA",
+   "start": 1563,
+   "end": 2048,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P05": {
+   "paper": "H08_PaperA",
+   "start": 2464,
+   "end": 2832,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P06": {
+   "paper": "H08_PaperA",
+   "start": 2833,
+   "end": 3263,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P07": {
+   "paper": "H08_PaperA",
+   "start": 9306,
+   "end": 10029,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H08_PaperA",
+   "start": 10657,
+   "end": 11095,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperA",
+   "start": 12120,
+   "end": 12734,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperB",
+   "start": 81,
+   "end": 1111,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperB",
+   "start": 1132,
+   "end": 1750,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperB",
+   "start": 1751,
+   "end": 2302,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperB",
+   "start": 3571,
+   "end": 3726,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperB",
+   "start": 11720,
+   "end": 12361,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperC",
+   "start": 88,
+   "end": 1039,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperC",
+   "start": 1060,
+   "end": 1569,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 10
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperC",
+   "start": 2603,
+   "end": 3278,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H08_PaperC",
+   "start": 3279,
+   "end": 3949,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P19": {
+   "paper": "H08_PaperC",
+   "start": 10672,
+   "end": 11307,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P20": {
+   "paper": "H08_PaperC",
+   "start": 11669,
+   "end": 12256,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H08_PaperC": "S2",
+  "H08_PaperA": "S3",
+  "H08_PaperB": "S4",
+  "H02_PaperC": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P08",
+  "P09",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Recommendation from the diary study on inspirational search: what evaluations should record and why",
+       "passage_ids": [
+        "P03",
+        "P08",
+        "P09"
+       ],
+       "answer_gist": "They should record the user's goal state at the time of the search, because the same result may inspire a user open to change but not one who is not, and relevance labels cannot tell these apart."
+      },
+      {
+       "scope": "Recommendation from the logged-sessions study on inspiration in clicks: post-session reports added to engine evaluations",
+       "passage_ids": [
+        "P19"
+       ],
+       "answer_gist": "They should add post-session reports of the kind of search, because lab inspiration scores and clicks do not show whether a user took something from the results beyond the click."
+      }
+     ],
+     "materially_different_answers": true,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on news-collection assessor groups, not inspirational search evaluation."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on recording assessor reasons for consensus labels, not inspiration or goal state."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same diary study; states readiness reasoning and recommends recording the user's goal state."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Separate lab study on two-pass judging of inspiration value; does not address recording goal state."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Judging Inspiration paper's motivation; a different study, with no goal-state recommendation."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Judging Inspiration paper's background; restates the earlier definition only, no recording recommendation."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the diary study's definition only; no evaluation recording recommendation."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limitations of the lab judging study; not about what evaluations should record."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Logged-sessions study abstract; a different study from the diary source of the gold."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Logged-sessions study introduction; no goal-state or readiness recommendation."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Logged-sessions study background; restates the definition, not an evaluation recording recommendation."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports engine-comparison figures from another study; not about what to record."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Logged-sessions study recommends post-session reports of search kind, a different answer to the same question."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Logged-sessions conclusion suggests using post-session notes alongside clicks, a different recording recommendation."
+      }
+     ],
+     "decision": "AMBIGUOUS",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "We suggested that whether a result inspires depends on the user's readiness to accept a change of problem, and we recommended that evaluations record the user's goal state."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The diary-study gold is correct for its study. However, the logged-sessions study (P19, P20) recommends different records, post-session reports of search kind, for the same question. The question names no study, so it fits two materially different answers; the gold covers only one."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is AMBIGUOUS"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Assessor-group recording on a news collection; different study and topic from inspirational search."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Recording assessor reasons for consensus labels; different study, not inspiration or goal state."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same diary study; restates the readiness reasoning and recommends recording the user's goal state."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Separate lab judging study of inspiration value; does not address what evaluations should record about goal state."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Judging Inspiration paper's motivation; different study with no goal-state recording recommendation."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Judging Inspiration background restating the earlier definition; no recording recommendation."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the diary study's definition only; no recording recommendation."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limitations of the lab judging study; not about what evaluations should record."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Logged-sessions study abstract; a different study from the diary source of the gold."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Logged-sessions introduction; no goal-state or recording recommendation."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Logged-sessions background restating the definition; no evaluation recording recommendation."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Engine-comparison figures from another study; not about what to record."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Logged-sessions study recommends post-session reports of search kind, a different answer about what to record."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Logged-sessions conclusion suggests post-session notes alongside clicks, a different recording recommendation."
+      }
+     ],
+     "decision": "AMBIGUOUS",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "Gold is correct for the diary study. The logged-sessions study (P19, P20) recommends different records for the same general question, so two materially different answers fit; the gold covers one."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,486 @@
+{
+ "question_id": "H01_Q23",
+ "generation_group": "H01",
+ "question": "How was the cap on vectors per document chosen for cluster-pooled late-interaction retrieval, and could that choice have affected the reported recall?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "Points AP1 and AP2 are correctly supported by G3 and G4, and no passage contradicts them. The gold omits a needed qualification: the recall applies only to the single cap of four, so other caps are untested.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Cluster-pooled late-interaction study (S1), the cap of four vectors per document",
+    "passage_ids": [
+     "P07",
+     "P10",
+     "P16",
+     "P17"
+    ],
+    "answer_gist": "The passages give no rationale for choosing the cap of four. They say the cap binds on documents with many clusters and controls retained token detail, and that results hold only for that one cap."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": false,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the separate Token Matching study (S2), not the cluster-pooled study's cap."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Metric definitions from the separate S2 study; says nothing about the cap choice."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Storage counts from the separate S2 study, not the cluster-pooled cap."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Table of the separate S2 study's vector counts; no cap-selection information."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of a clinical guideline study (S3); not the cluster-pooled cap."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses S3 and the separate S2 study; no information on the S1 cap choice."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "QL1",
+   "reason": "Restates the at-most-four-vectors cap already covered by G1 and G2; adds nothing new."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States results rest on one cluster cap; the gold omits that recall is for this single cap only."
+  },
+  {
+   "passage_id": "P16",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Says the result may not carry to other cluster counts; the gold does not state this limit."
+  },
+  {
+   "passage_id": "P17",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States the result is limited to one cap, one encoder and one corpus; gold lacks this limit."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 4187,
+   "end": 4409,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 7
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 5784,
+   "end": 5948,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 5949,
+   "end": 6131,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperB",
+   "start": 1001,
+   "end": 1386,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperB",
+   "start": 6259,
+   "end": 6973,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperC",
+   "start": 2742,
+   "end": 3033,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperC",
+   "start": 3617,
+   "end": 4168,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperC",
+   "start": 4169,
+   "end": 4458,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperC",
+   "start": 5295,
+   "end": 5578,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 6181,
+   "end": 6491,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 7309,
+   "end": 7620,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 7638,
+   "end": 8147,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 8148,
+   "end": 8549,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 10099,
+   "end": 10620,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.qualifications (add QL2)",
+   "problem": "The question asks whether the cap could have affected reported recall. The gold omits that the reported recall reflects only the single cap of four; other caps were not tested, so recall could differ under them.",
+   "proposed_text": "QL2: The reported recall is for one cap of four vectors per document, one encoder and one corpus; other caps were not tested, so recall under a different cap is not established. Evidence: P17 (\"The result is limited to one cap, one encoder and one corpus\"), with P15 as support."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Cluster-pooled late-interaction study (S1), the cap of four vectors per document",
+       "passage_ids": [
+        "P07",
+        "P10",
+        "P16",
+        "P17"
+       ],
+       "answer_gist": "The passages give no rationale for choosing the cap of four. They say the cap binds on documents with many clusters and controls retained token detail, and that results hold only for that one cap."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": false,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the separate Token Matching study (S2), not the cluster-pooled study's cap."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Metric definitions from the separate S2 study; says nothing about the cap choice."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Storage counts from the separate S2 study, not the cluster-pooled cap."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Table of the separate S2 study's vector counts; no cap-selection information."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of a clinical guideline study (S3); not the cluster-pooled cap."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses S3 and the separate S2 study; no information on the S1 cap choice."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "QL1",
+       "reason": "Restates the at-most-four-vectors cap already covered by G1 and G2; adds nothing new."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States results rest on one cluster cap; the gold omits that recall is for this single cap only."
+      },
+      {
+       "passage_id": "P16",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Says the result may not carry to other cluster counts; the gold does not state this limit."
+      },
+      {
+       "passage_id": "P17",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States the result is limited to one cap, one encoder and one corpus; gold lacks this limit."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.qualifications (add QL2)",
+       "problem": "The question asks whether the cap could have affected reported recall. The gold omits that the reported recall reflects only the single cap of four; other caps were not tested, so recall could differ under them.",
+       "proposed_text": "QL2: The reported recall is for one cap of four vectors per document, one encoder and one corpus; other caps were not tested, so recall under a different cap is not established. Evidence: P17 (\"The result is limited to one cap, one encoder and one corpus\"), with P15 as support."
+      }
+     ],
+     "decision_reason": "Points AP1 and AP2 are correctly supported by G3 and G4, and no passage contradicts them. The gold omits a needed qualification: the recall applies only to the single cap of four, so other caps are untested."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

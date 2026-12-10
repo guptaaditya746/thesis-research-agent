@@ -1,0 +1,591 @@
+{
+ "question_id": "H05_Q21",
+ "generation_group": "H05",
+ "question": "Does 'Declaring the Environment: Dependency Records and the Rerun of Analysis Pipelines' report the completeness-and-reproduction rates from 'Reruns of Published Computational Analyses in Applied Ecology and Epidemiology' accurately?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the declaration study's introduction-level report (G4) matches the 2018 audit's 83.3% and 27.8% figures. New passages P16 and P07 restate those figures from the audit, giving extra routes to the same point when paired with G4.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "How the 2020 declaration study's introduction reports the 2018 reruns audit's completeness and reproduction rates",
+    "passage_ids": [
+     "P12",
+     "P10",
+     "P01"
+    ],
+    "answer_gist": "Accurate for the figures: 83.3% fully vs 27.8% partly described match. It omits the overall ~50% rate and drops the source's hedge on the cause of failures."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Gives the 83.3% and 27.8% figures for the 2018 audit; same text as G1, so it needs G4 for the declaration study's report."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Table row gives the combined 83.3 and 27.8 rates for the 2018 audit; needs G4 to tie to the declaration study."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Another paper restating the 2018 audit's rates; combined with G4 it establishes the declaration study's report."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports the declaration study's own lock-file and version match rates, not the 2018 completeness-and-reproduction rates."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 1277,
+   "end": 2072,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 2614,
+   "end": 3180,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 3196,
+   "end": 3515,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 6476,
+   "end": 6933,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 6934,
+   "end": 7327,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperA",
+   "start": 7556,
+   "end": 7798,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperA",
+   "start": 8076,
+   "end": 8375,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperA",
+   "start": 10316,
+   "end": 10646,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 3
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperB",
+   "start": 1277,
+   "end": 1973,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 1
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperB",
+   "start": 10604,
+   "end": 10946,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperB",
+   "start": 11871,
+   "end": 12423,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperB",
+   "start": 12835,
+   "end": 12924,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 2
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P18": {
+   "paper": "H05_PaperC",
+   "start": 14065,
+   "end": 14156,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 7
+   }
+  },
+  "P19": {
+   "paper": "H05_PaperC",
+   "start": 14157,
+   "end": 14245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H05_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H05:E043",
+     "paper": "H05_PaperB",
+     "start": 1691,
+     "end": 1819,
+     "quote": "It found that articles with fully described methods reproduced in 83.3 % of cases, against 27.8 % for partly described articles.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H05_PaperC",
+     "start": 1641,
+     "end": 1772,
+     "quote": "It reported that articles with fully described methods reproduced in 83.3 % of cases, against 27.8 % for partly described articles.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the figures come from the earlier Reruns audit; no quote from that paper confirms them.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H05:E043",
+     "paper": "H05_PaperB",
+     "start": 1691,
+     "end": 1819,
+     "quote": "It found that articles with fully described methods reproduced in 83.3 % of cases, against 27.8 % for partly described articles.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 7760,
+     "end": 7796,
+     "quote": "combined sample | 83.3 | 27.8 | 50.0",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The Reruns quote lacks column labels, so it doesn't confirm 83.3 is fully described and 27.8 partly described.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "How the 2020 declaration study's introduction reports the 2018 reruns audit's completeness and reproduction rates",
+       "passage_ids": [
+        "P12",
+        "P10",
+        "P01"
+       ],
+       "answer_gist": "Accurate for the figures: 83.3% fully vs 27.8% partly described match. It omits the overall ~50% rate and drops the source's hedge on the cause of failures."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Gives the 83.3% and 27.8% figures for the 2018 audit; same text as G1, so it needs G4 for the declaration study's report."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Table row gives the combined 83.3 and 27.8 rates for the 2018 audit; needs G4 to tie to the declaration study."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Another paper restating the 2018 audit's rates; combined with G4 it establishes the declaration study's report."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the declaration study's own lock-file and version match rates, not the 2018 completeness-and-reproduction rates."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G4",
+         "quote": ""
+        },
+        {
+         "passage_id": "P16",
+         "quote": "It reported that articles with fully described methods reproduced in 83.3 % of cases, against 27.8 % for partly described articles."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G4",
+         "quote": ""
+        },
+        {
+         "passage_id": "P07",
+         "quote": "combined sample | 83.3 | 27.8 | 50.0"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the declaration study's introduction-level report (G4) matches the 2018 audit's 83.3% and 27.8% figures. New passages P16 and P07 restate those figures from the audit, giving extra routes to the same point when paired with G4."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

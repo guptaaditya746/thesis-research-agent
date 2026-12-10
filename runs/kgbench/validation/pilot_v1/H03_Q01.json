@@ -1,0 +1,569 @@
+{
+ "question_id": "H03_Q01",
+ "generation_group": "H03",
+ "question": "In evaluations of pairwise authorship verification, what does it mean for a pair of texts to be topic-matched, and how does building such a pair set differ from drawing pairs without regard to subject?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct. A later paper (P08) restates both the topic-matched definition and the contrast with mixed-topic pairs, so it supports both points on its own. Other passages concern different studies or corpora.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Meaning of a topic-matched pair and how such a set is built, versus mixed-topic pairs, in pairwise authorship verification evaluation",
+    "passage_ids": [
+     "P02",
+     "P03",
+     "P08",
+     "P14"
+    ],
+    "answer_gist": "A topic-matched pair has both texts from the same thread subject, same-author or not. Such sets pair texts within a subject so subject is equal across decisions, unlike mixed-topic pairs drawn regardless of subject."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different paper; mentions topic-matched sets in passing but does not define them."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different paper; general motivation about unmatched pairs, with no definition of a topic-matched pair."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different paper restating the 2017 study's question and findings, not defining topic-matched pairs."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the definition: both texts from the same thread subject, for same- and different-author pairs. Also states AP2."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results of a different study's verifiers; does not define the pair sets."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on municipal letters; does not define topic-matched forum pairs."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different paper's general motivation; says evaluations pair by topic but gives no definition."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different paper citing the 2017 accuracy figures; no definition of topic-matched pairs."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study defining subject-matched letter pairs by subject-line category, not thread subject."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Design of a different study on letters; not about the forum pair definition."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Accuracy numbers from a different corpus and study."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results from a different corpus and study."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 1551,
+   "end": 2136,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 3
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 3446,
+   "end": 4126,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 7655,
+   "end": 8164,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperB",
+   "start": 1194,
+   "end": 1579,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 5458,
+   "end": 5731,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperB",
+   "start": 7034,
+   "end": 7661,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 12189,
+   "end": 12246,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperC",
+   "start": 1089,
+   "end": 1617,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperC",
+   "start": 1618,
+   "end": 2012,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 10
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperC",
+   "start": 3868,
+   "end": 4454,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 5057,
+   "end": 5470,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 5483,
+   "end": 5739,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 6664,
+   "end": 7202,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 10726,
+   "end": 10783,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 5564,
+     "end": 5702,
+     "quote": "The topic-matched pairs are pairs in which both texts come from the same thread subject, for same-author and different-author pairs alike.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 5459,
+     "end": 5563,
+     "quote": "The mixed-topic pairs are same-author and different-author pairs drawn without regard to thread subject.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 5564,
+     "end": 5702,
+     "quote": "The topic-matched pairs are pairs in which both texts come from the same thread subject, for same-author and different-author pairs alike.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Meaning of a topic-matched pair and how such a set is built, versus mixed-topic pairs, in pairwise authorship verification evaluation",
+       "passage_ids": [
+        "P02",
+        "P03",
+        "P08",
+        "P14"
+       ],
+       "answer_gist": "A topic-matched pair has both texts from the same thread subject, same-author or not. Such sets pair texts within a subject so subject is equal across decisions, unlike mixed-topic pairs drawn regardless of subject."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different paper; mentions topic-matched sets in passing but does not define them."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different paper; general motivation about unmatched pairs, with no definition of a topic-matched pair."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different paper restating the 2017 study's question and findings, not defining topic-matched pairs."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the definition: both texts from the same thread subject, for same- and different-author pairs. Also states AP2."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results of a different study's verifiers; does not define the pair sets."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on municipal letters; does not define topic-matched forum pairs."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different paper's general motivation; says evaluations pair by topic but gives no definition."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different paper citing the 2017 accuracy figures; no definition of topic-matched pairs."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study defining subject-matched letter pairs by subject-line category, not thread subject."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Design of a different study on letters; not about the forum pair definition."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Accuracy numbers from a different corpus and study."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results from a different corpus and study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "The topic-matched pairs are pairs in which both texts come from the same thread subject, for same-author and different-author pairs alike."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "The mixed-topic pairs are same-author and different-author pairs drawn without regard to thread subject."
+        },
+        {
+         "passage_id": "P08",
+         "quote": "The topic-matched pairs are pairs in which both texts come from the same thread subject, for same-author and different-author pairs alike."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct. A later paper (P08) restates both the topic-matched definition and the contrast with mixed-topic pairs, so it supports both points on its own. Other passages concern different studies or corpora."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

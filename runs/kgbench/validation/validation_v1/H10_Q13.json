@@ -1,0 +1,603 @@
+{
+ "question_id": "H10_Q13",
+ "generation_group": "H10",
+ "question": "How does the gap between judging each citation alone and judging the cited set jointly change as a conclusion needs two cited passages rather than three, and does the gap grow with the number of sources needed?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's figures and its hedged trend inference match the joint-support study. Two new passages from that same study restate that the gap is larger for three-source conclusions, supporting AP2. The second-corpus paper's figures are other scope.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The joint support study (S2) comparing per-citation and joint human judging for two-source and three-source conclusions",
+    "passage_ids": [
+     "P07",
+     "P09",
+     "P14"
+    ],
+    "answer_gist": "The gap widens: +41 points for two-source conclusions (38% to 79%) and +49 for three-source (21% to 70%). Constructed answers limit generalisation."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) on citation support by question type; not the joint-support gap."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study states the gain was larger for three-source conclusions than two-source."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study states the difference was greater for three-source conclusions."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second corpus (S3) with its own design and figures."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the S3 Tidewater corpus and answers, not the S2 study."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes S3 judging procedures, including an LLM judge absent from S2."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 table with different numbers (23-point human rise) from a different corpus."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 results on the clinic corpus; not the S2 figures."
+  },
+  {
+   "passage_id": "P21",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Restates the earlier study's 41-point two-source rise; the 49-point three-source rise still needs the gold."
+  },
+  {
+   "passage_id": "P22",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Gap size is corpus-specific and should not be carried across corpora; the gold lacks this limit."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H10_PaperA",
+   "start": 110,
+   "end": 1115,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P02": {
+   "paper": "H10_PaperB",
+   "start": 75,
+   "end": 1282,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P03": {
+   "paper": "H10_PaperB",
+   "start": 1771,
+   "end": 2601,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P04": {
+   "paper": "H10_PaperB",
+   "start": 2922,
+   "end": 3226,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1
+   }
+  },
+  "P05": {
+   "paper": "H10_PaperB",
+   "start": 3227,
+   "end": 3836,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 10
+   }
+  },
+  "P06": {
+   "paper": "H10_PaperB",
+   "start": 4313,
+   "end": 4865,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P07": {
+   "paper": "H10_PaperB",
+   "start": 5203,
+   "end": 5462,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H10_PaperB",
+   "start": 5463,
+   "end": 5744,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H10_PaperB",
+   "start": 5745,
+   "end": 6278,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H10_PaperB",
+   "start": 6296,
+   "end": 6831,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P11": {
+   "paper": "H10_PaperB",
+   "start": 6832,
+   "end": 7252,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P12": {
+   "paper": "H10_PaperB",
+   "start": 7680,
+   "end": 8109,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H10_PaperB",
+   "start": 8110,
+   "end": 8457,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P14": {
+   "paper": "H10_PaperB",
+   "start": 8475,
+   "end": 9078,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P15": {
+   "paper": "H10_PaperC",
+   "start": 84,
+   "end": 1171,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H10_PaperC",
+   "start": 1189,
+   "end": 1578,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P17": {
+   "paper": "H10_PaperC",
+   "start": 2802,
+   "end": 3261,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperC",
+   "start": 3286,
+   "end": 3872,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperC",
+   "start": 4585,
+   "end": 4913,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperC",
+   "start": 4914,
+   "end": 5482,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P21": {
+   "paper": "H10_PaperC",
+   "start": 5483,
+   "end": 5839,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P22": {
+   "paper": "H10_PaperC",
+   "start": 5909,
+   "end": 6463,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H10_PaperB": "S2",
+  "H10_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P09",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 8816,
+     "end": 8884,
+     "quote": "the difference was greater for conclusions that needed three sources",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 935,
+     "end": 983,
+     "quote": "the gain was larger for three-source conclusions",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The joint support study (S2) comparing per-citation and joint human judging for two-source and three-source conclusions",
+       "passage_ids": [
+        "P07",
+        "P09",
+        "P14"
+       ],
+       "answer_gist": "The gap widens: +41 points for two-source conclusions (38% to 79%) and +49 for three-source (21% to 70%). Constructed answers limit generalisation."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) on citation support by question type; not the joint-support gap."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study states the gain was larger for three-source conclusions than two-source."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study states the difference was greater for three-source conclusions."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second corpus (S3) with its own design and figures."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the S3 Tidewater corpus and answers, not the S2 study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes S3 judging procedures, including an LLM judge absent from S2."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 table with different numbers (23-point human rise) from a different corpus."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 results on the clinic corpus; not the S2 figures."
+      },
+      {
+       "passage_id": "P21",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Restates the earlier study's 41-point two-source rise; the 49-point three-source rise still needs the gold."
+      },
+      {
+       "passage_id": "P22",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Gap size is corpus-specific and should not be carried across corpora; the gold lacks this limit."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "the difference was greater for conclusions that needed three sources"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P02",
+         "quote": "the gain was larger for three-source conclusions"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's figures and its hedged trend inference match the joint-support study. Two new passages from that same study restate that the gap is larger for three-source conclusions, supporting AP2. The second-corpus paper's figures are other scope."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

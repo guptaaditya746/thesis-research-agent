@@ -1,0 +1,544 @@
+{
+ "question_id": "H01_Q07",
+ "generation_group": "H01",
+ "question": "What explanations have been offered for why a single pooled vector loses recall on documents with many topics, and what evidence supports them?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold stays correct: its points and hedges hold. A second collection (S3) shows the minor-topic gap pattern consistent with pooling, but only with G4 for the mechanism, so it extends AP1 with a caveat.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Explanations offered across the multi-topic retrieval studies for single-vector recall loss on multi-topic documents",
+    "passage_ids": [
+     "P01",
+     "P04",
+     "P05",
+     "P08",
+     "P13",
+     "P16",
+     "P19"
+    ],
+    "answer_gist": "Main explanation: pooling averages away minor topics as topic count grows. Evidence is inferential: a larger single-vector drop and a minor-topic loss pattern, not directly tested. Untested alternative: the encoder's handling of long mixed text."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study; names the encoder handling of long mixed text as an unsettled alternative to pooling."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study; says the source of the multi-topic gap, pooling or encoder, is not settled here."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Describes single-vector pooling of all tokens, the mechanism AP1 relies on; no minor-topic claim."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study table; the drops (70.2 to 48.3, 71.0 to 64.5) follow only by subtracting single-topic values."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Different collection, same pattern: gap widest on minor-topic queries in most multi-topic group; needs G4 for the mechanism."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Restates the same study's multi-topic recall figures; the drop still needs the single-topic baseline in G1."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Different collection; minor-topic gap largest and called consistent with pooling, but not demonstrated, so needs G4."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study proposing cluster pooling on a briefing corpus with a different scorer and results."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Restates the earlier study's caveat that pooling versus encoder handling was not settled."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the cluster-pooling benchmark's own aims; a different study from the question's."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Single-topic results of the cluster-pooling study; different scorers and corpus."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooling study's inference on its own corpus and cluster cap; different scorer and setting."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 1627,
+   "end": 2272,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 4737,
+   "end": 5009,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 5189,
+   "end": 5428,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperA",
+   "start": 6132,
+   "end": 6360,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperA",
+   "start": 6361,
+   "end": 6679,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperA",
+   "start": 7530,
+   "end": 8340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperA",
+   "start": 8341,
+   "end": 8625,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperA",
+   "start": 8913,
+   "end": 9340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 79,
+   "end": 980,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperB",
+   "start": 1387,
+   "end": 2000,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperB",
+   "start": 6259,
+   "end": 6973,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperB",
+   "start": 7548,
+   "end": 8098,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 2742,
+   "end": 3033,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 5295,
+   "end": 5578,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P19": {
+   "paper": "H01_PaperC",
+   "start": 7638,
+   "end": 8147,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H01:E023",
+     "paper": "H01_PaperA",
+     "start": 7586,
+     "end": 7772,
+     "quote": "A single pooled vector can carry the dominant topic of a document, but minor topics are averaged away as the number of topics grows, which would lower recall for queries on those topics.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 7549,
+     "end": 7757,
+     "quote": "On a clinical guideline collection, the recall gap between the late-interaction scorer and the single-vector scorer widened as the number of agreed topics increased, and it was largest on minor-topic queries.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Explanations offered across the multi-topic retrieval studies for single-vector recall loss on multi-topic documents",
+       "passage_ids": [
+        "P01",
+        "P04",
+        "P05",
+        "P08",
+        "P13",
+        "P16",
+        "P19"
+       ],
+       "answer_gist": "Main explanation: pooling averages away minor topics as topic count grows. Evidence is inferential: a larger single-vector drop and a minor-topic loss pattern, not directly tested. Untested alternative: the encoder's handling of long mixed text."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study; names the encoder handling of long mixed text as an unsettled alternative to pooling."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study; says the source of the multi-topic gap, pooling or encoder, is not settled here."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Describes single-vector pooling of all tokens, the mechanism AP1 relies on; no minor-topic claim."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study table; the drops (70.2 to 48.3, 71.0 to 64.5) follow only by subtracting single-topic values."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Different collection, same pattern: gap widest on minor-topic queries in most multi-topic group; needs G4 for the mechanism."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Restates the same study's multi-topic recall figures; the drop still needs the single-topic baseline in G1."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Different collection; minor-topic gap largest and called consistent with pooling, but not demonstrated, so needs G4."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study proposing cluster pooling on a briefing corpus with a different scorer and results."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the earlier study's caveat that pooling versus encoder handling was not settled."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the cluster-pooling benchmark's own aims; a different study from the question's."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Single-topic results of the cluster-pooling study; different scorers and corpus."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooling study's inference on its own corpus and cluster cap; different scorer and setting."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G4",
+         "quote": ""
+        },
+        {
+         "passage_id": "P14",
+         "quote": "On a clinical guideline collection, the recall gap between the late-interaction scorer and the single-vector scorer widened as the number of agreed topics increased, and it was largest on minor-topic queries."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold stays correct: its points and hedges hold. A second collection (S3) shows the minor-topic gap pattern consistent with pooling, but only with G4 for the mechanism, so it extends AP1 with a caveat."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

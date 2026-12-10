@@ -1,0 +1,587 @@
+{
+ "question_id": "H08_Q17",
+ "generation_group": "H08",
+ "question": "Should a higher lab inspiration score for a search engine be expected to mean more exploratory engagement by users, and what would need to be tested?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The core answer holds: the lab study only expected the link, and logged sessions found no extra click-based exploration. But the gold omits the test requirements the question asks for, which G11 and P15 state. Add a point for them.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Whether a higher lab inspiration score should be expected to mean more exploratory engagement, across the judging study and the logged-session follow-up",
+    "passage_ids": [
+     "P06",
+     "P07",
+     "P08",
+     "P10",
+     "P12",
+     "P13",
+     "P14",
+     "P16",
+     "P15"
+    ],
+    "answer_gist": "Not supported. The lab study only inferred it. Logged sessions found no extra click-based exploration on the higher-scoring page. Tests need real sessions, non-click measures, other platforms, and per-query-family reporting."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Diary study of inspirational search; a different study that does not address the engagement expectation."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same judging study; states the link to exploratory engagement remains an inference from lab judgments."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Factual-pass results of the judging study; does not address the engagement expectation."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Split between inspiration and factual measures; does not address exploratory engagement."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same judging study; states no real search session stood behind the judgments, so the test requirement was unmet."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same judging study; says whether inspiration leads to more exploratory use is an open question."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Logged-session study reports the diversity-ranked page drew no more exploratory engagement across both query families."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Logged-session study restates that the earlier study treated the expectation as reasonable, not a result."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier study's presentation of the expectation as an untested inference for these engines and families."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "States the lab-to-engagement bridge did not hold on the click measure; full scope needs query-family and click qualifiers."
+  },
+  {
+   "passage_id": "P15",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Says results should be reported by query family, a test requirement the gold omits."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H08_PaperA",
+   "start": 10657,
+   "end": 11095,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P02": {
+   "paper": "H08_PaperB",
+   "start": 81,
+   "end": 1111,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 10
+   }
+  },
+  "P03": {
+   "paper": "H08_PaperB",
+   "start": 8170,
+   "end": 8875,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P04": {
+   "paper": "H08_PaperB",
+   "start": 9860,
+   "end": 10272,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H08_PaperB",
+   "start": 11720,
+   "end": 12361,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P06": {
+   "paper": "H08_PaperB",
+   "start": 12362,
+   "end": 12913,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H08_PaperB",
+   "start": 13309,
+   "end": 13952,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P08": {
+   "paper": "H08_PaperC",
+   "start": 88,
+   "end": 1039,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperC",
+   "start": 1060,
+   "end": 1569,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperC",
+   "start": 1570,
+   "end": 2045,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 7
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperC",
+   "start": 2046,
+   "end": 2584,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperC",
+   "start": 3950,
+   "end": 4365,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperC",
+   "start": 7770,
+   "end": 8238,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperC",
+   "start": 10672,
+   "end": 11307,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 9
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperC",
+   "start": 11308,
+   "end": 11650,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperC",
+   "start": 11669,
+   "end": 12256,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperC": "S1",
+  "H08_PaperA": "S2",
+  "H08_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.points (new point AP4)",
+   "problem": "The question asks what would need to be tested, but the gold gives only the real-session requirement (AP2). The gold's own evidence G11 says future tests should measure engagement beyond clicks on lower ranks and run on platforms other than the one studied, and P15 says results should be reported by query family. None of these test requirements appear in any gold point.",
+   "proposed_text": "AP4: A test of this expectation should measure engagement beyond clicks on lower ranks, report results separately by query family, and be run on platforms other than the one studied. Evidence: G11; P15."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Whether a higher lab inspiration score should be expected to mean more exploratory engagement, across the judging study and the logged-session follow-up",
+       "passage_ids": [
+        "P06",
+        "P07",
+        "P08",
+        "P10",
+        "P12",
+        "P13",
+        "P14",
+        "P16",
+        "P15"
+       ],
+       "answer_gist": "Not supported. The lab study only inferred it. Logged sessions found no extra click-based exploration on the higher-scoring page. Tests need real sessions, non-click measures, other platforms, and per-query-family reporting."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Diary study of inspirational search; a different study and not about the engagement expectation."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same judging study; says the link to exploratory engagement remains an inference from lab judgments."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Factual-pass results of the judging study; does not address the engagement expectation."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Split between inspiration and factual measures; does not address exploratory engagement."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same judging study; states that no real search session stood behind the judgments."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same judging study; says whether inspiration leads to more exploratory use is an open question for follow-up."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Logged-session study abstract; reports no extra exploratory engagement on the diversity-ranked page across both query families."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Logged-session study restates that the earlier study treated the expectation as reasonable, not a result, because no real-session engagement was observed."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier study's presentation of the expectation as an untested inference for these engines and families."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "States the expected bridge did not hold on the click measure; full scope needs the query-family and click details."
+      },
+      {
+       "passage_id": "P15",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Says evaluations should report results by query family, a test requirement the gold does not include."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "It described this as an inference from the judgments, applying to engines like those studied and in these query families, and said it had not been tested."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P05",
+         "quote": "The study used two engines, forty queries and lab judgments, with no real search session behind them."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "Across both query families, the diversity-ranked page did not draw more exploratory engagement than the keyword page."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "gold.points (new point AP4)",
+       "problem": "The question asks what would need to be tested, but the gold gives only the real-session requirement. The gold's own evidence G11 says future work should measure engagement beyond clicks and on other platforms, and P15 says results should be reported by query family. These test requirements are missing.",
+       "proposed_text": "AP4: A test of this expectation should measure engagement beyond clicks on lower ranks, report results separately by query family, and be run on platforms other than the one studied. Evidence: G11; P15."
+      }
+     ],
+     "decision_reason": "The gold's core answer holds: the lab study only expected the link, and logged sessions found no extra click-based exploration. But the question asks what to test, and the gold omits the per-family and beyond-click test requirements that G11 and P15 state, so it needs a new point."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Diary study of inspirational search; a different study that does not address the engagement expectation."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same judging study; states the link to exploratory engagement remains an inference from lab judgments."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Factual-pass results of the judging study; does not address the engagement expectation."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Split between inspiration and factual measures; does not address exploratory engagement."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same judging study; states no real search session stood behind the judgments, so the test requirement was unmet."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same judging study; says whether inspiration leads to more exploratory use is an open question."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Logged-session study reports the diversity-ranked page drew no more exploratory engagement across both query families."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Logged-session study restates that the earlier study treated the expectation as reasonable, not a result."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier study's presentation of the expectation as an untested inference for these engines and families."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "States the lab-to-engagement bridge did not hold on the click measure; full scope needs query-family and click qualifiers."
+      },
+      {
+       "passage_id": "P15",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Says results should be reported by query family, a test requirement the gold omits."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.points (new point AP4)",
+       "problem": "The question asks what would need to be tested, but the gold gives only the real-session requirement (AP2). The gold's own evidence G11 says future tests should measure engagement beyond clicks on lower ranks and run on platforms other than the one studied, and P15 says results should be reported by query family. None of these test requirements appear in any gold point.",
+       "proposed_text": "AP4: A test of this expectation should measure engagement beyond clicks on lower ranks, report results separately by query family, and be run on platforms other than the one studied. Evidence: G11; P15."
+      }
+     ],
+     "decision_reason": "The core answer holds: the lab study only expected the link, and logged sessions found no extra click-based exploration. But the gold omits the test requirements the question asks for, which G11 and P15 state. Add a point for them."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

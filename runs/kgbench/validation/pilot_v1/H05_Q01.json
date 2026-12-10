@@ -1,0 +1,551 @@
+{
+ "question_id": "H05_Q01",
+ "generation_group": "H05",
+ "question": "What is computational reproducibility, as distinct from replicability, and what can a failed rerun tell a reader about a published finding?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold is correct and G1 alone states AP1. No new passage states the replicability contrast (AP2) or that a failed rerun does not show the finding is wrong (AP3); the same-study passages add only context.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Definition of computational reproducibility versus replicability, and what a failed rerun shows, as framed in the reruns audit study",
+    "passage_ids": [
+     "P02",
+     "P04"
+    ],
+    "answer_gist": "Computational reproducibility means rerunning the authors' own code on their own data in a fresh environment to get the printed headline value. Replicability collects new data. A failed rerun shows only that the computation cannot be recovered from the materials, not that the finding is wrong."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study; describes the fresh-container rerun protocol for headline values, which restates AP1 only with G1."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study; defines the headline value and reproduction test, consistent with AP1 alongside G1."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study; failures traced to unstated settings present in materials, consistent with G3 and G4 only loosely."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study; notes a failed rerun may reflect software drift, so a failure does not establish the cause; consistent with G4."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on lock files and dependency declarations, not the reruns audit or the definitions asked for."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Restates the 2018 study's fresh-container rerun of authors' own analyses; supports AP1 only with G1."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lock-file rerun results in a different study about operating system releases."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Restates the 2018 study's own-code, own-data rerun; supports AP1 only with G1."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Distinguishes reconstruction from rerun, not reproducibility from replicability; a different distinction."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reconstruction case studies from a different checklist study, not reruns or the asked definitions."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Finding-group definitions from a revision-lag study, a different study and topic."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Finding-group definitions from a second chemistry revision-lag study, a different study."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 2
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 1277,
+   "end": 2072,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 2614,
+   "end": 3180,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 4852,
+   "end": 5184,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 5607,
+   "end": 5957,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 8076,
+   "end": 8375,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperA",
+   "start": 8394,
+   "end": 9105,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperA",
+   "start": 9613,
+   "end": 10315,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperB",
+   "start": 1277,
+   "end": 1973,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 10
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperB",
+   "start": 7457,
+   "end": 7702,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperB",
+   "start": 12835,
+   "end": 12924,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 3681,
+   "end": 4255,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 9556,
+   "end": 10281,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 14157,
+   "end": 14245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperB",
+   "start": 3765,
+   "end": 4088,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P19": {
+   "paper": "H06_PaperC",
+   "start": 2910,
+   "end": 3205,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperA",
+   "start": 10456,
+   "end": 10869,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H10_PaperA": "S2",
+  "H05_PaperB": "S3",
+  "H06_PaperB": "S4",
+  "H05_PaperA": "S5",
+  "H06_PaperC": "S6"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Definition of computational reproducibility versus replicability, and what a failed rerun shows, as framed in the reruns audit study",
+       "passage_ids": [
+        "P02",
+        "P04"
+       ],
+       "answer_gist": "Computational reproducibility means rerunning the authors' own code on their own data in a fresh environment to get the printed headline value. Replicability collects new data. A failed rerun shows only that the computation cannot be recovered from the materials, not that the finding is wrong."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study; describes the fresh-container rerun protocol for headline values, which restates AP1 only with G1."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study; defines the headline value and reproduction test, consistent with AP1 alongside G1."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study; failures traced to unstated settings present in materials, consistent with G3 and G4 only loosely."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study; notes a failed rerun may reflect software drift, so a failure does not establish the cause; consistent with G4."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on lock files and dependency declarations, not the reruns audit or the definitions asked for."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Restates the 2018 study's fresh-container rerun of authors' own analyses; supports AP1 only with G1."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lock-file rerun results in a different study about operating system releases."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Restates the 2018 study's own-code, own-data rerun; supports AP1 only with G1."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Distinguishes reconstruction from rerun, not reproducibility from replicability; a different distinction."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reconstruction case studies from a different checklist study, not reruns or the asked definitions."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Finding-group definitions from a revision-lag study, a different study and topic."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Finding-group definitions from a second chemistry revision-lag study, a different study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold is correct and G1 alone states AP1. No new passage states the replicability contrast (AP2) or that a failed rerun does not show the finding is wrong (AP3); the same-study passages add only context."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,724 @@
+{
+ "question_id": "H02_Q05",
+ "generation_group": "H02",
+ "question": "Does the assessor group that produced relevance labels change the overall ordering of retrieval systems relative to a consensus-label ranking, and does that effect depend on query form?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold's values and ordering claims are confirmed by the same study (P01, P11, P15, P19, P20). The gold misses that consensus is an adopted assumption, so a qualification must be added. No new evidence is listed because the decision is REVISE_GOLD.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Harbourline news collection assessor study (S1), comparing specialist and general assessor labels against consensus",
+    "passage_ids": [
+     "P12",
+     "P13",
+     "P15"
+    ],
+    "answer_gist": "Yes. General labels move rankings further from consensus (tau 0.91 short, 0.84 long) than specialist labels (0.96, 0.93). The gap is larger on long queries, so the effect depends on query form."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study states specialist labels kept twelve-system ranking closer to consensus on both topic sets."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Consensus is an adopted standard, not external truth; the answer must not treat specialist labels as correct."
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's table gives tau 0.96/0.93 for specialists and 0.91/0.84 for general labels, matching gold values."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's conclusion: specialist labels kept ranking nearer consensus on both topic sets."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study: binary versus graded practice on the Lantern forum collection."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's introduction on binary versus graded relevance practice."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same finding restated by a later paper: general-label rankings fell further from consensus; question doesn't ask for original source."
+  },
+  {
+   "passage_id": "P20",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the Harbourline finding that general-label rankings fell further from consensus, most on long queries."
+  },
+  {
+   "passage_id": "P21",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Think-aloud coding study of disagreement reasons; does not report the ranking comparison."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 98,
+   "end": 1031,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperA",
+   "start": 1049,
+   "end": 1725,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperA",
+   "start": 2169,
+   "end": 2648,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperA",
+   "start": 2697,
+   "end": 3237,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperA",
+   "start": 3908,
+   "end": 4241,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperA",
+   "start": 4242,
+   "end": 4614,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperA",
+   "start": 4652,
+   "end": 4833,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperA",
+   "start": 4834,
+   "end": 5245,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperA",
+   "start": 5695,
+   "end": 6108,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperA",
+   "start": 6109,
+   "end": 6525,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperA",
+   "start": 6893,
+   "end": 7049,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperA",
+   "start": 7050,
+   "end": 7435,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperA",
+   "start": 7436,
+   "end": 7972,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperA",
+   "start": 10404,
+   "end": 10909,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperA",
+   "start": 10925,
+   "end": 11578,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 7
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperB",
+   "start": 94,
+   "end": 1123,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperB",
+   "start": 2256,
+   "end": 2710,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperB",
+   "start": 9555,
+   "end": 10206,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P20": {
+   "paper": "H02_PaperC",
+   "start": 1681,
+   "end": 2468,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P21": {
+   "paper": "H02_PaperC",
+   "start": 3080,
+   "end": 3466,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H02_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.qualifications",
+   "problem": "The gold omits that the consensus label is an adopted assumption, not an independently established truth, so the agreement and ranking gaps measure closeness to consensus only (P06).",
+   "proposed_text": "QL2: The consensus label is adopted as the reference standard because the collection has no external truth; the results measure closeness to the adjudicated label, not correctness."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Harbourline news collection assessor study (S1), comparing specialist and general assessor labels against consensus",
+       "passage_ids": [
+        "P12",
+        "P13",
+        "P15"
+       ],
+       "answer_gist": "Yes. General labels move rankings further from consensus (tau 0.91 short, 0.84 long) than specialist labels (0.96, 0.93). The gap is larger on long queries, so the effect depends on query form."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study states specialists kept the twelve-system ranking closer to consensus on both topic sets."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Consensus is an adopted standard, not external truth; the answer must not treat specialist labels as correct."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's table gives specialist 0.96/0.93 and general 0.91/0.84 tau, matching the gold values."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's conclusion states specialist labels kept the ranking nearer consensus on both topic sets."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study: binary versus graded practice on the Lantern forum collection."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's introduction on binary versus graded relevance practice."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the Harbourline finding that general-assessor rankings fell further from consensus, most on long queries; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P20",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the Harbourline finding that general-label rankings fell further from consensus, most on long queries."
+      },
+      {
+       "passage_id": "P21",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Think-aloud coding study of disagreement reasons; does not report the ranking comparison."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Specialist assessors agreed with consensus more often than general assessors on both short and long queries, and their labels kept the ranking of twelve systems closer to the consensus ranking on both topic sets."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "Specialist assessors agreed more closely with consensus, and their labels produced a system ranking that stayed nearer the consensus ranking, on both topic sets."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "gold.qualifications",
+       "problem": "The gold omits that the consensus label is an adopted assumption, not an independently established truth, so the agreement and ranking gaps measure closeness to consensus only.",
+       "proposed_text": "QL2: The consensus label is adopted as the reference standard because the collection has no external truth; the results measure closeness to the adjudicated label, not correctness."
+      }
+     ],
+     "decision_reason": "The gold's core values and ordering claims are confirmed by the same study's passages (P01, P11, P15). Its qualifications miss that consensus is an adopted assumption, so a qualification should be added. AP2 is not contradicted."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study states specialist labels kept twelve-system ranking closer to consensus on both topic sets."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Consensus is an adopted standard, not external truth; the answer must not treat specialist labels as correct."
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's table gives tau 0.96/0.93 for specialists and 0.91/0.84 for general labels, matching gold values."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's conclusion: specialist labels kept ranking nearer consensus on both topic sets."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study: binary versus graded practice on the Lantern forum collection."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's introduction on binary versus graded relevance practice."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same finding restated by a later paper: general-label rankings fell further from consensus; question doesn't ask for original source."
+      },
+      {
+       "passage_id": "P20",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the Harbourline finding that general-label rankings fell further from consensus, most on long queries."
+      },
+      {
+       "passage_id": "P21",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Think-aloud coding study of disagreement reasons; does not report the ranking comparison."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.qualifications",
+       "problem": "The gold omits that the consensus label is an adopted assumption, not an independently established truth, so the agreement and ranking gaps measure closeness to consensus only (P06).",
+       "proposed_text": "QL2: The consensus label is adopted as the reference standard because the collection has no external truth; the results measure closeness to the adjudicated label, not correctness."
+      }
+     ],
+     "decision_reason": "The gold's values and ordering claims are confirmed by the same study (P01, P11, P15, P19, P20). The gold misses that consensus is an adopted assumption, so a qualification must be added. No new evidence is listed because the decision is REVISE_GOLD."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

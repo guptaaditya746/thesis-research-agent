@@ -1,0 +1,706 @@
+{
+ "question_id": "H02_Q12",
+ "generation_group": "H02",
+ "question": "How do system rankings and recovery of relevant documents compare between binary and graded relevance judging on the Lantern forum collection, and how large are the differences?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and matches the one study the question asks about. Two new tables (P07, P11) restate the exact binary and graded figures for each point on their own, so they add support. No revision needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Binary and Graded Relevance Practices study on the Lantern forum collection (S1), both subsets",
+    "passage_ids": [
+     "P01",
+     "P08",
+     "P12"
+    ],
+    "answer_gist": "Graded practice gave rankings closer to the reference: tau 0.93 vs 0.88 (+0.05) on forum threads, 0.90 vs 0.80 (+0.10) on Q&A. Recovery rose 79.0% to 88.0% (+9.0 points) on forum threads and 72.5% to 85.0% (+12.5 points) on Q&A."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study states graded rankings were closer on both subsets, without figures; numbers come from gold passages. Also touches AP2."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study table gives binary and graded correlations for both subsets, with the deltas."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study states graded rankings moved closer to the reference on both subsets, without figures."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study table gives binary and graded recovery percentages for both subsets, with the deltas."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Concerns a different news collection and assessor-group comparison, not the labelling-practice comparison asked about."
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Conclusion says graded practice recovered more relevant documents on both subsets, with larger gains on question-answer data, without full figures."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on assessor disagreement reasons; it only cites the Lantern study's ordering rule."
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperB",
+   "start": 94,
+   "end": 1123,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperB",
+   "start": 1144,
+   "end": 1852,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperB",
+   "start": 1853,
+   "end": 2255,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 7
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperB",
+   "start": 3115,
+   "end": 3445,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperB",
+   "start": 5703,
+   "end": 6157,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperB",
+   "start": 6158,
+   "end": 6724,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperB",
+   "start": 7311,
+   "end": 7538,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperB",
+   "start": 7539,
+   "end": 8088,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 2
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperB",
+   "start": 8089,
+   "end": 8354,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperB",
+   "start": 8400,
+   "end": 8531,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperB",
+   "start": 8532,
+   "end": 8778,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperB",
+   "start": 8779,
+   "end": 9268,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 1
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperB",
+   "start": 9555,
+   "end": 10206,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperB",
+   "start": 10207,
+   "end": 10672,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperB",
+   "start": 10673,
+   "end": 11106,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperB",
+   "start": 11606,
+   "end": 12278,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperB",
+   "start": 12782,
+   "end": 13664,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperC",
+   "start": 10012,
+   "end": 10779,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 12416,
+   "end": 12503,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperB": "S1",
+  "H02_PaperC": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P08",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperB",
+     "start": 7447,
+     "end": 7488,
+     "quote": "| binary practice | 0.88 | – | 0.80 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H02_PaperB",
+     "start": 7489,
+     "end": 7538,
+     "quote": "| graded practice | 0.93 | +0.05 | 0.90 | +0.10 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quoted table gives no column headers, so it does not show that 0.88/0.93 are forum-thread results or that 0.80/0.90 are question-answer results, nor that the values are correlations with the reference.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperB",
+     "start": 8688,
+     "end": 8729,
+     "quote": "| binary practice | 79.0 | – | 72.5 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H02_PaperB",
+     "start": 8730,
+     "end": 8778,
+     "quote": "| graded practice | 88.0 | +9.0 | 85.0 | +12.5 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes are unlabeled table cells. They do not say which column is forum threads versus question-answer data, or that the metric is recovery of the reference's relevant documents.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Binary and Graded Relevance Practices study on the Lantern forum collection (S1), both subsets",
+       "passage_ids": [
+        "P01",
+        "P08",
+        "P12"
+       ],
+       "answer_gist": "Graded practice gave rankings closer to the reference: tau 0.93 vs 0.88 (+0.05) on forum threads, 0.90 vs 0.80 (+0.10) on Q&A. Recovery rose 79.0% to 88.0% (+9.0 points) on forum threads and 72.5% to 85.0% (+12.5 points) on Q&A."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1, AP2",
+       "reason": "Same study states the direction of both gains on both subsets, but gives no figures; figures come from the gold passages."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study table gives binary and graded correlations for both subsets, with the deltas."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study states graded rankings moved closer to the reference on both subsets, without figures."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study table gives binary and graded recovery percentages for both subsets, with the deltas."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns a different news collection and assessor-group comparison, not the labelling-practice comparison asked about."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP1, AP2",
+       "reason": "Conclusion restates both directions and the larger question-answer gain on both subsets, without the full figures."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on assessor disagreement reasons; it only cites the Lantern study's ordering rule."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "| binary practice | 0.88 | – | 0.80 | – |"
+        },
+        {
+         "passage_id": "P07",
+         "quote": "| graded practice | 0.93 | +0.05 | 0.90 | +0.10 |"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "| binary practice | 79.0 | – | 72.5 | – |"
+        },
+        {
+         "passage_id": "P11",
+         "quote": "| graded practice | 88.0 | +9.0 | 85.0 | +12.5 |"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and matches the one study the question asks about. Two new tables (P07, P11) restate the exact figures for each point on their own, so they add support. No revision needed."
+    },
+    "fails": [
+     "P01: label supports_point_jointly needs a gold point id, got 'AP1, AP2'",
+     "P17: label supports_point_jointly needs a gold point id, got 'AP1, AP2'"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study states graded rankings were closer on both subsets, without figures; numbers come from gold passages. Also touches AP2."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study table gives binary and graded correlations for both subsets, with the deltas."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study states graded rankings moved closer to the reference on both subsets, without figures."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study table gives binary and graded recovery percentages for both subsets, with the deltas."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns a different news collection and assessor-group comparison, not the labelling-practice comparison asked about."
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Conclusion says graded practice recovered more relevant documents on both subsets, with larger gains on question-answer data, without full figures."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on assessor disagreement reasons; it only cites the Lantern study's ordering rule."
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "| binary practice | 0.88 | – | 0.80 | – |"
+        },
+        {
+         "passage_id": "P07",
+         "quote": "| graded practice | 0.93 | +0.05 | 0.90 | +0.10 |"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P11",
+         "quote": "| binary practice | 79.0 | – | 72.5 | – |"
+        },
+        {
+         "passage_id": "P11",
+         "quote": "| graded practice | 88.0 | +9.0 | 85.0 | +12.5 |"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and matches the one study the question asks about. Two new tables (P07, P11) restate the exact binary and graded figures for each point on their own, so they add support. No revision needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

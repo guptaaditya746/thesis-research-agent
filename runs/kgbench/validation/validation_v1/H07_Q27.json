@@ -1,0 +1,696 @@
+{
+ "question_id": "H07_Q27",
+ "generation_group": "H07",
+ "question": "What gap in typed literature graphs led to work on boundary rules for relation labels, and what does an unmeasured edge correctness leave unknown?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct on both points. P04 standalone restates the label-criteria gap for AP1, and P03 adds a joint route to the unmeasured-edge point for AP2. Off-topic passages were excluded.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Gap in the literature graph (S2) and the limit of the correctness figure (S1) on missing edges",
+    "passage_ids": [
+     "P04",
+     "P07",
+     "P19"
+    ],
+    "answer_gist": "Relation labels were used without criteria for when an edge applies, so per-label precision was unknown. The correctness figure does not show behaviour when a needed relation is missing from the graph."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study as G1-G2; says edge precision is yet to be measured, so it needs G1 for the unmeasured-share claim."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; states that the earlier graph's labels lacked criteria, so per-label precision was unknown."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study; says boundary rules refined the labels, implying earlier labels lacked them; needs G4 for the claim."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study reporting answer accuracy for the browser, not edge correctness of the graph."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Later study reusing the graph and citing its extractor precision; not the gap the question asks about."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Evaluation design of a different study on question categories; does not address edge correctness."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Concerns answer correctness and missing-edge behaviour in a different study, not unmeasured edge correctness."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of a different language-model study; does not address edge correctness in the earlier graph."
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P22",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 3013,
+   "end": 3598,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 8
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 3599,
+   "end": 3997,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 14283,
+   "end": 14963,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperB",
+   "start": 77,
+   "end": 1145,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperB",
+   "start": 1166,
+   "end": 1694,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 9
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperB",
+   "start": 2290,
+   "end": 2850,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperB",
+   "start": 2851,
+   "end": 3167,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperB",
+   "start": 3168,
+   "end": 3580,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperB",
+   "start": 4167,
+   "end": 4645,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperB",
+   "start": 4646,
+   "end": 5206,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 5207,
+   "end": 5299,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 13955,
+   "end": 14522,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 15637,
+   "end": 16400,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperB",
+   "start": 16416,
+   "end": 16502,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 2323,
+   "end": 2631,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 4456,
+   "end": 4824,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 9659,
+   "end": 10231,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P20": {
+   "paper": "H07_PaperC",
+   "start": 11093,
+   "end": 11599,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P21": {
+   "paper": "H07_PaperC",
+   "start": 11615,
+   "end": 11702,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P22": {
+   "paper": "H07_PaperC",
+   "start": 11703,
+   "end": 11774,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H07_PaperC": "S1",
+  "H07_PaperB": "S2",
+  "H07_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P19",
+  "P21",
+  "P22"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 252,
+     "end": 396,
+     "quote": "The relation labels of one earlier graph were used without criteria for when an edge applies, so the precision of each label has not been known.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 14810,
+     "end": 14963,
+     "quote": "The next step is to test the edge-following account directly, by prompting keyword users to continue and by measuring the precision of the graph's edges.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H07:E015",
+     "paper": "H07_PaperA",
+     "start": 4751,
+     "end": 4810,
+     "quote": "No estimate of how often these edges were correct was made.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes do not say that the reliability of the graph's answers to indirect questions is unmeasured.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 15638,
+     "end": 15800,
+     "quote": "This paper refined the relation labels of a literature graph by giving three types boundary rules, and it measured the precision of three extractors on each type.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    },
+    {
+     "gold_evidence": "H07:E057",
+     "paper": "H07_PaperB",
+     "start": 2347,
+     "end": 2485,
+     "quote": "The relation labels of the earlier graph were used without criteria for when an edge applies, so the precision of each label is not known.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Gap in the literature graph (S2) and the limit of the correctness figure (S1) on missing edges",
+       "passage_ids": [
+        "P04",
+        "P07",
+        "P19"
+       ],
+       "answer_gist": "Relation labels were used without criteria for when an edge applies, so per-label precision was unknown. The correctness figure does not show behaviour when a needed relation is missing from the graph."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study as G1-G2; says edge precision is yet to be measured, so it needs G1 for the unmeasured-share claim."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; states that the earlier graph's labels lacked criteria, so per-label precision was unknown."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study; says boundary rules refined the labels, implying earlier labels lacked them; needs G4 for the claim."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study reporting answer accuracy for the browser, not edge correctness of the graph."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Later study reusing the graph and citing its extractor precision; not the gap the question asks about."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Evaluation design of a different study on question categories; does not address edge correctness."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns answer correctness and missing-edge behaviour in a different study, not unmeasured edge correctness."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of a different language-model study; does not address edge correctness in the earlier graph."
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "The relation labels of one earlier graph were used without criteria for when an edge applies, so the precision of each label has not been known."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "The next step is to test the edge-following account directly, by prompting keyword users to continue and by measuring the precision of the graph's edges."
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "This paper refined the relation labels of a literature graph by giving three types boundary rules, and it measured the precision of three extractors on each type."
+        },
+        {
+         "passage_id": "G4",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct on both points. P04 standalone restates the label-criteria gap for AP1, and P03 adds a joint route to the unmeasured-edge point for AP2. Off-topic passages were excluded."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

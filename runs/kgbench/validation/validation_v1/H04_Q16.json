@@ -1,0 +1,616 @@
+{
+ "question_id": "H04_Q16",
+ "generation_group": "H04",
+ "question": "What are the consequences for rating studies of ignoring reasoning defects when prose polish varies, and what measurement practice follows?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its points hold. New passages from the same studies add a standalone statement for the polish reward (AP1), an attribution-to-prose argument (AP2), and a measurement recommendation (AP3), so the evidence can be extended without changing the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "General consequence for rating studies of ignoring reasoning defects when polish varies, and the measurement practice that follows from it",
+    "passage_ids": [
+     "P01",
+     "P09",
+     "P10",
+     "P15",
+     "P16",
+     "P17",
+     "P18"
+    ],
+    "answer_gist": "Ratings can reward polish and attribute prose effects to argument quality. Measure persuasiveness and reasoning soundness separately, report them apart, and count reasoning defects independently."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract states lay-reader ratings reward polish unless reasoning is measured separately."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study: a rating may credit a poorly reasoned text's success to style alone, which is the attribution problem."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Conclusion says rating studies should measure reasoning separately from persuasion."
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Annotator counts show polish did not lower defect counts while ratings rose; needs G4's logic."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Ratings rose with polish while annotators found the same inference count; joins with G4's principle."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Says polish effect sits atop reasoning sensitivity; joins with G4 on ratings not tracking defects."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 1463,
+   "end": 2170,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 2171,
+   "end": 2674,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 2675,
+   "end": 3084,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 4496,
+   "end": 4919,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 7440,
+   "end": 8029,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperA",
+   "start": 8082,
+   "end": 8387,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperA",
+   "start": 12390,
+   "end": 13096,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperA",
+   "start": 15287,
+   "end": 16042,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperA",
+   "start": 16058,
+   "end": 16699,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 5
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperB",
+   "start": 109,
+   "end": 1114,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperB",
+   "start": 2337,
+   "end": 2916,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperB",
+   "start": 3216,
+   "end": 3807,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperB",
+   "start": 8672,
+   "end": 9097,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperB",
+   "start": 9098,
+   "end": 9403,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperB",
+   "start": 9790,
+   "end": 10213,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperB",
+   "start": 10670,
+   "end": 11144,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperB": "S1",
+  "H04_PaperA": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 1345,
+     "end": 1445,
+     "quote": "Rating studies with lay readers are likely to reward polish unless reasoning is measured separately.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote says \"likely to reward polish,\" not \"will.\" It does not mention reporting a single quality score.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 2301,
+     "end": 2511,
+     "quote": "If prose quality, meaning fluency, confidence and concrete detail, pushes persuasiveness up, then a rating study may report that a poorly reasoned text works well when the only thing that changed was the style.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "Does not state that ratings can rise while the reasoning-defect count stays fixed, or that the attributed effect is partly due to reasoning. Quote is from another paper.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 8843,
+     "end": 9008,
+     "quote": "Readers rated polished unsound texts higher and judged them sound more often than plain unsound ones, yet the annotators found the same number of inferences in both.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "gold_evidence": "H04:E080",
+     "paper": "H04_PaperB",
+     "start": 9791,
+     "end": 9981,
+     "quote": "If ratings can rise with polish while the defect count stays the same, a rating study that does not count reasoning defects separately may attribute to prose what is partly due to reasoning.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperA",
+     "start": 16532,
+     "end": 16699,
+     "quote": "Future rating studies with lay readers should measure reasoning separately from persuasion, and should test the comprehension account directly with a separate measure.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "Does not say how to measure reasoning (asking whether it holds, or counting defects) or that the two measures should be reported separately.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "General consequence for rating studies of ignoring reasoning defects when polish varies, and the measurement practice that follows from it",
+       "passage_ids": [
+        "P01",
+        "P09",
+        "P10",
+        "P15",
+        "P16",
+        "P17",
+        "P18"
+       ],
+       "answer_gist": "Ratings can reward polish and attribute prose effects to argument quality. Measure persuasiveness and reasoning soundness separately, report them apart, and count reasoning defects independently."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract states lay-reader ratings reward polish unless reasoning is measured separately."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study: a rating may credit a poorly reasoned text's success to style alone, which is the attribution problem."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Conclusion says rating studies should measure reasoning separately from persuasion."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Annotator counts show polish did not lower defect counts while ratings rose; needs G4's logic."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Ratings rose with polish while annotators found the same inference count; joins with G4's principle."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Says polish effect sits atop reasoning sensitivity; joins with G4 on ratings not tracking defects."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Rating studies with lay readers are likely to reward polish unless reasoning is measured separately."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P03",
+         "quote": "If prose quality, meaning fluency, confidence and concrete detail, pushes persuasiveness up, then a rating study may report that a poorly reasoned text works well when the only thing that changed was the style."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "Readers rated polished unsound texts higher and judged them sound more often than plain unsound ones, yet the annotators found the same number of inferences in both."
+        },
+        {
+         "passage_id": "G4",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "Future rating studies with lay readers should measure reasoning separately from persuasion, and should test the comprehension account directly with a separate measure."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its points hold. New passages from the same studies add a standalone statement for the polish reward (AP1), an attribution-to-prose argument (AP2), and a measurement recommendation (AP3), so the evidence can be extended without changing the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,539 @@
+{
+ "question_id": "H08_Q11",
+ "generation_group": "H08",
+ "question": "What experimental design can compare two ranking methods on a set of queries, and how many results per query were judged?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct. P09 adds a second route to AP2 (every result judged) when paired with G4's twenty results per engine per query. No gold change needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Judging Inspiration study (S4), which compared two engines on the same queries",
+    "passage_ids": [
+     "P09",
+     "P10",
+     "P11"
+    ],
+    "answer_gist": "A lab judgment study: two engines run on the same 40 queries in two families of 20. Each engine returned 20 results per query, so 20 results per query per engine were judged."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (Harbor Passage Set); the question concerns the Judging Inspiration engine comparison."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Table from a different study on single- and multi-topic subsets, not the two-engine judgment study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes subsets of a different study (S5), not the judged two-engine comparison."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Compares single-vector and late-interaction scorers in a different study."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on cluster pooling and recall/latency; not the judgment design."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Harbourline news collection with assessor pools; a different study."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Rank correlations of assessor label groups in a different study."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Assessor-group tau comparisons in a different study."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study states every result was judged; combined with G4's twenty results per engine per query, it gives AP2."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "A different paper (S3) reporting outcome shares; it does not state the design or per-query judged count."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method of a different logged-session study reusing the same engines and families."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 2317,
+   "end": 2797,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 2877,
+   "end": 3063,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 3064,
+   "end": 3319,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 3352,
+   "end": 3857,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperA",
+   "start": 2697,
+   "end": 3237,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperA",
+   "start": 7050,
+   "end": 7435,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperA",
+   "start": 7436,
+   "end": 7972,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperB",
+   "start": 81,
+   "end": 1111,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 7
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperB",
+   "start": 4295,
+   "end": 4752,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperB",
+   "start": 4753,
+   "end": 5172,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperB",
+   "start": 5589,
+   "end": 6022,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperB",
+   "start": 7255,
+   "end": 7790,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperB",
+   "start": 8170,
+   "end": 8875,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperB",
+   "start": 10273,
+   "end": 11022,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperB",
+   "start": 11720,
+   "end": 12361,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperB",
+   "start": 12362,
+   "end": 12913,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P18": {
+   "paper": "H08_PaperC",
+   "start": 3279,
+   "end": 3949,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P19": {
+   "paper": "H08_PaperC",
+   "start": 4781,
+   "end": 5425,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H01_PaperC": "S2",
+  "H08_PaperC": "S3",
+  "H08_PaperB": "S4",
+  "H01_PaperA": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H08_PaperB",
+     "start": 648,
+     "end": 776,
+     "quote": "Each result was judged by three of thirty raters in a factual pass and an inspiration pass one week apart, with results blinded.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H08:E044",
+     "paper": "H08_PaperB",
+     "start": 4621,
+     "end": 4706,
+     "quote": "Each query was run on two engines, and each engine returned twenty results per query.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Judging Inspiration study (S4), which compared two engines on the same queries",
+       "passage_ids": [
+        "P09",
+        "P10",
+        "P11"
+       ],
+       "answer_gist": "A lab judgment study: two engines run on the same 40 queries in two families of 20. Each engine returned 20 results per query, so 20 results per query per engine were judged."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (Harbor Passage Set); the question concerns the Judging Inspiration engine comparison."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Table from a different study on single- and multi-topic subsets, not the two-engine judgment study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes subsets of a different study (S5), not the judged two-engine comparison."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Compares single-vector and late-interaction scorers in a different study."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on cluster pooling and recall/latency; not the judgment design."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Harbourline news collection with assessor pools; a different study."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Rank correlations of assessor label groups in a different study."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Assessor-group tau comparisons in a different study."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study states every result was judged; combined with G4's twenty results per engine per query, it gives AP2."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "A different paper (S3) reporting outcome shares; it does not state the design or per-query judged count."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method of a different logged-session study reusing the same engines and families."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "Each result was judged by three of thirty raters in a factual pass and an inspiration pass one week apart, with results blinded."
+        },
+        {
+         "passage_id": "G4",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct. P09 adds a second route to AP2 (every result judged) when paired with G4's twenty results per engine per query. No gold change needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

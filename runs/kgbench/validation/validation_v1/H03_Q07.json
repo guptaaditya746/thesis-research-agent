@@ -1,0 +1,576 @@
+{
+ "question_id": "H03_Q07",
+ "generation_group": "H03",
+ "question": "Why might function-word features be less affected by matching pairs on subject than character-trigram features, and has that explanation been tested?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: it states the untested hypothesis and that the paper did not measure subject information. The conclusion (P09) also says the explanation remains a hypothesis for future work, adding support for AP2. No revision needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Topic Leakage in Pairwise Authorship Verification (S3): why the function-word verifier loses less under topic matching, and whether that explanation was tested",
+    "passage_ids": [
+     "P08",
+     "P09"
+    ],
+    "answer_gist": "Proposed reason: function words may carry less subject information than character sequences. This is only a hypothesis. The study did not measure subject information per feature type, so it remains untested and open."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study; states the function-word explanation remains a hypothesis for future work, so untested."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) on topic-masked representations; not the function-word explanation in S3."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Another paper describing the earlier study; does not state the function-word hypothesis."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) introduction; does not address the function-word explanation."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) assumption about function words as style features; not the S3 hypothesis."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) method section; no bearing on the S3 explanation."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different paper infers function words carry some topic information; a separate claim, not S3's result."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S2) conclusion; does not test the S3 function-word hypothesis."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) on letters corpus; its untested hypothesis concerns register, not function words."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) method on letters corpus."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) design on letters corpus."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) discussion of subject categories; not the function-word explanation."
+  },
+  {
+   "passage_id": "P21",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) conclusion about register rival explanation; not function words."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 2137,
+   "end": 2579,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 2922,
+   "end": 3445,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 4326,
+   "end": 4555,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperA",
+   "start": 4556,
+   "end": 5220,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperA",
+   "start": 5221,
+   "end": 5574,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperA",
+   "start": 5989,
+   "end": 6670,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperA",
+   "start": 6671,
+   "end": 7170,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperA",
+   "start": 8180,
+   "end": 8870,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperB",
+   "start": 2217,
+   "end": 2596,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperB",
+   "start": 3661,
+   "end": 4498,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperB",
+   "start": 5732,
+   "end": 6421,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperB",
+   "start": 9823,
+   "end": 10472,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H03_PaperC",
+   "start": 5057,
+   "end": 5470,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P20": {
+   "paper": "H03_PaperC",
+   "start": 8002,
+   "end": 8477,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P21": {
+   "paper": "H03_PaperC",
+   "start": 10173,
+   "end": 10638,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P19",
+  "P20",
+  "P21"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperA",
+     "start": 8555,
+     "end": 8705,
+     "quote": "The size of the effect on other corpora is not known, and the reason the function-word verifier is less affected remains a hypothesis for future work.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The stated reason: the paper did not measure how much subject information each feature type carries.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Topic Leakage in Pairwise Authorship Verification (S3): why the function-word verifier loses less under topic matching, and whether that explanation was tested",
+       "passage_ids": [
+        "P08",
+        "P09"
+       ],
+       "answer_gist": "Proposed reason: function words may carry less subject information than character sequences. This is only a hypothesis. The study did not measure subject information per feature type, so it remains untested and open."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study; states the function-word explanation remains a hypothesis for future work, so untested."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) on topic-masked representations; not the function-word explanation in S3."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Another paper describing the earlier study; does not state the function-word hypothesis."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) introduction; does not address the function-word explanation."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) assumption about function words as style features; not the S3 hypothesis."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) method section; no bearing on the S3 explanation."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different paper infers function words carry some topic information; a separate claim, not S3's result."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S2) conclusion; does not test the S3 function-word hypothesis."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) on letters corpus; its untested hypothesis concerns register, not function words."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) method on letters corpus."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) design on letters corpus."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) discussion of subject categories; not the function-word explanation."
+      },
+      {
+       "passage_id": "P21",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) conclusion about register rival explanation; not function words."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "The size of the effect on other corpora is not known, and the reason the function-word verifier is less affected remains a hypothesis for future work."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: it states the untested hypothesis and that the paper did not measure subject information. The conclusion (P09) also says the explanation remains a hypothesis for future work, adding support for AP2. No revision needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

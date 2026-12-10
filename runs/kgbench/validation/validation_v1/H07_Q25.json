@@ -1,0 +1,670 @@
+{
+ "question_id": "H07_Q25",
+ "generation_group": "H07",
+ "question": "What limits how far findings on graph-based literature retrieval and answering can be generalised, in terms of corpus, edge quality and sample size?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and complete for both studies' corpus, edge-precision and sample-size limits. New passages restate the unmeasured edge precision and one-corpus limits, so they add support. The reading's single-study framing is narrower than the question's plural wording.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Limits stated for the typed graph browsing vs keyword search study on indirect literature questions",
+    "passage_ids": [
+     "P08",
+     "P02",
+     "P04"
+    ],
+    "answer_gist": "One crop-disease corpus, unchecked precision of pattern-matched edges, and twenty participants per interface. The study says these limit generalisation to other fields, tools and participant samples."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different later study on clinical guideline retrieval, not the graph retrieval or answering studies."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same retrieval study says its edges were added without a precision check."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same retrieval study says it covers one corpus and may not hold in other fields; joins with the answering study's corpus limit."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same retrieval study says transfer to other fields remains open; needs the answering study's one-domain limit too."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Separate later extraction study measuring precision on its own corpus; not the two graph studies."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Restates that the retrieval study added edges by verb matching with no correctness estimate."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "States the research question of the separate extraction study."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes extractors in the separate extraction study, though its baseline reuses the earlier graph's verb patterns."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Sampling design of the separate extraction study, not the retrieval or answering study."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "States the earlier study recorded that no estimate of its edges' correctness was made."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusions of the separate extraction study about other corpora."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "Same answering study used sixty questions in total; with the per-type count it shows the small sample."
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P22",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different annotation study on joint support with a water board corpus; not the graph studies."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperC",
+   "start": 1954,
+   "end": 2356,
+   "group": "H01",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 6
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 1266,
+   "end": 1800,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 1801,
+   "end": 2200,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 2776,
+   "end": 3012,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 4534,
+   "end": 4988,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperA",
+   "start": 5023,
+   "end": 5443,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperA",
+   "start": 12541,
+   "end": 13314,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperA",
+   "start": 14283,
+   "end": 14963,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperB",
+   "start": 77,
+   "end": 1145,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 8
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperB",
+   "start": 1166,
+   "end": 1694,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 1695,
+   "end": 2289,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 2851,
+   "end": 3167,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 6615,
+   "end": 7135,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperB",
+   "start": 7715,
+   "end": 8392,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperB",
+   "start": 14523,
+   "end": 15100,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperB",
+   "start": 15637,
+   "end": 16400,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 7
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 4007,
+   "end": 4455,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P20": {
+   "paper": "H07_PaperC",
+   "start": 10549,
+   "end": 11074,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P21": {
+   "paper": "H07_PaperC",
+   "start": 11703,
+   "end": 11774,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P22": {
+   "paper": "H10_PaperB",
+   "start": 75,
+   "end": 1282,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H10_PaperB": "S2",
+  "H07_PaperC": "S3",
+  "H07_PaperB": "S4",
+  "H07_PaperA": "S5"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P17",
+  "P18",
+  "P19",
+  "P21",
+  "P22"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 2064,
+     "end": 2185,
+     "quote": "The same study added its edges by matching verbs in sentences and gave no estimate of how often those edges were correct.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from \"Relation Types and Extraction Precision in a Literature Graph,\" not the named study \"Typed Graph Browsing Against Keyword Search.\" It does not clearly refer to the named study.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 14524,
+     "end": 14646,
+     "quote": "The earlier study, which recorded that no estimate of its edges' correctness was made, is the natural point of comparison.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper and refers only to \"the earlier study,\" not clearly the typed graph browsing study. It does not mention pattern matching.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperA",
+     "start": 2014,
+     "end": 2200,
+     "quote": "The study reported here bears on it for one corpus, one interface pair and one question design, and it does not settle whether the pattern would hold in other fields or with other tools.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "gold_evidence": "H07:E123",
+     "paper": "H07_PaperC",
+     "start": 10759,
+     "end": 10838,
+     "quote": "The corpus is one domain, so the results may not transfer to other literatures.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Limits stated for the typed graph browsing vs keyword search study on indirect literature questions",
+       "passage_ids": [
+        "P08",
+        "P02",
+        "P04"
+       ],
+       "answer_gist": "One crop-disease corpus, unchecked precision of pattern-matched edges, and twenty participants per interface. The study says these limit generalisation to other fields, tools and participant samples."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different later study on clinical guideline retrieval, not the graph retrieval or answering studies."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same retrieval study says its edges were added without a precision check."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same retrieval study says it covers one corpus and may not hold in other fields; joins with the answering study's corpus limit."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same retrieval study says transfer to other fields remains open; needs the answering study's one-domain limit too."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Separate later extraction study measuring precision on its own corpus; not the two graph studies."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates that the retrieval study added edges by verb matching with no correctness estimate."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "States the research question of the separate extraction study."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes extractors in the separate extraction study, though its baseline reuses the earlier graph's verb patterns."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Sampling design of the separate extraction study, not the retrieval or answering study."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "States the earlier study recorded that no estimate of its edges' correctness was made."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusions of the separate extraction study about other corpora."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "Same answering study used sixty questions in total; with the per-type count it shows the small sample."
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P22",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different annotation study on joint support with a water board corpus; not the graph studies."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "The same study added its edges by matching verbs in sentences and gave no estimate of how often those edges were correct."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "The earlier study, which recorded that no estimate of its edges' correctness was made, is the natural point of comparison."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "The study reported here bears on it for one corpus, one interface pair and one question design, and it does not settle whether the pattern would hold in other fields or with other tools."
+        },
+        {
+         "passage_id": "G9",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and complete for both studies' corpus, edge-precision and sample-size limits. New passages restate the unmeasured edge precision and one-corpus limits, so they add support. The reading's single-study framing is narrower than the question's plural wording."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

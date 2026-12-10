@@ -1,0 +1,529 @@
+{
+ "question_id": "H08_Q05",
+ "generation_group": "H08",
+ "question": "How were disagreements between coders resolved when classifying logged search episodes?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold is correct: G2 states that disagreements were settled by discussion before counts. None of the new passages address how this study's disagreements were resolved; the coder-disagreement passages all concern other studies.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The diary study of inspirational search (S3), which coded logged search episodes into four kinds",
+    "passage_ids": [
+     "P13"
+    ],
+    "answer_gist": "Two coders settled disagreements by discussion before any counts were made, so the counts reflect one agreed coding."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (Harbourline news assessors) where a third reviewer settled disagreements, not logged search episodes."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (debate-student fallacy annotation); annotators settled disagreements by discussion there."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (reruns of computational analyses); description coding disagreements settled by discussion."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (reproducibility methods completeness); coder disagreements settled by discussion there."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses coder independence in the reproduction audit, a different study and coding task."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (revision lag, chemistry); a third reader resolved disagreements on uptake routes."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (revision lag route coding); a third reader resolved disagreements there."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (revision lag coding agreement); reports agreement figures, not resolution of disagreements here."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (clicks on result pages); sorts post-session notes into episode kinds but says nothing about disagreements."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (open web indexing policy files); two coders reconciled, but on a different corpus."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (joint support judging); discusses human judge disagreement but no resolution procedure for this study."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperC",
+   "start": 1681,
+   "end": 2468,
+   "group": "H02",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperB",
+   "start": 4607,
+   "end": 4878,
+   "group": "H04",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 3583,
+   "end": 4113,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 4
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 4114,
+   "end": 4558,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 5185,
+   "end": 5591,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 2
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 11132,
+   "end": 11588,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperC",
+   "start": 3553,
+   "end": 4003,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperC",
+   "start": 6763,
+   "end": 7328,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperA",
+   "start": 77,
+   "end": 1028,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 7
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperA",
+   "start": 1563,
+   "end": 2048,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperA",
+   "start": 2049,
+   "end": 2418,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperA",
+   "start": 4462,
+   "end": 4935,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperA",
+   "start": 7571,
+   "end": 7895,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 10
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperA",
+   "start": 8040,
+   "end": 8240,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperA",
+   "start": 8953,
+   "end": 9287,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 5
+   }
+  },
+  "P17": {
+   "paper": "H08_PaperC",
+   "start": 6080,
+   "end": 6494,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperA",
+   "start": 83,
+   "end": 925,
+   "group": "H09",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperC",
+   "start": 7044,
+   "end": 7523,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperB": "S1",
+  "H08_PaperC": "S2",
+  "H08_PaperA": "S3",
+  "H09_PaperA": "S4",
+  "H10_PaperC": "S5",
+  "H05_PaperA": "S6",
+  "H06_PaperC": "S7",
+  "H02_PaperC": "S8"
+ },
+ "shown_to_interpret": [
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The diary study of inspirational search (S3), which coded logged search episodes into four kinds",
+       "passage_ids": [
+        "P13"
+       ],
+       "answer_gist": "Two coders settled disagreements by discussion before any counts were made, so the counts reflect one agreed coding."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (Harbourline news assessors) where a third reviewer settled disagreements, not logged search episodes."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (debate-student fallacy annotation); annotators settled disagreements by discussion there."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (reruns of computational analyses); description coding disagreements settled by discussion."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (reproducibility methods completeness); coder disagreements settled by discussion there."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses coder independence in the reproduction audit, a different study and coding task."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (revision lag, chemistry); a third reader resolved disagreements on uptake routes."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (revision lag route coding); a third reader resolved disagreements there."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (revision lag coding agreement); reports agreement figures, not resolution of disagreements here."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (clicks on result pages); sorts post-session notes into episode kinds but says nothing about disagreements."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (open web indexing policy files); two coders reconciled, but on a different corpus."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (joint support judging); discusses human judge disagreement but no resolution procedure for this study."
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold is correct: G2 states that disagreements were settled by discussion before counts. None of the new passages address how this study's disagreements were resolved; the coder-disagreement passages all concern other studies."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

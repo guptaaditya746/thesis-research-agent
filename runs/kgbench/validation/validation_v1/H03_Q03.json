@@ -1,0 +1,649 @@
+{
+ "question_id": "H03_Q03",
+ "generation_group": "H03",
+ "question": "What must be assumed about subject labels on forum posts for topic-matched evaluation to be valid, and where has the resulting change in accuracy been measured so far?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The AP1 assumption that thread labels describe posts accurately is correctly supported by G2 and G6. The 'where measured so far' part is outdated: a later letters-corpus study measured the same loss (18.0 points), so the single-corpus answer is incomplete. The gold needs revision, not new point evidence.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Topic Leakage in Pairwise Authorship Verification (S3), which used the Harbor forum corpus with thread-level subject labels.",
+    "passage_ids": [
+     "P03",
+     "P05",
+     "P01",
+     "P07",
+     "P09"
+    ],
+    "answer_gist": "Labels must accurately describe each post's subject, since a mislabel makes a pair look topic-matched when it is not. The accuracy loss was measured only on the one Harbor forum corpus."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Reports the Harbor forum loss under topic matching; thread-label detail comes from G3."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Restates the forum-corpus loss under topic matching and says the effect elsewhere is unknown."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Restates the earlier forum finding that topic overlap inflates accuracy; thread-label detail comes from G3."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Restates the earlier study's one-corpus measurement; thread-label detail comes from G3 and P11."
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Describes the Harbor forum corpus with thread-level subject labels, completing the measurement setting."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Masking paper's conclusion about its own representation; not the subject-label assumption or the measured loss."
+  },
+  {
+   "passage_id": "P13",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Reports the topic-matched comparison on a municipal correspondence corpus, a second place the change was measured."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Letters study's subject-line proxy for topic; not the forum thread-label assumption the question asks about."
+  },
+  {
+   "passage_id": "P15",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "Gives the character-trigram 18.0-point drop under subject matching on the letters corpus; the gold omits it."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Letters table comparison; the baseline drop is implied, and P15 gives the stated measurement."
+  },
+  {
+   "passage_id": "P17",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "The letters result rests on only 12 subject categories, a limit a correct answer citing letters must include."
+  },
+  {
+   "passage_id": "P18",
+   "label": "shows_gold_incomplete",
+   "point": null,
+   "reason": "States the topic-matching gain appears again on a municipal letters corpus, a further measurement the gold omits."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 2137,
+   "end": 2579,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 2591,
+   "end": 2921,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 2
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 5221,
+   "end": 5574,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperA",
+   "start": 7171,
+   "end": 7654,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperA",
+   "start": 7655,
+   "end": 8164,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperA",
+   "start": 8180,
+   "end": 8870,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 2597,
+   "end": 3158,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 5195,
+   "end": 5457,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperC",
+   "start": 3868,
+   "end": 4454,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 5740,
+   "end": 6187,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 6664,
+   "end": 7202,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 8002,
+   "end": 8477,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 10173,
+   "end": 10638,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 7
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.reference_answer",
+   "problem": "Says the loss has been measured on one forum corpus only. A later study (S1, P13/P15/P18) measured the same topic-matched loss on a municipal letters corpus, so 'so far' is answered incompletely.",
+   "proposed_text": "Topic-matched evaluation assumes that the thread subject labels describe each post's subject accurately; a mislabel would make a pair look topic-matched when it is not. The loss under topic matching was measured on the Harbor forum corpus with thread-level subject labels. A later study also measured it on a municipal letters corpus with subject-line categories, where the character-trigram verifier fell 18.0 points under subject matching. Whether other corpora show a loss of similar size is unknown."
+  },
+  {
+   "target": "gold.points AP2",
+   "problem": "Covers only the forum corpus; omits the letters-corpus measurement (P15, with G3 for the forum result) that answers 'where measured so far'.",
+   "proposed_text": "AP2: The loss under topic matching has been measured on the Harbor forum corpus with thread-level subject labels (G3), and on a municipal letters corpus with subject-line categories, where the character-trigram verifier fell 18.0 points (P15)."
+  },
+  {
+   "target": "gold.qualifications QL1",
+   "problem": "Says size elsewhere is unknown without noting that one further corpus has now been measured, and that its labels and category count differ.",
+   "proposed_text": "Beyond the Harbor forum corpus and the municipal letters corpus, whether other corpora show a loss of similar size is unknown. The letters corpus uses subject-line categories with only 12 categories, so its result may not transfer to forum threads."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Topic Leakage in Pairwise Authorship Verification (S3), which used the Harbor forum corpus with thread-level subject labels.",
+       "passage_ids": [
+        "P03",
+        "P05",
+        "P01",
+        "P07",
+        "P09"
+       ],
+       "answer_gist": "Labels must accurately describe each post's subject, since a mislabel makes a pair look topic-matched when it is not. The accuracy loss was measured only on the one Harbor forum corpus."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Reports the topic-matched accuracy loss for the Harbor forum corpus; thread-label detail comes from P11."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the forum-corpus loss under topic matching; thread-level labels are stated elsewhere (G3, P11)."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (masking paper); it restates an earlier finding but reports its own masked-verifier experiment."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the earlier study's one-corpus measurement; the Harbor thread-label detail comes from P11."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the masking paper's own aims and setting, not the subject labels or the measured loss."
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Describes the Harbor forum corpus with thread-level subject labels, the same corpus as the 2017 study."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Masking paper's conclusion about its own masked representation; a different study and condition."
+      },
+      {
+       "passage_id": "P13",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Repeats the topic-matched comparison on a municipal letters corpus, a second place the change has been measured."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Letters study's subject-line category proxy; not the forum thread-label assumption the question asks about."
+      },
+      {
+       "passage_id": "P15",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Gives the character-trigram 18.0-point drop under subject matching on the letters corpus, a measurement the gold omits."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Row-level table comparison for the letters corpus; detail of the letters study, not the forum result."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limitation specific to the letters corpus's 12 subject categories; not about forum labels."
+      },
+      {
+       "passage_id": "P18",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "States the topic-matching gain was also found on a municipal letters corpus, so the gold's single-corpus answer is incomplete."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The character-trigram verifier's accuracy fell 18.0 points under subject matching, whereas the topic-masked verifier's fell 5.5 points."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "gold.reference_answer",
+       "problem": "Says the loss has been measured on one forum corpus only. Later study P13/P15/P18 measured the same topic-matched loss on a municipal letters corpus (18.0 points for the character-trigram verifier), so 'so far' is incomplete.",
+       "proposed_text": "Topic-matched evaluation assumes that the thread subject labels describe each post's subject accurately. The loss under topic matching was measured on the Harbor forum corpus with thread-level subject labels, and a later study also measured it on a municipal letters corpus, where the character-trigram verifier fell 18.0 points under subject matching. Its size on other corpora is not known."
+      },
+      {
+       "target": "gold.points AP2",
+       "problem": "Covers only the forum corpus; omits the letters corpus measurement that answers 'where measured so far'.",
+       "proposed_text": "AP2: The loss under topic matching has been measured on the Harbor forum corpus with thread-level subject labels (2017 study), and on a municipal letters corpus with subject-line categories, where the character-trigram verifier fell 18.0 points. Add AP3 with evidence P15 for the letters result."
+      },
+      {
+       "target": "gold.qualifications QL1",
+       "problem": "Says size elsewhere is unknown; that is now partly answered for one more corpus, though the letters labels differ (subject-line categories, 12 categories) and the claim does not generalize to all corpora.",
+       "proposed_text": "Beyond the Harbor forum corpus and the municipal letters corpus, whether other corpora show a loss of similar size is unknown. The letters corpus uses subject-line categories and has only 12 categories, so its result may not transfer."
+      }
+     ],
+     "decision_reason": "The AP1 label assumption is correctly supported by G2/G6, but the 'where measured so far' part is outdated: a later letters-corpus study (S1) measured the same loss, so the gold's single-corpus answer is incomplete. The gold needs revision."
+    },
+    "fails": [
+     "new_evidence point 'AP3' is not a gold point id",
+     "new_evidence passage P15 is not labelled supports_point or supports_point_jointly",
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Reports the Harbor forum loss under topic matching; thread-label detail comes from G3."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the forum-corpus loss under topic matching and says the effect elsewhere is unknown."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the earlier forum finding that topic overlap inflates accuracy; thread-label detail comes from G3."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the earlier study's one-corpus measurement; thread-label detail comes from G3 and P11."
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Describes the Harbor forum corpus with thread-level subject labels, completing the measurement setting."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Masking paper's conclusion about its own representation; not the subject-label assumption or the measured loss."
+      },
+      {
+       "passage_id": "P13",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Reports the topic-matched comparison on a municipal correspondence corpus, a second place the change was measured."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Letters study's subject-line proxy for topic; not the forum thread-label assumption the question asks about."
+      },
+      {
+       "passage_id": "P15",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "Gives the character-trigram 18.0-point drop under subject matching on the letters corpus; the gold omits it."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Letters table comparison; the baseline drop is implied, and P15 gives the stated measurement."
+      },
+      {
+       "passage_id": "P17",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "The letters result rests on only 12 subject categories, a limit a correct answer citing letters must include."
+      },
+      {
+       "passage_id": "P18",
+       "label": "shows_gold_incomplete",
+       "point": null,
+       "reason": "States the topic-matching gain appears again on a municipal letters corpus, a further measurement the gold omits."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.reference_answer",
+       "problem": "Says the loss has been measured on one forum corpus only. A later study (S1, P13/P15/P18) measured the same topic-matched loss on a municipal letters corpus, so 'so far' is answered incompletely.",
+       "proposed_text": "Topic-matched evaluation assumes that the thread subject labels describe each post's subject accurately; a mislabel would make a pair look topic-matched when it is not. The loss under topic matching was measured on the Harbor forum corpus with thread-level subject labels. A later study also measured it on a municipal letters corpus with subject-line categories, where the character-trigram verifier fell 18.0 points under subject matching. Whether other corpora show a loss of similar size is unknown."
+      },
+      {
+       "target": "gold.points AP2",
+       "problem": "Covers only the forum corpus; omits the letters-corpus measurement (P15, with G3 for the forum result) that answers 'where measured so far'.",
+       "proposed_text": "AP2: The loss under topic matching has been measured on the Harbor forum corpus with thread-level subject labels (G3), and on a municipal letters corpus with subject-line categories, where the character-trigram verifier fell 18.0 points (P15)."
+      },
+      {
+       "target": "gold.qualifications QL1",
+       "problem": "Says size elsewhere is unknown without noting that one further corpus has now been measured, and that its labels and category count differ.",
+       "proposed_text": "Beyond the Harbor forum corpus and the municipal letters corpus, whether other corpora show a loss of similar size is unknown. The letters corpus uses subject-line categories with only 12 categories, so its result may not transfer to forum threads."
+      }
+     ],
+     "decision_reason": "The AP1 assumption that thread labels describe posts accurately is correctly supported by G2 and G6. The 'where measured so far' part is outdated: a later letters-corpus study measured the same loss (18.0 points), so the single-corpus answer is incomplete. The gold needs revision, not new point evidence."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

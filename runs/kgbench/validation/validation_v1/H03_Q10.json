@@ -1,0 +1,643 @@
+{
+ "question_id": "H03_Q10",
+ "generation_group": "H03",
+ "question": "How are function words, punctuation and tag sequences classed against content words when separating style from topic in masked text, and what caveat applies to that split?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and covers all four points from the 2020 forum study. New passages from the same study (P05, P10, P12) add support for AP1 to AP4, but only jointly with gold passages. Other passages are from a different letters study or are off-topic.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "The topic-masking representation's classing of features into style and topic, and the caveat on that split",
+    "passage_ids": [
+     "P06",
+     "P11"
+    ],
+    "answer_gist": "Function words, punctuation and tag sequences are style features; content words are topic features. This is a working assumption, not established. Masking may also remove some style, and function words may carry some topic information, so the split is approximate."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on character-trigram verifiers and topic matching; not the topic-masked representation."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study's hypothesis about function words carrying less subject information; not tested here."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study's abstract: content words replaced, function words, punctuation and tags kept, framed as style versus topic."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study's definition of the representation: only function words, punctuation and tags remain, with no subject matter; combines with G1's classing."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Concerns a separate, untested tagging-accuracy assumption, not the function-word and content-word classing."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Same study's method: content words replaced by tags, function words, punctuation and tags remain as input."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study says its topic-removal inference goes beyond the evidence and does not establish style alone; combines with G2."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Same study's conclusion: representation may discard some style and the function-word split is only approximate."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on letter correspondence corpus; its replication and register hypothesis concern another dataset."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Restates the 2020 study's representation: function words, punctuation and tags remain as features; combines with G1's classing."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method of the separate letters study, not the 2020 forum study the question concerns."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Error case from the letters study on a different corpus; not the forum study's classing or caveat."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 2137,
+   "end": 2579,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 6671,
+   "end": 7170,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 4
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 7
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperB",
+   "start": 2597,
+   "end": 3158,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperB",
+   "start": 3196,
+   "end": 3660,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperB",
+   "start": 3661,
+   "end": 4498,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 4774,
+   "end": 5180,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 5732,
+   "end": 6421,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 10
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperB",
+   "start": 8192,
+   "end": 8727,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 8746,
+   "end": 9399,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 9823,
+   "end": 10472,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 1
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 6
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperC",
+   "start": 2013,
+   "end": 2597,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 7219,
+   "end": 7627,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 10654,
+   "end": 10725,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H03:E039",
+     "paper": "H03_PaperB",
+     "start": 3736,
+     "end": 3863,
+     "quote": "Function words, punctuation and tag sequences are treated as style features, while content words are treated as topic features.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 3197,
+     "end": 3348,
+     "quote": "A topic-masked text is one in which every content word is replaced by its part-of-speech tag, so that only function words, punctuation and tags remain.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "gold_evidence": "H03:E040",
+     "paper": "H03_PaperB",
+     "start": 3864,
+     "end": 3925,
+     "quote": "This is a working assumption rather than an established fact.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 8932,
+     "end": 8992,
+     "quote": "This is an inference that goes somewhat beyond the evidence.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "gold_evidence": "H03:E059",
+     "paper": "H03_PaperB",
+     "start": 9915,
+     "end": 9992,
+     "quote": "Masking removes some content words that carry an individual's lexical habits.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 11794,
+     "end": 11840,
+     "quote": "The representation may also discard some style",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes do not state the assumption that masking is meant to remove only the topic group, which the point relies on.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP4",
+   "evidence_set": [
+    {
+     "gold_evidence": "H03:E062",
+     "paper": "H03_PaperB",
+     "start": 10180,
+     "end": 10332,
+     "quote": "The earlier study's function-word verifier lost 13.0 points under topic matching, which we infer means that function words carry some topic information.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 11846,
+     "end": 11889,
+     "quote": "the function-word split is only approximate",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "The topic-masking representation's classing of features into style and topic, and the caveat on that split",
+       "passage_ids": [
+        "P06",
+        "P11"
+       ],
+       "answer_gist": "Function words, punctuation and tag sequences are style features; content words are topic features. This is a working assumption, not established. Masking may also remove some style, and function words may carry some topic information, so the split is approximate."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on character-trigram verifiers and topic matching; not the topic-masked representation."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study's hypothesis about function words carrying less subject information; not tested here."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study's abstract: content words replaced, function words, punctuation and tags kept, framed as style versus topic."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study's definition of the representation: only function words, punctuation and tags remain, with no subject matter; combines with G1's classing."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns a separate, untested tagging-accuracy assumption, not the function-word and content-word classing."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Same study's method: content words replaced by tags, function words, punctuation and tags remain as input."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study says its topic-removal inference goes beyond the evidence and does not establish style alone; combines with G2."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Same study's conclusion: representation may discard some style and the function-word split is only approximate."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on letter correspondence corpus; its replication and register hypothesis concern another dataset."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Restates the 2020 study's representation: function words, punctuation and tags remain as features; combines with G1's classing."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method of the separate letters study, not the 2020 forum study the question concerns."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Error case from the letters study on a different corpus; not the forum study's classing or caveat."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G1",
+         "quote": ""
+        },
+        {
+         "passage_id": "P05",
+         "quote": "A topic-masked text is one in which every content word is replaced by its part-of-speech tag, so that only function words, punctuation and tags remain."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "G2",
+         "quote": ""
+        },
+        {
+         "passage_id": "P10",
+         "quote": "This is an inference that goes somewhat beyond the evidence."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "G4",
+         "quote": ""
+        },
+        {
+         "passage_id": "P12",
+         "quote": "The representation may also discard some style"
+        }
+       ]
+      },
+      {
+       "point": "AP4",
+       "items": [
+        {
+         "passage_id": "G6",
+         "quote": ""
+        },
+        {
+         "passage_id": "P12",
+         "quote": "the function-word split is only approximate"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and covers all four points from the 2020 forum study. New passages from the same study (P05, P10, P12) add support for AP1 to AP4, but only jointly with gold passages. Other passages are from a different letters study or are off-topic."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

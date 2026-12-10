@@ -1,0 +1,868 @@
+{
+ "question_id": "H07_Q11",
+ "generation_group": "H07",
+ "question": "How can a literature graph distinguish a method's relation to a task it was applied to, to a finding its authors obtained, and to a finding about a concept, and what decides between the last two?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and matches the schema's boundary rules. Passages P12, P13, P14 and P15 from the same study support the existing points, so no revision is needed. Each label now carries one point id, and the multi-point table rows are listed as separate new_evidence entries.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Relation types and boundary rules in the three-type literature graph schema (applies, reports, concerns)",
+    "passage_ids": [
+     "P09",
+     "P10",
+     "P11",
+     "P12"
+    ],
+    "answer_gist": "Applies links a method to a task or material it was applied to. Reports links a method to a finding its authors obtained. Concerns links a finding to a concept with no method as agent. The method's agency decides between reports and concerns."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes a different study, a graph browser user study, not the relation-type schema."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Motivates a different study's graph browser; does not state the schema's relation rules."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the four-node graph of the browser study, not the applies/reports/concerns schema."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Corpus and pattern-matching construction of a different study's graph."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Worked example from the browser study; a different study and question set."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Design implication drawn from the browser study's indirect-question result."
+  },
+  {
+   "passage_id": "P07",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Same study; precision figures rest on one corpus, so boundaries are not shown to hold more widely."
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's boundary table; its applies row states AP1, and its other rows support AP2 to AP4."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point",
+   "point": "AP4",
+   "reason": "Same study; states the method-agent handover to reports, plus the applies and cited-finding exclusions."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study: a cited study's finding is not a reports edge, and verbs alone cannot separate the cases."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study: reports is defined by authorship of the finding, regardless of the verb used."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language-model answering study; a different study and purpose."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier browser study and its accuracy results, not the schema."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports the same study's extractor precision result, not its relation-type boundary rules."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes a language-model failure pattern in a different study."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperA",
+   "start": 93,
+   "end": 1246,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperA",
+   "start": 1266,
+   "end": 1800,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperA",
+   "start": 2776,
+   "end": 3012,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperA",
+   "start": 4034,
+   "end": 4533,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperA",
+   "start": 9952,
+   "end": 10547,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperA",
+   "start": 12024,
+   "end": 12522,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperB",
+   "start": 77,
+   "end": 1145,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperB",
+   "start": 1166,
+   "end": 1694,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperB",
+   "start": 3634,
+   "end": 4166,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperB",
+   "start": 4167,
+   "end": 4645,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperB",
+   "start": 4646,
+   "end": 5206,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 4
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperB",
+   "start": 5300,
+   "end": 5984,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperB",
+   "start": 5985,
+   "end": 6575,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperB",
+   "start": 11071,
+   "end": 11624,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperB",
+   "start": 12860,
+   "end": 13145,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 953,
+   "end": 1353,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 2323,
+   "end": 2631,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P19": {
+   "paper": "H07_PaperC",
+   "start": 7614,
+   "end": 7905,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P20": {
+   "paper": "H07_PaperC",
+   "start": 11703,
+   "end": 11774,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P21": {
+   "paper": "H10_PaperA",
+   "start": 4918,
+   "end": 5510,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H07_PaperC": "S2",
+  "H07_PaperB": "S3",
+  "H07_PaperA": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 5382,
+     "end": 5540,
+     "quote": "applies | method linked to a task or material named in the same sentence | the task must be one the method is applied to, not one only mentioned in background",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 5583,
+     "end": 5719,
+     "quote": "reports | method linked to a finding the authors state they obtained | a finding cited from another study is not reported by this method",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the linked finding is the one the abstract states, not just any finding the authors state.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 12965,
+     "end": 13145,
+     "quote": "A triple that follows the rule is one whose finding the abstract presents as the authors' own, and the sentence about the earlier study fails that test regardless of the verb used.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not name a \"reports\" edge or say that it links a method to a finding. It states the authors'-own-finding test and that cited earlier-study sentences fail it, but not the method-to-finding link.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 5779,
+     "end": 5913,
+     "quote": "concerns | finding linked to a concept it is about, with no method as agent | if a method is the agent the relation is reports instead",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP4",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperB",
+     "start": 6214,
+     "end": 6294,
+     "quote": "the concerns rule hands a finding over to reports whenever a method is its agent",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote covers only the method-as-agent case. It does not state that when a method is not the agent, the edge is concerns.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Relation types and boundary rules in the three-type literature graph schema (applies, reports, concerns)",
+       "passage_ids": [
+        "P09",
+        "P10",
+        "P11",
+        "P12"
+       ],
+       "answer_gist": "Applies links a method to a task or material it was applied to. Reports links a method to a finding its authors obtained. Concerns links a finding to a concept with no method as agent. The method's agency decides between reports and concerns."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes a different study, a graph browser user study, not the relation-type schema."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Motivates a different study's graph browser; does not state the schema's relation rules."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the four-node graph of the browser study, not the applies/reports/concerns schema."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Corpus and pattern-matching construction of a different study's graph."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Worked example from the browser study; a different study and question set."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Design implication drawn from the browser study's indirect-question result."
+      },
+      {
+       "passage_id": "P07",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Same study; notes the precision figures rest on one corpus, so the answer should not claim the boundaries were validated more widely."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1, AP2, AP3, AP4",
+       "reason": "Same study's boundary table states the applies, reports and concerns rules and the method-agent handover."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point",
+       "point": "AP1, AP2, AP4",
+       "reason": "Same study states the applies background exclusion, the cited-finding exclusion, and the handover to reports when a method is agent."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study: a cited study's finding is not a reports edge, and verbs alone cannot separate the cases."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study: reports is defined by authorship of the finding, regardless of the verb used."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model answering study; a different study and purpose."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier browser study and its accuracy results, not the schema."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the same study's extractor precision result, not its relation-type boundary rules."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes a language-model failure pattern in a different study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "applies | method linked to a task or material named in the same sentence | the task must be one the method is applied to, not one only mentioned in background"
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "The applies rule excludes tasks that are only mentioned in background, the reports rule excludes findings cited from other studies, and the concerns rule hands a finding over to reports whenever a method is its agent."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "A triple that follows the rule is one whose finding the abstract presents as the authors' own, and the sentence about the earlier study fails that test regardless of the verb used."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "Most incorrect reports triples came from sentences describing a finding of a study cited within the abstract, which the rule patterns matched as if the authors had obtained it."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "concerns | finding linked to a concept it is about, with no method as agent | if a method is the agent the relation is reports instead"
+        }
+       ]
+      },
+      {
+       "point": "AP4",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "the concerns rule hands a finding over to reports whenever a method is its agent"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold answer is correct and matches the schema's boundary rules. Passages P12–P15 in the same study restate the applies exclusion, the cited-finding exclusion, and the method-agent handover, so they add support for the existing points. No qualification or revision is needed."
+    },
+    "fails": [
+     "P12: label supports_point needs a gold point id, got 'AP1, AP2, AP3, AP4'",
+     "P13: label supports_point needs a gold point id, got 'AP1, AP2, AP4'"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes a different study, a graph browser user study, not the relation-type schema."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Motivates a different study's graph browser; does not state the schema's relation rules."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the four-node graph of the browser study, not the applies/reports/concerns schema."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Corpus and pattern-matching construction of a different study's graph."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Worked example from the browser study; a different study and question set."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Design implication drawn from the browser study's indirect-question result."
+      },
+      {
+       "passage_id": "P07",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Same study; precision figures rest on one corpus, so boundaries are not shown to hold more widely."
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's boundary table; its applies row states AP1, and its other rows support AP2 to AP4."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point",
+       "point": "AP4",
+       "reason": "Same study; states the method-agent handover to reports, plus the applies and cited-finding exclusions."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study: a cited study's finding is not a reports edge, and verbs alone cannot separate the cases."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study: reports is defined by authorship of the finding, regardless of the verb used."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model answering study; a different study and purpose."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier browser study and its accuracy results, not the schema."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the same study's extractor precision result, not its relation-type boundary rules."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes a language-model failure pattern in a different study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "applies | method linked to a task or material named in the same sentence | the task must be one the method is applied to, not one only mentioned in background"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "reports | method linked to a finding the authors state they obtained | a finding cited from another study is not reported by this method"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "A triple that follows the rule is one whose finding the abstract presents as the authors' own, and the sentence about the earlier study fails that test regardless of the verb used."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "concerns | finding linked to a concept it is about, with no method as agent | if a method is the agent the relation is reports instead"
+        }
+       ]
+      },
+      {
+       "point": "AP4",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "the concerns rule hands a finding over to reports whenever a method is its agent"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and matches the schema's boundary rules. Passages P12, P13, P14 and P15 from the same study support the existing points, so no revision is needed. Each label now carries one point id, and the multi-point table rows are listed as separate new_evidence entries."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

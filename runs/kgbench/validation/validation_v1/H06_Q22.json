@@ -1,0 +1,605 @@
+{
+ "question_id": "H06_Q22",
+ "generation_group": "H06",
+ "question": "Can a finding that has been independently reproduced stay out of general reference articles throughout a three-year window, and what features of article coverage might account for that?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold's yes-answer and stub-article explanation stand, and no new passage supports the case point. Passages P14 and P16 show that replicated grouping is fixed at window opening, a qualification the gold lacks.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Whether a replicated finding can stay out of reference articles over the 36-month window, and the coverage features that explain it",
+    "passage_ids": [
+     "P15",
+     "P02"
+    ],
+    "answer_gist": "Yes. One replicated field-ecology finding had no citing edit in 36 months because its topic had only a stub no editor extended. Uptake tracked active editor groups."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Typology study (S2) offers a different editor-group explanation; not the S1 replicated ecology case."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Uptake definitions from the S2 typology study, not the S1 finding or its window."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Route definitions from the S2 typology study, not the S1 replicated finding."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Route table from the S2 typology study; examples are different findings."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method of the S2 typology study with twelve different cases."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Route counts from the S2 sample of twelve cases, not the S1 study."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study, but reports group-level lag averages and shares, not the single stub-article case."
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "adds_qualification",
+   "point": "AP1",
+   "reason": "Replicated status is fixed at window opening; a reproduction later in the window does not move the finding into the replicated group."
+  },
+  {
+   "passage_id": "P16",
+   "label": "adds_qualification",
+   "point": "AP1",
+   "reason": "Fixed grouping means a finding reproduced after the window opened stays in its original group; the gold omits this."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study, but its group-level conclusions do not address the single stub-article case."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second chemistry sample in a different study and window; not the field-ecology case."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduces the earlier study's chemistry lag figure; a different subject area and finding."
+  },
+  {
+   "passage_id": "P21",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Group definitions from the S4 chemistry replication, a different study."
+  },
+  {
+   "passage_id": "P22",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Chemistry group lag means from the S4 study; not the field-ecology finding."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 3583,
+   "end": 4113,
+   "group": "H05",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperA",
+   "start": 82,
+   "end": 994,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperA",
+   "start": 1012,
+   "end": 1650,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperA",
+   "start": 1651,
+   "end": 1924,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperA",
+   "start": 2322,
+   "end": 2832,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperA",
+   "start": 3362,
+   "end": 3727,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperA",
+   "start": 3803,
+   "end": 4381,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperA",
+   "start": 4957,
+   "end": 5502,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperA",
+   "start": 5954,
+   "end": 6330,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 101,
+   "end": 1193,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperB",
+   "start": 1211,
+   "end": 2062,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperB",
+   "start": 2063,
+   "end": 2560,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperB",
+   "start": 3765,
+   "end": 4088,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 5
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperB",
+   "start": 5795,
+   "end": 6228,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperB",
+   "start": 10144,
+   "end": 10589,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperB",
+   "start": 12270,
+   "end": 12785,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 2
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperB",
+   "start": 13175,
+   "end": 13720,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperB",
+   "start": 13736,
+   "end": 14478,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P19": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P20": {
+   "paper": "H06_PaperC",
+   "start": 1068,
+   "end": 1662,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1
+   }
+  },
+  "P21": {
+   "paper": "H06_PaperC",
+   "start": 2910,
+   "end": 3205,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P22": {
+   "paper": "H06_PaperC",
+   "start": 4019,
+   "end": 4433,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperA": "S2",
+  "H05_PaperA": "S3",
+  "H06_PaperC": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "qualifications",
+   "problem": "The gold omits that 'replicated' is assigned as of the window opening. P14 and P16 state that a finding reproduced later in the window stays in its original group, so the case's reproduction may fall outside the replicated group as defined in the study.",
+   "proposed_text": "Replicated status is fixed when the 36-month window opens; a reproduction that occurs later in the window does not move the finding into the replicated group, so the case describes a finding that was reproduced but classed by its status at window opening."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Whether a replicated finding can stay out of reference articles over the 36-month window, and the coverage features that explain it",
+       "passage_ids": [
+        "P15",
+        "P02"
+       ],
+       "answer_gist": "Yes. One replicated field-ecology finding had no citing edit in 36 months because its topic had only a stub no editor extended. Uptake tracked active editor groups."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Typology study (S2) offers a different editor-group explanation; not the S1 replicated ecology case."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Uptake definitions from the S2 typology study, not the S1 finding or its window."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Route definitions from the S2 typology study, not the S1 replicated finding."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Route table from the S2 typology study; examples are different findings."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method of the S2 typology study with twelve different cases."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Route counts from the S2 sample of twelve cases, not the S1 study."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study, but reports group-level lag averages and shares, not the single stub-article case."
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "adds_qualification",
+       "point": "AP1",
+       "reason": "Replicated status is fixed at window opening; a reproduction later in the window does not move the finding into the replicated group."
+      },
+      {
+       "passage_id": "P16",
+       "label": "adds_qualification",
+       "point": "AP1",
+       "reason": "Fixed grouping means a finding reproduced after the window opened stays in its original group; the gold omits this."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study, but its group-level conclusions do not address the single stub-article case."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second chemistry sample in a different study and window; not the field-ecology case."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduces the earlier study's chemistry lag figure; a different subject area and finding."
+      },
+      {
+       "passage_id": "P21",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Group definitions from the S4 chemistry replication, a different study."
+      },
+      {
+       "passage_id": "P22",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Chemistry group lag means from the S4 study; not the field-ecology finding."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold omits that 'replicated' is assigned as of the window opening. P14 and P16 state that a finding reproduced later in the window stays in its original group, so the case's reproduction may fall outside the replicated group as defined in the study.",
+       "proposed_text": "Replicated status is fixed when the 36-month window opens; a reproduction that occurs later in the window does not move the finding into the replicated group, so the case describes a finding that was reproduced but classed by its status at window opening."
+      }
+     ],
+     "decision_reason": "The gold's yes-answer and stub-article explanation stand, and no new passage supports the case point. Passages P14 and P16 show that replicated grouping is fixed at window opening, a qualification the gold lacks."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

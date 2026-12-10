@@ -1,0 +1,559 @@
+{
+ "question_id": "H05_Q16",
+ "generation_group": "H05",
+ "question": "Across a set of analysis pipelines, how do rerun match rates compare when the dependency environment is declared as a lock file, as text version lists, or not at all?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's pooled rates and pooled ordering are correct and match the source study. New passages restate the same rates and ordering, so they extend evidence. The simulation-field reversal is a limit on the ordering, but the question asks for the pooled comparison.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Pooled rerun match rates across all fifteen pipelines in the Declaring the Environment study, by declaration type",
+    "passage_ids": [
+     "P01",
+     "P06",
+     "P07",
+     "P16"
+    ],
+    "answer_gist": "Lock file 90.0 % (27 of 30), text versions 70.0 % (21 of 30), no versions 40.0 % (12 of 30). Simulation pipelines reversed the lock-file and text-version order."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study and conditions; states all three pooled match rates (90, 70, 40 %)."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; the all-pipelines column gives 90, 70 and 40 % for the three declarations."
+  },
+  {
+   "passage_id": "P08",
+   "label": "adds_qualification",
+   "point": "AP2",
+   "reason": "Shows the lock-file-highest ordering fails in simulation pipelines, a field-level limit the gold omits."
+  },
+  {
+   "passage_id": "P09",
+   "label": "adds_qualification",
+   "point": "AP1",
+   "reason": "All failed lock-file reruns fell in the newer OS release, a limit on the 90 % lock-file rate."
+  },
+  {
+   "passage_id": "P10",
+   "label": "adds_qualification",
+   "point": "AP1",
+   "reason": "Examples show lock-file reruns can fail with identical library versions, so the rate does not mean guaranteed reruns."
+  },
+  {
+   "passage_id": "P11",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Lock file controls library layer, not system layer; an inference from fifteen pipelines, limiting the lock-file result."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "States the 70 % text and 90 % lock-file rates; the 40 % no-version rate is needed from another passage."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study; states the declaration recording most gives most matches, with the simulation exception noted."
+  },
+  {
+   "passage_id": "P15",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Notes the rates come from one archive and may not hold for other labs or OS releases."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the same study's three pooled match rates; the question does not ask for the original source."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperB",
+   "start": 1974,
+   "end": 2506,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperB",
+   "start": 3418,
+   "end": 4003,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 6
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperB",
+   "start": 4004,
+   "end": 4424,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperB",
+   "start": 6048,
+   "end": 6155,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperB",
+   "start": 6156,
+   "end": 6465,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 7
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperB",
+   "start": 6466,
+   "end": 6820,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperB",
+   "start": 6821,
+   "end": 7456,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 3
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperB",
+   "start": 7457,
+   "end": 7702,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 7703,
+   "end": 8460,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperB",
+   "start": 8501,
+   "end": 9157,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperB",
+   "start": 10162,
+   "end": 10603,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperB",
+   "start": 11419,
+   "end": 11852,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperB",
+   "start": 11871,
+   "end": 12423,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 8
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperB",
+   "start": 12424,
+   "end": 12819,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 2246,
+   "end": 3074,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 14065,
+   "end": 14156,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperB",
+     "start": 743,
+     "end": 856,
+     "quote": "Lock-file reruns matched in 90.0 % of cases, text-version reruns in 70.0 % and reruns with no versions in 40.0 %.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The case counts behind the rates: 27 of 30, 21 of 30 and 12 of 30 reruns. The quote gives only the percentages.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperC",
+     "start": 2470,
+     "end": 2598,
+     "quote": "It found that lock-file reruns matched in 90.0 % of cases, text-version reruns in 70.0 %, and reruns with no versions in 40.0 %.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote is attributed to a different paper, not \"Declaring the Environment.\" It also omits the per-group counts (27, 21, 12 of 30).",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H05_PaperB",
+     "start": 11872,
+     "end": 12040,
+     "quote": "The way a dependency environment is declared changes whether a pipeline reruns to its original output, and the declaration that records the most gives the most matches.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That the lock file gave the highest match rate and declaring no versions the lowest; the quote gives no named methods or ranking.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Pooled rerun match rates across all fifteen pipelines in the Declaring the Environment study, by declaration type",
+       "passage_ids": [
+        "P01",
+        "P06",
+        "P07",
+        "P16"
+       ],
+       "answer_gist": "Lock file 90.0 % (27 of 30), text versions 70.0 % (21 of 30), no versions 40.0 % (12 of 30). Simulation pipelines reversed the lock-file and text-version order."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study and conditions; states all three pooled match rates (90, 70, 40 %)."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; the all-pipelines column gives 90, 70 and 40 % for the three declarations."
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": "AP2",
+       "reason": "Shows the lock-file-highest ordering fails in simulation pipelines, a field-level limit the gold omits."
+      },
+      {
+       "passage_id": "P09",
+       "label": "adds_qualification",
+       "point": "AP1",
+       "reason": "All failed lock-file reruns fell in the newer OS release, a limit on the 90 % lock-file rate."
+      },
+      {
+       "passage_id": "P10",
+       "label": "adds_qualification",
+       "point": "AP1",
+       "reason": "Examples show lock-file reruns can fail with identical library versions, so the rate does not mean guaranteed reruns."
+      },
+      {
+       "passage_id": "P11",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Lock file controls library layer, not system layer; an inference from fifteen pipelines, limiting the lock-file result."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "States the 70 % text and 90 % lock-file rates; the 40 % no-version rate is needed from another passage."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study; states the declaration recording most gives most matches, with the simulation exception noted."
+      },
+      {
+       "passage_id": "P15",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Notes the rates come from one archive and may not hold for other labs or OS releases."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the same study's three pooled match rates; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "Lock-file reruns matched in 90.0 % of cases, text-version reruns in 70.0 % and reruns with no versions in 40.0 %."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "It found that lock-file reruns matched in 90.0 % of cases, text-version reruns in 70.0 %, and reruns with no versions in 40.0 %."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "The way a dependency environment is declared changes whether a pipeline reruns to its original output, and the declaration that records the most gives the most matches."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's pooled rates and pooled ordering are correct and match the source study. New passages restate the same rates and ordering, so they extend evidence. The simulation-field reversal is a limit on the ordering, but the question asks for the pooled comparison."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

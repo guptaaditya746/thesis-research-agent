@@ -1,0 +1,549 @@
+{
+ "question_id": "H09_Q17",
+ "generation_group": "H09",
+ "question": "Can a website operator put a crawler block into effect without knowing the crawler's name, and does that block survive a change of hosting?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "KEEP",
+ "decision_reason": "The gold correctly answers the question from the Indexing Without Asking forum example (G2, G3). No new passage states the forum plugin block or its survival after hosting change, so no evidence is added.",
+ "review_required": false,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The Indexing Without Asking interview study (S2), its forum operator example",
+    "passage_ids": [
+     "P12"
+    ],
+    "answer_gist": "Yes. A forum operator blocked a crawler inside a plugin without learning its name, and the block persisted after the forum changed hosts."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study, but its abstract covers the group comparison, not the forum plugin block."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study's definition of a crawler name; does not describe the forum block or hosting change."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study's method note on operator accounts; does not describe the forum example."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study's question framing and Table 2; no forum or blocking case."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study's group naming rates; does not address blocking or hosting changes."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Small-site operators learning names from a dashboard; not the forum operator's plugin block."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Small-site operators describing traffic spikes; no blocking or hosting change reported."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study's inference about why small sites seldom use opt-outs; not the forum case."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study's implication for indexers publishing crawler names; not the forum block."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study's list of open questions; does not report the forum block or hosting change."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Same study's conclusion on naming and opt-outs; does not mention the forum plugin example."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Later audit restating the interview study's small-site pattern; not the forum block or hosting change."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit paper on small-site opt-out rates; does not address the forum block or hosting change."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit paper on tool defaults as an alternative explanation; not the forum block."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Audit paper's conclusion on opt-out rates by site size; not the forum block or hosting change."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperB",
+   "start": 4774,
+   "end": 5180,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperC",
+   "start": 2013,
+   "end": 2597,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperB",
+   "start": 13189,
+   "end": 13954,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P04": {
+   "paper": "H08_PaperA",
+   "start": 3264,
+   "end": 4064,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperB",
+   "start": 76,
+   "end": 1267,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperB",
+   "start": 3525,
+   "end": 3919,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperB",
+   "start": 5878,
+   "end": 6224,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperB",
+   "start": 6241,
+   "end": 6431,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperB",
+   "start": 6648,
+   "end": 7250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperB",
+   "start": 7251,
+   "end": 7428,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperB",
+   "start": 7429,
+   "end": 7720,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperB",
+   "start": 7721,
+   "end": 8215,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperB",
+   "start": 8234,
+   "end": 8842,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperB",
+   "start": 9571,
+   "end": 9981,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperB",
+   "start": 10780,
+   "end": 11250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperB",
+   "start": 11269,
+   "end": 12057,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 3245,
+   "end": 4093,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 6
+   }
+  },
+  "P19": {
+   "paper": "H09_PaperC",
+   "start": 8038,
+   "end": 8585,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 5
+   }
+  },
+  "P20": {
+   "paper": "H09_PaperC",
+   "start": 9697,
+   "end": 10204,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H03_PaperC": "S3",
+  "H03_PaperB": "S4",
+  "H07_PaperB": "S5",
+  "H09_PaperC": "S6"
+ },
+ "shown_to_interpret": [
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The Indexing Without Asking interview study (S2), its forum operator example",
+       "passage_ids": [
+        "P12"
+       ],
+       "answer_gist": "Yes. A forum operator blocked a crawler inside a plugin without learning its name, and the block persisted after the forum changed hosts."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study, but its abstract covers the group comparison, not the forum plugin block."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study's definition of a crawler name; does not describe the forum block or hosting change."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study's method note on operator accounts; does not describe the forum example."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study's question framing and Table 2; no forum or blocking case."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study's group naming rates; does not address blocking or hosting changes."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Small-site operators learning names from a dashboard; not the forum operator's plugin block."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Small-site operators describing traffic spikes; no blocking or hosting change reported."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study's inference about why small sites seldom use opt-outs; not the forum case."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study's implication for indexers publishing crawler names; not the forum block."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study's list of open questions; does not report the forum block or hosting change."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Same study's conclusion on naming and opt-outs; does not mention the forum plugin example."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Later audit restating the interview study's small-site pattern; not the forum block or hosting change."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit paper on small-site opt-out rates; does not address the forum block or hosting change."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit paper on tool defaults as an alternative explanation; not the forum block."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Audit paper's conclusion on opt-out rates by site size; not the forum block or hosting change."
+      }
+     ],
+     "decision": "KEEP",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold correctly answers the question from the Indexing Without Asking forum example (G2, G3). No new passage states the forum plugin block or its survival after hosting change, so no evidence is added."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

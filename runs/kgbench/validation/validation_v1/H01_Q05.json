@@ -1,0 +1,675 @@
+{
+ "question_id": "H01_Q05",
+ "generation_group": "H01",
+ "question": "On single-topic passages, does late-interaction scoring offer a meaningful recall advantage that would justify its additional storage?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the S2 study reports a 0.8-point single-topic gap and calls storage hard to justify. Several new same-study passages corroborate AP1 and AP2 jointly with gold. Cluster-pooling and clinical studies are other scope.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Findings across the two studies that tested single-topic passages (the Token Matching study and the Cluster Pooling study)",
+    "passage_ids": [
+     "P01",
+     "P03",
+     "P08",
+     "P09",
+     "P14",
+     "P17",
+     "P20"
+    ],
+    "answer_gist": "No meaningful advantage. Late interaction was only about 0.8 points ahead (71.0 vs 70.2), and the scorers were within about a point of each other. Storage is hard to justify on single-topic recall alone."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Says the two scorers are close on single-topic documents; the exact figures come from the gold evidence."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports multi-topic figures; the question concerns single-topic passages."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Table gives the single-topic 71.0 vs 70.2 gap; the no-clear-advantage reading comes from G2."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Shows storage rising on single-topic documents too; the cost judgement comes from G5."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Mechanism discussion about multi-topic documents, not a single-topic recall result."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Concludes the scorers were close on single-topic passages; numbers come from the gold evidence."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical guideline collection; restates only the multi-topic finding of the S2 study."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical guideline study on topic-count subsets; a different study and collection."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical guideline study on minor-topic recall; a different study and collection."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooling study on policy briefings; a different study, corpus and scorer set."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Restates the S2 finding that the scorers were close on single-topic passages; gives no figures."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Clinical guideline study reporting multi-topic gains from a later collection."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Framing about multi-topic recall and unmeasured latency; no single-topic result."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooling study single-topic figures; a different study, so not the S2 point."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooling study result on multi-topic briefings; different study."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooling study multi-topic result; different study and corpus."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Cluster-pooling study conclusion on single-topic briefings; different study."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H01_PaperA",
+   "start": 76,
+   "end": 1006,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P02": {
+   "paper": "H01_PaperA",
+   "start": 1627,
+   "end": 2272,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P03": {
+   "paper": "H01_PaperA",
+   "start": 4440,
+   "end": 4736,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P04": {
+   "paper": "H01_PaperA",
+   "start": 4737,
+   "end": 5009,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 4
+   }
+  },
+  "P05": {
+   "paper": "H01_PaperA",
+   "start": 5189,
+   "end": 5428,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P06": {
+   "paper": "H01_PaperA",
+   "start": 6361,
+   "end": 6679,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H01_PaperA",
+   "start": 7530,
+   "end": 8340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H01_PaperA",
+   "start": 8913,
+   "end": 9340,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P09": {
+   "paper": "H01_PaperA",
+   "start": 9356,
+   "end": 9805,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P10": {
+   "paper": "H01_PaperB",
+   "start": 1387,
+   "end": 2000,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P11": {
+   "paper": "H01_PaperB",
+   "start": 4324,
+   "end": 4834,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P12": {
+   "paper": "H01_PaperB",
+   "start": 5336,
+   "end": 5926,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H01_PaperC",
+   "start": 94,
+   "end": 1127,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P14": {
+   "paper": "H01_PaperC",
+   "start": 1147,
+   "end": 1953,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P15": {
+   "paper": "H01_PaperC",
+   "start": 1954,
+   "end": 2356,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H01_PaperC",
+   "start": 2357,
+   "end": 2741,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P17": {
+   "paper": "H01_PaperC",
+   "start": 5295,
+   "end": 5578,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P18": {
+   "paper": "H01_PaperC",
+   "start": 7638,
+   "end": 8147,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P19": {
+   "paper": "H01_PaperC",
+   "start": 8148,
+   "end": 8549,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 7
+   }
+  },
+  "P20": {
+   "paper": "H01_PaperC",
+   "start": 10099,
+   "end": 10620,
+   "group": "H01",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H01_PaperC": "S1",
+  "H01_PaperA": "S2",
+  "H01_PaperB": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P03",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperA",
+     "start": 680,
+     "end": 732,
+     "quote": "On single-topic documents the two scorers are close.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    },
+    {
+     "gold_evidence": "H01:E012",
+     "paper": "H01_PaperA",
+     "start": 4441,
+     "end": 4589,
+     "quote": "On the single-topic subset the late-interaction scorer reached 71.0 % recall at 10 against 70.2 % for the single-vector scorer, a gap of 0.8 points.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperA",
+     "start": 9384,
+     "end": 9435,
+     "quote": "the two scorers were close on single-topic passages",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    },
+    {
+     "gold_evidence": "H01:E012",
+     "paper": "H01_PaperA",
+     "start": 4441,
+     "end": 4589,
+     "quote": "On the single-topic subset the late-interaction scorer reached 71.0 % recall at 10 against 70.2 % for the single-vector scorer, a gap of 0.8 points.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H01_PaperA",
+     "start": 6493,
+     "end": 6601,
+     "quote": "The Δ column therefore shows a storage cost that is large on both subsets and larger on the multi-topic one.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H01:E032",
+     "paper": "H01_PaperA",
+     "start": 9127,
+     "end": 9263,
+     "quote": "Where documents are single-topic, the gain is small in this comparison, and the storage cost is hard to justify on recall grounds alone.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Findings across the two studies that tested single-topic passages (the Token Matching study and the Cluster Pooling study)",
+       "passage_ids": [
+        "P01",
+        "P03",
+        "P08",
+        "P09",
+        "P14",
+        "P17",
+        "P20"
+       ],
+       "answer_gist": "No meaningful advantage. Late interaction was only about 0.8 points ahead (71.0 vs 70.2), and the scorers were within about a point of each other. Storage is hard to justify on single-topic recall alone."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Says the two scorers are close on single-topic documents; the exact figures come from the gold evidence."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports multi-topic figures; the question concerns single-topic passages."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Table gives the single-topic 71.0 vs 70.2 gap; the no-clear-advantage reading comes from G2."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Shows storage rising on single-topic documents too; the cost judgement comes from G5."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Mechanism discussion about multi-topic documents, not a single-topic recall result."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Concludes the scorers were close on single-topic passages; numbers come from the gold evidence."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical guideline collection; restates only the multi-topic finding of the S2 study."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical guideline study on topic-count subsets; a different study and collection."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical guideline study on minor-topic recall; a different study and collection."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooling study on policy briefings; a different study, corpus and scorer set."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Restates the S2 finding that the scorers were close on single-topic passages; gives no figures."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Clinical guideline study reporting multi-topic gains from a later collection."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Framing about multi-topic recall and unmeasured latency; no single-topic result."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooling study single-topic figures; a different study, so not the S2 point."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooling study result on multi-topic briefings; different study."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooling study multi-topic result; different study and corpus."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Cluster-pooling study conclusion on single-topic briefings; different study."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "On single-topic documents the two scorers are close."
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "the two scorers were close on single-topic passages"
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "The Δ column therefore shows a storage cost that is large on both subsets and larger on the multi-topic one."
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the S2 study reports a 0.8-point single-topic gap and calls storage hard to justify. Several new same-study passages corroborate AP1 and AP2 jointly with gold. Cluster-pooling and clinical studies are other scope."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

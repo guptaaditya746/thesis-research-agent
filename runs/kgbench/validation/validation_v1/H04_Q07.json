@@ -1,0 +1,600 @@
+{
+ "question_id": "H04_Q07",
+ "generation_group": "H04",
+ "question": "For lay readers in the policy topic, how much does polished prose raise persuasiveness ratings for unsound versus sound arguments, and does the effect differ by reasoning quality?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct. P12, a replication paper, restates the original lay study's policy-topic figures (1.7 vs 0.9), supporting all three points. Other passages are other samples, topics, outcomes, or the model study. P04 and P05 are cited by the reading but were not supplied.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The 2019 lay-rater study 'Polish and Reasoning in Lay Judgments of Written Arguments', policy topic, persuasiveness ratings",
+    "passage_ids": [
+     "P04",
+     "P05"
+    ],
+    "answer_gist": "Polish raised persuasiveness by 1.7 points for unsound and 0.9 for sound arguments, so the effect differed by reasoning quality, larger for unsound texts. Polished unsound (5.1) beat plain sound (4.6)."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "unclear",
+   "point": null,
+   "reason": "Same study, but gives only the persuasiveness ordering, not the polish-effect sizes."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Concerns the judged-soundness outcome, not the persuasiveness ratings the question asks about."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Science topic, not the policy topic the question asks about."
+  },
+  {
+   "passage_id": "P08",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses soundness shares and the limits of the polish claim, not persuasiveness effect sizes."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "unclear",
+   "point": null,
+   "reason": "Same study, but restates only the qualitative ordering without the polish-effect sizes."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication with debate students, a different sample than the lay raters the question asks about."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier lay study's policy-topic figures: 1.7 points for unsound arguments; also covers AP2 and AP3."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Debate-student replication with annotator counts; no lay-rater polish-effect sizes."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language-model paper restating only the qualitative ordering; no effect sizes given."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Language-model judgments, not lay raters; its 0.9 figure is a different study's result."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model soundness judgments, a different rater type and outcome."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model study comparing soundness shares; not persuasiveness effect sizes from lay raters."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model study's soundness share changes; a different rater and outcome."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Model study's conclusions on persuasiveness and soundness; not the lay-rater study."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H04_PaperA",
+   "start": 74,
+   "end": 1445,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 6
+   }
+  },
+  "P02": {
+   "paper": "H04_PaperA",
+   "start": 2171,
+   "end": 2674,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P03": {
+   "paper": "H04_PaperA",
+   "start": 4948,
+   "end": 5466,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P04": {
+   "paper": "H04_PaperA",
+   "start": 8082,
+   "end": 8387,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H04_PaperA",
+   "start": 8388,
+   "end": 8702,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P06": {
+   "paper": "H04_PaperA",
+   "start": 9747,
+   "end": 10206,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P07": {
+   "paper": "H04_PaperA",
+   "start": 11161,
+   "end": 11527,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P08": {
+   "paper": "H04_PaperA",
+   "start": 14143,
+   "end": 14729,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H04_PaperA",
+   "start": 15287,
+   "end": 16042,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H04_PaperA",
+   "start": 16058,
+   "end": 16699,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P11": {
+   "paper": "H04_PaperB",
+   "start": 109,
+   "end": 1114,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P12": {
+   "paper": "H04_PaperB",
+   "start": 1499,
+   "end": 2336,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P13": {
+   "paper": "H04_PaperB",
+   "start": 8672,
+   "end": 9097,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H04_PaperC",
+   "start": 1928,
+   "end": 2687,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P15": {
+   "paper": "H04_PaperC",
+   "start": 8744,
+   "end": 9372,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P16": {
+   "paper": "H04_PaperC",
+   "start": 10345,
+   "end": 10851,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P17": {
+   "paper": "H04_PaperC",
+   "start": 10852,
+   "end": 11595,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P18": {
+   "paper": "H04_PaperC",
+   "start": 11596,
+   "end": 12111,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H04_PaperC",
+   "start": 14232,
+   "end": 15049,
+   "group": "H04",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H04_PaperC": "S1",
+  "H04_PaperB": "S2",
+  "H04_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 1688,
+     "end": 1836,
+     "quote": "In the policy topic, it reported that polish raised persuasiveness more for unsound arguments than for sound ones, by 1.7 points against 0.9 points.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 1688,
+     "end": 1836,
+     "quote": "In the policy topic, it reported that polish raised persuasiveness more for unsound arguments than for sound ones, by 1.7 points against 0.9 points.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote is from a different paper (a replication). It is unclear whether \"it\" refers to the original study, so the 0.9-point sound-argument result is not clearly attributed to that study.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H04_PaperB",
+     "start": 1688,
+     "end": 1836,
+     "quote": "In the policy topic, it reported that polish raised persuasiveness more for unsound arguments than for sound ones, by 1.7 points against 0.9 points.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The only quote comes from a different paper, a replication, not the original study \"Polish and Reasoning in Lay Judgments.\" It does not clearly refer back to the original's result.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The 2019 lay-rater study 'Polish and Reasoning in Lay Judgments of Written Arguments', policy topic, persuasiveness ratings",
+       "passage_ids": [
+        "P04",
+        "P05"
+       ],
+       "answer_gist": "Polish raised persuasiveness by 1.7 points for unsound and 0.9 for sound arguments, so the effect differed by reasoning quality, larger for unsound texts. Polished unsound (5.1) beat plain sound (4.6)."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "unclear",
+       "point": null,
+       "reason": "Same study, but gives only the persuasiveness ordering, not the polish-effect sizes."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns the judged-soundness outcome, not the persuasiveness ratings the question asks about."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Science topic, not the policy topic the question asks about."
+      },
+      {
+       "passage_id": "P08",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses soundness shares and the limits of the polish claim, not persuasiveness effect sizes."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "unclear",
+       "point": null,
+       "reason": "Same study, but restates only the qualitative ordering without the polish-effect sizes."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication with debate students, a different sample than the lay raters the question asks about."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier lay study's policy-topic figures: 1.7 points for unsound arguments; also covers AP2 and AP3."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Debate-student replication with annotator counts; no lay-rater polish-effect sizes."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model paper restating only the qualitative ordering; no effect sizes given."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Language-model judgments, not lay raters; its 0.9 figure is a different study's result."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model soundness judgments, a different rater type and outcome."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model study comparing soundness shares; not persuasiveness effect sizes from lay raters."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model study's soundness share changes; a different rater and outcome."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Model study's conclusions on persuasiveness and soundness; not the lay-rater study."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "In the policy topic, it reported that polish raised persuasiveness more for unsound arguments than for sound ones, by 1.7 points against 0.9 points."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "In the policy topic, it reported that polish raised persuasiveness more for unsound arguments than for sound ones, by 1.7 points against 0.9 points."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "In the policy topic, it reported that polish raised persuasiveness more for unsound arguments than for sound ones, by 1.7 points against 0.9 points."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct. P12, a replication paper, restates the original lay study's policy-topic figures (1.7 vs 0.9), supporting all three points. Other passages are other samples, topics, outcomes, or the model study. P04 and P05 are cited by the reading but were not supplied."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

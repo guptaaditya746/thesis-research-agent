@@ -1,0 +1,736 @@
+{
+ "question_id": "H10_Q11",
+ "generation_group": "H10",
+ "question": "Can correct answers that depend on several cited passages be rejected when each passage is checked alone against its attached claim, and how often does this happen?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the mechanism, the 38% vs 79% shares, and the unmeasured deployed rate all hold. New passages from the same study restate each point. The second-corpus replication (P15) is a different study, so it is other_scope and does not change the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Joint support studies across two corpora: whether per-citation checks reject correct multi-passage answers and how large that gap is",
+    "passage_ids": [
+     "P07",
+     "P10",
+     "P15"
+    ],
+    "answer_gist": "Yes. Per-citation checks reject correct answers needing several passages. The original study found joint judging accepted far more answers, more for three-source ones. The replication on a second corpus found the gap smaller, but still present. No exact rate is given."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1) on single-citation faithfulness in a municipal corpus; no joint-support findings."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Defines per-citation faithfulness in the earlier S1 study; not about multi-passage conclusions."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S1 distinction between correctness and citation faithfulness; different study, no joint-support content."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S1 method and metrics on 200 questions; a different study from the joint-support question."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S1 discussion of a single-passage citation example; a different study."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same S2 study: a per-citation check cannot credit an answer whose conclusion no single passage states."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same study: the annotation study does not settle deployed-system rates; its measure is on constructed answers."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study: a two-source conclusion is in no single passage, so per-citation checks reject correct answers."
+  },
+  {
+   "passage_id": "P13",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study gives the 38% per-citation and 79% joint two-source shares; the construction detail comes from G3."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same study: construction limits generalisation, and routine rejection in practice is an open question."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Replication on a different corpus (Tidewater); its smaller rise is not the S2 figures."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "S3 restates as a general fact that per-citation checks reject correct two-source answers; AP1 is not study-specific."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "S3 restates S2's direction (far more accepted under joint judging); the figures come from G5 alongside it."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 judging procedures on a different corpus and judges; not the S2 figures."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 outcome measure definition in a different study; gold QL1 already covers share-not-count."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 agreement between the LLM and human judges; different study and judge comparison."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H10_PaperA",
+   "start": 110,
+   "end": 1115,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P02": {
+   "paper": "H10_PaperA",
+   "start": 1136,
+   "end": 1649,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P03": {
+   "paper": "H10_PaperA",
+   "start": 2768,
+   "end": 3339,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P04": {
+   "paper": "H10_PaperA",
+   "start": 3340,
+   "end": 3947,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H10_PaperA",
+   "start": 6612,
+   "end": 7338,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P06": {
+   "paper": "H10_PaperA",
+   "start": 9775,
+   "end": 10455,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P07": {
+   "paper": "H10_PaperB",
+   "start": 75,
+   "end": 1282,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H10_PaperB",
+   "start": 1302,
+   "end": 1770,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 7
+   }
+  },
+  "P09": {
+   "paper": "H10_PaperB",
+   "start": 2602,
+   "end": 2886,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H10_PaperB",
+   "start": 3227,
+   "end": 3836,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P11": {
+   "paper": "H10_PaperB",
+   "start": 4313,
+   "end": 4865,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H10_PaperB",
+   "start": 5463,
+   "end": 5744,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P13": {
+   "paper": "H10_PaperB",
+   "start": 5745,
+   "end": 6278,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P14": {
+   "paper": "H10_PaperB",
+   "start": 8475,
+   "end": 9078,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P15": {
+   "paper": "H10_PaperC",
+   "start": 84,
+   "end": 1171,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H10_PaperC",
+   "start": 1189,
+   "end": 1578,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 5
+   }
+  },
+  "P17": {
+   "paper": "H10_PaperC",
+   "start": 1579,
+   "end": 2251,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P18": {
+   "paper": "H10_PaperC",
+   "start": 3286,
+   "end": 3872,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperC",
+   "start": 3873,
+   "end": 4256,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperC",
+   "start": 7044,
+   "end": 7523,
+   "group": "H10",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H10_PaperB": "S2",
+  "H10_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 318,
+     "end": 397,
+     "quote": "Such a check cannot credit an answer whose conclusion no single passage states.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote says single-passage checks cannot credit such answers. It does not say they are marked \"partly\" unsupported, or that the cause is that neither passage states the conclusion.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 3719,
+     "end": 3836,
+     "quote": "Under joint support, it finds none in any single passage, and the answer appears unsupported even when it is correct.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 5774,
+     "end": 5888,
+     "quote": "Read down the per-citation row, the share falls from 38 % for two-source conclusions to 21 % for three-source ones",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H10_PaperB",
+     "start": 5988,
+     "end": 6062,
+     "quote": "Read down the joint row, the share falls only slightly, from 79 % to 70 %.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E030",
+     "paper": "H10_PaperB",
+     "start": 3991,
+     "end": 4112,
+     "quote": "The authors constructed 90 answers from this corpus, 60 with two-source conclusions and 30 with three-source conclusions.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperC",
+     "start": 2142,
+     "end": 2251,
+     "quote": "reported that joint judging accepted far more two-source answers than per-citation judging on its own corpus.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    },
+    {
+     "gold_evidence": "H10:E035",
+     "paper": "H10_PaperB",
+     "start": 5464,
+     "end": 5591,
+     "quote": "For two-source conclusions, joint judging accepted 79 % of answers as fully supported, against 38 % under per-citation judging.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 2745,
+     "end": 2886,
+     "quote": "The annotation study does not settle this question for deployed systems, but it gives a controlled measure of the gap on constructed answers.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H10_PaperB",
+     "start": 8886,
+     "end": 9078,
+     "quote": "The construction of the answers limits how far these results carry to deployed systems, and whether correct answers are routinely rejected in practice remains an open question for future work.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Joint support studies across two corpora: whether per-citation checks reject correct multi-passage answers and how large that gap is",
+       "passage_ids": [
+        "P07",
+        "P10",
+        "P15"
+       ],
+       "answer_gist": "Yes. Per-citation checks reject correct answers needing several passages. The original study found joint judging accepted far more answers, more for three-source ones. The replication on a second corpus found the gap smaller, but still present. No exact rate is given."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1) on single-citation faithfulness in a municipal corpus; no joint-support findings."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Defines per-citation faithfulness in the earlier S1 study; not about multi-passage conclusions."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S1 distinction between correctness and citation faithfulness; different study, no joint-support content."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S1 method and metrics on 200 questions; a different study from the joint-support question."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S1 discussion of a single-passage citation example; a different study."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same S2 study: a per-citation check cannot credit an answer whose conclusion no single passage states."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study: the annotation study does not settle deployed-system rates; its measure is on constructed answers."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study: a two-source conclusion is in no single passage, so per-citation checks reject correct answers."
+      },
+      {
+       "passage_id": "P13",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study gives the 38% per-citation and 79% joint two-source shares; the construction detail comes from G3."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study: construction limits generalisation, and routine rejection in practice is an open question."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Replication on a different corpus (Tidewater); its smaller rise is not the S2 figures."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "S3 restates as a general fact that per-citation checks reject correct two-source answers; AP1 is not study-specific."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "S3 restates S2's direction (far more accepted under joint judging); the figures come from G5 alongside it."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 judging procedures on a different corpus and judges; not the S2 figures."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 outcome measure definition in a different study; gold QL1 already covers share-not-count."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 agreement between the LLM and human judges; different study and judge comparison."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "Such a check cannot credit an answer whose conclusion no single passage states."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P10",
+         "quote": "Under joint support, it finds none in any single passage, and the answer appears unsupported even when it is correct."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P13",
+         "quote": "Read down the per-citation row, the share falls from 38 % for two-source conclusions to 21 % for three-source ones"
+        },
+        {
+         "passage_id": "P13",
+         "quote": "Read down the joint row, the share falls only slightly, from 79 % to 70 %."
+        },
+        {
+         "passage_id": "G3",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "reported that joint judging accepted far more two-source answers than per-citation judging on its own corpus."
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "The annotation study does not settle this question for deployed systems, but it gives a controlled measure of the gap on constructed answers."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "The construction of the answers limits how far these results carry to deployed systems, and whether correct answers are routinely rejected in practice remains an open question for future work."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the mechanism, the 38% vs 79% shares, and the unmeasured deployed rate all hold. New passages from the same study restate each point. The second-corpus replication (P15) is a different study, so it is other_scope and does not change the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

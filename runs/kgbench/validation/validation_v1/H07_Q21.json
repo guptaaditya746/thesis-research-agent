@@ -1,0 +1,635 @@
+{
+ "question_id": "H07_Q21",
+ "generation_group": "H07",
+ "question": "How often do language-model answers to literature questions contain claims that no cited path or sentence supports, and does this vary with the retrieval method and the question type?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's rates, ordering, and direction are confirmed by the same study's Table 2 (P14). The question's scope is one study, so no other reading competes. Only the table adds an extra support route; the gold stays correct.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Unsupported-claim rates in the path-grounded answering study (S2), by system and question type",
+    "passage_ids": [
+     "P12",
+     "P01"
+    ],
+    "answer_gist": "Indirect questions: 63.3% (model alone), 43.3% (keyword retrieval), 16.7% (graph-grounded). Direct: 30.0%, 20.0%, 13.3%. Rates vary with both; the design cannot separate path citation from the prompt restriction."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports the 2019 browser study's correctness figures, a different study and measure."
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's Table 2 gives the indirect-question unsupported-claim rates for all three systems; also gives the direct values for AP2."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "AP4",
+   "reason": "Says the direct/indirect gap is large, but the direction per system comes from G3 and G4."
+  },
+  {
+   "passage_id": "P18",
+   "label": "supports_point_jointly",
+   "point": "AP3",
+   "reason": "Restates the indirect-question ranking of unsupported claims; the direct-question remark concerns correctness, so it is partial."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on citation support in a municipal report corpus, not the path-grounded study."
+  },
+  {
+   "passage_id": "P20",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Introduction of a different study on retrieval-augmented citation support."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H07_PaperC",
+   "start": 76,
+   "end": 932,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H07_PaperC",
+   "start": 953,
+   "end": 1353,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2
+   }
+  },
+  "P03": {
+   "paper": "H07_PaperC",
+   "start": 1354,
+   "end": 1714,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P04": {
+   "paper": "H07_PaperC",
+   "start": 1715,
+   "end": 2322,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H07_PaperC",
+   "start": 2786,
+   "end": 3117,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P06": {
+   "paper": "H07_PaperC",
+   "start": 3118,
+   "end": 3678,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P07": {
+   "paper": "H07_PaperC",
+   "start": 4007,
+   "end": 4455,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P08": {
+   "paper": "H07_PaperC",
+   "start": 5252,
+   "end": 5644,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 5
+   }
+  },
+  "P09": {
+   "paper": "H07_PaperC",
+   "start": 5645,
+   "end": 5848,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P10": {
+   "paper": "H07_PaperC",
+   "start": 5849,
+   "end": 6154,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P11": {
+   "paper": "H07_PaperC",
+   "start": 6155,
+   "end": 6662,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H07_PaperC",
+   "start": 6663,
+   "end": 7096,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 1
+   }
+  },
+  "P13": {
+   "paper": "H07_PaperC",
+   "start": 7097,
+   "end": 7304,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P14": {
+   "paper": "H07_PaperC",
+   "start": 7305,
+   "end": 7613,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P15": {
+   "paper": "H07_PaperC",
+   "start": 7614,
+   "end": 7905,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperC",
+   "start": 7924,
+   "end": 8543,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperC",
+   "start": 9341,
+   "end": 9639,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperC",
+   "start": 11093,
+   "end": 11599,
+   "group": "H07",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P19": {
+   "paper": "H10_PaperA",
+   "start": 110,
+   "end": 1115,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P20": {
+   "paper": "H10_PaperA",
+   "start": 1136,
+   "end": 1649,
+   "group": "H10",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H10_PaperA": "S1",
+  "H07_PaperC": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P12",
+  "P13",
+  "P15",
+  "P16",
+  "P17",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperC",
+     "start": 7419,
+     "end": 7477,
+     "quote": "| language model without retrieval | 30.0 | – | 63.3 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H07_PaperC",
+     "start": 7478,
+     "end": 7549,
+     "quote": "| keyword retrieval then language model | 20.0 | -10.0 | 43.3 | -20.0 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H07_PaperC",
+     "start": 7550,
+     "end": 7613,
+     "quote": "| graph-grounded language model | 13.3 | -16.7 | 16.7 | -46.6 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes are bare table rows that give the values but do not label them as unsupported-claim rates or as indirect-question results.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H07_PaperC",
+     "start": 7419,
+     "end": 7477,
+     "quote": "| language model without retrieval | 30.0 | – | 63.3 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H07_PaperC",
+     "start": 7478,
+     "end": 7549,
+     "quote": "| keyword retrieval then language model | 20.0 | -10.0 | 43.3 | -20.0 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H07_PaperC",
+     "start": 7550,
+     "end": 7613,
+     "quote": "| graph-grounded language model | 13.3 | -16.7 | 16.7 | -46.6 |",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes are unlabeled table rows and do not show that the first column of figures refers to direct questions.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Unsupported-claim rates in the path-grounded answering study (S2), by system and question type",
+       "passage_ids": [
+        "P12",
+        "P01"
+       ],
+       "answer_gist": "Indirect questions: 63.3% (model alone), 43.3% (keyword retrieval), 16.7% (graph-grounded). Direct: 30.0%, 20.0%, 13.3%. Rates vary with both; the design cannot separate path citation from the prompt restriction."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the 2019 browser study's correctness figures, a different study and measure."
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's Table 2 gives the indirect-question unsupported-claim rates for all three systems; also gives the direct values for AP2."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP4",
+       "reason": "Says the direct/indirect gap is large, but the direction per system comes from G3 and G4."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Restates the indirect-question ranking of unsupported claims; the direct-question remark concerns correctness, so it is partial."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on citation support in a municipal report corpus, not the path-grounded study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Introduction of a different study on retrieval-augmented citation support."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "| language model without retrieval | 30.0 | – | 63.3 | – |"
+        },
+        {
+         "passage_id": "P14",
+         "quote": "| keyword retrieval then language model | 20.0 | -10.0 | 43.3 | -20.0 |"
+        },
+        {
+         "passage_id": "P14",
+         "quote": "| graph-grounded language model | 13.3 | -16.7 | 16.7 | -46.6 |"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "| language model without retrieval | 30.0 | – | 63.3 | – |"
+        },
+        {
+         "passage_id": "P14",
+         "quote": "| keyword retrieval then language model | 20.0 | -10.0 | 43.3 | -20.0 |"
+        },
+        {
+         "passage_id": "P14",
+         "quote": "| graph-grounded language model | 13.3 | -16.7 | 16.7 | -46.6 |"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's rates, ordering, and direction are confirmed by the same study's Table 2 (P14). The question's scope is one study, so no other reading competes. Only the table adds an extra support route; the gold stays correct."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

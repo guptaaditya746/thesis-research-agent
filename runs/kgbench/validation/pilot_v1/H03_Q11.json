@@ -1,0 +1,599 @@
+{
+ "question_id": "H03_Q11",
+ "generation_group": "H03",
+ "question": "How does topic overlap inflate verification accuracy, and what would be needed to measure style with topic removed?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its points are supported. New passages add a standalone statement for each point. Several passages add caveats (masking is tentative, register confound open), but these are not required for the gold answer, so no revision is needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Mechanism of topic-inflated verification accuracy and what is needed to measure style with topic removed, as reported in the topic-leakage and topic-masking studies",
+    "passage_ids": [
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P09",
+     "P10",
+     "P14",
+     "P17",
+     "P18"
+    ],
+    "answer_gist": "Verifiers pick up shared subject vocabulary, so accuracy falls under topic matching (91.0% to 62.5% for char-trigram). Measuring style needs a representation with topic removed first, such as POS-tag masking, still tentative and needing other-corpus tests."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; states that much of the verifier's accuracy reflects shared subject vocabulary, as an inference."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study; proposes a topic-masked representation (POS-tag masking) as a means to measure style with topic removed."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier study's reading that the accuracy drop reflects shared topic vocabulary rather than style."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study; topic is removed from each text at word-class level before any pair is formed."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study; the topic-masked representation was designed to supply a means of measuring style with topic removed."
+  },
+  {
+   "passage_id": "P11",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Masked verifier's drop does not establish that it measures style alone; the inference goes beyond the evidence."
+  },
+  {
+   "passage_id": "P12",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Competing register/genre explanation for the small gap is untested, so the gap may not show topic was removed."
+  },
+  {
+   "passage_id": "P13",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Representation reduces topic dependence but whether it isolates style in a stricter sense remains unresolved."
+  },
+  {
+   "passage_id": "P14",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Conclusion: masking may discard style, needs other-corpus tests, and the question of measuring style remains open."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study on a municipal letter corpus; repeats the topic-matched comparison on other text."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Another paper states the mechanism: shared subject makes features reflect shared vocabulary rather than writing habits."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the earlier study's finding that accuracy fell from 91.0% to 62.5% under topic matching, showing topic dependence."
+  },
+  {
+   "passage_id": "P18",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Describes the masking proposal replacing content words with POS tags so function words and punctuation remain as features."
+  },
+  {
+   "passage_id": "P19",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Masked scores should be checked for register confounds before being read as a measure of style."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 1003,
+   "end": 1550,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 5989,
+   "end": 6670,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 8180,
+   "end": 8870,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 2217,
+   "end": 2596,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 1
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 2597,
+   "end": 3158,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperB",
+   "start": 3661,
+   "end": 4498,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 4499,
+   "end": 4773,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 6
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 8746,
+   "end": 9399,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperB",
+   "start": 9400,
+   "end": 9822,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperB",
+   "start": 10473,
+   "end": 10843,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 10
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 1089,
+   "end": 1617,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 7
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 1618,
+   "end": 2012,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 2013,
+   "end": 2597,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P19": {
+   "paper": "H03_PaperC",
+   "start": 9523,
+   "end": 9904,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P20": {
+   "paper": "H03_PaperC",
+   "start": 10654,
+   "end": 10725,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperC",
+     "start": 1179,
+     "end": 1413,
+     "quote": "A verifier that relies on frequent character sequences can be pulled off course when the two documents discuss the same subject, because the features then reflect vocabulary the writers happened to share rather than habits of writing.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "That same-subject vocabulary (e.g., place names, technical terms) lets the verifier score well, inflating accuracy.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 1913,
+     "end": 2049,
+     "quote": "it read that drop as a sign that a large part of the verifier's accuracy came from shared topic vocabulary rather than from style alone.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "Which vocabulary is shared (place names, technical terms) and that the verifier's features respond to it.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 4334,
+     "end": 4498,
+     "quote": "Here the distinction is drawn at the level of word classes rather than at the level of pairs, so that topic can be removed from each text before any pair is formed.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote does not state the reason that matching topics across pairs leaves the verifier's features unchanged; it only contrasts word-class removal with pair-level handling.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Mechanism of topic-inflated verification accuracy and what is needed to measure style with topic removed, as reported in the topic-leakage and topic-masking studies",
+       "passage_ids": [
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P09",
+        "P10",
+        "P14",
+        "P17",
+        "P18"
+       ],
+       "answer_gist": "Verifiers pick up shared subject vocabulary, so accuracy falls under topic matching (91.0% to 62.5% for char-trigram). Measuring style needs a representation with topic removed first, such as POS-tag masking, still tentative and needing other-corpus tests."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; states that much of the verifier's accuracy reflects shared subject vocabulary, as an inference."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study; proposes a topic-masked representation (POS-tag masking) as a means to measure style with topic removed."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier study's reading that the accuracy drop reflects shared topic vocabulary rather than style."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study; topic is removed from each text at word-class level before any pair is formed."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study; the topic-masked representation was designed to supply a means of measuring style with topic removed."
+      },
+      {
+       "passage_id": "P11",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Masked verifier's drop does not establish that it measures style alone; the inference goes beyond the evidence."
+      },
+      {
+       "passage_id": "P12",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Competing register/genre explanation for the small gap is untested, so the gap may not show topic was removed."
+      },
+      {
+       "passage_id": "P13",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Representation reduces topic dependence but whether it isolates style in a stricter sense remains unresolved."
+      },
+      {
+       "passage_id": "P14",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Conclusion: masking may discard style, needs other-corpus tests, and the question of measuring style remains open."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study on a municipal letter corpus; repeats the topic-matched comparison on other text."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Another paper states the mechanism: shared subject makes features reflect shared vocabulary rather than writing habits."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the earlier study's finding that accuracy fell from 91.0% to 62.5% under topic matching, showing topic dependence."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Describes the masking proposal replacing content words with POS tags so function words and punctuation remain as features."
+      },
+      {
+       "passage_id": "P19",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Masked scores should be checked for register confounds before being read as a measure of style."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "A verifier that relies on frequent character sequences can be pulled off course when the two documents discuss the same subject, because the features then reflect vocabulary the writers happened to share rather than habits of writing."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "it read that drop as a sign that a large part of the verifier's accuracy came from shared topic vocabulary rather than from style alone."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "Here the distinction is drawn at the level of word classes rather than at the level of pairs, so that topic can be removed from each text before any pair is formed."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its points are supported. New passages add a standalone statement for each point. Several passages add caveats (masking is tentative, register confound open), but these are not required for the gold answer, so no revision is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

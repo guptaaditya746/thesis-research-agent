@@ -1,0 +1,733 @@
+{
+ "question_id": "H06_Q15",
+ "generation_group": "H06",
+ "question": "How do replicated, unreplicated and contested findings differ in definition, and how does the status of an unreplicated finding differ from that of a contested one?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The three definitions and the untested-versus-doubted contrast hold, and P16 restates the definitions. The gold omits that group membership is fixed when the window opens, which a correct answer must state. So the gold needs revision, not new evidence.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Definitions of replicated, unreplicated and contested findings, and the status of unreplicated versus contested findings, as given in the lag studies",
+    "passage_ids": [
+     "P03",
+     "P04",
+     "P16"
+    ],
+    "answer_gist": "Replicated: reproduced by a later independent study within the window. Contested: disputed in a published reply or correction. Unreplicated: neither. Unreplicated findings are untested rather than doubted, since no published work disputes them."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Group membership is fixed when the window opens, so later reproduction or dispute does not move a finding. The gold's 'before the window closes' wording omits this."
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P08",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Fixed grouping: a finding reproduced or disputed after the window opens stays in its original group. The gold lacks this limit."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Second chemistry sample and window; it reports lag results rather than the group definitions asked about."
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates all three group definitions in a second study; the same wording also supports AP2 and AP3."
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P21",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H06_PaperB",
+   "start": 101,
+   "end": 1193,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P02": {
+   "paper": "H06_PaperB",
+   "start": 2561,
+   "end": 2878,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P03": {
+   "paper": "H06_PaperB",
+   "start": 3765,
+   "end": 4088,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 1
+   }
+  },
+  "P04": {
+   "paper": "H06_PaperB",
+   "start": 4089,
+   "end": 4539,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H06_PaperB",
+   "start": 5795,
+   "end": 6228,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 4
+   }
+  },
+  "P06": {
+   "paper": "H06_PaperB",
+   "start": 6792,
+   "end": 7541,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P07": {
+   "paper": "H06_PaperB",
+   "start": 7740,
+   "end": 8096,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P08": {
+   "paper": "H06_PaperB",
+   "start": 8097,
+   "end": 8473,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H06_PaperB",
+   "start": 9017,
+   "end": 9352,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P10": {
+   "paper": "H06_PaperB",
+   "start": 9353,
+   "end": 9804,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P11": {
+   "paper": "H06_PaperB",
+   "start": 9805,
+   "end": 10143,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P12": {
+   "paper": "H06_PaperB",
+   "start": 10144,
+   "end": 10589,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H06_PaperB",
+   "start": 10590,
+   "end": 10872,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H06_PaperB",
+   "start": 12270,
+   "end": 12785,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P15": {
+   "paper": "H06_PaperC",
+   "start": 104,
+   "end": 1047,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P16": {
+   "paper": "H06_PaperC",
+   "start": 2910,
+   "end": 3205,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P17": {
+   "paper": "H06_PaperC",
+   "start": 4019,
+   "end": 4433,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P18": {
+   "paper": "H06_PaperC",
+   "start": 4627,
+   "end": 4819,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 10
+   }
+  },
+  "P19": {
+   "paper": "H06_PaperC",
+   "start": 4820,
+   "end": 5112,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P20": {
+   "paper": "H06_PaperC",
+   "start": 5113,
+   "end": 5359,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P21": {
+   "paper": "H06_PaperC",
+   "start": 5548,
+   "end": 5733,
+   "group": "H06",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3
+   }
+  }
+ },
+ "study_labels": {
+  "H06_PaperB": "S1",
+  "H06_PaperC": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "qualifications",
+   "problem": "The gold defines groups by reproduction or dispute 'before the window closes', but P05 and P14 say membership is fixed when the window opens. A finding reproduced later in the window stays unreplicated or contested under the study's grouping, so the gold's definitions alone would misclassify it.",
+   "proposed_text": "Group membership is fixed when the observation window opens; a finding reproduced or disputed later in the window stays in the group it had at the start."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Definitions of replicated, unreplicated and contested findings, and the status of unreplicated versus contested findings, as given in the lag studies",
+       "passage_ids": [
+        "P03",
+        "P04",
+        "P16"
+       ],
+       "answer_gist": "Replicated: reproduced by a later independent study within the window. Contested: disputed in a published reply or correction. Unreplicated: neither. Unreplicated findings are untested rather than doubted, since no published work disputes them."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "adds_qualification",
+       "point": "AP1",
+       "reason": "Group membership is fixed when the window opens, so later reproduction or dispute does not change the group. The gold omits this limit."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "adds_qualification",
+       "point": "AP1",
+       "reason": "Fixed grouping: a finding reproduced or disputed after the window opens stays in its original group. The gold lacks this limit."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second chemistry sample and window; it reports lag results rather than the group definitions asked about."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1; AP2; AP3",
+       "reason": "Restates the three group definitions in a second study; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "Replicated findings are those reproduced by at least one later independent study before the window closed."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "Contested findings are those disputed in a published reply or correction."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "Unreplicated findings have no reproduction and no published dispute before the window closed."
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold defines groups by reproduction or dispute before the window closes, but P05 and P14 say membership is fixed when the window opens, so later reproduction or dispute does not move a finding. A correct answer must state this limit.",
+       "proposed_text": "Group membership is fixed when the observation window opens; a finding reproduced or disputed later in the window stays in the group it had at the start."
+      }
+     ],
+     "decision_reason": "The core definitions and the untested-versus-doubted contrast hold, and P16 restates the three definitions. The gold omits that group membership is fixed when the window opens, which a correct answer must include."
+    },
+    "fails": [
+     "P16: label supports_point needs a gold point id, got 'AP1; AP2; AP3'",
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Group membership is fixed when the window opens, so later reproduction or dispute does not move a finding. The gold's 'before the window closes' wording omits this."
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P08",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Fixed grouping: a finding reproduced or disputed after the window opens stays in its original group. The gold lacks this limit."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Second chemistry sample and window; it reports lag results rather than the group definitions asked about."
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates all three group definitions in a second study; the same wording also supports AP2 and AP3."
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P21",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "qualifications",
+       "problem": "The gold defines groups by reproduction or dispute 'before the window closes', but P05 and P14 say membership is fixed when the window opens. A finding reproduced later in the window stays unreplicated or contested under the study's grouping, so the gold's definitions alone would misclassify it.",
+       "proposed_text": "Group membership is fixed when the observation window opens; a finding reproduced or disputed later in the window stays in the group it had at the start."
+      }
+     ],
+     "decision_reason": "The three definitions and the untested-versus-doubted contrast hold, and P16 restates the definitions. The gold omits that group membership is fixed when the window opens, which a correct answer must state. So the gold needs revision, not new evidence."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

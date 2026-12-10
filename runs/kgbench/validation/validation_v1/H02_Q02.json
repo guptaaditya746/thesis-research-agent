@@ -1,0 +1,640 @@
+{
+ "question_id": "H02_Q02",
+ "generation_group": "H02",
+ "question": "How can agreement between assessors and a consensus label be measured when each pair is judged once by each of two assessors and a third reviewer settles disagreements?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold's two points are correct. New same-study passages restate the third-reviewer consensus step and show per-topic-set percentages. Other hits are different studies, so no change to the gold is needed.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Measuring agreement with a consensus label in the Harbourline design, where each pair gets one label from each assessor and a third reviewer settles disagreements",
+    "passage_ids": [
+     "P04",
+     "P06"
+    ],
+    "answer_gist": "Agreement with consensus is the percentage of a group's labels that match the consensus label on the same pairs, computed separately for each topic set. The consensus is the third reviewer's confirmed label."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study's abstract states disagreements were settled by a third reviewer to form a consensus label."
+  },
+  {
+   "passage_id": "P02",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Reports agreement with consensus as percentages per topic set; the definition comes from G5 and G6."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Gives agreement-with-consensus percentages for each topic set; the measure's definition comes from G5."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Lantern Forum study of binary versus graded practice; a different study and design."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Kendall's tau and recovery measures on the Lantern Forum collection; a different study."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Think-aloud study coding disagreement reasons; it does not measure agreement with consensus."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Restates that the earlier study formed consensus by a third reviewer settling disagreements."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Proposes a reasons scheme for disagreement; a different study, not the consensus measure."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the think-aloud study's design and assessors; a different study."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses specialists and source credibility in the think-aloud study; not the measurement."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Recommends recording reasons behind labels; a different study's implications, not the measure."
+  },
+  {
+   "passage_id": "P19",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the think-aloud study on disagreement reasons; a different study."
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H02_PaperA",
+   "start": 98,
+   "end": 1031,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H02_PaperA",
+   "start": 2169,
+   "end": 2648,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P03": {
+   "paper": "H02_PaperA",
+   "start": 3454,
+   "end": 3886,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P04": {
+   "paper": "H02_PaperA",
+   "start": 3908,
+   "end": 4241,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P05": {
+   "paper": "H02_PaperA",
+   "start": 4242,
+   "end": 4614,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P06": {
+   "paper": "H02_PaperA",
+   "start": 4652,
+   "end": 4833,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H02_PaperA",
+   "start": 5275,
+   "end": 5454,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  },
+  "P08": {
+   "paper": "H02_PaperA",
+   "start": 5695,
+   "end": 6108,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 9
+   }
+  },
+  "P09": {
+   "paper": "H02_PaperA",
+   "start": 8315,
+   "end": 8727,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P10": {
+   "paper": "H02_PaperA",
+   "start": 10925,
+   "end": 11578,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P11": {
+   "paper": "H02_PaperB",
+   "start": 4516,
+   "end": 5037,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P12": {
+   "paper": "H02_PaperB",
+   "start": 6158,
+   "end": 6724,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P13": {
+   "paper": "H02_PaperC",
+   "start": 78,
+   "end": 1199,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P14": {
+   "paper": "H02_PaperC",
+   "start": 1681,
+   "end": 2468,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P15": {
+   "paper": "H02_PaperC",
+   "start": 2469,
+   "end": 3039,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P16": {
+   "paper": "H02_PaperC",
+   "start": 3467,
+   "end": 3902,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P17": {
+   "paper": "H02_PaperC",
+   "start": 9405,
+   "end": 9987,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P18": {
+   "paper": "H02_PaperC",
+   "start": 11239,
+   "end": 11635,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P19": {
+   "paper": "H02_PaperC",
+   "start": 11654,
+   "end": 12308,
+   "group": "H02",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 7
+   }
+  },
+  "P20": {
+   "paper": "H03_PaperA",
+   "start": 1551,
+   "end": 2136,
+   "group": "H03",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  }
+ },
+ "study_labels": {
+  "H02_PaperA": "S1",
+  "H02_PaperB": "S2",
+  "H03_PaperA": "S3",
+  "H02_PaperC": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P04",
+  "P05",
+  "P06",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperA",
+     "start": 5289,
+     "end": 5375,
+     "quote": "Agreement with consensus (%) by annotator group and topic set in the annotation study.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold_aware"
+     ]
+    },
+    {
+     "gold_evidence": "H02:E012",
+     "paper": "H02_PaperA",
+     "start": 4653,
+     "end": 4787,
+     "quote": "Agreement with consensus is the share of a group's labels that match the consensus label on the same pairs, expressed as a percentage.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "gold_evidence": "H02:E013",
+     "paper": "H02_PaperA",
+     "start": 4788,
+     "end": 4833,
+     "quote": "It is computed separately for each topic set.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperA",
+     "start": 456,
+     "end": 529,
+     "quote": "disagreements were settled by a third reviewer to form a consensus label.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H02_PaperC",
+     "start": 1900,
+     "end": 1973,
+     "quote": "disagreements were settled by a third reviewer to form a consensus label.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper (\"Why Assessors Disagree\"), not the Harbourline News Collection study, and does not clearly refer to it.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Measuring agreement with a consensus label in the Harbourline design, where each pair gets one label from each assessor and a third reviewer settles disagreements",
+       "passage_ids": [
+        "P04",
+        "P06"
+       ],
+       "answer_gist": "Agreement with consensus is the percentage of a group's labels that match the consensus label on the same pairs, computed separately for each topic set. The consensus is the third reviewer's confirmed label."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study's abstract states disagreements were settled by a third reviewer to form a consensus label."
+      },
+      {
+       "passage_id": "P02",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Reports agreement with consensus as percentages per topic set; the definition comes from G5 and G6."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Gives agreement-with-consensus percentages for each topic set; the measure's definition comes from G5."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Lantern Forum study of binary versus graded practice; a different study and design."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Kendall's tau and recovery measures on the Lantern Forum collection; a different study."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Think-aloud study coding disagreement reasons; it does not measure agreement with consensus."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates that the earlier study formed consensus by a third reviewer settling disagreements."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Proposes a reasons scheme for disagreement; a different study, not the consensus measure."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the think-aloud study's design and assessors; a different study."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses specialists and source credibility in the think-aloud study; not the measurement."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Recommends recording reasons behind labels; a different study's implications, not the measure."
+      },
+      {
+       "passage_id": "P19",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the think-aloud study on disagreement reasons; a different study."
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "Agreement with consensus (%) by annotator group and topic set in the annotation study."
+        },
+        {
+         "passage_id": "G5",
+         "quote": ""
+        },
+        {
+         "passage_id": "G6",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "disagreements were settled by a third reviewer to form a consensus label."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "disagreements were settled by a third reviewer to form a consensus label."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold's two points are correct. New same-study passages restate the third-reviewer consensus step and show per-topic-set percentages. Other hits are different studies, so no change to the gold is needed."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

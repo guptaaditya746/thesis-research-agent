@@ -1,0 +1,604 @@
+{
+ "question_id": "H09_Q15",
+ "generation_group": "H09",
+ "question": "What explanations have been offered for why small independent site operators seldom use opt-outs, and what evidence would separate them?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and its two-explanation framing with the inference caveat holds. New passages from the same interview study and the audit restate the inability reading and the indifference alternative, so they extend support for AP1 and AP2. No new passage tests the tool-default explanation.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Explanations across the interview study and the audit for small-site operators' rare opt-out use",
+    "passage_ids": [
+     "P02",
+     "P08",
+     "P09",
+     "P12",
+     "P13",
+     "P15",
+     "P19"
+    ],
+    "answer_gist": "Interviews: small operators cannot identify crawlers (rival: indifference). Audit: publishing defaults (rival). Separating evidence: surveys, log studies, controlled dashboard or default changes."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different paper analysing blanket-refusal files; its tool-default hypothesis concerns a different pattern and study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "adds_qualification",
+   "point": "AP1",
+   "reason": "Sample recruited via operator network may overstate naming ability; the gold omits this limit on the inability explanation."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's conclusion states the inability reading, with indifference left open as the alternative."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Restates that the interview study located the low opt-out pattern in how operators learn crawler names; needs G1 for the mechanism."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Audit paper restates the interview study's inability account for its sample and its caveat about indifference."
+  },
+  {
+   "passage_id": "P18",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Audit counts only public machine-readable opt-outs, so measured low rates exclude private or server-set refusals; gold omits this."
+  },
+  {
+   "passage_id": "P19",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States that default-setting remedy is untested; the gold's unjustified list covers it but no qualification says so."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 8444,
+   "end": 9530,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 7
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperB",
+   "start": 76,
+   "end": 1267,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 6
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperB",
+   "start": 1975,
+   "end": 2653,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperB",
+   "start": 3920,
+   "end": 4377,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperB",
+   "start": 4876,
+   "end": 5157,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperB",
+   "start": 5158,
+   "end": 5473,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperB",
+   "start": 7251,
+   "end": 7428,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperB",
+   "start": 8234,
+   "end": 8842,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 3
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperB",
+   "start": 8843,
+   "end": 9570,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperB",
+   "start": 9571,
+   "end": 9981,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperB",
+   "start": 9982,
+   "end": 10779,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperB",
+   "start": 11269,
+   "end": 12057,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperC",
+   "start": 106,
+   "end": 990,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 10
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperC",
+   "start": 1011,
+   "end": 1576,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 3245,
+   "end": 4093,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 8038,
+   "end": 8585,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 8586,
+   "end": 9250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P19": {
+   "paper": "H09_PaperC",
+   "start": 9251,
+   "end": 9678,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P18",
+  "P19"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperB",
+     "start": 11594,
+     "end": 11819,
+     "quote": "The interviews support a reading in which small-site operators seldom use opt-outs mainly because they cannot identify the crawlers they would address, while leaving open the alternative that they are indifferent to indexing.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperC",
+     "start": 3485,
+     "end": 3641,
+     "quote": "The study argued, for its sample, that small-site operators rarely use opt-outs mainly because they cannot identify the crawlers they would need to address.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The quote comes from a different paper (\"Who Is Left Out by Opt-Out\"), not \"Indexing Without Asking,\" and it is limited to that paper's sample.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperC",
+     "start": 1237,
+     "end": 1396,
+     "quote": "An interview study of operators reported that small operators rarely use opt-outs, and it located the pattern in how operators learn which crawlers visit them.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    },
+    {
+     "gold_evidence": "H09:E065",
+     "paper": "H09_PaperB",
+     "start": 958,
+     "end": 1190,
+     "quote": "We read this as suggesting that small-site operators seldom use opt-outs mainly because they cannot identify the crawlers they would need to address, although the interviews cannot exclude indifference to indexing as an alternative.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperC",
+     "start": 3701,
+     "end": 3862,
+     "quote": "The interviews could not exclude indifference to indexing as an alternative, and the findings described one sample without giving rates for the wider population.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "no",
+   "verify_missing": "The only quote comes from a different paper, \"Who Is Left Out by Opt-Out\", not \"Indexing Without Asking\". It also does not mention small-site operators.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Explanations across the interview study and the audit for small-site operators' rare opt-out use",
+       "passage_ids": [
+        "P02",
+        "P08",
+        "P09",
+        "P12",
+        "P13",
+        "P15",
+        "P19"
+       ],
+       "answer_gist": "Interviews: small operators cannot identify crawlers (rival: indifference). Audit: publishing defaults (rival). Separating evidence: surveys, log studies, controlled dashboard or default changes."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different paper analysing blanket-refusal files; its tool-default hypothesis concerns a different pattern and study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "adds_qualification",
+       "point": "AP1",
+       "reason": "Sample recruited via operator network may overstate naming ability; the gold omits this limit on the inability explanation."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's conclusion states the inability reading, with indifference left open as the alternative."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Restates that the interview study located the low opt-out pattern in how operators learn crawler names; needs G1 for the mechanism."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Audit paper restates the interview study's inability account for its sample and its caveat about indifference."
+      },
+      {
+       "passage_id": "P18",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Audit counts only public machine-readable opt-outs, so measured low rates exclude private or server-set refusals; gold omits this."
+      },
+      {
+       "passage_id": "P19",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States that default-setting remedy is untested; the gold's unjustified list covers it but no qualification says so."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "The interviews support a reading in which small-site operators seldom use opt-outs mainly because they cannot identify the crawlers they would address, while leaving open the alternative that they are indifferent to indexing."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The study argued, for its sample, that small-site operators rarely use opt-outs mainly because they cannot identify the crawlers they would need to address."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P14",
+         "quote": "An interview study of operators reported that small operators rarely use opt-outs, and it located the pattern in how operators learn which crawlers visit them."
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P15",
+         "quote": "The interviews could not exclude indifference to indexing as an alternative, and the findings described one sample without giving rates for the wider population."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and its two-explanation framing with the inference caveat holds. New passages from the same interview study and the audit restate the inability reading and the indifference alternative, so they extend support for AP1 and AP2. No new passage tests the tool-default explanation."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

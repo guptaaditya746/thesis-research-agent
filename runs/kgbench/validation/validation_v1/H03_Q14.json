@@ -1,0 +1,739 @@
+{
+ "question_id": "H03_Q14",
+ "generation_group": "H03",
+ "question": "What evidence bears on whether masking content words makes a verifier's accuracy reflect writing style more closely than unmasked character features do?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "REVISE_GOLD",
+ "decision_reason": "The gold is accurate for the forum study but incomplete for a question asking what evidence bears on the claim generally. The letters replication (S1) shows the same pattern and is omitted. The gold needs the broadened point and the added qualifications.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Across the forum masking study (S2), the letters replication (S1), and the unmasked baseline in the topic leakage study (S3)",
+    "passage_ids": [
+     "P02",
+     "P06",
+     "P11",
+     "P12",
+     "P13",
+     "P16",
+     "P18",
+     "P19",
+     "P20"
+    ],
+    "answer_gist": "The masked verifier loses far less accuracy under topic matching in both corpora (forum 6.5 vs 28.5 points; letters 5.5 vs 18.0). Masking also discards some style, and the style claim is not directly measured."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Abstract of the earlier S3 study; reports only the unmasked baseline, no masked verifier."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 results table for unmasked and function-word verifiers; a different study."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 results on character-trigram and function-word verifiers; no masked verifier tested."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 discussion of its own unmasked inference; different study, no masked verifier."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "S3 conclusion about its own unmasked verifiers on forum text; different study."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "S2 abstract: masked verifier lost far less accuracy under topic matching than the baseline."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier S3 study's unmasked drop; no masked verifier result."
+  },
+  {
+   "passage_id": "P08",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States the style/topic word-class split is a working assumption and some style may be lost; gold omits this."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Matched design (same learner and training pairs) needed to read G1's comparison; no drop figures alone."
+  },
+  {
+   "passage_id": "P14",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Letters abstract: masked verifier again loses less accuracy under subject matching than baseline."
+  },
+  {
+   "passage_id": "P15",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Restates the S2 study's 6.5 vs 28.5 point drops; the question does not ask for the original source."
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Letters design of masked and baseline verifiers; the drop figures needed come from P18."
+  },
+  {
+   "passage_id": "P18",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Letters corpus: baseline fell 18.0 points, masked verifier fell 5.5 under subject matching."
+  },
+  {
+   "passage_id": "P19",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Shared closing with no content words survives masking and drives an error; limits a style-only reading."
+  },
+  {
+   "passage_id": "P20",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Letters conclusion: masking gain reappears under subject matching; notes few categories and a register rival."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 4556,
+   "end": 5220,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 5221,
+   "end": 5574,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 5989,
+   "end": 6670,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperA",
+   "start": 8180,
+   "end": 8870,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 4
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 3661,
+   "end": 4498,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 2
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperB",
+   "start": 5732,
+   "end": 6421,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 8192,
+   "end": 8727,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 1
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 8746,
+   "end": 9399,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperB",
+   "start": 9823,
+   "end": 10472,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 9
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperC",
+   "start": 77,
+   "end": 1071,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 5
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 1089,
+   "end": 1617,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 2013,
+   "end": 2597,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 5740,
+   "end": 6187,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P19": {
+   "paper": "H03_PaperC",
+   "start": 7219,
+   "end": 7627,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P20": {
+   "paper": "H03_PaperC",
+   "start": 10173,
+   "end": 10638,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P03",
+  "P04",
+  "P06",
+  "P07",
+  "P08",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [
+  {
+   "target": "gold.reference_answer",
+   "problem": "The question asks what evidence bears on the claim generally, and the reading covers all three studies. The answer gives only the forum study (S2) and omits the letters replication (S1), which shows the same masked-vs-unmasked pattern on a second corpus.",
+   "proposed_text": "The main evidence is that the topic-masked verifier loses much less accuracy under topic matching than the unmasked character-trigram verifier, on a forum corpus (6.5 vs 28.5 points) and on a municipal letters corpus (5.5 vs 18.0 points). Within the forum study, two different authors who both wrote about a school board vote had their content words masked, and the masked verifier rejected the pair on remaining tag differences. The paper calls this an inference that goes somewhat beyond the evidence, since the drop does not directly measure how much any score depends on vocabulary. A competing reading, that masking also removes shared register and genre cues, is not ruled out, and masking may discard some style too."
+  },
+  {
+   "target": "gold.points AP1",
+   "problem": "AP1 is limited to the forum study. The letters replication (P18, P20) shows the same masked-vs-unmasked drop comparison on a second corpus, which the question's general wording covers.",
+   "proposed_text": "AP1: The topic-masked verifier lost much less accuracy between mixed-topic and topic-matched pairs than the unmasked character-trigram verifier did, on the forum corpus (6.5 vs 28.5 points; G1) and on the letters corpus (5.5 vs 18.0 points; P18). Either corpus is enough to state the pattern."
+  },
+  {
+   "target": "gold.qualifications",
+   "problem": "The gold lacks limits stated in the new passages: the style/topic word-class split is a working assumption, a shared formulaic closing survives masking, and the effect size and remaining gap vary by corpus.",
+   "proposed_text": "QL4: The split of function words, punctuation and tags (style) versus content words (topic) is a working assumption, not an established fact, and some style may be lost through content words (P08). QL5: A shared formulaic closing with no content words survives masking and can drive a same-author error, so the masked score does not reflect style alone (P19). QL6: The effect was measured on two corpora with different drop sizes (forum 6.5 vs 28.5; letters 5.5 vs 18.0), the letters study had few subject categories, and the register explanation for its remaining gap is untested (P20)."
+  }
+ ],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Across the forum masking study (S2), the letters replication (S1), and the unmasked baseline in the topic leakage study (S3)",
+       "passage_ids": [
+        "P02",
+        "P06",
+        "P11",
+        "P12",
+        "P13",
+        "P16",
+        "P18",
+        "P19",
+        "P20"
+       ],
+       "answer_gist": "The masked verifier loses far less accuracy under topic matching in both corpora (forum 6.5 vs 28.5 points; letters 5.5 vs 18.0). Masking also discards some style, and the style claim is not directly measured."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Abstract of the earlier S3 study; reports the unmasked baseline only, not a masked verifier."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 results table for unmasked and function-word verifiers; a different study from the gold's S2 masked comparison."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 results on the character-trigram and function-word verifiers; no masked verifier is tested."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 discussion of its own topic-vocabulary inference; a different study and no masked verifier."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 conclusion about its own unmasked verifiers on a forum corpus; not the masked comparison."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "S2 abstract states the masked verifier lost far less accuracy under topic matching than the character-trigram baseline."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier S3 study's unmasked finding; does not report the masked verifier's comparison."
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States the style/topic split by word class is a working assumption, not established; the gold omits this limit."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Describes the matched design (same learner and training pairs) needed to read G1's comparison; gives no result alone."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Letters replication: the topic-masked verifier again loses less under subject matching than the baseline."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the S2 study's 6.5 vs 28.5 point drops; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP3",
+       "reason": "Describes the letters masked verifier's design; the result needs the drop figures in P18."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Letters corpus: baseline fell 18.0 points under subject matching, masked verifier fell 5.5 points."
+      },
+      {
+       "passage_id": "P19",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Shows a shared formulaic closing survives masking and drives an error, so the masked score is not style alone."
+      },
+      {
+       "passage_id": "P20",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Conclusion reports the masking gain on a letters corpus; also notes few subject categories and an untested register rival."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "The masked verifier was less accurate on mixed-topic pairs, but it lost far less accuracy under topic matching and was more accurate than the baseline on topic-matched pairs."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P16",
+         "quote": "The earlier study reported a 6.5 point drop in masked accuracy under topic matching, against 28.5 points for the unmasked verifier."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P18",
+         "quote": "The character-trigram verifier's accuracy fell 18.0 points under subject matching, whereas the topic-masked verifier's fell 5.5 points."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P20",
+         "quote": "The topic-masking gain reported on forum text appears again on a municipal letters corpus, where the topic-masked verifier loses far less accuracy under subject matching than the character-trigram verifier."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "The topic-masked verifier uses the same learner and the same training pairs, but its input is masked text."
+        },
+        {
+         "passage_id": "G1",
+         "quote": ""
+        }
+       ]
+      }
+     ],
+     "revisions": [
+      {
+       "target": "gold.reference_answer",
+       "problem": "The question asks what evidence bears on the claim generally, but the answer covers only the forum study (S2). It omits the letters replication (S1), which shows the same pattern on a second corpus.",
+       "proposed_text": "The main evidence is that the topic-masked verifier loses much less accuracy under topic matching than the unmasked character-trigram verifier, on the forum corpus (6.5 vs 28.5 points) and on a municipal letters corpus (5.5 vs 18.0 points). The paper calls this an inference that goes somewhat beyond the evidence, since the drop does not directly measure how much any score depends on vocabulary. A competing reading, that masking also removes shared register and genre cues, is not ruled out, and masking may discard some style too."
+      },
+      {
+       "target": "gold.points",
+       "problem": "No point covers the letters replication, which is evidence the question asks for.",
+       "proposed_text": "AP3: On a municipal letters corpus, the topic-masked verifier lost 5.5 points under subject matching, against 18.0 points for the character-trigram verifier, so the masked advantage held on a second corpus. Evidence: P18 (and P20 for the same pattern)."
+      },
+      {
+       "target": "gold.qualifications",
+       "problem": "The gold lacks limits that the new passages state: the style/topic split is a working assumption, shared formulaic closings survive masking, and the effect size varies by corpus.",
+       "proposed_text": "QL4: The split of function words and tags (style) versus content words (topic) is a working assumption, not an established fact, and some style may be lost through content words. QL5: A shared formulaic closing that contains no content words survives masking and can drive a same-author error, so the masked score does not reflect style alone. QL6: The effect was measured on two corpora with different drop sizes (forum 6.5 vs 28.5; letters 5.5 vs 18.0), and the register explanation for the small remaining gap on letters is untested."
+      }
+     ],
+     "decision_reason": "The gold is accurate for the forum study (S2), but the question asks what evidence bears on the claim generally. The letters replication (S1) shows the same pattern and is omitted, so the gold needs a new point and qualifications."
+    },
+    "fails": [
+     "P14: label supports_point needs a gold point id, got 'AP3'",
+     "P17: label supports_point_jointly needs a gold point id, got 'AP3'",
+     "P18: label supports_point needs a gold point id, got 'AP3'",
+     "P20: label supports_point needs a gold point id, got 'AP3'",
+     "new_evidence point 'AP3' is not a gold point id",
+     "new_evidence point 'AP3' is not a gold point id",
+     "new_evidence is only for EXTEND_EVIDENCE, decision is REVISE_GOLD"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Abstract of the earlier S3 study; reports only the unmasked baseline, no masked verifier."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 results table for unmasked and function-word verifiers; a different study."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 results on character-trigram and function-word verifiers; no masked verifier tested."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 discussion of its own unmasked inference; different study, no masked verifier."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "S3 conclusion about its own unmasked verifiers on forum text; different study."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "S2 abstract: masked verifier lost far less accuracy under topic matching than the baseline."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier S3 study's unmasked drop; no masked verifier result."
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States the style/topic word-class split is a working assumption and some style may be lost; gold omits this."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Matched design (same learner and training pairs) needed to read G1's comparison; no drop figures alone."
+      },
+      {
+       "passage_id": "P14",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Letters abstract: masked verifier again loses less accuracy under subject matching than baseline."
+      },
+      {
+       "passage_id": "P15",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Restates the S2 study's 6.5 vs 28.5 point drops; the question does not ask for the original source."
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Letters design of masked and baseline verifiers; the drop figures needed come from P18."
+      },
+      {
+       "passage_id": "P18",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Letters corpus: baseline fell 18.0 points, masked verifier fell 5.5 under subject matching."
+      },
+      {
+       "passage_id": "P19",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Shared closing with no content words survives masking and drives an error; limits a style-only reading."
+      },
+      {
+       "passage_id": "P20",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Letters conclusion: masking gain reappears under subject matching; notes few categories and a register rival."
+      }
+     ],
+     "decision": "REVISE_GOLD",
+     "new_evidence": [],
+     "revisions": [
+      {
+       "target": "gold.reference_answer",
+       "problem": "The question asks what evidence bears on the claim generally, and the reading covers all three studies. The answer gives only the forum study (S2) and omits the letters replication (S1), which shows the same masked-vs-unmasked pattern on a second corpus.",
+       "proposed_text": "The main evidence is that the topic-masked verifier loses much less accuracy under topic matching than the unmasked character-trigram verifier, on a forum corpus (6.5 vs 28.5 points) and on a municipal letters corpus (5.5 vs 18.0 points). Within the forum study, two different authors who both wrote about a school board vote had their content words masked, and the masked verifier rejected the pair on remaining tag differences. The paper calls this an inference that goes somewhat beyond the evidence, since the drop does not directly measure how much any score depends on vocabulary. A competing reading, that masking also removes shared register and genre cues, is not ruled out, and masking may discard some style too."
+      },
+      {
+       "target": "gold.points AP1",
+       "problem": "AP1 is limited to the forum study. The letters replication (P18, P20) shows the same masked-vs-unmasked drop comparison on a second corpus, which the question's general wording covers.",
+       "proposed_text": "AP1: The topic-masked verifier lost much less accuracy between mixed-topic and topic-matched pairs than the unmasked character-trigram verifier did, on the forum corpus (6.5 vs 28.5 points; G1) and on the letters corpus (5.5 vs 18.0 points; P18). Either corpus is enough to state the pattern."
+      },
+      {
+       "target": "gold.qualifications",
+       "problem": "The gold lacks limits stated in the new passages: the style/topic word-class split is a working assumption, a shared formulaic closing survives masking, and the effect size and remaining gap vary by corpus.",
+       "proposed_text": "QL4: The split of function words, punctuation and tags (style) versus content words (topic) is a working assumption, not an established fact, and some style may be lost through content words (P08). QL5: A shared formulaic closing with no content words survives masking and can drive a same-author error, so the masked score does not reflect style alone (P19). QL6: The effect was measured on two corpora with different drop sizes (forum 6.5 vs 28.5; letters 5.5 vs 18.0), the letters study had few subject categories, and the register explanation for its remaining gap is untested (P20)."
+      }
+     ],
+     "decision_reason": "The gold is accurate for the forum study but incomplete for a question asking what evidence bears on the claim generally. The letters replication (S1) shows the same pattern and is omitted. The gold needs the broadened point and the added qualifications."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

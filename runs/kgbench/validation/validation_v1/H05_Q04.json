@@ -1,0 +1,718 @@
+{
+ "question_id": "H05_Q04",
+ "generation_group": "H05",
+ "question": "What has been measured about how often published computational analyses reproduce, and how far do those measurements reach across research fields?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "AMBIGUOUS",
+ "decision_reason": "The gold answers only the 2018 ecology and epidemiology audit. The question's \"those measurements\" across research fields also fits the collection-wide reading, with separate rerun and reconstruction studies at different rates. Gold covers one reading only.",
+ "review_required": true,
+ "primary_evaluation_eligible": false,
+ "reading": {
+  "asks_for": "all_studies",
+  "interpretations": [
+   {
+    "scope": "Rerun audit of 60 articles from applied ecology and epidemiology (S4)",
+    "passage_ids": [
+     "P01",
+     "P10",
+     "P15"
+    ],
+    "answer_gist": "About half of headline values reproduced. Fully described methods reproduced at 83.3% versus 27.8% for partly described. Covers only ecology and epidemiology."
+   },
+   {
+    "scope": "Independent reconstruction of 80 articles from applied quantitative fields, 2019-2021 (S1)",
+    "passage_ids": [
+     "P14"
+    ],
+    "answer_gist": "A researcher rebuilding from text succeeded 25% to 70% across checklist score bands. Shared data raised success in every band. Covers applied quantitative fields broadly."
+   },
+   {
+    "scope": "Rerun of 15 archived pipelines in statistical, image and simulation fields under three declaration methods (S2)",
+    "passage_ids": [
+     "P09",
+     "P11"
+    ],
+    "answer_gist": "Reruns matched 90% with lock files, 70% with text versions, 40% with no versions. Covers statistical, image and simulation fields, not ecology or epidemiology.</br>"
+   }
+  ],
+  "materially_different_answers": true,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P02",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Defines reproducibility narrowly as rerunning authors' code; a failed rerun does not show the finding is wrong."
+  },
+  {
+   "passage_id": "P03",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same study; states the sample was drawn from both disciplines, without the thirty-per-discipline numbers."
+  },
+  {
+   "passage_id": "P04",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Same study; states sixty articles, thirty per discipline, from applied ecology and applied epidemiology."
+  },
+  {
+   "passage_id": "P05",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Reproduced means within 5% relative; all other outcomes, including scripts that failed to run, count as not reproduced."
+  },
+  {
+   "passage_id": "P07",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; the combined all-articles column gives a 50.0 rate for the sample."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study; states about half of headline values reproduced in the ecology and epidemiology sample."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Separate rerun study in statistical, image and simulation fields with different rates; answers the collection-wide reading."
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Same audit restated as covering ecology and epidemiology articles; gives no thirty-per-field count or 50.0% rate."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the design of the separate S2 pipeline study, not the S4 audit."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Implications about operating system and core count from the S2 lock-file study, not the S4 audit."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_reading",
+   "point": null,
+   "reason": "Separate study of eighty applied quantitative articles, reconstructing headline values from text; answers the collection-wide reading."
+  },
+  {
+   "passage_id": "P15",
+   "label": "supports_point_jointly",
+   "point": "AP2",
+   "reason": "Restates the same 2018 audit with its title naming both disciplines; gives no sample count or 50.0% rate."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Sampling and coding for the separate S1 reconstruction checklist study."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Interpretation of the S1 checklist study's reconstruction results, not the S4 reruns."
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 3
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 1277,
+   "end": 2072,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 2614,
+   "end": 3180,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 3196,
+   "end": 3515,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 4852,
+   "end": 5184,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 5607,
+   "end": 5957,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 2
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperA",
+   "start": 7556,
+   "end": 7798,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 9
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperA",
+   "start": 12259,
+   "end": 13002,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperB",
+   "start": 97,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperB",
+   "start": 1277,
+   "end": 1973,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 8
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperB",
+   "start": 2996,
+   "end": 3417,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperB",
+   "start": 10994,
+   "end": 11418,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperB",
+   "start": 12835,
+   "end": 12924,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 5
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P16": {
+   "paper": "H05_PaperC",
+   "start": 4298,
+   "end": 5007,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P17": {
+   "paper": "H05_PaperC",
+   "start": 10343,
+   "end": 11179,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P18": {
+   "paper": "H05_PaperC",
+   "start": 14157,
+   "end": 14245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 6
+   }
+  },
+  "P19": {
+   "paper": "H06_PaperB",
+   "start": 1211,
+   "end": 2062,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P20": {
+   "paper": "H06_PaperB",
+   "start": 13736,
+   "end": 14478,
+   "group": "H06",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H05_PaperB": "S2",
+  "H06_PaperB": "S3",
+  "H05_PaperA": "S4"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P05",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "all_studies",
+     "interpretations": [
+      {
+       "scope": "Rerun audit of 60 articles from applied ecology and epidemiology (S4)",
+       "passage_ids": [
+        "P01",
+        "P10",
+        "P15"
+       ],
+       "answer_gist": "About half of headline values reproduced. Fully described methods reproduced at 83.3% versus 27.8% for partly described. Covers only ecology and epidemiology."
+      },
+      {
+       "scope": "Independent reconstruction of 80 articles from applied quantitative fields, 2019-2021 (S1)",
+       "passage_ids": [
+        "P14"
+       ],
+       "answer_gist": "A researcher rebuilding from text succeeded 25% to 70% across checklist score bands. Shared data raised success in every band. Covers applied quantitative fields broadly."
+      },
+      {
+       "scope": "Rerun of 15 archived pipelines in statistical, image and simulation fields under three declaration methods (S2)",
+       "passage_ids": [
+        "P09",
+        "P11"
+       ],
+       "answer_gist": "Reruns matched 90% with lock files, 70% with text versions, 40% with no versions. Covers statistical, image and simulation fields, not ecology or epidemiology.</br>"
+      }
+     ],
+     "materially_different_answers": true,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Defines reproducibility narrowly as rerunning authors' code; a failed rerun does not show the finding is wrong. Gold omits this."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study; states the sample was drawn from both disciplines, though without the thirty-per-discipline numbers."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study; states sixty articles, thirty per discipline, from applied ecology and epidemiology."
+      },
+      {
+       "passage_id": "P05",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Reproduced means within 5% relative; all other outcomes, including scripts that failed to run, count as not reproduced. Gold omits this."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; the combined all-articles column gives a 50.0 rate for the sample."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; states about half of headline values reproduced in the ecology and epidemiology sample, and limits findings to the sample and protocol."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Separate rerun study of fifteen archived pipelines across statistical, image and simulation fields, with different rates; answers the broader reading of the question."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Restates the 2018 audit as covering applied ecology and epidemiology articles; it does not state the 50.0% rate."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the design of the separate S2 pipeline study, not the S4 audit."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Implications about operating system and core count from the S2 lock-file study, not the S4 audit."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Separate study of eighty applied quantitative articles, measuring reconstruction from text across applied quantitative fields, not reruns in ecology and epidemiology."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the 2018 audit; its title names ecology and epidemiology, but the passage gives no sample count or 50.0% rate."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Coding and sampling for the separate S1 reconstruction checklist study."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Interpretation of the S1 checklist study's reconstruction results, not the S4 reruns."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "AMBIGUOUS",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "Rerunning the authors' own code on their own data reproduced about half of the headline values in our sample of applied ecology and epidemiology articles."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P07",
+         "quote": "combined sample | 83.3 | 27.8 | 50.0"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P04",
+         "quote": "Sixty articles were drawn at random, thirty per discipline, from eligible lists of applied ecology and applied epidemiology articles."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold correctly answers the single 2018 ecology and epidemiology audit (50%, two fields). But \"those measurements\" across fields also fits a collection-wide reading: separate rerun (40–90%, statistical/image/simulation) and reconstruction (25–70%) studies. Gold covers only one."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is AMBIGUOUS"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P02",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Defines reproducibility narrowly as rerunning authors' code; a failed rerun does not show the finding is wrong."
+      },
+      {
+       "passage_id": "P03",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same study; states the sample was drawn from both disciplines, without the thirty-per-discipline numbers."
+      },
+      {
+       "passage_id": "P04",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Same study; states sixty articles, thirty per discipline, from applied ecology and applied epidemiology."
+      },
+      {
+       "passage_id": "P05",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Reproduced means within 5% relative; all other outcomes, including scripts that failed to run, count as not reproduced."
+      },
+      {
+       "passage_id": "P07",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; the combined all-articles column gives a 50.0 rate for the sample."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study; states about half of headline values reproduced in the ecology and epidemiology sample."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Separate rerun study in statistical, image and simulation fields with different rates; answers the collection-wide reading."
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Same audit restated as covering ecology and epidemiology articles; gives no thirty-per-field count or 50.0% rate."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the design of the separate S2 pipeline study, not the S4 audit."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Implications about operating system and core count from the S2 lock-file study, not the S4 audit."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Separate study of eighty applied quantitative articles, reconstructing headline values from text; answers the collection-wide reading."
+      },
+      {
+       "passage_id": "P15",
+       "label": "supports_point_jointly",
+       "point": "AP2",
+       "reason": "Restates the same 2018 audit with its title naming both disciplines; gives no sample count or 50.0% rate."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Sampling and coding for the separate S1 reconstruction checklist study."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Interpretation of the S1 checklist study's reconstruction results, not the S4 reruns."
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "AMBIGUOUS",
+     "new_evidence": [],
+     "revisions": [],
+     "decision_reason": "The gold answers only the 2018 ecology and epidemiology audit. The question's \"those measurements\" across research fields also fits the collection-wide reading, with separate rerun and reconstruction studies at different rates. Gold covers one reading only."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

@@ -1,0 +1,502 @@
+{
+ "question_id": "H09_Q28",
+ "generation_group": "H09",
+ "question": "Could default settings in publishing tools, rather than deliberate operator decisions, account for low rates of machine-readable opt-outs among small sites, and what would test that?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: it says defaults are an untested hypothesis, testable by changing defaults. Two new audit passages say the audit cannot show why small sites publish fewer opt-outs, supporting that qualification. The rest concern the interview study's crawler-identity account.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Whether publishing-tool defaults could explain low small-site opt-out rates, and what would test this, per the audit and the interview-study discussions",
+    "passage_ids": [
+     "P15",
+     "P18",
+     "P02"
+    ],
+    "answer_gist": "Yes, it is a plausible untested hypothesis. Tests would check tool settings and operator knowledge, or whether changing publishing defaults alters opt-out rates. No study tests it yet."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Concerns the framework's default for reading silence, not publishing-tool defaults that produce low opt-out rates."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Interview study on operators' crawler identification; does not address publishing-tool defaults."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the interview study's aims on how operators learn crawler names; not about tool defaults."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Interview study's crawler-identification inference; a different explanation from publishing defaults."
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Proposes dashboard crawler-name defaults for the interview study's hypothesis, not publishing defaults for silence."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the interview study on crawler identity; does not address publishing-tool defaults."
+  },
+  {
+   "passage_id": "P08",
+   "label": "supports_point",
+   "point": "QL1",
+   "reason": "States the audit cannot show why small sites publish fewer opt-outs and sets the defaults explanation beside the interview account."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P10",
+   "label": "supports_point",
+   "point": "QL1",
+   "reason": "States the results do not settle the reasons behind the pattern, consistent with the default explanation remaining untested."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Summarises the earlier interview study's crawler-identity account; not about publishing-tool defaults."
+  },
+  {
+   "passage_id": "P12",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 3788,
+   "end": 4388,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperA",
+   "start": 8444,
+   "end": 9530,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 9
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperB",
+   "start": 76,
+   "end": 1267,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperB",
+   "start": 1975,
+   "end": 2653,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperB",
+   "start": 8234,
+   "end": 8842,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperB",
+   "start": 8843,
+   "end": 9570,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 6
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperB",
+   "start": 11269,
+   "end": 12057,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperC",
+   "start": 106,
+   "end": 990,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperC",
+   "start": 1577,
+   "end": 1888,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperC",
+   "start": 1889,
+   "end": 2276,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperC",
+   "start": 3245,
+   "end": 4093,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 8
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperC",
+   "start": 4577,
+   "end": 5114,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperC",
+   "start": 6124,
+   "end": 6454,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 3
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 8038,
+   "end": 8585,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 8586,
+   "end": 9250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 9251,
+   "end": 9678,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P18": {
+   "paper": "H09_PaperC",
+   "start": 9697,
+   "end": 10204,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P02",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "QL1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperC",
+     "start": 733,
+     "end": 794,
+     "quote": "The audit cannot show why small sites publish fewer opt-outs.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H09_PaperC",
+     "start": 2226,
+     "end": 2276,
+     "quote": "They do not settle the reasons behind the pattern.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes never mention default settings as the hypothesis, and never say it is consistent with the table's pattern.",
+   "accepted_by_check": false
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Whether publishing-tool defaults could explain low small-site opt-out rates, and what would test this, per the audit and the interview-study discussions",
+       "passage_ids": [
+        "P15",
+        "P18",
+        "P02"
+       ],
+       "answer_gist": "Yes, it is a plausible untested hypothesis. Tests would check tool settings and operator knowledge, or whether changing publishing defaults alters opt-out rates. No study tests it yet."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Concerns the framework's default for reading silence, not publishing-tool defaults that produce low opt-out rates."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Interview study on operators' crawler identification; does not address publishing-tool defaults."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the interview study's aims on how operators learn crawler names; not about tool defaults."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Interview study's crawler-identification inference; a different explanation from publishing defaults."
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Proposes dashboard crawler-name defaults for the interview study's hypothesis, not publishing defaults for silence."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the interview study on crawler identity; does not address publishing-tool defaults."
+      },
+      {
+       "passage_id": "P08",
+       "label": "supports_point",
+       "point": "QL1",
+       "reason": "States the audit cannot show why small sites publish fewer opt-outs and sets the defaults explanation beside the interview account."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P10",
+       "label": "supports_point",
+       "point": "QL1",
+       "reason": "States the results do not settle the reasons behind the pattern, consistent with the default explanation remaining untested."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Summarises the earlier interview study's crawler-identity account; not about publishing-tool defaults."
+      },
+      {
+       "passage_id": "P12",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "QL1",
+       "items": [
+        {
+         "passage_id": "P08",
+         "quote": "The audit cannot show why small sites publish fewer opt-outs."
+        },
+        {
+         "passage_id": "P10",
+         "quote": "They do not settle the reasons behind the pattern."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: it says defaults are an untested hypothesis, testable by changing defaults. Two new audit passages say the audit cannot show why small sites publish fewer opt-outs, supporting that qualification. The rest concern the interview study's crawler-identity account."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

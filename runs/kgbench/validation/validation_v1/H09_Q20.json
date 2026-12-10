@@ -1,0 +1,496 @@
+{
+ "question_id": "H09_Q20",
+ "generation_group": "H09",
+ "question": "How does the rate of machine-readable (crawler-parseable) opt-outs compare between small and large sites across English-language, other European-language and non-Latin-script groups?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct. Two new S3 passages restate that small sites publish machine-readable opt-outs less often in every language group (AP1). No new passage gives the 26/22-point gaps, so AP2 rests on the existing evidence. The audit's limits are noted but do not change the answer.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "The audit of 900 public sites (S3, 'Who Is Left Out by Opt-Out'), comparing small and large sites within each language group",
+    "passage_ids": [
+     "P03",
+     "P10",
+     "P11",
+     "P12"
+    ],
+    "answer_gist": "Small sites published machine-readable opt-outs less often than large sites in every group: English 22% vs 48% (26-point gap), other European 14% vs 40% (26 points), non-Latin-script 9% vs 31% (22 points)."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses limits of a different study (S1 blanket refusals), not the S3 audit's size and language gap."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes a different interview study (S2) about how operators learn crawler identities."
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P05",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier interview study (S2), not the audit's measured rates."
+  },
+  {
+   "passage_id": "P08",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Gives the audit's size threshold (10,000 monthly visitors) and the public-file definition of machine-readable opt-out, which the gold leaves out."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "States that the small-sites row is lowest and the large-sites row highest in every context of Table 2."
+  },
+  {
+   "passage_id": "P13",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P14",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "States the audit cannot show whether operators could name crawlers, so the cause of the gap is not established."
+  },
+  {
+   "passage_id": "P15",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Limits the shares to public machine-readable opt-outs and notes possible misclassification of site size."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Concludes that small sites published machine-readable opt-outs less often than large sites in each language group."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H09_PaperA",
+   "start": 9531,
+   "end": 10220,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P02": {
+   "paper": "H09_PaperB",
+   "start": 1975,
+   "end": 2653,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P03": {
+   "paper": "H09_PaperC",
+   "start": 106,
+   "end": 990,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P04": {
+   "paper": "H09_PaperC",
+   "start": 1577,
+   "end": 1888,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P05": {
+   "paper": "H09_PaperC",
+   "start": 1889,
+   "end": 2276,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 7
+   }
+  },
+  "P06": {
+   "paper": "H09_PaperC",
+   "start": 3245,
+   "end": 4093,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P07": {
+   "paper": "H09_PaperC",
+   "start": 4108,
+   "end": 4576,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P08": {
+   "paper": "H09_PaperC",
+   "start": 4577,
+   "end": 5114,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 9
+   }
+  },
+  "P09": {
+   "paper": "H09_PaperC",
+   "start": 5717,
+   "end": 6108,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P10": {
+   "paper": "H09_PaperC",
+   "start": 6124,
+   "end": 6454,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P11": {
+   "paper": "H09_PaperC",
+   "start": 6528,
+   "end": 6728,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P12": {
+   "paper": "H09_PaperC",
+   "start": 6729,
+   "end": 7281,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 5
+   }
+  },
+  "P13": {
+   "paper": "H09_PaperC",
+   "start": 7282,
+   "end": 7447,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P14": {
+   "paper": "H09_PaperC",
+   "start": 7466,
+   "end": 8037,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H09_PaperC",
+   "start": 8586,
+   "end": 9250,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P16": {
+   "paper": "H09_PaperC",
+   "start": 9251,
+   "end": 9678,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H09_PaperC",
+   "start": 9697,
+   "end": 10204,
+   "group": "H09",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  }
+ },
+ "study_labels": {
+  "H09_PaperA": "S1",
+  "H09_PaperB": "S2",
+  "H09_PaperC": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperC",
+     "start": 9825,
+     "end": 9952,
+     "quote": "Small sites published machine-readable opt-outs less often than large sites in each language group, which supports the pattern.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H09_PaperC",
+     "start": 6778,
+     "end": 6886,
+     "quote": "The small-sites row is the lowest of the three rows in each context, and the large-sites row is the highest.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "The audit of 900 public sites (S3, 'Who Is Left Out by Opt-Out'), comparing small and large sites within each language group",
+       "passage_ids": [
+        "P03",
+        "P10",
+        "P11",
+        "P12"
+       ],
+       "answer_gist": "Small sites published machine-readable opt-outs less often than large sites in every group: English 22% vs 48% (26-point gap), other European 14% vs 40% (26 points), non-Latin-script 9% vs 31% (22 points)."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses limits of a different study (S1 blanket refusals), not the S3 audit's size and language gap."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes a different interview study (S2) about how operators learn crawler identities."
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P05",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier interview study (S2), not the audit's measured rates."
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Gives the audit's size threshold (10,000 monthly visitors) and the public-file definition of machine-readable opt-out, which the gold leaves out."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "States that the small-sites row is lowest and the large-sites row highest in every context of Table 2."
+      },
+      {
+       "passage_id": "P13",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P14",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "States the audit cannot show whether operators could name crawlers, so the cause of the gap is not established."
+      },
+      {
+       "passage_id": "P15",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Limits the shares to public machine-readable opt-outs and notes possible misclassification of site size."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Concludes that small sites published machine-readable opt-outs less often than large sites in each language group."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P17",
+         "quote": "Small sites published machine-readable opt-outs less often than large sites in each language group, which supports the pattern."
+        }
+       ]
+      },
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "The small-sites row is the lowest of the three rows in each context, and the large-sites row is the highest."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct. Two new S3 passages restate that small sites publish machine-readable opt-outs less often in every language group (AP1). No new passage gives the 26/22-point gaps, so AP2 rests on the existing evidence. The audit's limits are noted but do not change the answer."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

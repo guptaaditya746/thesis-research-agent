@@ -1,0 +1,598 @@
+{
+ "question_id": "H05_Q03",
+ "generation_group": "H05",
+ "question": "When a published computational result is rerun to test reproducibility, why might a single headline value be used as the test target, and what does that choice assume about the rest of the computational chain?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct: the headline value is taken as the central computational claim, so matching it tests the chain. P02 jointly supports this by stating the test examines the computation. P08 adds a drift caveat, but the gold's unjustified list already covers the main overreach.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Why reproducibility reruns target one headline value, and what that assumes about the rest of the computation (concept, as framed in the S5 reruns study)",
+    "passage_ids": [
+     "P05",
+     "P02",
+     "P08"
+    ],
+    "answer_gist": "The headline value is the article's central computational claim, so recovering it tests the whole chain. This assumes that data, code, parameters and processing jointly determine it, though failures may reflect software drift rather than omitted settings."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Says the test examines the computation with data and code fixed; the central-claim status comes from G1."
+  },
+  {
+   "passage_id": "P03",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P04",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P06",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P07",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "Shows headline values can depend on unstated seeds or settings, so a match does not localise the chain's completeness."
+  },
+  {
+   "passage_id": "P08",
+   "label": "adds_qualification",
+   "point": null,
+   "reason": "A mismatch may reflect software drift rather than chain gaps; the design cannot separate the two."
+  },
+  {
+   "passage_id": "P09",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (S1 reporting checklist and independent reconstruction), not the rerun audit the question concerns."
+  },
+  {
+   "passage_id": "P10",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Summarises the 2018 rerun study from a different paper; it does not state the central-claim assumption."
+  },
+  {
+   "passage_id": "P11",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Checklist study's own research question; a different study and design from the rerun audit."
+  },
+  {
+   "passage_id": "P12",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Methods of the checklist reconstruction study, a different experiment from the reruns."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reasoning about the checklist study's reconstruction results, not the rerun study's headline-value test."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Limitations of the checklist reconstruction study, a different experiment."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Bibliographic reference to the rerun study; carries no substantive claim."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P17",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P18",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P19",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P20",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H05_PaperA",
+   "start": 94,
+   "end": 1256,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H05_PaperA",
+   "start": 1277,
+   "end": 2072,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 2
+   }
+  },
+  "P03": {
+   "paper": "H05_PaperA",
+   "start": 2614,
+   "end": 3180,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 3
+   }
+  },
+  "P04": {
+   "paper": "H05_PaperA",
+   "start": 3583,
+   "end": 4113,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 10
+   }
+  },
+  "P05": {
+   "paper": "H05_PaperA",
+   "start": 4852,
+   "end": 5184,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 1
+   }
+  },
+  "P06": {
+   "paper": "H05_PaperA",
+   "start": 5607,
+   "end": 5957,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4
+   }
+  },
+  "P07": {
+   "paper": "H05_PaperA",
+   "start": 8394,
+   "end": 9105,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 6
+   }
+  },
+  "P08": {
+   "paper": "H05_PaperA",
+   "start": 9613,
+   "end": 10315,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P09": {
+   "paper": "H05_PaperC",
+   "start": 93,
+   "end": 1204,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P10": {
+   "paper": "H05_PaperC",
+   "start": 1225,
+   "end": 2245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P11": {
+   "paper": "H05_PaperC",
+   "start": 3075,
+   "end": 3680,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P12": {
+   "paper": "H05_PaperC",
+   "start": 6363,
+   "end": 6828,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 4
+   }
+  },
+  "P13": {
+   "paper": "H05_PaperC",
+   "start": 10343,
+   "end": 11179,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P14": {
+   "paper": "H05_PaperC",
+   "start": 11963,
+   "end": 12634,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P15": {
+   "paper": "H05_PaperC",
+   "start": 14157,
+   "end": 14245,
+   "group": "H05",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P16": {
+   "paper": "H07_PaperA",
+   "start": 7148,
+   "end": 7500,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 8
+   }
+  },
+  "P17": {
+   "paper": "H07_PaperB",
+   "start": 4167,
+   "end": 4645,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6
+   }
+  },
+  "P18": {
+   "paper": "H07_PaperB",
+   "start": 12860,
+   "end": 13145,
+   "group": "H07",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10
+   }
+  },
+  "P19": {
+   "paper": "H08_PaperB",
+   "start": 3727,
+   "end": 4258,
+   "group": "H08",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P20": {
+   "paper": "H09_PaperA",
+   "start": 3788,
+   "end": 4388,
+   "group": "H09",
+   "other_group": true,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H05_PaperC": "S1",
+  "H09_PaperA": "S2",
+  "H08_PaperB": "S3",
+  "H07_PaperB": "S4",
+  "H05_PaperA": "S5",
+  "H07_PaperA": "S6"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P05",
+  "P06",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P15",
+  "P17",
+  "P18",
+  "P19",
+  "P20"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "gold_evidence": "H05:E014",
+     "paper": "H05_PaperA",
+     "start": 4853,
+     "end": 4989,
+     "quote": "We take the headline value to be the article's central computational claim, so reproducing it is a fair test of the computational chain.",
+     "other_group": false,
+     "candidate_sources": [
+      "gold"
+     ]
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 1598,
+     "end": 1662,
+     "quote": "The test keeps data and code fixed and examines the computation.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Why reproducibility reruns target one headline value, and what that assumes about the rest of the computation (concept, as framed in the S5 reruns study)",
+       "passage_ids": [
+        "P05",
+        "P02",
+        "P08"
+       ],
+       "answer_gist": "The headline value is the article's central computational claim, so recovering it tests the whole chain. This assumes that data, code, parameters and processing jointly determine it, though failures may reflect software drift rather than omitted settings."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Says the test examines the computation with data and code fixed; the central-claim status comes from G1."
+      },
+      {
+       "passage_id": "P03",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P04",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P06",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P07",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "Shows headline values can depend on unstated seeds or settings, so a match does not localise the chain's completeness."
+      },
+      {
+       "passage_id": "P08",
+       "label": "adds_qualification",
+       "point": null,
+       "reason": "A mismatch may reflect software drift rather than chain gaps; the design cannot separate the two."
+      },
+      {
+       "passage_id": "P09",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (S1 reporting checklist and independent reconstruction), not the rerun audit the question concerns."
+      },
+      {
+       "passage_id": "P10",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Summarises the 2018 rerun study from a different paper; it does not state the central-claim assumption."
+      },
+      {
+       "passage_id": "P11",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Checklist study's own research question; a different study and design from the rerun audit."
+      },
+      {
+       "passage_id": "P12",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Methods of the checklist reconstruction study, a different experiment from the reruns."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reasoning about the checklist study's reconstruction results, not the rerun study's headline-value test."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Limitations of the checklist reconstruction study, a different experiment."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Bibliographic reference to the rerun study; carries no substantive claim."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P17",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P18",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P19",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P20",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "G1",
+         "quote": ""
+        },
+        {
+         "passage_id": "P02",
+         "quote": "The test keeps data and code fixed and examines the computation."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct: the headline value is taken as the central computational claim, so matching it tests the chain. P02 jointly supports this by stating the test examines the computation. P08 adds a drift caveat, but the gold's unjustified list already covers the main overreach."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

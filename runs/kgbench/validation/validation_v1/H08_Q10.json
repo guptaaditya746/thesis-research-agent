@@ -1,0 +1,478 @@
+{
+ "question_id": "H08_Q10",
+ "generation_group": "H08",
+ "question": "How can inspiration value be rated for a search result so that it is judged apart from factual relevance?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The gold is correct and matches the Judging Inspiration protocol. The protocol table (P05) and abstract (P01) restate the separate pass, question and 0 to 3 scale, so they add support. Other passages are from a different study or off topic.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "general",
+  "interpretations": [
+   {
+    "scope": "Rating method for inspiration value in the two-pass protocol proposed in the Judging Inspiration study",
+    "passage_ids": [
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P08"
+    ],
+    "answer_gist": "Rate it in a separate pass, one week after the factual pass, on a 0–3 scale asking whether the result would change how the rater approaches the query. Rating 2 or 3, agreed by two of three raters, counts as inspiring."
+   }
+  ],
+  "materially_different_answers": false,
+  "candidates_sufficient": true,
+  "uncertain": false
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same study's abstract: proposes separate inspiration judgment and notes a result can score low on factual measure."
+  },
+  {
+   "passage_id": "P02",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Gives the rationale that a result can score low on factual relevance yet shift thinking; needs the gold's separate-pass statement."
+  },
+  {
+   "passage_id": "P05",
+   "label": "supports_point",
+   "point": "AP2",
+   "reason": "Protocol table gives the inspiration pass question and the 0 to 3 scale for the same study."
+  },
+  {
+   "passage_id": "P09",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  },
+  {
+   "passage_id": "P11",
+   "label": "supports_point_jointly",
+   "point": "AP1",
+   "reason": "Discussion says the two-pass protocol was designed to reveal the split that a single judgment would miss."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Conclusion restates that inspiration value can be judged in a pass separate from factual relevance."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Different study (logged sessions) on inspiration in clicks; not the rating method."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Reports the earlier study's engine percentages, not its rating method."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Discusses whether lab scores predict user engagement in a different study; not the rating method."
+  },
+  {
+   "passage_id": "P16",
+   "label": "irrelevant",
+   "point": null,
+   "reason": ""
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H08_PaperB",
+   "start": 81,
+   "end": 1111,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 4
+   }
+  },
+  "P02": {
+   "paper": "H08_PaperB",
+   "start": 1132,
+   "end": 1750,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 6
+   }
+  },
+  "P03": {
+   "paper": "H08_PaperB",
+   "start": 2303,
+   "end": 2864,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 7
+   }
+  },
+  "P04": {
+   "paper": "H08_PaperB",
+   "start": 3727,
+   "end": 4258,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 5
+   }
+  },
+  "P05": {
+   "paper": "H08_PaperB",
+   "start": 5301,
+   "end": 5588,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8,
+    "gold_aware": 3
+   }
+  },
+  "P06": {
+   "paper": "H08_PaperB",
+   "start": 5589,
+   "end": 6022,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 9,
+    "gold_aware": 1
+   }
+  },
+  "P07": {
+   "paper": "H08_PaperB",
+   "start": 6023,
+   "end": 6517,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 2
+   }
+  },
+  "P08": {
+   "paper": "H08_PaperB",
+   "start": 6518,
+   "end": 6879,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 8
+   }
+  },
+  "P09": {
+   "paper": "H08_PaperB",
+   "start": 8170,
+   "end": 8875,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P10": {
+   "paper": "H08_PaperB",
+   "start": 8876,
+   "end": 9230,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P11": {
+   "paper": "H08_PaperB",
+   "start": 9860,
+   "end": 10272,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 10
+   }
+  },
+  "P12": {
+   "paper": "H08_PaperB",
+   "start": 13309,
+   "end": 13952,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P13": {
+   "paper": "H08_PaperC",
+   "start": 1060,
+   "end": 1569,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P14": {
+   "paper": "H08_PaperC",
+   "start": 3279,
+   "end": 3949,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P15": {
+   "paper": "H08_PaperC",
+   "start": 10672,
+   "end": 11307,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P16": {
+   "paper": "H08_PaperC",
+   "start": 12343,
+   "end": 12417,
+   "group": "H08",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 1
+   }
+  }
+ },
+ "study_labels": {
+  "H08_PaperC": "S1",
+  "H08_PaperB": "S2"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H08_PaperB",
+     "start": 150,
+     "end": 246,
+     "quote": "A result that would change how a person approaches a problem can still score low on that measure",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H08_PaperB",
+     "start": 323,
+     "end": 479,
+     "quote": "This paper asks whether inspiration value, meaning a result's effect on how the rater approaches the query, can be judged separately from factual relevance.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quotes only pose whether inspiration can be judged separately; they do not state a separate pass was used or that results score high on factual relevance while low on inspiration.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H08_PaperB",
+     "start": 5426,
+     "end": 5506,
+     "quote": "Inspiration pass | Would this result change how you approach the query? | 0 to 3",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "general",
+     "interpretations": [
+      {
+       "scope": "Rating method for inspiration value in the two-pass protocol proposed in the Judging Inspiration study",
+       "passage_ids": [
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08"
+       ],
+       "answer_gist": "Rate it in a separate pass, one week after the factual pass, on a 0–3 scale asking whether the result would change how the rater approaches the query. Rating 2 or 3, agreed by two of three raters, counts as inspiring."
+      }
+     ],
+     "materially_different_answers": false,
+     "candidates_sufficient": true,
+     "uncertain": false
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same study's abstract: proposes separate inspiration judgment and notes a result can score low on factual measure."
+      },
+      {
+       "passage_id": "P02",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Gives the rationale that a result can score low on factual relevance yet shift thinking; needs the gold's separate-pass statement."
+      },
+      {
+       "passage_id": "P05",
+       "label": "supports_point",
+       "point": "AP2",
+       "reason": "Protocol table gives the inspiration pass question and the 0 to 3 scale for the same study."
+      },
+      {
+       "passage_id": "P09",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      },
+      {
+       "passage_id": "P11",
+       "label": "supports_point_jointly",
+       "point": "AP1",
+       "reason": "Discussion says the two-pass protocol was designed to reveal the split that a single judgment would miss."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Conclusion restates that inspiration value can be judged in a pass separate from factual relevance."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Different study (logged sessions) on inspiration in clicks; not the rating method."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Reports the earlier study's engine percentages, not its rating method."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Discusses whether lab scores predict user engagement in a different study; not the rating method."
+      },
+      {
+       "passage_id": "P16",
+       "label": "irrelevant",
+       "point": null,
+       "reason": ""
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P01",
+         "quote": "A result that would change how a person approaches a problem can still score low on that measure"
+        },
+        {
+         "passage_id": "P01",
+         "quote": "This paper asks whether inspiration value, meaning a result's effect on how the rater approaches the query, can be judged separately from factual relevance."
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P05",
+         "quote": "Inspiration pass | Would this result change how you approach the query? | 0 to 3"
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The gold is correct and matches the Judging Inspiration protocol. The protocol table (P05) and abstract (P01) restate the separate pass, question and 0 to 3 scale, so they add support. Other passages are from a different study or off topic."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}

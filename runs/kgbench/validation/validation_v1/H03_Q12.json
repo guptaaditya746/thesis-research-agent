@@ -1,0 +1,785 @@
+{
+ "question_id": "H03_Q12",
+ "generation_group": "H03",
+ "question": "How does a verifier trained on part-of-speech-masked text compare with a character-trigram verifier, when both use the same learning method and training pairs, on mixed-topic and topic-matched pairs?",
+ "question_text_unchanged": true,
+ "validation_version": "kgval-v1",
+ "model": "claude-haiku-5-5",
+ "decision": "EXTEND_EVIDENCE",
+ "decision_reason": "The question's terms \"mixed-topic\" and \"topic-matched\" match the forum masking study (S2), so the wording points to it and the gold is correct. The letters study uses different data and figures. Same-study passages restate the gold points, so evidence is extended.",
+ "review_required": true,
+ "primary_evaluation_eligible": true,
+ "reading": {
+  "asks_for": "one_study",
+  "interpretations": [
+   {
+    "scope": "Forum corpus comparison in the masking study (S2): topic-masked verifier vs character-trigram verifier, same learner and training pairs.",
+    "passage_ids": [
+     "P06",
+     "P08",
+     "P09",
+     "P10"
+    ],
+    "answer_gist": "Masked verifier is less accurate on mixed-topic pairs (86.0 vs 91.0, -5.0) but more accurate on topic-matched pairs (79.5 vs 62.5, +17.0), losing far less under topic matching."
+   },
+   {
+    "scope": "Municipal letters corpus in the validation study (S1): topic-masked verifier vs character-trigram verifier, same learner and training pairs.",
+    "passage_ids": [
+     "P14",
+     "P15",
+     "P16",
+     "P17"
+    ],
+    "answer_gist": "Masked verifier is less accurate on mixed-subject pairs (85.5 vs 88.0, -2.5) but more accurate on subject-matched pairs (80.0 vs 70.0, +10.0), with a smaller drop under matching."
+   }
+  ],
+  "materially_different_answers": true,
+  "candidates_sufficient": true,
+  "uncertain": true
+ },
+ "labels": [
+  {
+   "passage_id": "P01",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Earlier 2017 study's abstract on a function-word verifier; not the topic-masked verifier."
+  },
+  {
+   "passage_id": "P02",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method of the earlier 2017 study's character-trigram and function-word verifiers."
+  },
+  {
+   "passage_id": "P03",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Earlier 2017 study's table; its function-word row is not the masked verifier."
+  },
+  {
+   "passage_id": "P04",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Results of the earlier 2017 study comparing character-trigram and function-word verifiers."
+  },
+  {
+   "passage_id": "P05",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Conclusion of the earlier 2017 study; no masked verifier involved."
+  },
+  {
+   "passage_id": "P06",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same forum study states the reversal: less accurate on mixed pairs, more accurate than baseline on topic-matched pairs."
+  },
+  {
+   "passage_id": "P07",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Describes the earlier 2017 study's findings, not this paper's masked verifier results."
+  },
+  {
+   "passage_id": "P09",
+   "label": "supports_point",
+   "point": "AP1",
+   "reason": "Same-study table gives both mixed (86.0 vs 91.0) and matched (79.5 vs 62.5) figures."
+  },
+  {
+   "passage_id": "P12",
+   "label": "supports_point",
+   "point": "AP3",
+   "reason": "Same forum study's conclusion gives the reversal on mixed and topic-matched pairs."
+  },
+  {
+   "passage_id": "P13",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Restates the earlier 2017 study's character-trigram numbers and introduces the letters study."
+  },
+  {
+   "passage_id": "P14",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Method of the letters-corpus study, a different dataset from the forum study the wording names."
+  },
+  {
+   "passage_id": "P15",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Design of the letters-corpus comparison with 300-pair sets; different data."
+  },
+  {
+   "passage_id": "P16",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Letters-corpus accuracies (85.5, 80.0 vs 88.0, 70.0) come from a different dataset."
+  },
+  {
+   "passage_id": "P17",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Letters-corpus table with different accuracies and gaps; different dataset."
+  },
+  {
+   "passage_id": "P18",
+   "label": "other_scope",
+   "point": null,
+   "reason": "Letters-corpus interpretation; uses subject terminology and different numbers from the forum study."
+  }
+ ],
+ "passages": {
+  "P01": {
+   "paper": "H03_PaperA",
+   "start": 65,
+   "end": 985,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 5,
+    "gold_aware": 9
+   }
+  },
+  "P02": {
+   "paper": "H03_PaperA",
+   "start": 2922,
+   "end": 3445,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 4
+   }
+  },
+  "P03": {
+   "paper": "H03_PaperA",
+   "start": 4326,
+   "end": 4555,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 4,
+    "gold_aware": 4
+   }
+  },
+  "P04": {
+   "paper": "H03_PaperA",
+   "start": 4556,
+   "end": 5220,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 7,
+    "gold_aware": 3
+   }
+  },
+  "P05": {
+   "paper": "H03_PaperA",
+   "start": 8180,
+   "end": 8870,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 6
+   }
+  },
+  "P06": {
+   "paper": "H03_PaperB",
+   "start": 79,
+   "end": 1173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 8
+   }
+  },
+  "P07": {
+   "paper": "H03_PaperB",
+   "start": 1580,
+   "end": 2216,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 3
+   }
+  },
+  "P08": {
+   "paper": "H03_PaperB",
+   "start": 5732,
+   "end": 6421,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "system_cited": 1
+   }
+  },
+  "P09": {
+   "paper": "H03_PaperB",
+   "start": 6804,
+   "end": 7033,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 1,
+    "gold_aware": 2
+   }
+  },
+  "P10": {
+   "paper": "H03_PaperB",
+   "start": 7034,
+   "end": 7661,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 2,
+    "gold_aware": 1
+   }
+  },
+  "P11": {
+   "paper": "H03_PaperB",
+   "start": 7662,
+   "end": 8191,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": true,
+   "ranks": {
+    "blind": 10,
+    "gold_aware": 10
+   }
+  },
+  "P12": {
+   "paper": "H03_PaperB",
+   "start": 11257,
+   "end": 12173,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 2
+   }
+  },
+  "P13": {
+   "paper": "H03_PaperC",
+   "start": 1618,
+   "end": 2012,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 7
+   }
+  },
+  "P14": {
+   "paper": "H03_PaperC",
+   "start": 4455,
+   "end": 5056,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 9
+   }
+  },
+  "P15": {
+   "paper": "H03_PaperC",
+   "start": 5057,
+   "end": 5470,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "system_cited": 5
+   }
+  },
+  "P16": {
+   "paper": "H03_PaperC",
+   "start": 5483,
+   "end": 5739,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 6,
+    "gold_aware": 6
+   }
+  },
+  "P17": {
+   "paper": "H03_PaperC",
+   "start": 6394,
+   "end": 6663,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "blind": 3,
+    "gold_aware": 8
+   }
+  },
+  "P18": {
+   "paper": "H03_PaperC",
+   "start": 6664,
+   "end": 7202,
+   "group": "H03",
+   "other_group": false,
+   "in_gold": false,
+   "ranks": {
+    "gold_aware": 5
+   }
+  }
+ },
+ "study_labels": {
+  "H03_PaperC": "S1",
+  "H03_PaperB": "S2",
+  "H03_PaperA": "S3"
+ },
+ "shown_to_interpret": [
+  "P01",
+  "P02",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P07",
+  "P08",
+  "P09",
+  "P10",
+  "P11",
+  "P12",
+  "P14",
+  "P15",
+  "P16",
+  "P17"
+ ],
+ "proposed_evidence_sets": [
+  {
+   "point": "AP1",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 6926,
+     "end": 6978,
+     "quote": "| character-trigram verifier | 91.0 | – | 62.5 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 6979,
+     "end": 7033,
+     "quote": "| topic-masked verifier | 86.0 | -5.0 | 79.5 | +17.0 |",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  },
+  {
+   "point": "AP2",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 6926,
+     "end": 6978,
+     "quote": "| character-trigram verifier | 91.0 | – | 62.5 | – |",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 6979,
+     "end": 7033,
+     "quote": "| topic-masked verifier | 86.0 | -5.0 | 79.5 | +17.0 |",
+     "other_group": false,
+     "candidate_sources": [
+      "blind",
+      "gold_aware"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "Column labels confirming the topic-matched condition, and that both verifiers use the same learning method and training pairs.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 833,
+     "end": 1007,
+     "quote": "The masked verifier was less accurate on mixed-topic pairs, but it lost far less accuracy under topic matching and was more accurate than the baseline on topic-matched pairs.",
+     "other_group": false,
+     "candidate_sources": [
+      "blind"
+     ]
+    }
+   ],
+   "verify": "partial",
+   "verify_missing": "The quote never names the baseline as the character-trigram verifier, nor says both verifiers share the same learning method and training pairs.",
+   "accepted_by_check": false
+  },
+  {
+   "point": "AP3",
+   "evidence_set": [
+    {
+     "paper": "H03_PaperB",
+     "start": 11397,
+     "end": 11625,
+     "quote": "Compared with a character-trigram verifier on the same forum pairs, the masked verifier was less accurate on mixed-topic pairs, but its accuracy depended far less on topic overlap and it was more accurate on topic-matched pairs.",
+     "other_group": false,
+     "candidate_sources": [
+      "system_cited"
+     ]
+    }
+   ],
+   "verify": "full",
+   "verify_missing": "",
+   "accepted_by_check": true
+  }
+ ],
+ "proposed_revisions": [],
+ "attempts": {
+  "interpret": [
+   {
+    "output": {
+     "asks_for": "one_study",
+     "interpretations": [
+      {
+       "scope": "Forum corpus comparison in the masking study (S2): topic-masked verifier vs character-trigram verifier, same learner and training pairs.",
+       "passage_ids": [
+        "P06",
+        "P08",
+        "P09",
+        "P10"
+       ],
+       "answer_gist": "Masked verifier is less accurate on mixed-topic pairs (86.0 vs 91.0, -5.0) but more accurate on topic-matched pairs (79.5 vs 62.5, +17.0), losing far less under topic matching."
+      },
+      {
+       "scope": "Municipal letters corpus in the validation study (S1): topic-masked verifier vs character-trigram verifier, same learner and training pairs.",
+       "passage_ids": [
+        "P14",
+        "P15",
+        "P16",
+        "P17"
+       ],
+       "answer_gist": "Masked verifier is less accurate on mixed-subject pairs (85.5 vs 88.0, -2.5) but more accurate on subject-matched pairs (80.0 vs 70.0, +10.0), with a smaller drop under matching."
+      }
+     ],
+     "materially_different_answers": true,
+     "candidates_sufficient": true,
+     "uncertain": true
+    },
+    "fails": []
+   }
+  ],
+  "compare": [
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Earlier 2017 topic-leakage study on a function-word verifier; not the topic-masked verifier asked about."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method description of the earlier 2017 study's character-trigram and function-word verifiers."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Earlier 2017 study's table; its character-trigram numbers match, but it reports a function-word verifier, not the masked one."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results of the earlier 2017 study comparing character-trigram and function-word verifiers."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the earlier 2017 study on a function-word verifier; no masked verifier involved."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study states the reversal in words: less accurate on mixed pairs, more accurate than baseline on topic-matched pairs."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier 2017 study's findings, not this paper's masked verifier results."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same-study table gives 86.0 vs 91.0 on mixed pairs (AP1) and 79.5 vs 62.5 on topic-matched pairs (AP2)."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same study's conclusion: masked verifier less accurate on mixed pairs, more accurate on topic-matched pairs."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the earlier 2017 study's numbers and introduces the letters study; not the forum comparison."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Method of the letters-corpus validation study, a second reading with its own data."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Design of the letters-corpus comparison with 300-pair sets; a different study and data."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Letters-corpus numbers (85.5, 80.0 vs 88.0, 70.0) differ from the forum study's figures."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Letters-corpus table with different accuracies and gaps from the forum study."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_reading",
+       "point": null,
+       "reason": "Letters-corpus interpretation; same qualitative reversal but different numbers and gap sizes."
+      }
+     ],
+     "decision": "AMBIGUOUS",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "| character-trigram verifier | 91.0 | – | 62.5 | – |"
+        },
+        {
+         "passage_id": "P09",
+         "quote": "| topic-masked verifier | 86.0 | -5.0 | 79.5 | +17.0 |"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "| character-trigram verifier | 91.0 | – | 62.5 | – |"
+        },
+        {
+         "passage_id": "P09",
+         "quote": "| topic-masked verifier | 86.0 | -5.0 | 79.5 | +17.0 |"
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "The masked verifier was less accurate on mixed-topic pairs, but it lost far less accuracy under topic matching and was more accurate than the baseline on topic-matched pairs."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The question names no corpus. The gold answers the forum study (S2) with its specific numbers. The letters validation study (S1) uses the same method and design but reports materially different figures (85.5/80.0 vs 88.0/70.0), so the wording fits two readings."
+    },
+    "fails": [
+     "new_evidence is only for EXTEND_EVIDENCE, decision is AMBIGUOUS"
+    ]
+   },
+   {
+    "output": {
+     "labels": [
+      {
+       "passage_id": "P01",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Earlier 2017 study's abstract on a function-word verifier; not the topic-masked verifier."
+      },
+      {
+       "passage_id": "P02",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method of the earlier 2017 study's character-trigram and function-word verifiers."
+      },
+      {
+       "passage_id": "P03",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Earlier 2017 study's table; its function-word row is not the masked verifier."
+      },
+      {
+       "passage_id": "P04",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Results of the earlier 2017 study comparing character-trigram and function-word verifiers."
+      },
+      {
+       "passage_id": "P05",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Conclusion of the earlier 2017 study; no masked verifier involved."
+      },
+      {
+       "passage_id": "P06",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same forum study states the reversal: less accurate on mixed pairs, more accurate than baseline on topic-matched pairs."
+      },
+      {
+       "passage_id": "P07",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Describes the earlier 2017 study's findings, not this paper's masked verifier results."
+      },
+      {
+       "passage_id": "P09",
+       "label": "supports_point",
+       "point": "AP1",
+       "reason": "Same-study table gives both mixed (86.0 vs 91.0) and matched (79.5 vs 62.5) figures."
+      },
+      {
+       "passage_id": "P12",
+       "label": "supports_point",
+       "point": "AP3",
+       "reason": "Same forum study's conclusion gives the reversal on mixed and topic-matched pairs."
+      },
+      {
+       "passage_id": "P13",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Restates the earlier 2017 study's character-trigram numbers and introduces the letters study."
+      },
+      {
+       "passage_id": "P14",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Method of the letters-corpus study, a different dataset from the forum study the wording names."
+      },
+      {
+       "passage_id": "P15",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Design of the letters-corpus comparison with 300-pair sets; different data."
+      },
+      {
+       "passage_id": "P16",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Letters-corpus accuracies (85.5, 80.0 vs 88.0, 70.0) come from a different dataset."
+      },
+      {
+       "passage_id": "P17",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Letters-corpus table with different accuracies and gaps; different dataset."
+      },
+      {
+       "passage_id": "P18",
+       "label": "other_scope",
+       "point": null,
+       "reason": "Letters-corpus interpretation; uses subject terminology and different numbers from the forum study."
+      }
+     ],
+     "decision": "EXTEND_EVIDENCE",
+     "new_evidence": [
+      {
+       "point": "AP1",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "| character-trigram verifier | 91.0 | – | 62.5 | – |"
+        },
+        {
+         "passage_id": "P09",
+         "quote": "| topic-masked verifier | 86.0 | -5.0 | 79.5 | +17.0 |"
+        }
+       ]
+      },
+      {
+       "point": "AP2",
+       "items": [
+        {
+         "passage_id": "P09",
+         "quote": "| character-trigram verifier | 91.0 | – | 62.5 | – |"
+        },
+        {
+         "passage_id": "P09",
+         "quote": "| topic-masked verifier | 86.0 | -5.0 | 79.5 | +17.0 |"
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P06",
+         "quote": "The masked verifier was less accurate on mixed-topic pairs, but it lost far less accuracy under topic matching and was more accurate than the baseline on topic-matched pairs."
+        }
+       ]
+      },
+      {
+       "point": "AP3",
+       "items": [
+        {
+         "passage_id": "P12",
+         "quote": "Compared with a character-trigram verifier on the same forum pairs, the masked verifier was less accurate on mixed-topic pairs, but its accuracy depended far less on topic overlap and it was more accurate on topic-matched pairs."
+        }
+       ]
+      }
+     ],
+     "revisions": [],
+     "decision_reason": "The question's terms \"mixed-topic\" and \"topic-matched\" match the forum masking study (S2), so the wording points to it and the gold is correct. The letters study uses different data and figures. Same-study passages restate the gold points, so evidence is extended."
+    },
+    "fails": []
+   }
+  ]
+ },
+ "annotation_completeness": "non_exhaustive"
+}
