@@ -32,7 +32,9 @@ more papers. Some sit on damaged rows, values only in a figure (answer: not repo
 | PaperQA2 | `baselines/`, see case study |
 
 All use `claude-haiku-5-5`, no thinking, `EVQA_MAX_CALLS=50`, a fresh call cache per run.
-Run: `bash experiments/research-eval/run_set.sh <set> <questions> <gold> [runs]`.
+These arms ran the old agent (before the 10 Dec 2026 redesign); `run_set.sh` and the hidden-row script
+`controlled.py` were removed with it and stay in git history (commit 8d30b50cd). The redesigned agent runs with
+`python -m evqa.research batch` (see `docs/system-n-redesign.md` §12).
 
 ## Scoring (`experiments/research-eval/score.py`, rules version 2, fixed 8 Dec 2026)
 
@@ -133,5 +135,4 @@ No kgbench result is recorded here yet.
 
 ## Still to do
 
-- Hidden-row tests (`controlled.py`: cut and silent), regression on the old 19 questions.
 - More runs once issue #19 is decided.

@@ -28,7 +28,7 @@ services/paper-factory (kgbench) --one idea--> runs/kgbench/<run>/public  (paper
 | `backend/evqa/research/` | the research agent: reader (`structure.py`), search (`index.py`), loop (`agent.py`), tools, checked computing (`execute.py`) |
 | `backend/webapp/` | FastAPI for the web UI: kgbench collections with papers, questions, private gold and the evaluation of N and PaperQA2 (`kgbench_api.py`, read-only over `runs/kgbench/`); start and watch a generation (`generate_api.py`); run N and PaperQA2 and score them (`systems_api.py`, calls `experiments/kgbench-eval/`); background jobs (`jobs.py`); older `/api/evqa` routes kept for tests |
 | `experiments/kgbench-eval/` | the evaluation pipeline for kgbench collections: build the public library, run N and PaperQA2, adapt, score (`run_eval.py` runs all steps) |
-| `experiments/research-eval/` | run all systems (`run_set.sh`), score (`score.py`), hidden-row tests (`controlled.py`), export for the UI (`export_story.py`) |
+| `experiments/research-eval/` | score old-agent runs (`score.py`), export for the UI (`export_story.py`) |
 | `experiments/compiler-eval/` | the comparison systems A (simple answerer) and L (older compiler) |
 | `services/paper-factory/` (submodule) | writes the synthetic papers and benchmarks. Main generator: `paperfactory.kgbench` (knowledge-guided, with an audit); the older `paperfactory.grow` (numbers from code) built `webis100` |
 | `services/thesis-scorer/` (submodule) | scores answers against gold. For a kgbench collection: `score-kgbench`, `compare-kgbench`, `audit-kgbench` (its README, "Simplified kgbench scoring"); needs its own env: `cd services/thesis-scorer && uv sync --extra kgbench` |
@@ -49,8 +49,7 @@ It is no longer the system under test and the UI no longer shows it.
 git submodule update --init --recursive
 source ops/local-venv.sh                       # Python env on the node's local disk; optional, ~2x faster
 uv run pytest -q                               # tests; no model needed
-cd backend && uv run python -m evqa.research --questions-file ../data/seed/webis100/questions/dev.questions.jsonl --out /tmp/r --qids d01
-bash experiments/research-eval/run_set.sh test data/seed/webis100/questions/test.questions.jsonl data/seed/webis100/questions/test.gold.json 1
+cd backend && uv run python -m evqa.research ask --docs DOCS_ROOT --question "..." --out /tmp/r   # System N, one question (docs/system-n-redesign.md)
 cd backend && uv run webapp serve --port 8080  # UI at http://127.0.0.1:8080 (build frontend/dist first)
 (cd services/paper-factory && uv run python -m paperfactory.kgbench.generate --idea "..." --out ../../runs/kgbench/RUN)   # new collection (Haiku calls)
 (cd services/thesis-scorer && uv run --extra kgbench thesis-scorer score-kgbench ../../runs/kgbench/RUN ANSWERS_DIR --out report.json)

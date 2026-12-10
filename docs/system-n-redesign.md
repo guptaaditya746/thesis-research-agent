@@ -233,9 +233,9 @@ python experiments/kgbench-eval/compare_subset.py new=$R/scores:N old=runs/kgben
 
 - Exposure is not use: the model may be shown a passage and not rely on it. Compare cited and exposed recall.
 - Aliases D1.. follow sorted document ids, so a collection's papers sit next to each other and hint at the grouping.
-- `cost_usd` is not computed (null); only tokens, calls and seconds are recorded.
-- Old scripts import removed modules: `experiments/research-eval`, `experiments/compiler-eval`,
-  `experiments/case-study/src/arch_system.py`.
+- `cost_usd` is an estimate at the Haiku list price (cache hits count as 0); there is no dollar budget.
+- `experiments/research-eval/controlled.py` and `run_set.sh` (old agent) were removed; `arch_system.py` in the
+  case study still draws the old N on purpose (history, as evaluated).
 - Gold is group-local (3 papers) but search is corpus-wide, so a correct passage in another collection looks wrong.
   Being fixed in a separate benchmark-validation effort.
 - Pilot numbers are development-set numbers on 20 questions; they are not a final result.
