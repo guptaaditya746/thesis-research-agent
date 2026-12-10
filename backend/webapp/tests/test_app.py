@@ -17,7 +17,8 @@ def test_health_guard_and_routers(tmp_path: Path) -> None:
     c = client(tmp_path / "none")
     assert c.get("/api/health").json()["ok"] is True
     assert c.get("/api/evqa/runs").status_code == 200
-    assert "/api/evqa/papers/{domain}/{paper}" in c.get("/openapi.json").json()["paths"]
+    paths = c.get("/openapi.json").json()["paths"]
+    assert "/api/evqa/papers/{domain}/{paper}" in paths and "/api/kgbench/collections/{run}/gold" in paths
     assert c.get("/api/health", headers={"Host": "evil.example"}).status_code == 400
 
 
@@ -26,6 +27,6 @@ def test_serves_the_frontend(tmp_path: Path) -> None:
     (tmp_path / "a.js").write_text("js", encoding="utf-8")
     c = client(tmp_path)
     assert c.get("/a.js").text == "js"
-    assert c.get("/workbench").text == "<html>app</html>"
+    assert c.get("/papers").text == "<html>app</html>"
     assert c.get("/../pyproject.toml").text == "<html>app</html>"
     assert c.get("/api/nope").status_code == 404

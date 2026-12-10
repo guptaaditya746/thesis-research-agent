@@ -43,7 +43,6 @@ class Session:
     corpus: T.Corpus
     lm: dspy.BaseLM
     budget: int
-    verifier: dspy.BaseLM | None = None
     used: int = 0
     checklist: dict[str, Any] = field(default_factory=dict)
     findings: list[dict[str, Any]] = field(default_factory=list)
@@ -51,15 +50,14 @@ class Session:
     opened: dict[str, list[tuple[int, int]]] = field(default_factory=dict)
     trace: list[dict[str, Any]] = field(default_factory=list)
 
-    def call(self, sig: type[dspy.Signature], *, lm: dspy.BaseLM | None = None,
-             **inputs: Any) -> dspy.Prediction | None:
+    def call(self, sig: type[dspy.Signature], **inputs: Any) -> dspy.Prediction | None:
         """One model call per attempt, each counted; None when no attempt gave a readable reply."""
         for attempt in range(ATTEMPTS):
             if self.used >= self.budget:
                 raise OutOfCalls
             self.used += 1
             try:
-                with dspy.context(lm=self.lm if lm is None else lm, adapter=dspy.JSONAdapter()):
+                with dspy.context(lm=self.lm, adapter=dspy.JSONAdapter()):
                     return dspy.Predict(sig)(**inputs, config={"attempt": attempt} if attempt else {})
             except Exception as exc:   # noqa: BLE001 - a service failure is re-raised, a bad reply asked again
                 from evqa.llm import service_failed
@@ -89,11 +87,6 @@ class Session:
     def condition_ids(self) -> list[str]:
         return [c["id"] for c in self.checklist.get("conditions", [])]
 
-    def expected_subjects(self) -> list[str]:
-        return self.checklist.get("candidates") or [self.checklist["subject"]] if self.checklist.get("subject") else (
-            self.checklist.get("candidates") or []
-        )
-
     # ------------------------------------------------------------------ tools
     def do_search(self, terms: list[str]) -> str:
         hits = T.search(self.corpus, terms)
@@ -113,9 +106,6 @@ class Session:
     def submit(self, draft: dict[str, Any], by: str) -> dict[str, Any]:
         """Code checks, then (when the value passed them) one blind verifier call over the cited text."""
         checks = T.check_finding(self.corpus, draft, self.condition_ids(), self.opened)
-        expected = self.expected_subjects()
-        if expected and not any(same_name(draft.get("subject") or "", subject) for subject in expected):
-            checks["value"] = "subject does not match the question"
         parts = {k: ({"status": "rejected", "reason": v} if v else {"status": "pending", "reason": ""})
                  for k, v in checks.items()}
         if parts["value"]["status"] == "pending":
@@ -129,8 +119,7 @@ class Session:
                          {"id": c["id"], "requirement": reqs.get(c["id"], ""), "value": c.get("value"),
                           "quote": c.get("quote")} for c in draft.get("conditions") or []
                          if parts.get(str(c.get("id")), {}).get("status") == "pending"]}
-            out = self.call(P.VerifyFinding, lm=self.verifier, source=source,
-                            finding=json.dumps(shown, ensure_ascii=False))
+            out = self.call(P.VerifyFinding, source=source, finding=json.dumps(shown, ensure_ascii=False))
             got = {}
             for v in (out.verdicts if out is not None else []) or []:
                 v = v if isinstance(v, P.PartVerdict) else P.PartVerdict.model_validate(v)
@@ -166,8 +155,6 @@ class Session:
             have = {cand for cand in self.checklist.get("candidates", []) for f in self.eligible()
                     if same_name(cand, f["draft"].get("subject", ""))}
             out += [f"value for {c}" for c in self.checklist.get("candidates", []) if c not in have]
-            if not self.checklist.get("candidates"):
-                out.append("eligible comparison options")
         return out
 
     def record(self) -> dict[str, Any]:
@@ -180,8 +167,7 @@ class Session:
         for f in self.findings:
             st = f["parts"]["value"]["status"]
             key = "verified" if st == "verified" else "rejected" if st == "rejected" else "disputed"
-            if key == "verified" and any(f["parts"].get(c, {}).get("status") != "verified"
-                                         for c in self.condition_ids()):
+            if key == "verified" and any(p["status"] != "verified" for p in f["parts"].values()):
                 key = "disputed"      # value verified, a condition not
             by[key].append(short(f))
         return {"open_requirements": self.open_requirements(), **by, "opened_refs": sorted(self.opened),
@@ -202,28 +188,19 @@ class Session:
                      "number": str(number(f["draft"].get("value"))), "ref": f["draft"].get("value_ref"),
                      "finding": f["n"]} for f in el]
             if cl.get("operation") == "best":
-                candidates = cl.get("candidates", [])
-                direction = cl.get("direction")
-                hib = direction == "higher"
+                hib = cl.get("direction") != "lower"
                 best_of: dict[str, dict] = {}
                 for v in vals:
-                    k = next((c for c in candidates if same_name(c, v["subject"])), v["subject"].casefold())
-                    if k not in best_of or (Decimal(v["number"]) > Decimal(best_of[k]["number"])
-                                            if hib else Decimal(v["number"]) < Decimal(best_of[k]["number"])):
+                    k = v["subject"].lower()
+                    if k not in best_of or (Decimal(v["number"]) > Decimal(best_of[k]["number"])) == hib:
                         best_of[k] = v
                 ranked = sorted(best_of.values(), key=lambda v: Decimal(v["number"]), reverse=hib)
                 out["values"] = ranked
-                missing = [c for c in candidates if c not in best_of]
-                found = "; ".join(f"{v['subject']} {v['value']} [{v['ref']}]" for v in ranked)
-                if missing or len(candidates) < 2 or len(ranked) < 2 or direction not in ("higher", "lower"):
-                    reasons = self.open_requirements() or ["comparison options or ranking direction"]
-                    out.update(status="unresolved", sentence=f"Verified {found}. Still needed: {', '.join(reasons)}.")
-                    return out
-                tied = [v for v in ranked if Decimal(v["number"]) == Decimal(ranked[0]["number"])]
-                if len(tied) > 1:
-                    out["sentence"] = f"Tie: {', '.join(v['subject'] for v in tied)}. Verified {found}."
-                else:
-                    out["sentence"] = f"Best: {ranked[0]['subject']}. Verified {found}."
+                missing = [c for c in cl.get("candidates", []) if not any(same_name(c, v["subject"]) for v in ranked)]
+                tail = f" Not established for: {', '.join(missing)}." if missing else ""
+                out["sentence"] = (f"Best: {ranked[0]['subject']} {ranked[0]['value']} [{ranked[0]['ref']}]"
+                                   + "".join(f"; then {v['subject']} {v['value']} [{v['ref']}]" for v in ranked[1:])
+                                   + "." + tail)
             else:
                 distinct = {v["number"] for v in vals}
                 out["values"] = vals
@@ -263,12 +240,8 @@ def checklist_problems(cl: P.Checklist, question: str) -> list[str]:
 
 
 def same_name(a: str, b: str) -> bool:
-    a, b = (" ".join(s.casefold().split()) for s in (a, b))
-    return bool(a and b) and (_name_inside(a, b) or _name_inside(b, a))
-
-
-def _name_inside(name: str, text: str) -> bool:
-    return re.search(rf"(?<![\w.+-]){re.escape(name)}(?![\w.+-])", text) is not None
+    a, b = a.lower().strip(), b.lower().strip()
+    return bool(a) and (a in b or b in a)
 
 
 def number(value: str) -> Decimal | None:

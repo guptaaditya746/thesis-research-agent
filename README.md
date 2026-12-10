@@ -1,72 +1,66 @@
 # thesis-research-agent
 
-Evidence QA (`evqa`): a seed holds the true facts, papers are written from it, and the QA pipeline
-(Spec -> Find -> Extract -> Answer) answers questions from the papers alone; the scorer grades the answers
-against the seed. The Workbench (web UI) shows each step. Details: `docs/architecture.md`.
+EVQA: a research agent that answers questions over a set of research papers and backs every number it gives
+with the exact characters it read. It is judged on made-up (synthetic) papers whose true facts are known.
+Numerical answer keys are made by code, never by a model; in a kgbench collection Haiku writes the semantic gold
+and code checks every evidence reference against the private ledger. How it works: `docs/architecture.md`.
+How it is judged and the latest results: `docs/evaluation.md`.
 
-## How the repos fit together
-
-This repo holds the QA engine (`backend/`) and pulls in 7 sub-repos (git submodules, all
-github.com/guptaaditya746):
+## The parts
 
 ```
-                    llm-setup (vLLM + LiteLLM on Slurm: the Qwen models)
-                         ^
-                         |  model calls (optionally through services/model-queue)
-                         |
-services/paper-factory --writes papers + facts--> data (thesis-benchmark)
-                                                    |  papers, questions, gold
-                                                    v
-                         backend/evqa (this repo) --answers--> services/thesis-scorer --> scores
-                         baselines (PaperQA2, long context) --answers--^
-                                                    |
-                                                    v
-                                     frontend (thesis-workbench): shows it all
+services/paper-factory --writes papers + gold--> data/  (corpus webis100 from the older grow/)
+                                                             |  papers only (no facts, no keys)
+                                                             v
+                           backend/evqa/research (the agent)  --answers-->  experiments/research-eval/score.py
+                           baselines/ (PaperQA2, long context) --answers--^          (key made by code from the facts)
+                                                             |
+                                                             v
+                                       frontend/ (web UI) + backend/webapp (API)
+
+services/paper-factory (kgbench) --one idea--> runs/kgbench/<run>/public  (papers, questions.json)
+                                               runs/kgbench/<run>/private (gold, ledger, manifest: never shown to a system)
+                 answers of any system (one JSON per question) --> services/thesis-scorer `score-kgbench`
 ```
 
-| Path | Repo | What |
-|---|---|---|
-| `backend/` | (this repo) | Python packages: `evqa` (QA engine), `modelcall`, `jsonio`, `webapp` (API), `repo_paths` |
-| [`data/`](data/README.md) | thesis-benchmark | `seed/` (truth), `dataset/` (papers); `cache/` is local only |
-| [`services/paper-factory/`](services/paper-factory/README.md) | Paper-factory | writes the synthetic papers and fact rows into `data/` |
-| [`services/thesis-scorer/`](services/thesis-scorer/README.md) | thesis-scorer | scores any system's answers against the gold |
-| [`services/model-queue/`](services/model-queue/README.md) | model-queue | one queue in front of LiteLLM so the GPUs never overflow |
-| [`baselines/`](baselines/README.md) | thesis-baselines | other answering systems (PaperQA2, long context) to compare with evqa |
-| [`frontend/`](frontend/README.md) | thesis-workbench | the Workbench (Vite/React); build `dist/` before `webapp serve` |
-| [`llm-setup/`](llm-setup/README.md) | thesis-llm-setup | vLLM + LiteLLM on Slurm; admin-approved, read-only |
-| `configs/evqa/` | | run configs (`webis-practice-*` = the Webis benchmark, `medical-guard-evqa` = the frozen guard) |
-| `ops/`, `scripts/` | | `injob.sh` (run inside the GPU job), `local-venv.sh`, tunnels |
-| `thesis-writing/` | | thesis chapter drafts and evidence audits |
-| `docs/` | | `architecture.md`, `prompt-writing.md`, `history.md`, `design/` (current), `archive/` (old notes and results; never edited) |
+| Path | What |
+|---|---|
+| `backend/evqa/research/` | the research agent: reader (`structure.py`), search (`index.py`), loop (`agent.py`), tools, checked computing (`execute.py`) |
+| `backend/webapp/` | FastAPI: kgbench collections with papers, questions, private gold and the evaluation of N and PaperQA2 (`kgbench_api.py`, read-only over `runs/kgbench/`); older corpus: papers, questions and scores (`library_api.py`); live ask (`research_api.py`), the New papers form (`request_api.py`); older routes kept for tests |
+| `experiments/research-eval/` | run all systems (`run_set.sh`), score (`score.py`), hidden-row tests (`controlled.py`), export for the UI (`export_story.py`) |
+| `experiments/compiler-eval/` | the comparison systems A (simple answerer) and L (older compiler) |
+| `services/paper-factory/` (submodule) | writes the synthetic papers and benchmarks. Main generator: `paperfactory.kgbench` (knowledge-guided, with an audit); the older `paperfactory.grow` (numbers from code) built `webis100` |
+| `services/thesis-scorer/` (submodule) | scores answers against gold. For a kgbench collection: `score-kgbench`, `compare-kgbench`, `audit-kgbench` (its README, "Simplified kgbench scoring"); needs its own env: `cd services/thesis-scorer && uv sync --extra kgbench` |
+| `data/` (submodule) | `dataset/webis100/P*/paper.md` (what systems may read), `seed/webis100/` (facts, questions, answer keys: never shown to a system). On 10 Dec 2026 only `webis` (the first 20 papers) is on disk; `webis100` is not |
+| `baselines/` (submodule) | PaperQA2 and long-context baselines, own uv env |
+| `frontend/` (submodule) | the web UI: Papers, Questions, Ask, Scores, New papers (`src/pages/`) |
+| `llm-setup/` (submodule) | admin-approved model serving setup: read-only |
+| `runs/` | every run's raw outputs; `runs/kgbench/<run>/` = kgbench collections; `runs/case-study-old/` = the printed case study |
+| `thesis-writing/` | thesis chapter drafts |
+| `docs/` | `architecture.md`, `evaluation.md`, `prompt-writing.md`, `cluster-llm-operations.md`, `history.md`; `archive/` = old notes, never edited |
 
-## Setup
+The older fixed pipeline (`evqa run`: spec, find, extract, answer; `configs/evqa/`) is still in `backend/evqa/`.
+It is no longer the system under test and the UI no longer shows it.
+
+## Setup and run
 
 ```bash
 git submodule update --init --recursive
-source ops/local-venv.sh                      # Python env on the node's local disk (/tmp); ~3 min once per job
-uv run pytest -q                              # backend tests, ~6.5 min; no cluster or model needed
-uv run evqa --help
-(cd frontend && uv run --group frontend npm ci && uv run --group frontend npm run build)   # Workbench dist/
-uv run webapp serve --port 8080               # Workbench at http://127.0.0.1:8080
+source ops/local-venv.sh                       # Python env on the node's local disk; optional, ~2x faster
+uv run pytest -q                               # tests; no model needed
+cd backend && uv run python -m evqa.research --questions-file ../data/seed/webis100/questions/dev.questions.jsonl --out /tmp/r --qids d01
+bash experiments/research-eval/run_set.sh test data/seed/webis100/questions/test.questions.jsonl data/seed/webis100/questions/test.gold.json 1
+cd backend && uv run webapp serve --port 8080  # UI at http://127.0.0.1:8080 (build frontend/dist first)
+(cd services/paper-factory && uv run python -m paperfactory.kgbench.generate --idea "..." --out ../../runs/kgbench/RUN)   # new collection (Haiku calls)
+(cd services/thesis-scorer && uv run --extra kgbench thesis-scorer score-kgbench ../../runs/kgbench/RUN ANSWERS_DIR --out report.json)
 ```
 
-Without `source ops/local-venv.sh`, `uv run` uses `.venv` on the network disk: same results, about 2x slower tests.
+The two `webis100` lines need `data/dataset/webis100` and `data/seed/webis100`, which are not on disk on 10 Dec 2026.
 
-Run the Webis practice split: `uv run evqa run --config configs/evqa/webis-practice-evqa.yaml --no-eval`, then score it with thesis-scorer.
+Model: `claude-haiku-5-5` only, through `backend/evqa/llm.py`. `EVQA_MAX_CALLS` caps calls in parallel (50 for
+big runs). Every call is cached in the run folder (`EVQA_LM_CACHE`), so a run can be replayed.
 
-Baselines (own uv env in `baselines/`), on the GPU job like any run:
+- Safety: the web app binds 127.0.0.1 and accepts loopback host names only (`backend/webapp/guard.py`).
+- Secrets live in `.env` files, are read from the environment only, and are never printed, logged or committed.
 
-```bash
-(cd baselines && uv sync --locked)
-uv run evqa run --config configs/evqa/webis-practice-pqa-agent-fixed.yaml --no-eval   # also -long-context
-uv run evqa compare runs/evqa/webis-practice-evqa-<hash> runs/evqa/webis-practice-pqa-agent-fixed-<hash>
-```
-
-Old domains (medicine, law, materials, LLM) were removed on 8 Dec 2026; a small frozen medical guard stays: `docs/design/evqa-protocol.md`, "Cleanup (8 Dec)".
-
-- Safety: no auth; binds 127.0.0.1, loopback Host names only (`backend/webapp/guard.py`); the API is read-only.
-- Secrets live in `.env` files (never committed), e.g. `llm-setup/.env` (gateway key); `ops/injob.sh` loads it.
-
-## Rules for agents
-
-`AGENTS.md`, `CLAUDE.md`; prompt work: `docs/prompt-writing.md`. Supervisor's feedback: `.claude/skills/tim/`.
+Rules for agents: `AGENTS.md`, `CLAUDE.md`. Supervisor's feedback: `.claude/skills/tim/`.

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c1",
+    "text": "All papers and questions are made up by code and Claude Haiku. Nothing here shows how the system does on real PDFs.",
+    "status": "open",
+    "screens": [1, 7],
+    "arms": [],
+    "sets": [],
+    "qids": [],
+    "papers": []
+  },
+  {
+    "id": "c2",
+    "text": "The practice questions come from templates the system was tuned on. A test set written independently replaces them.",
+    "status": "being fixed",
+    "screens": [7],
+    "arms": [],
+    "sets": ["dev2"],
+    "qids": [],
+    "papers": []
+  },
+  {
+    "id": "c3",
+    "text": "Only one model was used for every system: Claude Haiku 5.5.",
+    "status": "open",
+    "screens": [1, 7],
+    "arms": [],
+    "sets": [],
+    "qids": [],
+    "papers": []
+  },
+  {
+    "id": "c4",
+    "text": "The table reader has two table shapes that are not tested yet: a second header row made of numbers, and a group label that starts with a digit.",
+    "status": "being fixed",
+    "screens": [8],
+    "arms": [],
+    "sets": [],
+    "qids": [],
+    "papers": []
+  },
+  {
+    "id": "c5",
+    "text": "The model's thinking switch is not applied for Claude calls. This is the same for every system.",
+    "status": "open",
+    "screens": [7],
+    "arms": [],
+    "sets": [],
+    "qids": [],
+    "papers": []
+  },
+  {
+    "id": "c6",
+    "text": "The baseline's answer format may not hold answers with several items.",
+    "status": "being fixed",
+    "screens": [7],
+    "arms": ["A-own"],
+    "sets": [],
+    "qids": [],
+    "papers": []
+  }
+]

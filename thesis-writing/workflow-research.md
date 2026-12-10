@@ -1,0 +1,31 @@
+# A more flexible evidence QA workflow
+
+Give EVQA a short path for questions with sufficient evidence and a bounded way to revisit specific gaps. Keep the question-specific table for numerical queries. It gives the system a way to check whether values were measured under comparable settings and to compute rankings, differences and trends reproducibly. The first experiment can change how EVQA reaches a verified answer while keeping those checks and the corpus fixed. [EVQA protocol](../docs/design/evqa-protocol.md) · [Prompt writing and verification](../docs/prompt-writing.md)
+
+## Three works to adapt
+
+### OpenScholar — revise when the draft exposes a gap
+
+Asai et al. (Nature, 2026) generate a cited draft, produce up to three pieces of feedback, retrieve additional passages when that feedback calls for more evidence, and revise the draft. The pipeline finishes with a citation check. The authors' ablations report that removing feedback hurt GPT-4o more than the trained 8B model. They studied scientific literature synthesis, so the results motivate a test on EVQA's exact comparisons and evidence tables. [OpenScholar, inference method and ablations](https://www.nature.com/articles/s41586-025-10072-4.pdf)
+
+EVQA's **Find** already has a bounded loop for gaps in marked passage coverage. Reuse its search when extraction or verification reveals a more specific gap, such as a score with a missing evaluation setting. If a candidate passage already contains the setting, reread that passage with its table header, caption or setup before searching wider. For a lookup with a complete verified row, proceed directly to the existing answer calculation. Comparisons and exhaustive lists need evidence appropriate to their larger scope. [Find coverage and search](../backend/evqa/find/pipeline.py#L353) · [Extraction](../backend/evqa/extract/core.py#L287)
+
+### Sufficient Context — check whether the evidence can answer the question
+
+Joren et al. (ICLR 2025) classify whether retrieved context contains enough information to answer a question and use that signal alongside model confidence to improve the accuracy of answered questions at a given coverage. Their analysis identifies errors even where context is sufficient. They leave sufficiency-triggered retrieval as future work. [Sufficient Context, sections 3, 5 and 6](https://proceedings.iclr.cc/paper_files/paper/2025/file/33dffa2e3d2ab74a783d1a8c292f66d9-Paper-Conference.pdf)
+
+Use the question and its checked evidence to identify a missing requirement. A comparison can require two values, the same metric and dataset, and compatible settings. If a span has already established the disputed setting and extraction missed it, send that specific field and source back for correction. If the current passages lack the setting, search for it within the fixed corpus. If the search budget runs out, report the unresolved requirement and the scope searched. Treat an explicit statement that a result was unreported as its own evidence.
+
+The post-fix practice run illustrates the distinction. In p02, the source label “Tessera (group novice)” was assigned to a paper-discovered column, leaving the required group unfilled and the value of 67.3 unmatched. A targeted reread tests whether the existing evidence can repair the mapping. In p04, the winner was scored correct despite defects in the evidence for other systems, including one misread relative value. [Table row for p02](../data/dataset/webis/P17/paper.md#L69) · [Post-fix results in the EVQA protocol](../docs/design/evqa-protocol.md#overfitting-fix-1-8-dec-prompt-examples-from-fields-no-test-set-uses)
+
+### ALCE — evaluate the claim and its sources
+
+Gao et al. (EMNLP 2023) measure answer correctness separately from citation quality. Their citation recall checks whether the cited passages jointly support each statement. Their citation precision checks whether individual citations contribute support. Their evaluation uses an entailment model and compares it against human judgments on two datasets. [ALCE, sections 3.3 and 6](https://aclanthology.org/2023.emnlp-main.398.pdf)
+
+Apply the distinction to EVQA's reported findings. A code check can establish that a span exists and that units and arithmetic agree with verified inputs. An independent verifier should see the exact claim and the source context needed to establish that the number belongs to the right system, dataset, metric and condition. For a derived result, keep links to all input rows and the operation. Manually audit a sample of table, comparison and disagreement cases to measure how often the verifier agrees with a reader. [Prompt writing and verification](../docs/prompt-writing.md#separate-generation-and-verification)
+
+## First experiment
+
+Freeze the current EVQA pipeline and compare it with a variant that permits **one** targeted recovery pass after evidence checking. Use the same corpus snapshot, models and scorer, keep gold outside the answering pipeline, and record which gap triggered a reread or retrieval. Develop the routing on new practice cases, keep study families together across splits, and leave the locked Webis set untouched until the variants are fixed. Include a small human-annotated sample from real papers to check whether the findings transfer beyond generated papers. [EVQA protocol](../docs/design/evqa-protocol.md) · [Evaluation policy](../docs/prompt-writing.md#evaluate-and-record-changes)
+
+Compare answer correctness, per-claim citation support, and coverage with abstention reported explicitly. Record the calls, tokens and latency for successful first passes and recovery cases. Include an error breakdown for evidence missing from retrieved passages, evidence found but misread, incompatible comparisons and disputed gold. The protocol records 8/10 after the prompt-example revision and flags an apparently incomplete gold list in p06. Keep such disagreements visible in the analysis and resolve annotation issues without tuning against the locked answers. The test is whether recovery increases **supported correct answers** enough to justify its cost. [Post-fix results in the EVQA protocol](../docs/design/evqa-protocol.md#overfitting-fix-1-8-dec-prompt-examples-from-fields-no-test-set-uses)
