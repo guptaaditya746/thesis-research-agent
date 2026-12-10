@@ -1,0 +1,249 @@
+{
+ "version": "1",
+ "rules": {
+  "R1": "A gold verdict applies only when the question asks whether a specific statement or attribution by a named source is accurate. Existence, comparison and open questions get no verdict; any other part of a mixed question is scored through required propositions. Decided without looking at system scores."
+ },
+ "base_gold_sha256": {
+  "H01": "8ca55ca72e217a79eb678d7b6201d0bcbcd955a644282763bbb7c744298fa704",
+  "H02": "1dda0dfa12f8d50271803e6c06fb031484ebf3030f1dcca6a4e3d5cab28bb7ec",
+  "H03": "1388a4c674ceb070d219e47a9faba140bb5a8f5ac334b2e88eed5abdc88bdf84",
+  "H04": "6f6f984880ad7614253cafb050718b0c711f053e8a4174873df4f9194c1a42d5",
+  "H05": "7b91f0b733151ae3380b3dc47fb5e18c47872056baab85312d88797ea6ccc172",
+  "H06": "1fc3633f9523f853aac2b74fbd1663b9d0054ef98788b5593468119f0fbac6e9",
+  "H07": "8bd417bad38cd19b8f15e789973cab02755b4824e6568d182287a72ef9757359",
+  "H08": "36dbb7282c15b03ab1bd2fcd551e26ded7288e46999bffd2ab835bb794b77b58",
+  "H09": "601ebd34d0cbd889cb38232b377258e290604ef01258e2d6098e4f294a087c0c",
+  "H10": "67faec33009ed9be6f9b4dcd43d74e94c39e9bed1082fab8085fb84a0ce032c6"
+ },
+ "fixes": [
+  {
+   "id": "F001",
+   "question_id": "H04_Q07",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F002",
+   "question_id": "H04_Q09",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F003",
+   "question_id": "H04_Q15",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F004",
+   "question_id": "H07_Q03",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F005",
+   "question_id": "H07_Q12",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F006",
+   "question_id": "H07_Q20",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F007",
+   "question_id": "H07_Q21",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F008",
+   "question_id": "H09_Q20",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F009",
+   "question_id": "H10_Q11",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F010",
+   "question_id": "H03_Q20",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Dropped under R1: asks whether a finding replicates, not whether an attribution is accurate. Initially kept by default without review.",
+   "found_by": "R1 re-check of remaining verdicts",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "status": "accepted",
+   "date": "2026-12-10"
+  }
+ ],
+ "limitations": [
+  "Every remaining verdict is 'supported': a system that always answers 'supported' would score perfectly, so verdict accuracy carries no signal. Adding contradicted cases would change the benchmark and is not done here.",
+  "The scorer does not read verdicts, so verdict accuracy is unmeasured and must stay out of results tables until it does."
+ ],
+ "exceptions": [],
+ "reviewed_kept": [
+  {
+   "question_id": "H01_Q18",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H02_Q09",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H03_Q26",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H05_Q21",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H05_Q22",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H07_Q18",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H08_Q19",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately. Also asks whether the attribution is made at all; both parts are about accuracy of attribution.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H09_Q25",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately. Mixed: the 'what does it add' part is scored through required propositions.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H09_Q26",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  }
+ ],
+ "review_note": "Each remaining verdict was checked one by one against R1's wording on 2026-12-10, so none is kept by default."
+}
