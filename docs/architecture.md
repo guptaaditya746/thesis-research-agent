@@ -83,39 +83,45 @@ end with an empty name. Paragraph-number records: `execute.py`, `resolve()`.
 
 ## 3. Web app and UI
 
-The UI (`frontend/`, React + Vite + shadcn/ui) is a normal app: a sidebar with seven pages, cards and tables.
-Collections and Evaluation show the current system (kgbench); Papers, Questions, Scores and New papers belong to
-the older number-only corpus and say "nothing here" when that corpus is not on disk.
+The UI (`frontend/`, React + Vite + shadcn/ui) is a normal app: a sidebar with four pages, cards and tables.
 
-| Page | Route | Reads |
+| Page | Route | Calls |
 |---|---|---|
+| Generate | `/generate` | `POST /api/generate {idea, papers, total_budget}` starts the generator; `GET /api/generate/{id}`: the five stages with state, time, tokens so far and short previews; `POST .../cancel` |
 | Collections | `/collections`, `/collections/<run>` | `GET /api/kgbench/collections[/<run>]`: status, idea, papers, questions; `GET /api/kgbench/collections/<run>/gold`: private gold with the ledger's evidence offsets (highlighted in the paper text) |
+| Run systems | `/run` | `POST /api/systems/runs {collections, questions, systems}` starts N and/or PaperQA2 and the scoring; `GET /api/systems/runs/{id}`: every question per system (queued, working, answered, scored), answers, tokens, time; `POST .../cancel` |
 | Evaluation | `/evaluation`, `/evaluation/<run>` | `GET /api/kgbench/evaluation`, `/api/kgbench/collections/<run>/evaluation`: answers of N and PaperQA2 per question with the scorer's results; "not run yet" when no files exist |
-| Papers | `/papers`, `/papers/<corpus>/<paper>` | `GET /api/library/corpora`, `/api/library/<corpus>/papers[/<paper>]`: paper.md plus the planted numbers with their character spans (highlighted in the text) |
-| Questions | `/questions` | `GET /api/library/<corpus>/questions[/<set>]`: question sets with gold (type, answer, deciding facts, links into the paper) |
-| Ask | `/ask` | `POST /api/research/ask {"question"}` -> job id; `GET /api/research/ask/{id}`: answer, cited evidence (opens the paper at that span), steps, checks |
-| Scores | `/scores` | `GET /api/library/scores/run1`: `runs/research/test/run1/scores.json` and `scores.md` |
-| New papers | `/new-papers` | `GET /api/requests`, `POST /api/requests/check`: a request form (`paperfactory/grow/request.py`) |
 
 - `backend/webapp/kgbench_api.py`: read-only over `runs/kgbench/<run>/` (`public/` papers and questions, `private/`
-  manifest, idea, gold, ledger) and the evaluation files (`<run>/downstream/`, `runs/kgbench/heldout_eval/<name>/`:
-  answer records and score reports, found by their content). No model call, no write. Gold and scores are private
-  evaluation material: only these inspection pages call it, never an answering system. A run without a manifest
-  is "in progress"; missing files give empty parts, not errors.
-- `backend/webapp/library_api.py`: read-only; corpora are `webis100` and `grow50` (when under `data/dataset/`).
-  Facts and gold come from `data/seed/`; only the Papers, Questions and Scores pages call it.
-- `backend/webapp/research_api.py`: runs system N; jobs saved to `runs/research/live/`. The Ask page calls nothing
-  else, so no gold is near the answering system.
-- `backend/webapp/request_api.py`: `request.validate`, then a plan-only `world.build(..., requests=(form,))`;
-  returns the problems or "all N answers hold"; can save the form to `data/seed/grow50/requests/<id>.json`.
-  It never writes a paper and calls no model.
-- Binds 127.0.0.1, loopback host names only (`backend/webapp/guard.py`). `webapp serve` serves `frontend/dist`
-  (`npm run build`); new backend routes need a server restart.
+  manifest, idea, gold, ledger) and the evaluation files (`<run>/downstream/`, `runs/kgbench/heldout_eval/<name>/`,
+  `runs/kgbench/eval/<name>/`: answer records and score reports, found by their content). No model call, no write.
+  Gold and scores are private evaluation material: only these inspection pages call it, never an answering system.
+  A run without a manifest is "in progress"; missing files give empty parts, not errors.
+- `backend/webapp/generate_api.py`: starts `uv run --no-sync python -m paperfactory.kgbench.generate --idea=...
+  --papers N --total-budget T --out runs/kgbench/ui_<time>` in `services/paper-factory` as a background process (one
+  at a time, 409 when busy), log in `runs/kgbench/<id>.log`. Progress is read from the files the generator writes
+  (`private/stages/*.json`, `private/calls.jsonl`, `private/manifest.json`); the module's docstring lists what
+  appears when. It works for any run folder, also one started by hand.
+- `backend/webapp/systems_api.py`: writes `runs/kgbench/eval/run_<time>/request.json` and starts
+  `experiments/kgbench-eval/run_eval.py` on it (one at a time). The systems are given the library's `public/` folder
+  only (papers and question texts). PaperQA2 needs the GPU of the Slurm job (`WEBAPP_SLURM_JOB`, default 12195):
+  `squeue` is asked, and when the job is gone PaperQA2 is switched off. The run's files have the layout the
+  Evaluation page already reads, so a finished run shows up there as evaluation `run_<time>`.
+- `backend/webapp/jobs.py`: the background jobs of both (own process group, alive check by pid and command line,
+  SIGTERM to the group on Cancel, log tail with secrets hidden). Jobs survive a server restart.
+- `experiments/kgbench-eval/`: the evaluation pipeline, copied from `runs/kgbench/heldout_eval/scripts/` and made
+  to work for any collection: `build_library.py`, `run_n.sh` (evqa.research, execute mode, 50 turns), `run_pqa.sh`
+  (PaperQA2 agent, Claude gateway on 127.0.0.1:4199, MiniLM embedding on the GPU via `srun --jobid=... --overlap`),
+  `adapt_n.py`, `adapt_pqa.py`, `score_gpu.py` (thesis-scorer) and `run_eval.py`, which runs them in order and
+  records progress in `job.json`.
+- Binds 127.0.0.1, loopback host names only (`backend/webapp/guard.py`); a POST is taken from a loopback client
+  only. `webapp serve` serves `frontend/dist` (`npm run build`); new backend routes need a server restart.
+- Removed on 10 Dec 2026: the pages Papers, Questions, Ask, Scores and New papers of the older number-only corpus
+  and their backend (`library_api.py`, `research_api.py`, `request_api.py`, `paper_api.py`).
 
 ## 4. Older parts still in the repo
 
 The fixed pipeline `evqa run` (spec, find, columns, extract, link, answer; `configs/evqa/`) with its API
-(`/api/evqa/*`), the live paper writer (`backend/webapp/paper_api.py`, `POST /api/paper/write`, writes only to
-`runs/story-live/`) and the medical guard set (`backend/evqa/guard/medical/`). Not the system under test and not
+(`/api/evqa/*`) and the medical guard set (`backend/evqa/guard/medical/`). Not the system under test and not
 used by the UI; kept because tests and scripts use them. The story screens and the Workbench were removed on
 9 Dec 2026; `experiments/research-eval/export_story.py` still writes its bundle to `frontend/public/story/`.

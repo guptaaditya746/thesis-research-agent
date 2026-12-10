@@ -19,6 +19,8 @@ def test_health_guard_and_routers(tmp_path: Path) -> None:
     assert c.get("/api/evqa/runs").status_code == 200
     paths = c.get("/openapi.json").json()["paths"]
     assert "/api/evqa/papers/{domain}/{paper}" in paths and "/api/kgbench/collections/{run}/gold" in paths
+    assert "/api/generate/{run_id}/cancel" in paths and "/api/systems/runs/{run_id}" in paths
+    assert not [p for p in paths if p.startswith(("/api/library", "/api/research", "/api/requests", "/api/paper"))]
     assert c.get("/api/health", headers={"Host": "evil.example"}).status_code == 400
 
 

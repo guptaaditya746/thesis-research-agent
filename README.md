@@ -26,14 +26,15 @@ services/paper-factory (kgbench) --one idea--> runs/kgbench/<run>/public  (paper
 | Path | What |
 |---|---|
 | `backend/evqa/research/` | the research agent: reader (`structure.py`), search (`index.py`), loop (`agent.py`), tools, checked computing (`execute.py`) |
-| `backend/webapp/` | FastAPI: kgbench collections with papers, questions, private gold and the evaluation of N and PaperQA2 (`kgbench_api.py`, read-only over `runs/kgbench/`); older corpus: papers, questions and scores (`library_api.py`); live ask (`research_api.py`), the New papers form (`request_api.py`); older routes kept for tests |
+| `backend/webapp/` | FastAPI for the web UI: kgbench collections with papers, questions, private gold and the evaluation of N and PaperQA2 (`kgbench_api.py`, read-only over `runs/kgbench/`); start and watch a generation (`generate_api.py`); run N and PaperQA2 and score them (`systems_api.py`, calls `experiments/kgbench-eval/`); background jobs (`jobs.py`); older `/api/evqa` routes kept for tests |
+| `experiments/kgbench-eval/` | the evaluation pipeline for kgbench collections: build the public library, run N and PaperQA2, adapt, score (`run_eval.py` runs all steps) |
 | `experiments/research-eval/` | run all systems (`run_set.sh`), score (`score.py`), hidden-row tests (`controlled.py`), export for the UI (`export_story.py`) |
 | `experiments/compiler-eval/` | the comparison systems A (simple answerer) and L (older compiler) |
 | `services/paper-factory/` (submodule) | writes the synthetic papers and benchmarks. Main generator: `paperfactory.kgbench` (knowledge-guided, with an audit); the older `paperfactory.grow` (numbers from code) built `webis100` |
 | `services/thesis-scorer/` (submodule) | scores answers against gold. For a kgbench collection: `score-kgbench`, `compare-kgbench`, `audit-kgbench` (its README, "Simplified kgbench scoring"); needs its own env: `cd services/thesis-scorer && uv sync --extra kgbench` |
 | `data/` (submodule) | `dataset/webis100/P*/paper.md` (what systems may read), `seed/webis100/` (facts, questions, answer keys: never shown to a system). On 10 Dec 2026 only `webis` (the first 20 papers) is on disk; `webis100` is not |
 | `baselines/` (submodule) | PaperQA2 and long-context baselines, own uv env |
-| `frontend/` (submodule) | the web UI: Papers, Questions, Ask, Scores, New papers (`src/pages/`) |
+| `frontend/` (submodule) | the web UI: Generate, Collections, Run systems, Evaluation (`src/pages/`) |
 | `llm-setup/` (submodule) | admin-approved model serving setup: read-only |
 | `runs/` | every run's raw outputs; `runs/kgbench/<run>/` = kgbench collections; `runs/case-study-old/` = the printed case study |
 | `thesis-writing/` | thesis chapter drafts |

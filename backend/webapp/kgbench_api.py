@@ -20,9 +20,11 @@ frontend turns them into JavaScript offsets (frontend/src/lib/offsets.ts). `ok` 
 Evaluation files are found by what they are, not by a fixed name (the layout of an evaluation is not part of
 the generator's contract):
 - places: `<run>/downstream/`, `<run>/eval/` (all of it belongs to the run) and each folder of EVAL_ROOTS
-  (runs/kgbench/heldout_eval/<name>/, shared by several collections). In a shared folder a file belongs to a
-  collection when its name starts with the collection key (`H03_Q01.json`), when a part of its path is the key
-  (`H03`, `heldout_H03`), or when the folder's `lib/private/status.json` names only that collection.
+  (runs/kgbench/heldout_eval/<name>/ and runs/kgbench/eval/<name>/, the runs of the Run systems page; shared by
+  several collections). In a shared folder a file belongs to a collection when its name starts with the collection
+  key (`H03_Q01.json`), when a part of its path is the key (`H03`, `heldout_H03`), or when the folder's
+  `lib/private/status.json` names only that collection. The key of a collection is `H03` for `heldout_H03`; a
+  folder with `lib/private/collections.json` ({key: collection}) says its own keys (`C01`) and holds no others.
 - a score report is a JSON object with `questions` and `summary` (thesis-scorer `score-kgbench`: paper pass, find,
   claim and caveat coverage, rubric complete) or with `questions` and `totals` (the older number scorer).
 - an answer is a JSON object with `qid` and `answer` or `sentence` in a file named like a question id.
@@ -47,7 +49,7 @@ from fastapi import APIRouter, HTTPException
 from evqa.paths import REPO
 
 RUNS = REPO / "runs" / "kgbench"                  # module variables so tests can monkeypatch them
-EVAL_ROOTS = (RUNS / "heldout_eval",)             # evaluations shared by several collections
+EVAL_ROOTS = (RUNS / "heldout_eval", RUNS / "eval")   # evaluations of several collections; eval/: started on the Run systems page
 NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_\-]{0,60}$")
 STAGES = ("world", "briefs", "papers", "integrity", "qf_candidates", "qf_gold", "validated")   # generate.py, in order
 STATUSES = ("ok", "development_only", "insufficient_questions", "integrity_failed", "failed")
@@ -274,12 +276,17 @@ def _places(run: str, root: Path) -> list[tuple[Path, str | None]]:
 
 def _sources(run: str, root: Path) -> dict[str, dict[str, dict[str, Any]]]:
     """evaluation -> arm -> {family, variant, report: (file, data) | None, answers: {qid: file}}."""
-    keys = _keys(run)
     found: dict[str, dict[str, dict[str, Any]]] = {}
     folders: dict[Path, str | None] = {}                        # answer folder -> its records' `system`, None: no answers
     for place, name in _places(run, root):
-        only = None
+        only, keys = None, _keys(run)
         if name is not None:                                    # a shared folder: which collections does it hold?
+            named_keys = _read(place / "lib" / "private" / "collections.json")
+            if isinstance(named_keys, dict):                    # it says so itself: {key: collection}
+                mine = {str(k) for k, v in named_keys.items() if v == run}
+                if not mine:
+                    continue
+                keys = keys | mine
             status = _read(place / "lib" / "private" / "status.json")
             only = isinstance(status, dict) and len(status) == 1 and next(iter(status)) in keys
         for file in _files(place):
@@ -288,7 +295,7 @@ def _sources(run: str, root: Path) -> dict[str, dict[str, dict[str, Any]]]:
             named = QID_FILE.match(file.name)
             if name is not None:
                 owner = named.group("owner") if named else None
-                if owner is not None and re.fullmatch(r"H\d+", owner) and owner not in keys:
+                if owner is not None and re.fullmatch(r"[HC]\d+", owner) and owner not in keys:
                     continue                                    # another collection's answer
                 if not (owner in keys or keys & set(tokens) or only):
                     continue
@@ -405,8 +412,8 @@ def _evaluation(run: str, root: Path, detail: bool) -> list[dict[str, Any]]:
                 for arm_id, arm in ordered:
                     scored = arm["report"][1]["questions"].get(qid) if arm["report"] else None
                     file = arm["answers"].get(qid)
-                    if scored is None and file is None:
-                        continue                                # not run yet for this system
+                    if file is None and (scored is None or not (isinstance(scored, dict) and scored.get("scorable"))):
+                        continue                                # not run for this system (a report lists every question)
                     row["arms"][arm_id] = {**_answer(file, scored), "score": _score(scored)}
                     if not row["question"] and file is not None:
                         record = _read(file)

@@ -172,7 +172,7 @@ def test_evaluation_per_question(client: TestClient) -> None:
     assert score["claims"] == [{"text": "The passage model wins on long texts.", "entailment": True, "contradiction": False}]
     assert score["caveats"][0]["entailment"] is False
     assert q1["arms"]["PaperQA2"] == {"answer": "It wins on long texts.", "status": None, "error": None, "seconds": 120.0, "score": None}
-    assert q2["arms"]["N"]["answer"] is None and q2["arms"]["N"]["score"]["scorable"] is False
+    assert "N" not in q2["arms"]                              # the report lists Q02, but N was never asked it
     assert q2["arms"]["PaperQA2"]["error"] == "TimeoutError: agent ran out of time" and q2["arms"]["PaperQA2"]["status"] == "error"
     text = json.dumps(e)
     assert "inner steps" not in text and "chunk" not in text and "Another collection" not in text
