@@ -186,12 +186,10 @@
    "V092"
   ],
   "no_effect": [],
-  "held": [
-   "V004",
+  "held": [],
+  "augmented": [
    "V007",
-   "V043",
-   "V089",
-   "V090"
+   "V007"
   ]
  },
  "fixes": [
@@ -264,8 +262,7 @@
    ],
    "cross_group": false,
    "found_by": "kgval-v1: compare + independent verify (full)",
-   "status": "proposed",
-   "note": "Restatement by a later paper; policy decision pending (accept for ordinary questions?)."
+   "status": "proposed"
   },
   {
    "id": "V005",
@@ -330,12 +327,17 @@
      "start": 6353,
      "end": 6588,
      "quote": "An earlier study, Token Matching Versus Pooled Vectors on Multi-Topic Passages, reported that on multi-topic documents late interaction reached 64.5 % recall at 10 against 48.3 % for the single-vector scorer, on one passage collection."
+    },
+    {
+     "gold_evidence": "H01:E014"
+    },
+    {
+     "gold_evidence": "H01:E015"
     }
    ],
    "cross_group": false,
    "found_by": "kgval-v1: compare + independent verify (full)",
-   "status": "proposed",
-   "note": "Restatement by a later paper; H01_Q18 is a citation-fidelity question, so the citing sentence alone cannot show accuracy: needs the original passage too, or reject."
+   "status": "proposed"
   },
   {
    "id": "V008",
@@ -1025,8 +1027,7 @@
    ],
    "cross_group": false,
    "found_by": "kgval-v1: compare + independent verify (full)",
-   "status": "proposed",
-   "note": "Restatement by a later paper; policy decision pending."
+   "status": "proposed"
   },
   {
    "id": "V044",
@@ -2035,8 +2036,7 @@
    ],
    "cross_group": false,
    "found_by": "kgval-v1: compare + independent verify (full)",
-   "status": "proposed",
-   "note": "Restatement by a later paper; policy decision pending."
+   "status": "proposed"
   },
   {
    "id": "V090",
@@ -2053,8 +2053,7 @@
    ],
    "cross_group": false,
    "found_by": "kgval-v1: compare + independent verify (full)",
-   "status": "proposed",
-   "note": "Restatement by a later paper; policy decision pending."
+   "status": "proposed"
   },
   {
    "id": "V091",

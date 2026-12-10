@@ -73,6 +73,11 @@ def main() -> None:
             log["rejected"].append(f["id"])
             kept.append(f)
             continue
+        for ref in dec.get("augment", {}).get(f["id"], []):  # e.g. original passage for a citation-fidelity set
+            if ref not in evidence:
+                raise ValueError(f"{f['id']}: unknown evidence {ref}")
+            f["evidence"].append({"gold_evidence": ref})
+            log.setdefault("augmented", []).append(f["id"])
         changed, rows = False, []
         for e in f["evidence"]:
             if "gold_evidence" in e:

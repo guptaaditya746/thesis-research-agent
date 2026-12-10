@@ -14,17 +14,59 @@
   "V111": "Defines citation faithfulness from another paper; the point about what a per-citation check credits must be inferred."
  },
  "repair_requested": {
-  "table_rows_without_header": ["V032", "V055", "V069", "V077"],
-  "fragments_without_subject": ["V044", "V057", "V061", "V062", "V087", "V088", "V105", "V110"],
+  "table_rows_without_header": [
+   "V032",
+   "V055",
+   "V069",
+   "V077"
+  ],
+  "fragments_without_subject": [
+   "V044",
+   "V057",
+   "V061",
+   "V062",
+   "V087",
+   "V088",
+   "V105",
+   "V110"
+  ],
   "rule_applied": "every new span widened to its whole sentence or whole table row; sets with table rows get the header row"
  },
- "no_effect_check_requested": ["V011", "V033", "V034", "V035", "V047", "V056", "V107", "V016", "V022", "V063"],
- "hold": {
-  "V004": "Restatement by a later paper; policy decision pending (accept for ordinary questions?).",
-  "V007": "Restatement by a later paper; H01_Q18 is a citation-fidelity question, so the citing sentence alone cannot show accuracy: needs the original passage too, or reject.",
-  "V043": "Restatement by a later paper; policy decision pending.",
-  "V089": "Restatement by a later paper; policy decision pending.",
-  "V090": "Restatement by a later paper; policy decision pending."
+ "no_effect_check_requested": [
+  "V011",
+  "V033",
+  "V034",
+  "V035",
+  "V047",
+  "V056",
+  "V107",
+  "V016",
+  "V022",
+  "V063"
+ ],
+ "weaker_but_acceptable": [
+  "V019",
+  "V020",
+  "V066"
+ ],
+ "restatement_policy": {
+  "decision": "A later paper's restatement of an earlier study counts as evidence for ordinary questions. For a citation-fidelity question the set must also contain the original passage.",
+  "accepted": [
+   "V004",
+   "V043",
+   "V089",
+   "V090"
+  ],
+  "date": "2026-12-11"
  },
- "weaker_but_acceptable": ["V019", "V020", "V066"]
+ "augment": {
+  "V007": [
+   "H01:E014",
+   "H01:E015"
+  ]
+ },
+ "augment_reason": {
+  "V007": "H01_Q18 asks whether the later paper reports the earlier one accurately; the citing sentence alone cannot show that, so the original passage (H01:E014, H01:E015) is added."
+ },
+ "accept_rest": "All sets not rejected are accepted after repair (decision 2026-12-11)."
 }
