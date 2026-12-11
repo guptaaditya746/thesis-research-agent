@@ -1,5 +1,5 @@
 {
- "version": "2",
+ "version": "3",
  "rules": {
   "R1": "A gold verdict applies only when the question asks whether a specific statement or attribution by a named source is accurate. Existence, comparison and open questions get no verdict; any other part of a mixed question is scored through required propositions. Decided without looking at system scores."
  },
@@ -2791,6 +2791,610 @@
    "decided_by": "Aditya (thesis author, responsible for gold)",
    "consulted": "advisor",
    "date": "2026-12-11"
+  },
+  {
+   "op": "add_point",
+   "question_id": "H01_Q23",
+   "list": "essential_qualifications",
+   "point": {
+    "text": "The reported recall rests on one cap of four vectors per document, one encoder and one corpus, so recall under other cluster counts is not established."
+   },
+   "evidence_sets": [
+    [
+     {
+      "paper": "H01_PaperC",
+      "start": 10356,
+      "end": 10507,
+      "quote": "The result is limited to one cap, one encoder and one corpus, and the procurement example shows that individual topics can be lost when clusters merge."
+     }
+    ],
+    [
+     {
+      "paper": "H01_PaperC",
+      "start": 8414,
+      "end": 8549,
+      "quote": "The cluster cap, the single encoder and the single corpus mean the result may not carry to other cluster counts, models or collections."
+     }
+    ]
+   ],
+   "reason": "Question asks whether the cap choice could have affected recall; the paper names the single cap as a limit.",
+   "id": "R001",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H01_Q23",
+   "field": "reference_answer",
+   "old": "The cap of four vectors per document was fixed before the experiment and was not tuned on the test queries, so the reported recall is not optimised on the evaluation set. The cap still bounds how much token-level detail each document keeps.",
+   "new": "The cap of four vectors per document was fixed before the experiment and was not tuned on the test queries, so the reported recall is not optimised on the evaluation set. The cap still bounds how much token-level detail each document keeps. The result rests on that one cap, one encoder and one corpus, so recall under other cluster counts is not established.",
+   "reason": "States the added qualification.",
+   "id": "R002",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "add_point",
+   "question_id": "H02_Q06",
+   "list": "required_propositions",
+   "point": {
+    "id": "AP4",
+    "meaning": "A later think-aloud study found that source credibility and currency mismatch made up about a quarter of coded disagreements, a part that a topicality-only account does not cover."
+   },
+   "evidence_sets": [
+    [
+     {
+      "paper": "H02_PaperC",
+      "start": 9060,
+      "end": 9248,
+      "quote": "But the share of source credibility and currency mismatch, about a quarter of coded cases in both sets, is a substantial part of disagreement that a topicality-only account does not cover."
+     }
+    ]
+   ],
+   "reason": "Question asks what rival accounts have been offered; the think-aloud study (H02 PaperC) offers one.",
+   "id": "R003",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H02_Q06",
+   "field": "reference_answer",
+   "old": "The study attributes much of the disagreement between assessor groups to documents that cover the topic only in part. It reads this as differing judgments about what counts as on topic rather than careless judging, but presents the reading as an inference that it did not test directly. A rival account is that general assessors simply attend less closely to the pairs, so the gap would reflect care rather than reading; the study leaves this open.",
+   "new": "The study attributes much of the disagreement between assessor groups to documents that cover the topic only in part. It reads this as differing judgments about what counts as on topic rather than careless judging, but presents the reading as an inference that it did not test directly. A rival account is that general assessors simply attend less closely to the pairs, so the gap would reflect care rather than reading; the study leaves this open. A later think-aloud study offers a further account: source credibility and currency mismatch made up about a quarter of coded disagreements, which a topicality-only account does not cover.",
+   "reason": "States the added point.",
+   "id": "R004",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H02_Q06",
+   "field": "min_papers",
+   "old": 1,
+   "new": 2,
+   "reason": "The added point comes from a second paper.",
+   "id": "R005",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H02_Q06",
+   "field": "papers_options",
+   "old": [
+    [
+     "PaperA"
+    ]
+   ],
+   "new": [
+    [
+     "PaperA",
+     "PaperC"
+    ]
+   ],
+   "reason": "The added point comes from a second paper.",
+   "id": "R006",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "add_point",
+   "question_id": "H02_Q14",
+   "list": "optional_context",
+   "point": {
+    "text": "The findings concern the four-level graded scheme used in the study, which is not offered as a general standard for graded judgments."
+   },
+   "evidence_sets": [
+    [
+     {
+      "paper": "H02_PaperB",
+      "start": 3340,
+      "end": 3445,
+      "quote": "The four-level scheme is the one used here; it is not offered as a general standard for graded judgments."
+     }
+    ]
+   ],
+   "reason": "Question asks how far results generalise; advisor called this optional, so it is optional context and not required.",
+   "id": "R007",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "edit_point",
+   "question_id": "H03_Q03",
+   "target": "AP2",
+   "old": {
+    "meaning": "The loss under topic matching has been measured on one forum corpus with thread-level subject labels.",
+    "evidence_sets": [
+     [
+      "H03:E027"
+     ]
+    ]
+   },
+   "new": {
+    "meaning": "The loss under topic matching has been measured on a forum corpus with thread-level subject labels and, in a later study, on a municipal letters corpus, where the character-trigram verifier fell 18.0 points under subject matching.",
+    "evidence_sets": [
+     [
+      {
+       "gold_evidence": "H03:E027"
+      },
+      {
+       "paper": "H03_PaperC",
+       "start": 558,
+       "end": 750,
+       "quote": "We repeat the topic-matched comparison on a municipal correspondence corpus, scoring a character-trigram verifier and a topic-masked verifier on mixed-subject and subject-matched letter pairs."
+      },
+      {
+       "paper": "H03_PaperC",
+       "start": 5741,
+       "end": 5876,
+       "quote": "The character-trigram verifier's accuracy fell 18.0 points under subject matching, whereas the topic-masked verifier's fell 5.5 points."
+      }
+     ]
+    ]
+   },
+   "reason": "Question asks where the loss has been measured so far; a later study (H03 PaperC) measured it on letters.",
+   "id": "R008",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "edit_point",
+   "question_id": "H03_Q03",
+   "target": "QL1",
+   "old": {
+    "text": "Whether other corpora show a loss of similar size is unknown.",
+    "evidence_sets": [
+     [
+      "H03:E028"
+     ],
+     [
+      "H03:E002"
+     ]
+    ]
+   },
+   "new": {
+    "text": "The size of the loss differed between the two corpora, and the letters corpus has only 12 subject categories, so whether other corpora show a similar loss is not known.",
+    "evidence_sets": [
+     [
+      {
+       "paper": "H03_PaperC",
+       "start": 5945,
+       "end": 6187,
+       "quote": "The forum study had reported a 6.5 point drop for its masked verifier, against 28.5 points for its unmasked verifier, so the masked verifier's advantage in resisting subject matching holds in both corpora, though the size of the drop differs."
+      },
+      {
+       "paper": "H03_PaperC",
+       "start": 8192,
+       "end": 8336,
+       "quote": "The limitation is that the letters corpus has 12 subject categories, so subject-matched pairs cover fewer distinct topics than forum threads do."
+      }
+     ]
+    ]
+   },
+   "reason": "The old qualification ('size on other corpora unknown') is out of date after the letters study.",
+   "id": "R009",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H03_Q03",
+   "field": "reference_answer",
+   "old": "Topic-matched evaluation assumes that the thread subject labels describe each post's subject accurately. The loss under topic matching has been measured on one forum corpus with thread-level subject labels, and its size on other corpora is not known.",
+   "new": "Topic-matched evaluation assumes that the thread subject labels describe each post's subject accurately. The loss under topic matching has been measured on a forum corpus with thread-level subject labels and, in a later study, on a municipal letters corpus, where the character-trigram verifier fell 18.0 points. The size of the loss differed between the two corpora, and the letters corpus has only 12 subject categories, so whether other corpora show a similar loss is not known.",
+   "reason": "Gold was out of date: it said the loss had been measured on one corpus only.",
+   "id": "R010",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H03_Q03",
+   "field": "min_papers",
+   "old": 1,
+   "new": 2,
+   "reason": "The revised point needs a second paper.",
+   "id": "R011",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H03_Q03",
+   "field": "papers_options",
+   "old": [
+    [
+     "PaperA"
+    ]
+   ],
+   "new": [
+    [
+     "PaperA",
+     "PaperC"
+    ]
+   ],
+   "reason": "The revised point needs a second paper.",
+   "id": "R012",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "add_evidence_set",
+   "question_id": "H03_Q14",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperC",
+     "start": 10174,
+     "end": 10380,
+     "quote": "The topic-masking gain reported on forum text appears again on a municipal letters corpus, where the topic-masked verifier loses far less accuracy under subject matching than the character-trigram verifier."
+    }
+   ],
+   "reason": "Question asks what evidence bears on the claim; the letters replication shows the same pattern. Either corpus is enough.",
+   "id": "R013",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H03_Q14",
+   "field": "reference_answer",
+   "old": "The main evidence is that the masked verifier lost much less accuracy between mixed-topic and topic-matched pairs than the unmasked verifier did, together with a worked example in which two authors who both wrote about a school board vote were rejected on remaining tag differences. The paper calls this an inference that goes somewhat beyond the evidence, since the drop does not directly measure how much any score depends on vocabulary. A competing reading, that masking also removes shared register and genre cues, is not ruled out, and masking may discard some style too.",
+   "new": "The main evidence is that the masked verifier lost much less accuracy between mixed-topic and topic-matched pairs than the unmasked verifier did, on forum text and again in a later study on a municipal letters corpus, together with a worked example in which two authors who both wrote about a school board vote were rejected on remaining tag differences. The paper calls this an inference that goes somewhat beyond the evidence, since the drop does not directly measure how much any score depends on vocabulary. A competing reading, that masking also removes shared register and genre cues, is not ruled out, and masking may discard some style too.",
+   "reason": "Broadened to mention the letters replication.",
+   "id": "R014",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "add_point",
+   "question_id": "H04_Q14",
+   "list": "required_propositions",
+   "point": {
+    "id": "AP4",
+    "meaning": "The guide counts every unsupported step a text contains, not only the one intended flaw, so counts can exceed one per unsound text."
+   },
+   "evidence_sets": [
+    [
+     {
+      "gold_evidence": "H04:E068"
+     },
+     {
+      "gold_evidence": "H04:E069"
+     }
+    ]
+   ],
+   "reason": "The counting rule is part of how annotators count; its evidence (H04:E068, E069) was already in the gold.",
+   "id": "R015",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H04_Q14",
+   "field": "reference_answer",
+   "old": "Two annotators trained on a written guide independently counted unsupported inferences in all sixty-four texts, then settled their disagreements by discussion. An unsupported inference is a step whose conclusion does not follow from the stated premises and which the text does not bridge with another premise. The guide counts defects in a step but not false premises, so a text with a false premise is not counted for that premise.",
+   "new": "Two annotators trained on a written guide independently counted unsupported inferences in all sixty-four texts, then settled their disagreements by discussion. An unsupported inference is a step whose conclusion does not follow from the stated premises and which the text does not bridge with another premise. The guide counts defects in a step but not false premises, so a text with a false premise is not counted for that premise. The guide counts every unsupported step a text contains, not only the one intended flaw, so counts can exceed one per unsound text.",
+   "reason": "States the added point.",
+   "id": "R016",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "add_point",
+   "question_id": "H05_Q12",
+   "list": "required_propositions",
+   "point": {
+    "id": "AP2",
+    "meaning": "Journals could also ask for the reporting checklist items at submission and use the score as a check before publication, and data-sharing guidance could require a codebook with the data."
+   },
+   "evidence_sets": [
+    [
+     {
+      "paper": "H05_PaperC",
+      "start": 12658,
+      "end": 12825,
+      "quote": "The results suggest, going somewhat beyond the evidence, that journals could ask for the checklist items at submission and use the score as a check before publication."
+     },
+     {
+      "paper": "H05_PaperC",
+      "start": 13032,
+      "end": 13165,
+      "quote": "Guidance on data sharing might also require a codebook with the data, since shared data helped least where the methods were thinnest."
+     }
+    ]
+   ],
+   "reason": "Question asks what journals could require; the checklist study (H05 PaperC) proposes more.",
+   "id": "R017",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H05_Q12",
+   "field": "reference_answer",
+   "old": "Journals could ask authors to state parameter settings, not only the software name. This is an inference that has not been tested as an intervention, so whether it would raise the reproduction rate is unknown.",
+   "new": "Journals could ask authors to state parameter settings, not only the software name. A later checklist study adds that journals could ask for the reporting checklist items at submission and use the score as a check before publication, and that data-sharing guidance could require a codebook with the data. These are inferences that have not been tested as interventions, so whether they would raise the reproduction rate is unknown.",
+   "reason": "States the added point.",
+   "id": "R018",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H05_Q12",
+   "field": "min_papers",
+   "old": 1,
+   "new": 2,
+   "reason": "The added point comes from a second paper.",
+   "id": "R019",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H05_Q12",
+   "field": "papers_options",
+   "old": [
+    [
+     "PaperA"
+    ]
+   ],
+   "new": [
+    [
+     "PaperA",
+     "PaperC"
+    ]
+   ],
+   "reason": "The added point comes from a second paper.",
+   "id": "R020",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "add_point",
+   "question_id": "H08_Q17",
+   "list": "required_propositions",
+   "point": {
+    "id": "AP4",
+    "meaning": "A test should measure engagement beyond clicks on lower ranks, report results by query family, and be run on platforms other than the one studied."
+   },
+   "evidence_sets": [
+    [
+     {
+      "gold_evidence": "H08:E111"
+     },
+     {
+      "paper": "H08_PaperC",
+      "start": 11488,
+      "end": 11650,
+      "quote": "Any evaluation of inspiration should therefore report results by query family, since a single pooled figure could hide the difference between the kinds of search."
+     }
+    ]
+   ],
+   "reason": "Question asks what would need to be tested; the logged-session study states it.",
+   "id": "R021",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H08_Q17",
+   "field": "reference_answer",
+   "old": "The expectation is not established. The earlier study offered it as a reasonable expectation it had not tested, and a test would need to measure engagement in real sessions. A logged-session study later found that the diversity-ranked page did not draw more exploratory engagement than the keyword page, but this holds only for these two engines, these two query families and a click-based measure, and the null may partly reflect that measure.",
+   "new": "The expectation is not established. The earlier study offered it as a reasonable expectation it had not tested, and a test would need to measure engagement in real sessions. A logged-session study later found that the diversity-ranked page did not draw more exploratory engagement than the keyword page, but this holds only for these two engines, these two query families and a click-based measure, and the null may partly reflect that measure. A further test should measure engagement beyond clicks on lower ranks, report results by query family, and be run on platforms other than the one studied.",
+   "reason": "States the added point.",
+   "id": "R022",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "add_point",
+   "question_id": "H08_Q24",
+   "list": "required_propositions",
+   "point": {
+    "id": "AP5",
+    "meaning": "Across both query families, the page that scored higher on inspiration value did not draw more exploratory clicks than the keyword page, against the earlier expectation."
+   },
+   "evidence_sets": [
+    [
+     {
+      "paper": "H08_PaperC",
+      "start": 7771,
+      "end": 7894,
+      "quote": "Taken across both query families, the diversity-ranked page did not draw more exploratory engagement than the keyword page."
+     },
+     {
+      "paper": "H08_PaperC",
+      "start": 7895,
+      "end": 8066,
+      "quote": "This result runs against the expectation from the earlier study that an engine scoring higher on inspiration value should also draw users into more exploratory engagement."
+     }
+    ]
+   ],
+   "reason": "The aggregate click finding answers how inspiration relates to clicks.",
+   "id": "R023",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H08_Q24",
+   "field": "reference_answer",
+   "old": "Inspiration can occur without a click on a lower-ranked result: one participant was inspired by the top result and never clicked past the first page. Exploration as defined by clicks is therefore not the same as inspiration, so a click-based measure of exploration is a proxy that may miss inspiration in the top results, though one example cannot establish this.",
+   "new": "Inspiration can occur without a click on a lower-ranked result: one participant was inspired by the top result and never clicked past the first page. Exploration as defined by clicks is therefore not the same as inspiration, so a click-based measure of exploration is a proxy that may miss inspiration in the top results, though one example cannot establish this. Across both query families, the page that scored higher on inspiration value also did not draw more exploratory clicks than the keyword page.",
+   "reason": "States the added point.",
+   "id": "R024",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "add_point",
+   "question_id": "H06_Q15",
+   "list": "essential_qualifications",
+   "point": {
+    "text": "Group membership was fixed when the observation window opened, so a finding reproduced or disputed later in the window stayed in the group it had at the start."
+   },
+   "evidence_sets": [
+    [
+     {
+      "paper": "H06_PaperB",
+      "start": 5796,
+      "end": 5929,
+      "quote": "Group membership was fixed when the window opened, so a finding replicated or disputed later stayed in the group it had at the start."
+     }
+    ]
+   ],
+   "reason": "Question asks for the definitions; the paper says the fixed grouping qualifies them.",
+   "id": "R025",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "op": "set_field",
+   "question_id": "H06_Q15",
+   "field": "reference_answer",
+   "old": "Replicated findings are reproduced by at least one later independent study before the window closes. Contested findings are disputed in a published reply or correction. Unreplicated findings are the remaining group, with no reproduction and no published dispute before the window closes. Unreplicated findings differ from contested ones because no published work disputes them, so their status is untested rather than doubted.",
+   "new": "Replicated findings are reproduced by at least one later independent study before the window closes. Contested findings are disputed in a published reply or correction. Unreplicated findings are the remaining group, with no reproduction and no published dispute before the window closes. Unreplicated findings differ from contested ones because no published work disputes them, so their status is untested rather than doubted. Group membership was fixed when the window opened, so a finding reproduced or disputed later stayed in its starting group.",
+   "reason": "States the added qualification.",
+   "id": "R026",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11",
+   "found_by": "validation v1 review sheet",
+   "status": "accepted"
+  },
+  {
+   "id": "R027",
+   "op": "add_evidence_set",
+   "question_id": "H06_Q25",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H06_PaperB",
+     "start": 7543,
+     "end": 7662,
+     "quote": "**Table 2.** Mean lag to first citing edit (months) by finding group and subject area in the revision-history analysis."
+    },
+    {
+     "paper": "H06_PaperB",
+     "start": 7741,
+     "end": 7880,
+     "quote": "| Finding group | materials chemistry | Δ materials chemistry | field ecology | Δ field ecology | clinical genetics | Δ clinical genetics |"
+    },
+    {
+     "paper": "H06_PaperB",
+     "start": 7911,
+     "end": 7965,
+     "quote": "| replicated findings | 8.2 | – | 11.5 | – | 6.7 | – |"
+    },
+    {
+     "paper": "H06_PaperB",
+     "start": 7966,
+     "end": 8032,
+     "quote": "| unreplicated findings | 13.6 | +5.4 | 18.9 | +7.4 | 9.8 | +3.1 |"
+    }
+   ],
+   "status": "proposed",
+   "found_by": "advisor review: wrong table reference in H06 PaperB",
+   "reason": "The only evidence sentence credits the 1.5-1.7 ratio to Table 3; the ratios come from Table 2 (13.6/8.2, 18.9/11.5, 9.8/6.7). Lets an answer that cites Table 2 count."
   }
  ],
  "limitations": [
@@ -2890,5 +3494,60 @@
   "source_sha256": "54a39670da2da17b94339e36893cfe7158ef3c71a8872a87093274089480e43a",
   "audit": "runs/kgbench/validation/validation_v1/evidence_audit_decisions.json",
   "previous_version_file": "runs/kgbench/validation/gold_fixes.v1.json"
+ },
+ "primary_exclusions": {
+  "H01_Q03": "Ambiguous: names no study and fits two studies with different answers; rewording would mean rerunning every system.",
+  "H05_Q04": "Ambiguous: 'those measurements across research fields' also fits the collection-wide reading with different rates.",
+  "H08_Q07": "Ambiguous: a second study recommends different records for the same general question."
+ },
+ "review_v1": {
+  "date": "2026-12-11",
+  "decided_by": "Aditya (thesis author, responsible for gold)",
+  "consulted": "advisor",
+  "rule": "Revise only where the question explicitly asks for the content, or the gold is out of date.",
+  "sheet": "runs/kgbench/validation/validation_v1/proposals.review.md",
+  "accepted": [
+   "H01_Q23",
+   "H02_Q06",
+   "H02_Q14 (as optional context)",
+   "H03_Q03",
+   "H03_Q14 (broadened point and answer; its three extra qualifications rejected)",
+   "H04_Q14",
+   "H05_Q12",
+   "H08_Q17",
+   "H08_Q24 (aggregate point only)",
+   "H06_Q15"
+  ],
+  "rejected_not_asked_for": [
+   "H01_Q15",
+   "H01_Q25",
+   "H02_Q05",
+   "H02_Q10",
+   "H04_Q02",
+   "H07_Q05",
+   "H07_Q10",
+   "H07_Q26",
+   "H08_Q20",
+   "H09_Q19"
+  ],
+  "rejected_closer_calls": {
+   "H02_Q13": "Shared-scheme effect could count as a mechanism, but H02_Q14 already tests it.",
+   "H07_Q20": "'Compare' is satisfied by correctness; unsupported-claim rates would be a new required point."
+  },
+  "kept": {
+   "H01_Q13": "Validator output failed its checks twice; the blind reading agrees with the gold.",
+   "H06_Q16": "Not a contradiction: H06 PaperB says the fixed grouping qualifies the definitions; the gold matches the method section.",
+   "H06_Q22": "Proposed caveat is speculation; nothing suggests the reproduction came after the window opened.",
+   "H05_Q08": "Gold kept; the misquoting passage and the 'implies' passage are not in its evidence."
+  },
+  "excluded_from_primary": [
+   "H01_Q03",
+   "H05_Q04",
+   "H08_Q07"
+  ],
+  "source_errors_noted": {
+   "H06_PaperB": "Discussion credits the 1.5-1.7 ratio to Table 3; it comes from Table 2. Affects H06_Q25 evidence (proposed extra set)."
+  },
+  "note": "Passage references were checked against the papers by Claude; quotes are located by code."
  }
 }

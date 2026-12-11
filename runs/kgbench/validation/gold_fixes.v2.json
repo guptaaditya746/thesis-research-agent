@@ -1,0 +1,2894 @@
+{
+ "version": "2",
+ "rules": {
+  "R1": "A gold verdict applies only when the question asks whether a specific statement or attribution by a named source is accurate. Existence, comparison and open questions get no verdict; any other part of a mixed question is scored through required propositions. Decided without looking at system scores."
+ },
+ "base_gold_sha256": {
+  "H01": "8ca55ca72e217a79eb678d7b6201d0bcbcd955a644282763bbb7c744298fa704",
+  "H02": "1dda0dfa12f8d50271803e6c06fb031484ebf3030f1dcca6a4e3d5cab28bb7ec",
+  "H03": "1388a4c674ceb070d219e47a9faba140bb5a8f5ac334b2e88eed5abdc88bdf84",
+  "H04": "6f6f984880ad7614253cafb050718b0c711f053e8a4174873df4f9194c1a42d5",
+  "H05": "7b91f0b733151ae3380b3dc47fb5e18c47872056baab85312d88797ea6ccc172",
+  "H06": "1fc3633f9523f853aac2b74fbd1663b9d0054ef98788b5593468119f0fbac6e9",
+  "H07": "8bd417bad38cd19b8f15e789973cab02755b4824e6568d182287a72ef9757359",
+  "H08": "36dbb7282c15b03ab1bd2fcd551e26ded7288e46999bffd2ab835bb794b77b58",
+  "H09": "601ebd34d0cbd889cb38232b377258e290604ef01258e2d6098e4f294a087c0c",
+  "H10": "67faec33009ed9be6f9b4dcd43d74e94c39e9bed1082fab8085fb84a0ce032c6"
+ },
+ "fixes": [
+  {
+   "id": "F001",
+   "question_id": "H04_Q07",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F002",
+   "question_id": "H04_Q09",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F003",
+   "question_id": "H04_Q15",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F004",
+   "question_id": "H07_Q03",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F005",
+   "question_id": "H07_Q12",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F006",
+   "question_id": "H07_Q20",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F007",
+   "question_id": "H07_Q21",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F008",
+   "question_id": "H09_Q20",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F009",
+   "question_id": "H10_Q11",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Open question; it does not present a claim to verify.",
+   "found_by": "System N pilot review (pilot_n2_verdict)",
+   "status": "accepted",
+   "date": "2026-12-10",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor"
+  },
+  {
+   "id": "F010",
+   "question_id": "H03_Q20",
+   "field": "verdict",
+   "old": "supported",
+   "new": null,
+   "rule": "R1",
+   "reason": "Dropped under R1: asks whether a finding replicates, not whether an attribution is accurate. Initially kept by default without review.",
+   "found_by": "R1 re-check of remaining verdicts",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "status": "accepted",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "V001",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q02",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H01_PaperC",
+     "start": 3216,
+     "end": 3369,
+     "quote": "The single-vector scorer pools all token vectors of a text into one vector, and relevance is the dot product of the query vector and the document vector."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V002",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q05",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H01_PaperA",
+     "start": 9357,
+     "end": 9571,
+     "quote": "On the Harbor Passage Set, the two scorers were close on single-topic passages and far apart on multi-topic ones, and the single-vector scorer lost much more recall moving from single-topic to multi-topic passages."
+    },
+    {
+     "gold_evidence": "H01:E012"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V003",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q06",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H01_PaperA",
+     "start": 733,
+     "end": 878,
+     "quote": "On multi-topic documents the late-interaction scorer is ahead by 16.2 points at recall at 10, and it stores 210 vectors per document against one."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V004",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q06",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H01_PaperC",
+     "start": 1455,
+     "end": 1693,
+     "quote": "In *Token Matching Versus Pooled Vectors on Multi-Topic Passages* (2020), the late-interaction scorer held 96 vectors per single-topic document and 210 per multi-topic document, against one vector per document for the single-vector index."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V005",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q09",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H01_PaperB",
+     "start": 538,
+     "end": 594,
+     "quote": "Both scorers share one encoder and neither is retrained."
+    },
+    {
+     "paper": "H01_PaperB",
+     "start": 407,
+     "end": 537,
+     "quote": "This paper repeats the comparison between a late-interaction scorer and a single-vector scorer on a clinical guideline collection."
+    },
+    {
+     "gold_evidence": "H01:E038"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V006",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q09",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H01_PaperC",
+     "start": 551,
+     "end": 738,
+     "quote": "We compare three scorers on a labelled policy briefing corpus, using single-topic and multi-topic subsets, and record recall at 10 and mean query latency on one machine with a warm index."
+    },
+    {
+     "paper": "H01_PaperC",
+     "start": 1022,
+     "end": 1127,
+     "quote": "The results come from one encoder and one corpus, and their reach beyond that setting is not established."
+    },
+    {
+     "gold_evidence": "H01:E070"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V007",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q18",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H01_PaperB",
+     "start": 6353,
+     "end": 6588,
+     "quote": "An earlier study, Token Matching Versus Pooled Vectors on Multi-Topic Passages, reported that on multi-topic documents late interaction reached 64.5 % recall at 10 against 48.3 % for the single-vector scorer, on one passage collection."
+    },
+    {
+     "gold_evidence": "H01:E014"
+    },
+    {
+     "gold_evidence": "H01:E015"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V008",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q18",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H01_PaperB",
+     "start": 203,
+     "end": 406,
+     "quote": "An earlier study reported such a gap on one passage collection with three topic categories, but it did not test whether the gap grows as topic count increases or whether it appears on another collection."
+    },
+    {
+     "gold_evidence": "H01:E002"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V009",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q22",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H01_PaperC",
+     "start": 394,
+     "end": 550,
+     "quote": "We propose cluster-pooled late interaction, which averages a document's token vectors within each topic cluster and keeps at most four vectors per document."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V010",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q22",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H01_PaperC",
+     "start": 394,
+     "end": 550,
+     "quote": "We propose cluster-pooled late interaction, which averages a document's token vectors within each topic cluster and keeps at most four vectors per document."
+    },
+    {
+     "gold_evidence": "H01:E061"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V011",
+   "op": "add_evidence_set",
+   "question_id": "H01_Q24",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H01_PaperC",
+     "start": 551,
+     "end": 738,
+     "quote": "We compare three scorers on a labelled policy briefing corpus, using single-topic and multi-topic subsets, and record recall at 10 and mean query latency on one machine with a warm index."
+    },
+    {
+     "gold_evidence": "H01:E074"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V012",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q01",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H02_PaperB",
+     "start": 13229,
+     "end": 13347,
+     "quote": "graded labels keep partial usefulness from marginal documents that are partly on topic and that binary labels discard."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "rejected",
+   "reason": "Says binary labels discard partial usefulness; the point is that binary has no category and must force the document to one side.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V013",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q02",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H02_PaperA",
+     "start": 303,
+     "end": 529,
+     "quote": "This paper examines the Harbourline news collection, where pooled topic-document pairs were judged by specialist assessors and by general assessors, and disagreements were settled by a third reviewer to form a consensus label."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V014",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q03",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H02_PaperA",
+     "start": 659,
+     "end": 871,
+     "quote": "Specialist assessors agreed with consensus more often than general assessors on both short and long queries, and their labels kept the ranking of twelve systems closer to the consensus ranking on both topic sets."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V015",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q15",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H02_PaperB",
+     "start": 12961,
+     "end": 13146,
+     "quote": "On both forum subsets, graded practice brought system rankings closer to the reference and recovered more of its relevant documents, with the larger gains on the question-answer subset."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V016",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q16",
+   "target": "AP4",
+   "evidence": [
+    {
+     "gold_evidence": "H02:E097"
+    },
+    {
+     "paper": "H02_PaperC",
+     "start": 6020,
+     "end": 6050,
+     "quote": "| currency mismatch | 9 | 13 |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "rejected",
+   "reason": "Adds only the counts row (9, 13); the definition comes entirely from the passage that is already gold.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V017",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q17",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H02_PaperC",
+     "start": 775,
+     "end": 899,
+     "quote": "Topicality and completeness mismatch were the two leading reasons on both topic sets, but their order reversed between them."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V018",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q18",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H02_PaperC",
+     "start": 9060,
+     "end": 9248,
+     "quote": "But the share of source credibility and currency mismatch, about a quarter of coded cases in both sets, is a substantial part of disagreement that a topicality-only account does not cover."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V019",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q19",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H02_PaperC",
+     "start": 1000,
+     "end": 1158,
+     "quote": "We argue that disagreement combines several criteria, so a consensus label can hide them, and we suggest that collections record the reason behind each label."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V020",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q19",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H02_PaperC",
+     "start": 12034,
+     "end": 12191,
+     "quote": "The findings suggest that consensus labels can hide distinct criteria, and that graded practice may need to account for categories that do not form an order."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V021",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q21",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H02_PaperC",
+     "start": 8223,
+     "end": 8344,
+     "quote": "The coded reasons suggest that disagreement is better read as several distinct criteria, of which topicality is only one."
+    },
+    {
+     "gold_evidence": "H02:E120"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V022",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q21",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H02_PaperC",
+     "start": 3966,
+     "end": 4041,
+     "quote": "Two of them concern the match between the document and the query's content."
+    },
+    {
+     "gold_evidence": "H02:E120"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "rejected",
+   "reason": "The added sentence does not bear on whether the categories form an ordered scale.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V023",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q24",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H02_PaperC",
+     "start": 7846,
+     "end": 8006,
+     "quote": "Assessors who gave a relevant label often named a second doubt, such as whether the source could be trusted, even when they had accepted the document's content."
+    },
+    {
+     "gold_evidence": "H02:E110"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V024",
+   "op": "add_evidence_set",
+   "question_id": "H02_Q27",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H02_PaperC",
+     "start": 1447,
+     "end": 1612,
+     "quote": "The usual defence is to assume that assessors can be substituted for one another, and disagreement studies test that assumption by measuring how often labels differ."
+    },
+    {
+     "gold_evidence": "H02:E002"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V025",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q01",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperB",
+     "start": 5564,
+     "end": 5702,
+     "quote": "The topic-matched pairs are pairs in which both texts come from the same thread subject, for same-author and different-author pairs alike."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V026",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q01",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H03_PaperB",
+     "start": 5459,
+     "end": 5563,
+     "quote": "The mixed-topic pairs are same-author and different-author pairs drawn without regard to thread subject."
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 5564,
+     "end": 5702,
+     "quote": "The topic-matched pairs are pairs in which both texts come from the same thread subject, for same-author and different-author pairs alike."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V027",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q02",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperA",
+     "start": 155,
+     "end": 331,
+     "quote": "Evaluations of this task often draw pairs without regard to what the texts are about, so a verifier can score well by recognising shared subject matter instead of shared style."
+    },
+    {
+     "gold_evidence": "H03:E007"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V028",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q09",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperB",
+     "start": 467,
+     "end": 629,
+     "quote": "This paper proposes a topic-masked representation in which every content word is replaced by its part-of-speech tag, leaving function words, punctuation and tags."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V029",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q09",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H03_PaperB",
+     "start": 467,
+     "end": 629,
+     "quote": "This paper proposes a topic-masked representation in which every content word is replaced by its part-of-speech tag, leaving function words, punctuation and tags."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V030",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q09",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H03_PaperB",
+     "start": 6088,
+     "end": 6208,
+     "quote": "Every content word is replaced by its tag before features are extracted, so function words, punctuation and tags remain."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V031",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q10",
+   "target": "AP4",
+   "evidence": [
+    {
+     "gold_evidence": "H03:E062"
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 11794,
+     "end": 11890,
+     "quote": "The representation may also discard some style, and the function-word split is only approximate."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V032",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q12",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperB",
+     "start": 6805,
+     "end": 6903,
+     "quote": "| Method | mixed-topic pairs | Δ mixed-topic pairs | topic-matched pairs | Δ topic-matched pairs |"
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 6926,
+     "end": 6978,
+     "quote": "| character-trigram verifier | 91.0 | – | 62.5 | – |"
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 6979,
+     "end": 7033,
+     "quote": "| topic-masked verifier | 86.0 | -5.0 | 79.5 | +17.0 |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V033",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q17",
+   "target": "AP1",
+   "evidence": [
+    {
+     "gold_evidence": "H03:E059"
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 1091,
+     "end": 1173,
+     "quote": "The masking may also discard some style, and the underlying question remains open."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V034",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q17",
+   "target": "AP1",
+   "evidence": [
+    {
+     "gold_evidence": "H03:E059"
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 11794,
+     "end": 11890,
+     "quote": "The representation may also discard some style, and the function-word split is only approximate."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V035",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q17",
+   "target": "AP1",
+   "evidence": [
+    {
+     "gold_evidence": "H03:E059"
+    },
+    {
+     "paper": "H03_PaperB",
+     "start": 3926,
+     "end": 4047,
+     "quote": "It treats masking as removing only the topic group, and it allows that some style may also be lost through content words."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V036",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q19",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperB",
+     "start": 11794,
+     "end": 11890,
+     "quote": "The representation may also discard some style, and the function-word split is only approximate."
+    },
+    {
+     "gold_evidence": "H03:E062"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V037",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q20",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperC",
+     "start": 10174,
+     "end": 10380,
+     "quote": "The topic-masking gain reported on forum text appears again on a municipal letters corpus, where the topic-masked verifier loses far less accuracy under subject matching than the character-trigram verifier."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V038",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q22",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperC",
+     "start": 6395,
+     "end": 6533,
+     "quote": "| Method | letters mixed-subject pairs | Δ letters mixed-subject pairs | letters subject-matched pairs | Δ letters subject-matched pairs |"
+    },
+    {
+     "paper": "H03_PaperC",
+     "start": 6556,
+     "end": 6608,
+     "quote": "| character-trigram verifier | 88.0 | – | 70.0 | – |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V039",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q22",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H03_PaperC",
+     "start": 6395,
+     "end": 6533,
+     "quote": "| Method | letters mixed-subject pairs | Δ letters mixed-subject pairs | letters subject-matched pairs | Δ letters subject-matched pairs |"
+    },
+    {
+     "paper": "H03_PaperC",
+     "start": 6609,
+     "end": 6663,
+     "quote": "| topic-masked verifier | 85.5 | -2.5 | 80.0 | +10.0 |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V040",
+   "op": "add_evidence_set",
+   "question_id": "H03_Q24",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H03_PaperC",
+     "start": 845,
+     "end": 994,
+     "quote": "We also examine register as a rival explanation for the small remaining gap, and an error case shows how a shared formal closing can survive masking."
+    },
+    {
+     "gold_evidence": "H03:E079"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V041",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q01",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H04_PaperC",
+     "start": 1477,
+     "end": 1587,
+     "quote": "Persuasiveness is how strongly an argument moves a reader toward its conclusion, as the reader experiences it."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V042",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q01",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H04_PaperC",
+     "start": 1588,
+     "end": 1733,
+     "quote": "Soundness is whether the premises are plausible and the conclusion follows from them, so that a reader who checked the reasoning would accept it."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V043",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q07",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H04_PaperB",
+     "start": 1688,
+     "end": 1836,
+     "quote": "In the policy topic, it reported that polish raised persuasiveness more for unsound arguments than for sound ones, by 1.7 points against 0.9 points."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V044",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q09",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H04_PaperA",
+     "start": 1036,
+     "end": 1191,
+     "quote": "Polish also raised the share of readers who judged the argument sound, and on the policy topic it did so about as much for sound texts as for unsound ones."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V045",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q12",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H04_PaperA",
+     "start": 690,
+     "end": 883,
+     "quote": "In a 2x2 rating experiment, sixty-four short argument texts in four classes, crossed with two topics, were rated by lay adults on a 7-point persuasiveness scale and a yes/no soundness question."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V046",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q12",
+   "target": "AP4",
+   "evidence": [
+    {
+     "paper": "H04_PaperB",
+     "start": 2612,
+     "end": 2916,
+     "quote": "It repeats the rating design on the same sixty-four texts with debate-society members, and it adds a coding of unsupported inferences in every text. The debate-society members were not formally trained in argument analysis, so the sample differs from the lay adults in population rather than in training."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V047",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q15",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H04_PaperB",
+     "start": 7497,
+     "end": 7624,
+     "quote": "Annotators counted between 1.7 and 2.0 unsupported inferences per unsound text, and at most 0.1 per sound text, in both topics."
+    },
+    {
+     "gold_evidence": "H04:E073"
+    },
+    {
+     "gold_evidence": "H04:E074"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V048",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q22",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H04_PaperC",
+     "start": 18675,
+     "end": 18842,
+     "quote": "Its soundness judgments, however, followed polish more than the human judgments did, and they changed when the model was asked to state and check each inference first."
+    },
+    {
+     "gold_evidence": "H04:E100"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V049",
+   "op": "add_evidence_set",
+   "question_id": "H04_Q25",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H04_PaperB",
+     "start": 10931,
+     "end": 11063,
+     "quote": "Rating studies would gain from counting reasoning defects separately, so that prose effects and reasoning effects can be told apart."
+    },
+    {
+     "gold_evidence": "H04:E062"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V050",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q05",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H05_PaperA",
+     "start": 6316,
+     "end": 6356,
+     "quote": "| Article group | all sampled articles |"
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 6211,
+     "end": 6314,
+     "quote": "**Table 2.** Public data availability (%) by article group and sample context in the audit with reruns."
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 6367,
+     "end": 6401,
+     "quote": "| ecology articles (n = 30) | 40 |"
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 6402,
+     "end": 6441,
+     "quote": "| epidemiology articles (n = 30) | 20 |"
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 6442,
+     "end": 6475,
+     "quote": "| combined sample (n = 60) | 30 |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V051",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q08",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H05_PaperA",
+     "start": 3584,
+     "end": 3602,
+     "quote": "| Step | Setting |"
+    },
+    {
+     "paper": "H05_PaperA",
+     "start": 4041,
+     "end": 4113,
+     "quote": "| Description coding | two coders, disagreements settled by discussion |"
+    },
+    {
+     "gold_evidence": "H05:E007"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V052",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q18",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H05_PaperB",
+     "start": 1151,
+     "end": 1256,
+     "quote": "We read this as evidence that a lock file controls the library layer but not the system layer beneath it."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V053",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q20",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H05_PaperB",
+     "start": 492,
+     "end": 742,
+     "quote": "We took fifteen pipelines from one archive, five each from statistical, image and simulation work, declared each three ways, and rebuilt each declaration in two later operating system environments on machines with no cache from the original analysis."
+    },
+    {
+     "gold_evidence": "H05:E053"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V054",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q22",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H05_PaperB",
+     "start": 743,
+     "end": 856,
+     "quote": "Lock-file reruns matched in 90.0 % of cases, text-version reruns in 70.0 % and reruns with no versions in 40.0 %."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V055",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q25",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H05_PaperC",
+     "start": 7980,
+     "end": 8041,
+     "quote": "| Score band | data shared | data not shared | all articles |"
+    },
+    {
+     "paper": "H05_PaperC",
+     "start": 8060,
+     "end": 8103,
+     "quote": "| low checklist band | 40.0 | 20.0 | 25.0 |"
+    },
+    {
+     "paper": "H05_PaperC",
+     "start": 8104,
+     "end": 8150,
+     "quote": "| medium checklist band | 80.0 | 40.0 | 60.0 |"
+    },
+    {
+     "paper": "H05_PaperC",
+     "start": 8151,
+     "end": 8195,
+     "quote": "| high checklist band | 85.0 | 40.0 | 70.0 |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V056",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q25",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H05_PaperC",
+     "start": 7980,
+     "end": 8041,
+     "quote": "| Score band | data shared | data not shared | all articles |"
+    },
+    {
+     "paper": "H05_PaperC",
+     "start": 8060,
+     "end": 8103,
+     "quote": "| low checklist band | 40.0 | 20.0 | 25.0 |"
+    },
+    {
+     "paper": "H05_PaperC",
+     "start": 8151,
+     "end": 8195,
+     "quote": "| high checklist band | 85.0 | 40.0 | 70.0 |"
+    },
+    {
+     "gold_evidence": "H05:E098"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V057",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q26",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H05_PaperC",
+     "start": 927,
+     "end": 1021,
+     "quote": "The item most often missing from that band was the parameter setting behind the main estimate."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V058",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q27",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H05_PaperA",
+     "start": 977,
+     "end": 1144,
+     "quote": "Most failed reruns appear to trace to parameter choices and processing steps missing from the text rather than to missing code, although the sample cannot settle this."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "rejected",
+   "reason": "A hedged remark about reruns in a different study, not about rebuilding from text.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V059",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q27",
+   "target": "AP8",
+   "evidence": [
+    {
+     "paper": "H05_PaperB",
+     "start": 8612,
+     "end": 8729,
+     "quote": "In both examples where a lock-file rerun failed, the library versions matched and the difference came from elsewhere."
+    },
+    {
+     "paper": "H05_PaperB",
+     "start": 8730,
+     "end": 8825,
+     "quote": "The processor core count and the decoding of an image file format both sit below the libraries."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V060",
+   "op": "add_evidence_set",
+   "question_id": "H05_Q28",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H05_PaperC",
+     "start": 1022,
+     "end": 1204,
+     "quote": "The evidence is observational, the lowest band is small, and the checklist was not built to separate parameter reporting from software versions, so the reading we offer is tentative."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V061",
+   "op": "add_evidence_set",
+   "question_id": "H06_Q01",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H06_PaperA",
+     "start": 3804,
+     "end": 3835,
+     "quote": "| Route | Criterion | Example |"
+    },
+    {
+     "paper": "H06_PaperA",
+     "start": 3850,
+     "end": 3989,
+     "quote": "| Direct | first edit within twelve months that cites the original paper | cold-soil fungal enzymes, added to two articles at eight weeks |"
+    },
+    {
+     "paper": "H06_PaperA",
+     "start": 3990,
+     "end": 4132,
+     "quote": "| Mediated | first edit, at any time, citing a review or textbook written after the paper | metal-organic frameworks, cited through a review |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V062",
+   "op": "add_evidence_set",
+   "question_id": "H06_Q01",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H06_PaperA",
+     "start": 3804,
+     "end": 3835,
+     "quote": "| Route | Criterion | Example |"
+    },
+    {
+     "paper": "H06_PaperA",
+     "start": 3850,
+     "end": 3989,
+     "quote": "| Direct | first edit within twelve months that cites the original paper | cold-soil fungal enzymes, added to two articles at eight weeks |"
+    },
+    {
+     "paper": "H06_PaperA",
+     "start": 3990,
+     "end": 4132,
+     "quote": "| Mediated | first edit, at any time, citing a review or textbook written after the paper | metal-organic frameworks, cited through a review |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V063",
+   "op": "add_evidence_set",
+   "question_id": "H06_Q02",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H06_PaperA",
+     "start": 6620,
+     "end": 6713,
+     "quote": "It entered an article only after a review had summarized it, and the editor cited the review."
+    },
+    {
+     "gold_evidence": "H06:E004"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "rejected",
+   "reason": "One example of mediated uptake, not the definition.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V064",
+   "op": "add_evidence_set",
+   "question_id": "H06_Q04",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H06_PaperA",
+     "start": 480,
+     "end": 651,
+     "quote": "Each finding was followed through the revision history of every general reference article covering its topic over five years, and the first citing edit was coded by route."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V065",
+   "op": "add_evidence_set",
+   "question_id": "H06_Q25",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H06_PaperB",
+     "start": 1084,
+     "end": 1193,
+     "quote": "The paper recommends that coverage studies report lag by finding group rather than as a single pooled figure."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V066",
+   "op": "add_evidence_set",
+   "question_id": "H06_Q25",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H06_PaperB",
+     "start": 14304,
+     "end": 14478,
+     "quote": "Coverage studies that report lag by finding group would give a fuller picture than pooled figures, and a longer window would show how far the incorporation shares would rise."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V067",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q01",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H07_PaperC",
+     "start": 3395,
+     "end": 3592,
+     "quote": "A depth of two edges covers the shortest chain that defines an indirect question, which passes through one intermediate entity, while a direct question needs only a single edge from a named entity."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V068",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q02",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H07_PaperA",
+     "start": 5196,
+     "end": 5331,
+     "quote": "In the keyword search interface, a user enters query terms and receives ranked abstracts that contain them, with the terms highlighted."
+    },
+    {
+     "gold_evidence": "H07:E003"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V069",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q03",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H07_PaperA",
+     "start": 7700,
+     "end": 7790,
+     "quote": "| System | direct question | Δ direct question | indirect question | Δ indirect question |"
+    },
+    {
+     "paper": "H07_PaperA",
+     "start": 7864,
+     "end": 7910,
+     "quote": "| graph browser | 90.0 | -2.5 | 72.5 | +35.0 |"
+    },
+    {
+     "paper": "H07_PaperA",
+     "start": 7813,
+     "end": 7863,
+     "quote": "| keyword search interface | 92.5 | – | 37.5 | – |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V070",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q03",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H07_PaperA",
+     "start": 14284,
+     "end": 14458,
+     "quote": "The graph browser performed much better than keyword search on indirect literature questions in a controlled comparison, and it showed no clear advantage on direct questions."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V071",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q07",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H07_PaperA",
+     "start": 284,
+     "end": 465,
+     "quote": "Keyword search is effective at finding documents that contain named terms, but it does not show how a method, finding, author or concept is linked to another through a third entity."
+    },
+    {
+     "gold_evidence": "H07:E018"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V072",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q08",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H07_PaperA",
+     "start": 1135,
+     "end": 1246,
+     "quote": "The findings rest on one corpus, on edges added without a precision check, and on small groups of participants."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V073",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q11",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H07_PaperB",
+     "start": 5301,
+     "end": 5361,
+     "quote": "| Relation | Agent and arguments | Boundary rule | Example |"
+    },
+    {
+     "paper": "H07_PaperB",
+     "start": 5380,
+     "end": 5580,
+     "quote": "| applies | method linked to a task or material named in the same sentence | the task must be one the method is applied to, not one only mentioned in background | a classifier applied to leaf images |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V074",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q11",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H07_PaperB",
+     "start": 5301,
+     "end": 5361,
+     "quote": "| Relation | Agent and arguments | Boundary rule | Example |"
+    },
+    {
+     "paper": "H07_PaperB",
+     "start": 5777,
+     "end": 5984,
+     "quote": "| concerns | finding linked to a concept it is about, with no method as agent | if a method is the agent the relation is reports instead | a finding on spore counts linked to the concept of spore dispersal |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V075",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q12",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H07_PaperB",
+     "start": 881,
+     "end": 1027,
+     "quote": "The rule-based extractor was least precise on reports, and most incorrect reports triples came from findings of studies cited within the abstract."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V076",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q17",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H07_PaperB",
+     "start": 700,
+     "end": 818,
+     "quote": "We sampled 540 triples from a corpus of 1,140 abstracts on crop disease, and three trained annotators judged each one."
+    },
+    {
+     "paper": "H07_PaperB",
+     "start": 1028,
+     "end": 1145,
+     "quote": "Each figure rests on 60 triples from one corpus, so the figures indicate the scale of errors rather than exact rates."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V077",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q18",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H07_PaperA",
+     "start": 7700,
+     "end": 7790,
+     "quote": "| System | direct question | Δ direct question | indirect question | Δ indirect question |"
+    },
+    {
+     "gold_evidence": "H07:E085"
+    },
+    {
+     "paper": "H07_PaperA",
+     "start": 7813,
+     "end": 7863,
+     "quote": "| keyword search interface | 92.5 | – | 37.5 | – |"
+    },
+    {
+     "paper": "H07_PaperA",
+     "start": 7864,
+     "end": 7910,
+     "quote": "| graph browser | 90.0 | -2.5 | 72.5 | +35.0 |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V078",
+   "op": "add_evidence_set",
+   "question_id": "H07_Q27",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H07_PaperB",
+     "start": 252,
+     "end": 396,
+     "quote": "The relation labels of one earlier graph were used without criteria for when an edge applies, so the precision of each label has not been known."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V079",
+   "op": "add_evidence_set",
+   "question_id": "H08_Q06",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H08_PaperA",
+     "start": 12394,
+     "end": 12566,
+     "quote": "We suggested that whether a result inspires depends on the user's readiness to accept a change of problem, and we recommended that evaluations record the user's goal state."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V080",
+   "op": "add_evidence_set",
+   "question_id": "H08_Q08",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H08_PaperA",
+     "start": 464,
+     "end": 677,
+     "quote": "We report a diary study in which designers and engineers logged their own searches over two weeks and coded each logged episode into one of four proposed kinds: exploratory, reframing, combinatorial and affective."
+    },
+    {
+     "gold_evidence": "H08:E033"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V081",
+   "op": "add_evidence_set",
+   "question_id": "H08_Q10",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H08_PaperB",
+     "start": 5302,
+     "end": 5346,
+     "quote": "| Pass | Question put to the rater | Scale |"
+    },
+    {
+     "paper": "H08_PaperB",
+     "start": 5424,
+     "end": 5508,
+     "quote": "| Inspiration pass | Would this result change how you approach the query? | 0 to 3 |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V082",
+   "op": "add_evidence_set",
+   "question_id": "H08_Q11",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H08_PaperB",
+     "start": 648,
+     "end": 776,
+     "quote": "Each result was judged by three of thirty raters in a factual pass and an inspiration pass one week apart, with results blinded."
+    },
+    {
+     "gold_evidence": "H08:E044"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V083",
+   "op": "add_evidence_set",
+   "question_id": "H08_Q19",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H08_PaperC",
+     "start": 1634,
+     "end": 1805,
+     "quote": "If a page scores higher on inspiration value, it should also lead users to explore more, that is, to look past the first screen of results and follow what they find there."
+    },
+    {
+     "paper": "H08_PaperC",
+     "start": 1806,
+     "end": 2010,
+     "quote": "An earlier study of judging inspiration stated this expectation explicitly, but treated it as a reasonable expectation rather than a result, because its design did not observe engagement in real sessions."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V084",
+   "op": "add_evidence_set",
+   "question_id": "H08_Q21",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H08_PaperC",
+     "start": 357,
+     "end": 543,
+     "quote": "We ran a field logging study in which 800 participants each completed one session on one of two engines, Engine Alpha or Engine Beta, for one search drawn from one of two query families."
+    },
+    {
+     "gold_evidence": "H08:E088"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V085",
+   "op": "add_evidence_set",
+   "question_id": "H08_Q21",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H08_PaperC",
+     "start": 6081,
+     "end": 6099,
+     "quote": "| Step | Setting |"
+    },
+    {
+     "paper": "H08_PaperC",
+     "start": 6110,
+     "end": 6205,
+     "quote": "| Assignment | each participant assigned at random to one engine's result page for one search |"
+    },
+    {
+     "gold_evidence": "H08:E087"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V086",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q02",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperC",
+     "start": 2491,
+     "end": 2574,
+     "quote": "Producers, who create and host pages, have an interest in how their work is reused."
+    },
+    {
+     "paper": "H09_PaperC",
+     "start": 2575,
+     "end": 2637,
+     "quote": "Readers gain access to material they might not otherwise find."
+    },
+    {
+     "paper": "H09_PaperC",
+     "start": 2638,
+     "end": 2688,
+     "quote": "Indexers need to build a useful collection at all."
+    },
+    {
+     "paper": "H09_PaperC",
+     "start": 2689,
+     "end": 2772,
+     "quote": "Third parties, such as people who appear in pages, may also gain or lose something."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V087",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q03",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperA",
+     "start": 4972,
+     "end": 5006,
+     "quote": "| Category | Criterion | Example |"
+    },
+    {
+     "paper": "H09_PaperA",
+     "start": 5021,
+     "end": 5113,
+     "quote": "| Blanket refusal | asks that all of a site be skipped | a file disallowing all collection |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V088",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q03",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H09_PaperA",
+     "start": 4972,
+     "end": 5006,
+     "quote": "| Category | Criterion | Example |"
+    },
+    {
+     "paper": "H09_PaperA",
+     "start": 5216,
+     "end": 5342,
+     "quote": "| Purpose-scoped refusal | allows collection for some uses and refuses others | headlines allowed, full article text refused |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V089",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q03",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperB",
+     "start": 3042,
+     "end": 3214,
+     "quote": "The earlier study reports that a blanket refusal asks that a whole site be skipped, and that a purpose-scoped refusal allows collection for some uses while refusing others."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V090",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q03",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H09_PaperB",
+     "start": 3042,
+     "end": 3214,
+     "quote": "The earlier study reports that a blanket refusal asks that a whole site be skipped, and that a purpose-scoped refusal allows collection for some uses while refusing others."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V091",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q04",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H09_PaperA",
+     "start": 568,
+     "end": 710,
+     "quote": "We apply the scheme to a corpus of sixty policy files from English-language sites, coded by two coders working separately and then reconciled."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V092",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q06",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H09_PaperA",
+     "start": 4972,
+     "end": 5006,
+     "quote": "| Category | Criterion | Example |"
+    },
+    {
+     "paper": "H09_PaperA",
+     "start": 5216,
+     "end": 5342,
+     "quote": "| Purpose-scoped refusal | allows collection for some uses and refuses others | headlines allowed, full article text refused |"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V093",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q06",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H09_PaperB",
+     "start": 3042,
+     "end": 3214,
+     "quote": "The earlier study reports that a blanket refusal asks that a whole site be skipped, and that a purpose-scoped refusal allows collection for some uses while refusing others."
+    },
+    {
+     "gold_evidence": "H09:E046"
+    },
+    {
+     "gold_evidence": "H09:E047"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V094",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q08",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperA",
+     "start": 711,
+     "end": 837,
+     "quote": "Most files said nothing about indexing, and among the explicit opt-outs blanket refusals outnumbered the other two categories."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V095",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q15",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperB",
+     "start": 11594,
+     "end": 11819,
+     "quote": "The interviews support a reading in which small-site operators seldom use opt-outs mainly because they cannot identify the crawlers they would address, while leaving open the alternative that they are indifferent to indexing."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V096",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q20",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperC",
+     "start": 9825,
+     "end": 9952,
+     "quote": "Small sites published machine-readable opt-outs less often than large sites in each language group, which supports the pattern."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V097",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q20",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperC",
+     "start": 6778,
+     "end": 6886,
+     "quote": "The small-sites row is the lowest of the three rows in each context, and the large-sites row is the highest."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "rejected",
+   "reason": "Does not say what is measured or that the contexts are language groups.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V098",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q23",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperC",
+     "start": 315,
+     "end": 499,
+     "quote": "We audited 900 public sites, split evenly between small and large sites within three language groups, and read each site's public robots and policy files for machine-readable opt-outs."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V099",
+   "op": "add_evidence_set",
+   "question_id": "H09_Q26",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H09_PaperB",
+     "start": 958,
+     "end": 1190,
+     "quote": "We read this as suggesting that small-site operators seldom use opt-outs mainly because they cannot identify the crawlers they would need to address, although the interviews cannot exclude indifference to indexing as an alternative."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V100",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q01",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H10_PaperA",
+     "start": 325,
+     "end": 501,
+     "quote": "This paper separates two properties of an answer: whether its claims match a reference answer, and whether each cited passage, read alone, contains the claim it is attached to."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V101",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q01",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H10_PaperA",
+     "start": 1748,
+     "end": 1898,
+     "quote": "An answer can be right for reasons that the cited text does not show, and a cited text can be accurate while the answer built on it drops a condition."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V102",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q09",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H10_PaperA",
+     "start": 12604,
+     "end": 12832,
+     "quote": "In an annotation study over one municipal report corpus, citation support varied by question type for two generators that received the same passages, and omitted qualifications were most common on the same comparative questions."
+    },
+    {
+     "gold_evidence": "H10:E005"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V103",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q09",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H10_PaperA",
+     "start": 2418,
+     "end": 2585,
+     "quote": "It measures how often cited passages support their claims, broken down by question type, for answers from two generator systems that share the same retrieved passages."
+    },
+    {
+     "gold_evidence": "H10:E008"
+    },
+    {
+     "gold_evidence": "H10:E009"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V104",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q10",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H10_PaperB",
+     "start": 398,
+     "end": 612,
+     "quote": "This paper defines joint support for conclusions that several passages together entail, separates it from redundancy, and measures how far per-citation judging undercounts answers that combine two or three sources."
+    },
+    {
+     "paper": "H10_PaperB",
+     "start": 318,
+     "end": 397,
+     "quote": "Such a check cannot credit an answer whose conclusion no single passage states."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V105",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q11",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H10_PaperB",
+     "start": 3719,
+     "end": 3836,
+     "quote": "Under joint support, it finds none in any single passage, and the answer appears unsupported even when it is correct."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V106",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q11",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H10_PaperB",
+     "start": 5774,
+     "end": 5987,
+     "quote": "Read down the per-citation row, the share falls from 38 % for two-source conclusions to 21 % for three-source ones, so answers that need more passages are judged less supported when each citation is checked alone."
+    },
+    {
+     "paper": "H10_PaperB",
+     "start": 5988,
+     "end": 6062,
+     "quote": "Read down the joint row, the share falls only slightly, from 79 % to 70 %."
+    },
+    {
+     "gold_evidence": "H10:E030"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V107",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q11",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H10_PaperC",
+     "start": 1996,
+     "end": 2251,
+     "quote": "*Joint Support: When Claims Need More Than One Cited Passage* introduced joint judging for conclusions that several passages together entail, and reported that joint judging accepted far more two-source answers than per-citation judging on its own corpus."
+    },
+    {
+     "gold_evidence": "H10:E035"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V108",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q11",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H10_PaperB",
+     "start": 2745,
+     "end": 2886,
+     "quote": "The annotation study does not settle this question for deployed systems, but it gives a controlled measure of the gap on constructed answers."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V109",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q11",
+   "target": "AP3",
+   "evidence": [
+    {
+     "paper": "H10_PaperB",
+     "start": 8886,
+     "end": 9078,
+     "quote": "The construction of the answers limits how far these results carry to deployed systems, and whether correct answers are routinely rejected in practice remains an open question for future work."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V110",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q13",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H10_PaperB",
+     "start": 856,
+     "end": 984,
+     "quote": "Joint judging accepted far more answers as fully supported in both groups, and the gain was larger for three-source conclusions."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V111",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q14",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H10_PaperA",
+     "start": 3073,
+     "end": 3169,
+     "quote": "Citation faithfulness means that a cited passage, read alone, contains the claim attached to it."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "rejected",
+   "reason": "Defines citation faithfulness from another paper; the point about what a per-citation check credits must be inferred.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V112",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q17",
+   "target": "AP1",
+   "evidence": [
+    {
+     "paper": "H10_PaperB",
+     "start": 985,
+     "end": 1135,
+     "quote": "We read this as evidence that per-citation checks underestimate multi-source answers, and we argue that evaluators should judge the cited set jointly."
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "V113",
+   "op": "add_evidence_set",
+   "question_id": "H10_Q17",
+   "target": "AP2",
+   "evidence": [
+    {
+     "paper": "H10_PaperB",
+     "start": 5774,
+     "end": 5987,
+     "quote": "Read down the per-citation row, the share falls from 38 % for two-source conclusions to 21 % for three-source ones, so answers that need more passages are judged less supported when each citation is checked alone."
+    },
+    {
+     "gold_evidence": "H10:E050"
+    }
+   ],
+   "cross_group": false,
+   "found_by": "kgval-v1: compare + independent verify (full)",
+   "status": "accepted",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
+  }
+ ],
+ "limitations": [
+  "Every remaining verdict is 'supported': a system that always answers 'supported' would score perfectly, so verdict accuracy carries no signal. Adding contradicted cases would change the benchmark and is not done here.",
+  "The scorer does not read verdicts, so verdict accuracy is unmeasured and must stay out of results tables until it does.",
+  "Added evidence sets come from a pooled candidate search (BM25 blind + gold-aware, top 10 each) checked by Haiku and audited by hand; they are not exhaustive, and the Haiku checker may share blind spots with the Haiku generator."
+ ],
+ "exceptions": [],
+ "reviewed_kept": [
+  {
+   "question_id": "H01_Q18",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H02_Q09",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H03_Q26",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H05_Q21",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H05_Q22",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H07_Q18",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H08_Q19",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately. Also asks whether the attribution is made at all; both parts are about accuracy of attribution.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H09_Q25",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately. Mixed: the 'what does it add' part is scored through required propositions.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  },
+  {
+   "question_id": "H09_Q26",
+   "verdict": "supported",
+   "rule": "R1",
+   "reason": "Asks whether a named paper reports another named paper's result or reasoning accurately.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-10"
+  }
+ ],
+ "review_note": "Each remaining verdict was checked one by one against R1's wording on 2026-12-10, so none is kept by default.",
+ "changes_v2": {
+  "date": "2026-12-11",
+  "what": "Added evidence sets from corpus-wide validation kgval-v1, after a full hand audit.",
+  "source": "runs/kgbench/validation/validation_v1/proposals_audited.fixes.json",
+  "source_sha256": "54a39670da2da17b94339e36893cfe7158ef3c71a8872a87093274089480e43a",
+  "audit": "runs/kgbench/validation/validation_v1/evidence_audit_decisions.json",
+  "previous_version_file": "runs/kgbench/validation/gold_fixes.v1.json"
+ }
+}
