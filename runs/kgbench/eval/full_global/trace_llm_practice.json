@@ -1,0 +1,986 @@
+{
+ "version": "cite-check-v1",
+ "model": "claude-haiku-5-5",
+ "prompt_sha256": "92698ecba65a857ee19b4551effe878084e0ad438cae64204cba4e8c914902de",
+ "sample": 30,
+ "seed": 7,
+ "systems": {
+  "N_auto": {
+   "kind": "N",
+   "folder": "../runs/kgbench/eval/full_n_auto/answers",
+   "summary": {
+    "statements": 30,
+    "verdicts": {
+     "full": 24,
+     "partial": 6
+    },
+    "full_share_of_cited": 0.8,
+    "full_or_partial_share_of_cited": 1.0,
+    "full_share_of_all": 0.8,
+    "by_type": {
+     "reported": {
+      "full": 24,
+      "partial": 5
+     },
+     "inferred": {
+      "partial": 1
+     }
+    },
+    "truncated": 0
+   },
+   "statements": [
+    {
+     "qid": "H06_Q02",
+     "i": 11,
+     "type": "reported",
+     "text": "The timing criteria depend on taking edit timestamps as the moment a citation was made, an assumption the typology study does not test.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H03_Q15",
+     "i": 0,
+     "type": "reported",
+     "text": "The masking study names a competing reading: masking may also remove shared register and genre cues, so a smaller gap would not show that topic was removed.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q10",
+     "i": 4,
+     "type": "reported",
+     "text": "The language-model study used two graders blind to system who scored each answer as correct or incorrect and flagged unsupported claims; an answer counted as correct only when both graders graded it fully correct.",
+     "cited_chars": 410,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q25",
+     "i": 1,
+     "type": "reported",
+     "text": "On single-topic briefings, recall at 10 was 70.5 %, 70.1 % and 69.8 % for the three scorers, and the study says the spread is less than a point.",
+     "cited_chars": 2823,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q10",
+     "i": 0,
+     "type": "reported",
+     "text": "The same specialist assessors judged the same pool under binary practice and under graded practice, with four weeks between the two sessions.",
+     "cited_chars": 2523,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H09_Q28",
+     "i": 0,
+     "type": "reported",
+     "text": "Small sites published machine-readable opt-outs less often than large sites in all three language groups, by 26 points for English and other European-language sites and 22 points for non-Latin-script sites.",
+     "cited_chars": 400,
+     "verdict": "partial",
+     "missing": "Separate three-group figures; the passage gives only two gaps, one combining English and other European sites.",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q17",
+     "i": 5,
+     "type": "reported",
+     "text": "The study's counts describe its eight-assessor sessions on one collection and no wider population.",
+     "cited_chars": 1539,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H06_Q24",
+     "i": 6,
+     "type": "inferred",
+     "text": "Because the two studies use different windows and samples, their incorporation shares are not directly comparable; this is an inference from the cited window definitions and sample descriptions.",
+     "cited_chars": 3719,
+     "verdict": "partial",
+     "missing": "Passages never state the shares are not comparable; both report a 24-month share, so 'different windows' holds only partly.",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q02",
+     "i": 3,
+     "type": "reported",
+     "text": "The consensus label is an assumed reference, since the collection has no external truth; agreement with consensus measures closeness to the adjudicated label, not to an established fact.",
+     "cited_chars": 726,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H09_Q15",
+     "i": 2,
+     "type": "reported",
+     "text": "The operator interview study states that the interviews cannot exclude indifference to indexing as an alternative explanation.",
+     "cited_chars": 3033,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H04_Q11",
+     "i": 0,
+     "type": "reported",
+     "text": "On the policy topic, judged-sound shares were 78% for polished sound texts and 71% for plain sound texts, and 44% for polished unsound texts and 39% for plain unsound texts.",
+     "cited_chars": 156,
+     "verdict": "partial",
+     "missing": "The passages lack column headers, so they do not show that 78/71/44/39 are judged-sound shares or that the rows are the policy topic.",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q22",
+     "i": 3,
+     "type": "reported",
+     "text": "On multi-topic briefings the cluster-pooled scorer reached 62.7 % recall at 10, against 66.0 % for full late interaction (pooling costs 3.3 points) and 47.5 % for the single-vector scorer.",
+     "cited_chars": 955,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q15",
+     "i": 3,
+     "type": "reported",
+     "text": "The Lantern forum study says a design that varied the partial correctness of answers directly would be needed to address the hypothesis.",
+     "cited_chars": 400,
+     "verdict": "partial",
+     "missing": "Text cuts off before saying the design must vary partial correctness directly.",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q25",
+     "i": 10,
+     "type": "reported",
+     "text": "Each question type in the path-answering study has thirty items, so the comparison rests on small sets.",
+     "cited_chars": 1833,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q19",
+     "i": 5,
+     "type": "reported",
+     "text": "On indirect questions the unsupported-claim rate was 16.7 % for the graph-grounded system, against 63.3 % for the language model alone and 43.3 % for keyword retrieval.",
+     "cited_chars": 2667,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q09",
+     "i": 0,
+     "type": "reported",
+     "text": "The Lantern Forum paper treats the graded levels as ordered, with marginal sitting between not relevant and relevant.",
+     "cited_chars": 1816,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H04_Q25",
+     "i": 3,
+     "type": "reported",
+     "text": "The model-rating study says that if automatic scorers rely on fluent text they may reward polish, and that checks of inferences may be needed before an argument-quality score is trusted.",
+     "cited_chars": 1061,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q16",
+     "i": 4,
+     "type": "reported",
+     "text": "The four categories do not appear to sit on one ordered scale, so their failures are not ranked against one another, unlike graded relevance levels.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H10_Q09",
+     "i": 6,
+     "type": "reported",
+     "text": "The citation-support study states that it rests on one municipal report corpus and two generator systems, and that it cannot say whether the same ordering of categories would hold for other document collections, other domains or other generators.",
+     "cited_chars": 940,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q21",
+     "i": 0,
+     "type": "reported",
+     "text": "Without retrieval, the language model alone produced unsupported claims in 63.3 % of indirect-question answers and 30.0 % of direct-question answers.",
+     "cited_chars": 949,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q03",
+     "i": 1,
+     "type": "reported",
+     "text": "The ranking comparison in the Harbourline news study uses twelve systems.",
+     "cited_chars": 810,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H10_Q17",
+     "i": 4,
+     "type": "reported",
+     "text": "A second-corpus follow-up on 90 answers from the Tidewater Clinic Guidelines also found that joint judging accepted more two-source answers than per-citation judging, but the rise was smaller than on the earlier corpus.",
+     "cited_chars": 1086,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H03_Q03",
+     "i": 0,
+     "type": "reported",
+     "text": "The Topic Leakage study assumes that each thread's subject label describes the subject of its posts accurately, and says its analysis depends on that assumption.",
+     "cited_chars": 329,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H04_Q15",
+     "i": 0,
+     "type": "reported",
+     "text": "Polished unsound texts had 1.9 (policy) and 1.7 (science) unsupported inferences per text; plain unsound texts had 2.0 and 1.8.",
+     "cited_chars": 85,
+     "verdict": "partial",
+     "missing": "The passages give only table rows with no headers or caption, so they do not show that the values are unsupported inferences per text.",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q05",
+     "i": 0,
+     "type": "reported",
+     "text": "Specialist labels give a rank correlation with the consensus ranking of 0.96 on short queries and 0.93 on long queries; general labels give 0.91 and 0.84.",
+     "cited_chars": 1563,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q11",
+     "i": 0,
+     "type": "reported",
+     "text": "An applies edge links a method to a task or material that the sentence says the method was applied to; a task appearing only in the background does not license it.",
+     "cited_chars": 531,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q25",
+     "i": 4,
+     "type": "reported",
+     "text": "The token-matching study reports the same direction for per-token versus single-vector retrieval: 64.5 % against 48.3 % on multi-topic passages, and 71.0 % against 70.2 % on single-topic passages.",
+     "cited_chars": 566,
+     "verdict": "partial",
+     "missing": "The paper does not treat the 0.8-point single-topic gap as a clear advantage; it calls the gap small, from one summer of queries.",
+     "truncated": false
+    },
+    {
+     "qid": "H04_Q14",
+     "i": 1,
+     "type": "reported",
+     "text": "An unsupported inference is a step whose conclusion does not follow from the stated premises and which the text does not bridge with another premise; this is a defect in a step.",
+     "cited_chars": 355,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q24",
+     "i": 7,
+     "type": "reported",
+     "text": "The cluster cap of four vectors per document was fixed before the experiment and not tuned on the test queries.",
+     "cited_chars": 288,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H10_Q11",
+     "i": 5,
+     "type": "reported",
+     "text": "The joint-support study states that whether correct answers are routinely rejected in practice remains an open question for future work.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    }
+   ]
+  },
+  "N_llm-protocol": {
+   "kind": "N",
+   "folder": "../runs/kgbench/eval/full_n_llm-protocol/answers",
+   "summary": {
+    "statements": 30,
+    "verdicts": {
+     "full": 25,
+     "partial": 5
+    },
+    "full_share_of_cited": 0.833,
+    "full_or_partial_share_of_cited": 1.0,
+    "full_share_of_all": 0.833,
+    "by_type": {
+     "reported": {
+      "full": 25,
+      "partial": 3
+     },
+     "inferred": {
+      "partial": 2
+     }
+    },
+    "truncated": 0
+   },
+   "statements": [
+    {
+     "qid": "H05_Q04",
+     "i": 4,
+     "type": "reported",
+     "text": "In the reconstruction study, success was 77.5 % for articles with shared data and 32.5 % for articles without.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H03_Q01",
+     "i": 8,
+     "type": "reported",
+     "text": "In the letters study, the character-trigram verifier reached 88.0 % on mixed-subject pairs and 70.0 % on subject-matched pairs; the topic-masked verifier reached 85.5 % and 80.0 %.",
+     "cited_chars": 255,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H05_Q28",
+     "i": 3,
+     "type": "reported",
+     "text": "The dependency-declaration study reports that lock-file reruns matched in 90.0 % of cases, text-version reruns in 70.0 %, and reruns with no versions in 40.0 %.",
+     "cited_chars": 353,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H09_Q14",
+     "i": 2,
+     "type": "reported",
+     "text": "Among small-site operators who could name a crawler, most had learned its name from a hosting dashboard.",
+     "cited_chars": 176,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q22",
+     "i": 3,
+     "type": "reported",
+     "text": "A document with more topic clusters than the cap still ends up with four vectors, so the cap binds rather than being a safeguard that never applies.",
+     "cited_chars": 550,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q02",
+     "i": 4,
+     "type": "reported",
+     "text": "Each pooled pair was judged once by a specialist and once by a general assessor; a third reviewer settled disagreements, and the consensus label is the one the reviewer confirms after the two labels differ.",
+     "cited_chars": 332,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q20",
+     "i": 3,
+     "type": "reported",
+     "text": "On indirect questions, unsupported claims occurred in 16.7 % of path-grounded answers, 43.3 % of keyword-retrieval answers and 63.3 % of language-model-alone answers.",
+     "cited_chars": 592,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q12",
+     "i": 2,
+     "type": "reported",
+     "text": "The binary-versus-graded practice study reports relevant-document recovery of 79.0% (binary) and 88.0% (graded) on the forum threads subset, and 72.5% (binary) and 85.0% (graded) on the question-answer subset.",
+     "cited_chars": 2885,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H05_Q19",
+     "i": 5,
+     "type": "reported",
+     "text": "The declaration study's authors read the lock-file failures as coming from operating system and hardware factors below the libraries, an inference from fifteen pipelines and two examples that they state is not a demonstrated mechanism.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H08_Q08",
+     "i": 2,
+     "type": "reported",
+     "text": "The conclusion says future work should extend the diary method to other occupations.",
+     "cited_chars": 631,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q25",
+     "i": 0,
+     "type": "reported",
+     "text": "In the cluster pooling benchmark, full late interaction reached 66.0 % recall at 10 on multi-topic briefings.",
+     "cited_chars": 647,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q10",
+     "i": 5,
+     "type": "reported",
+     "text": "In the Harbourline consensus study, each pair was judged once by a specialist and once by a general assessor, and a third reviewer settled disagreements to form the consensus label.",
+     "cited_chars": 332,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H03_Q20",
+     "i": 7,
+     "type": "reported",
+     "text": "The letters authors say the smaller drop may reflect register rather than style; this rival explanation was not tested, and the study does not settle whether the masking gain holds on letters in the strict sense.",
+     "cited_chars": 651,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q12",
+     "i": 4,
+     "type": "reported",
+     "text": "The topic labels in the clinical guideline replication came from two annotators, and no agreement score is reported for them.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q09",
+     "i": 2,
+     "type": "reported",
+     "text": "The Lantern practices study states that the ordering is the basis for its collapse rule, which counts relevant and highly relevant as relevant.",
+     "cited_chars": 800,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H06_Q12",
+     "i": 6,
+     "type": "reported",
+     "text": "The twelve findings were chosen from journal papers, four from each of three subject areas, so that the sample spans subject areas rather than routes.",
+     "cited_chars": 544,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H06_Q05",
+     "i": 4,
+     "type": "reported",
+     "text": "In the typology study, direct uptake is a first edit within twelve months that cites the original paper, and late uptake is a first edit after twelve months that cites the original paper.",
+     "cited_chars": 764,
+     "verdict": "partial",
+     "missing": "The passages do not say direct uptake is the first edit; passage 1 only says it cites the original paper within twelve months.",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q01",
+     "i": 8,
+     "type": "inferred",
+     "text": "Inference: the Judging Inspiration paper gives no grade anchors or partial level for its 0 to 3 scale, so it does not state a grade for a partly answering result; the 2-or-3 threshold only marks which results count as relevant.",
+     "cited_chars": 760,
+     "verdict": "partial",
+     "missing": "The passages do not say the 0-3 scale has no grade anchors or partial level, nor that the 2-or-3 threshold only marks relevance.",
+     "truncated": false
+    },
+    {
+     "qid": "H04_Q02",
+     "i": 1,
+     "type": "reported",
+     "text": "Polished unsound texts were judged sound 44 % of the time on the policy topic and 41 % on the science topic.",
+     "cited_chars": 1431,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q10",
+     "i": 6,
+     "type": "reported",
+     "text": "The reference was built from graded labels, so it may favour graded practice and part of the closer agreement may reflect the shared scheme.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q26",
+     "i": 4,
+     "type": "reported",
+     "text": "Answer correctness and citation faithfulness are distinct properties that can fail separately, so evaluating only one leaves the other untested.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H06_Q08",
+     "i": 3,
+     "type": "reported",
+     "text": "The counts describe only this sample and study window, and the proportions are not estimates of how findings generally travel.",
+     "cited_chars": 335,
+     "verdict": "partial",
+     "missing": "The passage does not say the counts describe only this study window; it covers the sample and the non-estimate point only.",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q25",
+     "i": 3,
+     "type": "reported",
+     "text": "On single-topic briefings the cluster pooling benchmark reports full late interaction at 70.5 %, cluster-pooled at 70.1 % and single-vector at 69.8 % recall at 10, a spread of less than a point.",
+     "cited_chars": 628,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H08_Q04",
+     "i": 3,
+     "type": "reported",
+     "text": "Exploratory episodes were the most common kind among designers, and combinatorial episodes were the most common among engineers.",
+     "cited_chars": 723,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q19",
+     "i": 6,
+     "type": "reported",
+     "text": "The Lantern forum study collapses graded labels to binary for comparison, and it infers that graded labels keep partial usefulness that binary labels discard; it states this is not a separate test of the mechanism.",
+     "cited_chars": 400,
+     "verdict": "partial",
+     "missing": "The passage does not say the study collapses graded labels to binary for comparison; that method is not stated in the visible text.",
+     "truncated": false
+    },
+    {
+     "qid": "H03_Q24",
+     "i": 6,
+     "type": "reported",
+     "text": "The forum study notes that masking may also remove shared register and genre cues, so the smaller gap could reflect that rather than removal of topic; the present results do not decide between the two readings.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H09_Q03",
+     "i": 2,
+     "type": "reported",
+     "text": "A path-scoped refusal names parts of a site to be skipped and leaves the rest open; its example is a file excluding an archive directory.",
+     "cited_chars": 544,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H09_Q02",
+     "i": 0,
+     "type": "reported",
+     "text": "The paper treats producers, readers, indexers and third parties as distinct parties whose interests may pull in different directions.",
+     "cited_chars": 400,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q25",
+     "i": 8,
+     "type": "inferred",
+     "text": "Inference: on single-topic briefings, cluster pooling is about equal to full late interaction (70.1 % vs 70.5 %) and about equal to single-vector (70.1 % vs 69.8 %); on multi-topic briefings it is worse than full late interaction and clearly better than single-vector.",
+     "cited_chars": 454,
+     "verdict": "partial",
+     "missing": "Nothing on multi-topic briefings; the multi-topic comparison across the three scorers is not stated.",
+     "truncated": false
+    },
+    {
+     "qid": "H08_Q07",
+     "i": 1,
+     "type": "reported",
+     "text": "The reason given is that the same result may inspire one user who is open to change and leave another who is not, so a relevance label that ignores the goal state cannot tell these cases apart.",
+     "cited_chars": 437,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    }
+   ]
+  },
+  "pqa": {
+   "kind": "PQA",
+   "folder": "../runs/kgbench/heldout_eval/full/pqa/answers",
+   "summary": {
+    "statements": 30,
+    "verdicts": {
+     "full": 24,
+     "partial": 4,
+     "no": 2
+    },
+    "full_share_of_cited": 0.8,
+    "full_or_partial_share_of_cited": 0.933,
+    "full_share_of_all": 0.8,
+    "by_type": {
+     "sentence": {
+      "full": 24,
+      "partial": 4,
+      "no": 2
+     }
+    },
+    "truncated": 7
+   },
+   "statements": [
+    {
+     "qid": "H04_Q24",
+     "i": 10,
+     "type": "sentence",
+     "text": "The human comparison also differs in participants, which limits comparability.",
+     "cited_chars": 36578,
+     "verdict": "full",
+     "missing": "",
+     "truncated": true
+    },
+    {
+     "qid": "H02_Q21",
+     "i": 0,
+     "type": "sentence",
+     "text": "An ordered scale is a set of levels with a defined rank order.",
+     "cited_chars": 9760,
+     "verdict": "partial",
+     "missing": "No general definition of an ordered scale; only that the paper's four levels are treated as ordered.",
+     "truncated": false
+    },
+    {
+     "qid": "H05_Q19",
+     "i": 9,
+     "type": "sentence",
+     "text": "The context does not address GPU drivers, floating-point reduction order, or memory layout.",
+     "cited_chars": 28046,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H08_Q11",
+     "i": 4,
+     "type": "sentence",
+     "text": "Each result was rated by three of thirty raters, and a result counts as positive when at least two of three rated it 2 or 3.",
+     "cited_chars": 15126,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q15",
+     "i": 7,
+     "type": "sentence",
+     "text": "One excerpt shows Table 2 truncated after the late-interaction row, so the 25.0% single-vector value cannot be verified from that version.",
+     "cited_chars": 17356,
+     "verdict": "no",
+     "missing": "The truncated excerpts cut off mid-row at 'late-inter', not after that row. Two excerpts show the full table with the 25.0% value.",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q27",
+     "i": 1,
+     "type": "sentence",
+     "text": "In a worked example, procurement terms were merged into a budget cluster, and a procurement query dropped out of the top ten.",
+     "cited_chars": 11863,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H10_Q14",
+     "i": 7,
+     "type": "sentence",
+     "text": "A citation counts as supported when the passage it cites, read alone, contains the attached claim.",
+     "cited_chars": 10535,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q05",
+     "i": 1,
+     "type": "sentence",
+     "text": "On indirect questions, the graph browser scored 72.5% versus 37.5% for keyword search, a +35.0-point gap that the study treats as its central result.",
+     "cited_chars": 32559,
+     "verdict": "full",
+     "missing": "",
+     "truncated": true
+    },
+    {
+     "qid": "H02_Q06",
+     "i": 2,
+     "type": "sentence",
+     "text": "First, assessors may read scope differently.",
+     "cited_chars": 12735,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H05_Q08",
+     "i": 9,
+     "type": "sentence",
+     "text": "The checklist excerpts do not state whether their coders were investigators.",
+     "cited_chars": 20918,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q18",
+     "i": 4,
+     "type": "sentence",
+     "text": "Those excerpts do not give the 2019 title, so they corroborate the numbers but not the identity of the study.",
+     "cited_chars": 32190,
+     "verdict": "partial",
+     "missing": "The passages never mention 2019 or any year. They do not judge that the excerpts corroborate the numbers but not the study's identity.",
+     "truncated": true
+    },
+    {
+     "qid": "H01_Q23",
+     "i": 0,
+     "type": "sentence",
+     "text": "Late interaction is a retrieval scheme that scores a query against multiple vectors per document rather than one.",
+     "cited_chars": 23726,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H06_Q23",
+     "i": 8,
+     "type": "sentence",
+     "text": "The lag measured here is to the first citing edit in article edit histories, so the data describe timing and do not by themselves discriminate between explanations.",
+     "cited_chars": 26351,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H03_Q15",
+     "i": 2,
+     "type": "sentence",
+     "text": "First, masking removes content words by construction, so the remaining function words and POS tags carry less topic signal regardless of style.",
+     "cited_chars": 13304,
+     "verdict": "partial",
+     "missing": "The passages call the reduced topic signal a working assumption, not established, and note function words may carry some topic information.",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q12",
+     "i": 2,
+     "type": "sentence",
+     "text": "These labels come from two annotators, and only labels both annotators agreed on are used.",
+     "cited_chars": 17356,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q03",
+     "i": 1,
+     "type": "sentence",
+     "text": "The comparisons used twelve retrieval systems and one adjudication round, the consensus step that resolves disagreeing labels.",
+     "cited_chars": 25470,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H06_Q01",
+     "i": 3,
+     "type": "sentence",
+     "text": "The routes also differ in timing.",
+     "cited_chars": 10525,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H05_Q26",
+     "i": 4,
+     "type": "sentence",
+     "text": "Reconstruction success was 25.0% (5 of 20) in the low band and 70% in the high band.",
+     "cited_chars": 30682,
+     "verdict": "full",
+     "missing": "",
+     "truncated": true
+    },
+    {
+     "qid": "H01_Q25",
+     "i": 7,
+     "type": "sentence",
+     "text": "Pooled scoring also runs at 14.5 and 16.8 ms, versus 38.0 and 52.0 ms for full late interaction.",
+     "cited_chars": 11863,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H03_Q22",
+     "i": 4,
+     "type": "sentence",
+     "text": "The authors note that the letters corpus has only 12 subject categories and that it remains untested whether the smaller drop reflects subject signal or register.",
+     "cited_chars": 23810,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q05",
+     "i": 6,
+     "type": "sentence",
+     "text": "The effect depends on query form for general assessors, whose drop is larger on long queries.",
+     "cited_chars": 38990,
+     "verdict": "full",
+     "missing": "",
+     "truncated": true
+    },
+    {
+     "qid": "H07_Q08",
+     "i": 10,
+     "type": "sentence",
+     "text": "The excerpts do not measure how often these failures occur.",
+     "cited_chars": 5344,
+     "verdict": "no",
+     "missing": "The passages measure extractor precision on each type from 540 triples, so error frequency is measured, though only approximately.",
+     "truncated": false
+    },
+    {
+     "qid": "H05_Q27",
+     "i": 8,
+     "type": "sentence",
+     "text": "Other checklist items bearing on reconstruction include undefined variable columns, exclusion rules, data source and release version, sign conventions, convergence criteria, and priors or starting values.",
+     "cited_chars": 25800,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H01_Q23",
+     "i": 3,
+     "type": "sentence",
+     "text": "Other excerpts do not describe how the cap was selected.",
+     "cited_chars": 37557,
+     "verdict": "full",
+     "missing": "",
+     "truncated": true
+    },
+    {
+     "qid": "H10_Q23",
+     "i": 0,
+     "type": "sentence",
+     "text": "Joint judging, in which an answer is assessed against all of its cited passages together, is contrasted with per-citation judging, which assesses each citation separately.",
+     "cited_chars": 9224,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H07_Q11",
+     "i": 6,
+     "type": "sentence",
+     "text": "The rules turn on what a method was applied to and whose finding it is, not on verbs alone.",
+     "cited_chars": 20964,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H02_Q15",
+     "i": 4,
+     "type": "sentence",
+     "text": "The authors hypothesise that binary-graded gaps are larger on Q&A data because answers are more often partly correct.",
+     "cited_chars": 29754,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H03_Q18",
+     "i": 2,
+     "type": "sentence",
+     "text": "One source recommends reporting both, framed as a conditional recommendation rather than a finding.",
+     "cited_chars": 13304,
+     "verdict": "full",
+     "missing": "",
+     "truncated": false
+    },
+    {
+     "qid": "H08_Q06",
+     "i": 5,
+     "type": "sentence",
+     "text": "Only two engines were compared, so causation is not established.",
+     "cited_chars": 30252,
+     "verdict": "full",
+     "missing": "",
+     "truncated": true
+    },
+    {
+     "qid": "H08_Q05",
+     "i": 4,
+     "type": "sentence",
+     "text": "They also report no formal inter-rater agreement statistic and no third-party adjudicator for this coding.",
+     "cited_chars": 24513,
+     "verdict": "partial",
+     "missing": "The passages never explicitly say no agreement statistic or third-party adjudicator was used. They only describe two coders resolving disagreements by discussion.",
+     "truncated": false
+    }
+   ]
+  }
+ }
+}

@@ -201,3 +201,20 @@ def test_reads_only(runs: Path, client: TestClient) -> None:
         assert client.get(f"/api/kgbench/{path}").status_code == 200
         assert client.post(f"/api/kgbench/{path}", json={}).status_code == 405
     assert sorted(p for p in runs.rglob("*")) == before
+
+
+def test_raw_view_claims_with_cited_passages() -> None:
+    record = {"answer": {"answer": "A.", "status": "answered", "unresolved": ["open?"], "claims": [
+        {"claim_id": "C1", "text": "t", "type": "reported", "evidence_ids": ["E7", "E9"], "derivation_id": None}]},
+        "evidence": [{"evidence_id": "E7", "document_id": "P1", "start_char": 3, "end_char": 9, "start_line": 2, "end_line": 2, "text": "x" * 700},
+                     {"evidence_id": "E8", "document_id": "P2", "text": "unused"}]}
+    view = kgbench_api.raw_view(record)
+    assert view["unresolved"] == ["open?"]
+    (claim,) = view["claims"]
+    assert (claim["id"], claim["text"], claim["type"]) == ("C1", "t", "reported")
+    (cite,) = claim["cites"]                                    # E9 was never shown: no cite
+    assert (cite["evidence_id"], cite["paper"], cite["start"], cite["end"], cite["start_line"], cite["end_line"]) == ("E7", "P1", 3, 9, 2, 2)
+    assert len(cite["quote"]) == 600
+    assert kgbench_api._answer(None, None).get("claims") is None
+    plain = kgbench_api.raw_view({"answer": "text", "evidence": []})
+    assert plain["claims"] is None and plain["unresolved"] is None

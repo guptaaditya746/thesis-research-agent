@@ -14,6 +14,10 @@ run can lack any file: every reader here returns what exists and leaves the rest
 **Gold is private evaluation material.** The gold and evaluation endpoints exist for a person inspecting the
 benchmark in this tool. No answering system calls them (the research agent and PaperQA2 read `public/` only).
 
+Answers of N in the new format also carry `claims` ([{id, text, type, cites: [{evidence_id, paper, start, end,
+start_line, end_line, quote}]}], the quote cut to 600 characters) and `unresolved` (open questions, list of str);
+other systems have neither key.
+
 Evidence offsets: `start`/`end` in the ledger are Python string offsets (code points) into the paper file; the
 frontend turns them into JavaScript offsets (frontend/src/lib/offsets.ts). `ok` says the quote still sits there.
 
@@ -382,6 +386,24 @@ def _score(q: Any) -> dict[str, Any] | None:
             "overclaims": _judged(answer.get("overclaims"))}
 
 
+def _claims(a: dict[str, Any], ev: Any) -> list[dict[str, Any]]:
+    """The claims of a new-format N answer, each with the evidence passages it cites (looked up by evidence_id)."""
+    by_id = {e["evidence_id"]: e for e in ev or [] if isinstance(e, dict) and e.get("evidence_id")}
+    out = []
+    for c in a.get("claims") or []:
+        if not isinstance(c, dict):
+            continue
+        cites = []
+        for eid in c.get("evidence_ids") or []:
+            e = by_id.get(eid)
+            if e is None:
+                continue
+            cites.append({"evidence_id": eid, "paper": e.get("document_id"), "start": e.get("start_char"), "end": e.get("end_char"),
+                          "start_line": e.get("start_line"), "end_line": e.get("end_line"), "quote": str(e.get("text") or "")[:600]})
+        out.append({"id": str(c.get("claim_id") or ""), "text": str(c.get("text") or ""), "type": c.get("type"), "cites": cites})
+    return out
+
+
 def raw_view(r: dict[str, Any]) -> dict[str, Any]:
     """One raw answer of N (new: `answer` is an object, `evidence` a list, `resource`; old: `sentence`, `cost`) or of
     another system (`answer` is the text), reduced to text, status, error, termination, cited evidence, resources."""
@@ -395,8 +417,11 @@ def raw_view(r: dict[str, Any]) -> dict[str, Any]:
             tokens = (res.get("input_tokens") or 0) + (res.get("output_tokens") or 0)
         seconds = res.get("seconds")
         error = r.get("error")
+        claims = _claims(a, ev) if isinstance(a.get("claims"), list) and a["claims"] else None
+        unresolved = [str(u) for u in a.get("unresolved") or []] if isinstance(a.get("unresolved"), list) else []
     else:
         text = a if a is not None else r.get("sentence")
+        claims, unresolved = None, []
         status, ev, res, seconds, error = r.get("status"), r.get("evidence"), {}, r.get("seconds"), r.get("error")
         cost = (r.get("cost") or {}).get("total") if isinstance(r.get("cost"), dict) else None
         tokens = (cost.get("prompt_tokens") or 0) + (cost.get("completion_tokens") or 0) if isinstance(cost, dict) else None
@@ -406,7 +431,8 @@ def raw_view(r: dict[str, Any]) -> dict[str, Any]:
             "termination": r.get("termination") if isinstance(r.get("termination"), str) else None,
             "evidence": len(ev) if isinstance(ev, list) else None, "tokens": tokens,
             "llm_calls": res.get("llm_calls"), "tool_calls": res.get("tool_calls"),
-            "seconds": seconds if isinstance(seconds, (int, float)) else None}
+            "seconds": seconds if isinstance(seconds, (int, float)) else None,
+            "claims": claims, "unresolved": unresolved or None}
 
 
 def _answer(file: Path | None, scored: Any) -> dict[str, Any]:
@@ -422,7 +448,7 @@ def _answer(file: Path | None, scored: Any) -> dict[str, Any]:
     error = view["error"]
     return {"answer": text if isinstance(text, str) else None, "status": view["status"] or ("error" if error else None),
             "error": error[:300] if error else None, "seconds": seconds,
-            **{k: view[k] for k in ("termination", "evidence", "tokens", "llm_calls", "tool_calls") if view[k] is not None}}
+            **{k: view[k] for k in ("termination", "evidence", "tokens", "llm_calls", "tool_calls", "claims", "unresolved") if view[k] is not None}}
 
 
 def _evaluation(run: str, root: Path, detail: bool) -> list[dict[str, Any]]:
