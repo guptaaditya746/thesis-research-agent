@@ -1,14 +1,26 @@
 {
- "frozen": "2026-12-10",
+ "frozen": "2026-12-11",
  "decided_by": "Aditya",
  "judge": "sentence-windows-v3",
  "nli_model": "cross-encoder/nli-MiniLM2-L6-H768",
  "nli_revision": "9aa22b250d25a10ac39ab4a6b2bc28213507cb0c",
- "scorer_commit": "8dae2ac8219d51c0b88fa9eb5cb72c285959c381",
- "repo_commit_pointing_to_scorer": "cc2b0999b",
- "gold_fixes_sha256_prefix": "ab079ba48449",
- "table_label": "judge v3, scorer 8dae2ac, gold fixes ab079ba",
+ "scorer_commit": "5afd2a0817ea89309963a34d579f95d7f9231c63",
+ "repo_commit_pointing_to_scorer": "d65e62d74",
+ "gold_fixes_sha256_prefix": "52a5e8f0cf9a",
+ "table_label": "judge v3, scorer 5afd2a0, gold fixes v4 52a5e8f",
  "scope": "Full 181-question comparison of System N and PaperQA2; both scored with this same judge.",
  "known_weakness": "Misses some points that answers do cover. Same for both systems. Saved answers can be rescored if the judge improves; any rescore is a new judge version, reported separately.",
- "cross_group_list": "Questions with other-group candidate passages are reported as their own list (from validation/candidates_v1); citing another group's paper there may be correct."
+ "cross_group_list": "Validation v1 found no cross-group evidence: all 133 cross-group search hits were checked by hand (docs/kgbench-validation.md).",
+ "gold_fixes_version": "4",
+ "gold_fixes_sha256": "52a5e8f0cf9a8abf14e1976296d14ca2bed4377a681ac95e5c59176db88fd09a",
+ "corpus_sha256": "0a88264c2b073f85c934ebed35f3117461aea02a16fec72c46bb82706067b3bf",
+ "main_score": "summary_primary (178 questions; H01_Q03, H05_Q04, H08_Q07 excluded as ambiguous); summary (181) is always reported next to it.",
+ "scores": "runs/kgbench/eval/full_global_gold/score_*_goldv4.json (GPU)",
+ "previous_freeze": {
+  "frozen": "2026-12-10",
+  "scorer_commit": "8dae2ac8219d51c0b88fa9eb5cb72c285959c381",
+  "repo_commit_pointing_to_scorer": "cc2b0999b",
+  "gold_fixes_sha256_prefix": "ab079ba48449",
+  "table_label": "judge v3, scorer 8dae2ac, gold fixes ab079ba"
+ }
 }

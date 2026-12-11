@@ -108,6 +108,9 @@ A collection is one idea turned into a few papers and questions (`public/`) with
 `gold.json`, `ledger.json`, `manifest.json`). Manifest status `ok` = a verified collection; `development_only`
 (a paper keeps a material defect), `insufficient_questions` (fewer than 8 kept), `integrity_failed` and `failed`
 are not.
+The H01-H10 gold is validated across the whole corpus and corrected through a versioned overlay
+(`runs/kgbench/validation/gold_fixes.json`; gold.json is never changed): see
+[kgbench-validation.md](kgbench-validation.md).
 The plan for the held-out ideas was fixed before any run: `reports/final/evaluation_protocol.md` (frozen list
 `reports/final/heldout_ideas_v2.jsonl`, hash in `heldout_ideas_v2.sha256`).
 

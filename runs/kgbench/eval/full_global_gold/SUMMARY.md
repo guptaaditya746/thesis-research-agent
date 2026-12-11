@@ -27,3 +27,7 @@ All 181 = every question; main = 178 (H01_Q03, H05_Q04, H08_Q07 excluded as ambi
 
 Revisions add required content, so every system drops slightly; the order between systems does not change.
 Runtime on GPU: N 39 s, PaperQA2 121 s (CPU: 186 s, 656 s).
+
+# Gold v4 (= v3 + R027, Table 2 evidence for H06_Q25), frozen 11 Dec 2026
+
+No summary number changed from v3. Frozen label: see runs/kgbench/eval/judge_freeze.json.

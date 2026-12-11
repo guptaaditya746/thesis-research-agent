@@ -1,5 +1,5 @@
 {
- "version": "3",
+ "version": "4",
  "rules": {
   "R1": "A gold verdict applies only when the question asks whether a specific statement or attribution by a named source is accurate. Existence, comparison and open questions get no verdict; any other part of a mixed question is scored through required propositions. Decided without looking at system scores."
  },
@@ -3392,9 +3392,12 @@
      "quote": "| unreplicated findings | 13.6 | +5.4 | 18.9 | +7.4 | 9.8 | +3.1 |"
     }
    ],
-   "status": "proposed",
+   "status": "accepted",
    "found_by": "advisor review: wrong table reference in H06 PaperB",
-   "reason": "The only evidence sentence credits the 1.5-1.7 ratio to Table 3; the ratios come from Table 2 (13.6/8.2, 18.9/11.5, 9.8/6.7). Lets an answer that cites Table 2 count."
+   "reason": "The only evidence sentence credits the 1.5-1.7 ratio to Table 3; the ratios come from Table 2 (13.6/8.2, 18.9/11.5, 9.8/6.7). Lets an answer that cites Table 2 count.",
+   "decided_by": "Aditya (thesis author, responsible for gold)",
+   "consulted": "advisor",
+   "date": "2026-12-11"
   }
  ],
  "limitations": [
@@ -3549,5 +3552,10 @@
    "H06_PaperB": "Discussion credits the 1.5-1.7 ratio to Table 3; it comes from Table 2. Affects H06_Q25 evidence (proposed extra set)."
   },
   "note": "Passage references were checked against the papers by Claude; quotes are located by code."
+ },
+ "changes_v4": {
+  "date": "2026-12-11",
+  "what": "R027 accepted: Table 2 rows as a second evidence set for H06_Q25 AP2.",
+  "previous_version_file": "runs/kgbench/validation/gold_fixes.v3.json"
  }
 }
